@@ -1,6 +1,6 @@
 # Rutina diaria de Marejada Estudio — una web nueva cada mañana
 
-Objetivo: cada día, antes de que David empiece, tener **1 negocio estudiado + 1 web publicada + 2 vídeos + el mensaje listo para enviar**. David no tiene tiempo de visitar: el vídeo va por WhatsApp/Instagram al negocio.
+Objetivo: cada día, antes de que David empiece, tener **3 negocios** con todo hecho: estudio, web publicada, vídeo vertical y mensaje listo. David solo pulsa el botón, adjunta el vídeo y envía. David no tiene tiempo de visitar: el vídeo va por WhatsApp/Instagram al negocio.
 
 Repositorio: `davidgomezalcaide2001-commits/lorena-beauty-`, rama `claude/premium-web-skills-i1rxtb`.
 Panel de negocios: https://claude.ai/artifact/UDWmxdG8cHpifgGHmNKeqx (colección `negocios`, herramienta ArtifactData).
@@ -8,13 +8,14 @@ Vercel: equipo `team_gcROcnVNrRVARNr0Qqd7jtaf`.
 
 ## 1. Elegir el negocio (investigación)
 1. Lee la colección `negocios` del panel para **no repetir** ninguno ya trabajado.
-2. Busca en la web (WebSearch, modo extended) negocios de **Rincón de la Victoria, La Cala del Moral, Torre de Benagalbón, Benagalbón, Totalán o Málaga Este** que:
+2. Elige **3 negocios distintos** (mejor de 2–3 sectores diferentes). **Prioridad máxima: que tengan un móvil público (6XX o 7XX)**, porque se les escribe por WhatsApp. Si solo tienen fijo, que al menos tengan Instagram o Facebook. Sin móvil ni redes, descártalo.
+3. Busca en la web (WebSearch, modo extended) negocios de **Rincón de la Victoria, La Cala del Moral, Torre de Benagalbón, Benagalbón, Totalán o Málaga Este** que:
    - tengan **buena valoración (≥4,5) y bastantes reseñas (≥40)**: ya tienen clientes, les falta escaparate;
    - **no tengan web propia** (solo Facebook, Instagram, Booksy, Tripadvisor o directorios). Compruébalo con una búsqueda del nombre.
-3. Prioridad de sector (rotar para no repetir el mismo dos días): peluquería/barbería/estética/uñas → taberna/bar/restaurante/chiringuito → fisioterapia/pilates/yoga → talleres, fontaneros y oficios.
-4. Recoge solo **datos reales** con su fuente: nombre exacto, dirección, teléfono, horario, valoración y nº de reseñas, redes, sistema de reservas (Booksy, Fresha, TheFork…). Lo que no se encuentre queda como `[PENDIENTE]` en la web. **Nunca inventes reseñas, cifras, premios ni platos.**
+4. Prioridad de sector (rotar para no repetir el mismo dos días): peluquería/barbería/estética/uñas → taberna/bar/restaurante/chiringuito → fisioterapia/pilates/yoga → talleres, fontaneros y oficios.
+5. Recoge solo **datos reales** con su fuente: nombre exacto, dirección, teléfono, horario, valoración y nº de reseñas, redes, sistema de reservas (Booksy, Fresha, TheFork…). Lo que no se encuentre queda como `[PENDIENTE]` en la web. **Nunca inventes reseñas, cifras, premios ni platos.**
 
-## 2. Estudio profesional (informe corto)
+## 2. Estudio profesional (informe corto, uno por negocio)
 Escribe `informes/AAAA-MM-DD-<slug>.md` con:
 - **Ficha**: datos y fuentes.
 - **Por qué es buen cliente**: valoración, reseñas, qué le falta online.
@@ -23,7 +24,7 @@ Escribe `informes/AAAA-MM-DD-<slug>.md` con:
 - **Qué venderle**: plan de 50 €/mes (web + ficha de Google), o el de 99 € si encaja con reservas o carta semanal.
 - **Mensaje para enviar con el vídeo** (WhatsApp/Instagram, cercano, sin presión y mencionando algo concreto del negocio).
 
-## 3. Construir la web (con todas las skills)
+## 3. Construir las webs (con todas las skills; repite los pasos 3–6 para cada negocio)
 Carga y sigue, en este orden: `demo-web-negocio-local`, `direccion-creativa-awwwards`, `web-design-engineer`, `web-hosteleria-premium` (si es hostelería) o `editorial-service-booking` (si es de cita), `high-end-visual-design`, `web-cinematica-marejada`, `gsap-animaciones`, `copywriting`, `cro`, `schema`, `seo-local-negocio`, `impeccable-craft`.
 - Carpeta nueva: `<slug>/index.html` (un solo archivo, como `barberia-cancela/` o `the-cut-shop-622/`). Copia `barberia-cancela/vercel.json` (cabecera noindex).
 - Obligatorio: etiqueta "Propuesta de Marejada Estudio", `noindex`, estado abierto/cerrado con hora de Madrid, barra fija en móvil, JSON-LD del tipo correcto, huecos marcados para fotos, precios y reseñas.
@@ -47,8 +48,8 @@ Genera `<slug>-movil.mp4` (vertical, para WhatsApp) y `<slug>-escritorio.mp4`. R
 
 ## 6. Panel y entrega a David
 1. Añade el negocio a `negocios` en el panel: `estado: "demo"`, `demo` con la URL, `siguiente: "Enviar vídeo por WhatsApp/Instagram"`, `fecha` = hoy, y en notas el resumen del estudio.
-2. Envía a David con SendUserFile **solo el vídeo vertical** (`<slug>-movil.mp4`, `status: "proactive"`). El informe y el vídeo de escritorio se quedan en el repositorio.
-3. **Mensaje final: exactamente este formato, sin nada más** (David no quiere leer, quiere hacer clic):
+2. Envía a David con SendUserFile **los 3 vídeos verticales en una sola llamada** (`<slug>-movil.mp4`, `status: "proactive"`), en el mismo orden que la lista. El informe y el vídeo de escritorio se quedan en el repositorio.
+3. **Mensaje final: exactamente este formato, un bloque numerado por negocio, sin nada más** (David no quiere leer, quiere hacer clic). Los enlaces wa.me llevan el móvil con prefijo 34 y el mensaje codificado; si el número no tiene WhatsApp, usa `sms:+34XXXXXXXXX?&body=<mensaje codificado>`:
 
 ```
 **Toma, David.**
