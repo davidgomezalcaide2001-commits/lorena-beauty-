@@ -1,0 +1,122 @@
+{
+ "slug": "desi-munoz",
+ "nombre": "Hair Stylist by Desi Muñoz",
+ "nombre_corto": "Desi Muñoz",
+ "inicial": "D",
+ "tipo_web": "cita",
+ "schema_tipo": "HairSalon",
+ "seo_tipo": "Peluquería",
+ "calle": "Av. de Málaga, 77, local 1",
+ "cp": "29720",
+ "localidad": "La Cala del Moral",
+ "direccion": "Av. de Málaga, 77, La Cala del Moral",
+ "telefono": "697 88 72 47",
+ "whatsapp": "34697887247",
+ "descripcion": "Hair Stylist by Desi Muñoz, peluquería en Av. de Málaga 77, La Cala del Moral. Pide tu cita por WhatsApp.",
+ "lema": "Peluquería de autor en la Avenida de Málaga. Tu pelo, con la firma de Desi.",
+ "nota": {
+  "valor": "5★",
+  "texto": "en sus reseñas de directorios"
+ },
+ "horario": null,
+ "cerrados": [
+  0
+ ],
+ "wow": "firma",
+ "wow_datos": [
+  "Hair Stylist by",
+  "Desi"
+ ],
+ "franja": [
+  "Hair stylist",
+  "Cita por WhatsApp",
+  "La Cala del Moral",
+  "Av. de Málaga, 77"
+ ],
+ "casa_kicker": "El estudio",
+ "casa_titulo": "Con <em>firma propia.</em>",
+ "casa_textos": [
+  "Desi Muñoz trabaja cada cabeza como si fuera la suya: escuchar primero, cortar después.",
+  "Un estudio cercano en La Cala donde pides tu cita por WhatsApp y llegas a tu hora."
+ ],
+ "datos": [
+  {
+   "valor": "5★",
+   "texto": "en las reseñas que recogen los directorios"
+  },
+  {
+   "valor": "1:1",
+   "texto": "atención personal"
+  },
+  {
+   "valor": "WhatsApp",
+   "texto": "para pedir cita"
+  }
+ ],
+ "serv_kicker": "Servicios",
+ "serv_titulo": "Lo que <em>firmamos.</em>",
+ "servicios": [
+  {
+   "id": "corte",
+   "nombre": "Corte y peinado",
+   "texto": "Corte a medida y peinado. Servicios exactos a confirmar.",
+   "info": "Precio a confirmar",
+   "min": 60
+  },
+  {
+   "id": "color",
+   "nombre": "Color",
+   "texto": "Color y matiz [PENDIENTE de confirmar con Desi].",
+   "info": "Precio a confirmar",
+   "min": 120
+  },
+  {
+   "id": "mechas",
+   "nombre": "Mechas",
+   "texto": "Mechas e iluminación [PENDIENTE de confirmar].",
+   "info": "Precio a confirmar",
+   "min": 120
+  },
+  {
+   "id": "tratamiento",
+   "nombre": "Tratamientos",
+   "texto": "Cuidado y tratamientos para el pelo [PENDIENTE de confirmar].",
+   "info": "Precio a confirmar",
+   "min": 60
+  }
+ ],
+ "fotos": [
+  "Desi trabajando",
+  "un antes y después",
+  "color",
+  "el estudio",
+  "detalle de peinado"
+ ],
+ "gal_titulo": "Con su <em>firma.</em>",
+ "visita_titulo": "Av. de Málaga, <em>77.</em>",
+ "redes": [
+  {
+   "nombre": "Facebook",
+   "url": "https://www.facebook.com/people/Hair-Stylist-by-Desi-Mu%C3%B1oz/100075893303015/"
+  }
+ ],
+ "final": "Ponle<br><em>tu firma.</em>",
+ "final_texto": "Escríbele por WhatsApp y te da el primer hueco libre.",
+ "paleta": {
+  "bg": "#f3f0ea",
+  "bg2": "#e9e4da",
+  "ink": "#161616",
+  "muted": "#6b675f",
+  "line": "rgba(22,22,22,.12)",
+  "card": "#fbfaf7",
+  "accent": "#8f6a32",
+  "on_accent": "#ffffff",
+  "deep": "#161616",
+  "on_deep": "#f3f0ea"
+ },
+ "fuentes": {
+  "display": "Bodoni Moda",
+  "texto": "Karla",
+  "url": "family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Karla:wght@400;500;600"
+ }
+}

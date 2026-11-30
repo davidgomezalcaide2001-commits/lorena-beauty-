@@ -1,0 +1,151 @@
+{
+ "slug": "nerea-y-allende",
+ "nombre": "Salón de belleza unisex Nerea y Allende",
+ "nombre_corto": "Nerea & Allende",
+ "inicial": "N&",
+ "tipo_web": "cita",
+ "schema_tipo": "BeautySalon",
+ "seo_tipo": "Salón de belleza unisex",
+ "calle": "Av. de Picasso, 3",
+ "cp": "29720",
+ "localidad": "La Cala del Moral",
+ "direccion": "Av. de Picasso, 3, La Cala del Moral",
+ "telefono": "684 14 06 15",
+ "whatsapp": "34684140615",
+ "descripcion": "Salón de belleza unisex Nerea y Allende en La Cala del Moral (Rincón de la Victoria). 4,8★ en Google. Cita previa por WhatsApp.",
+ "lema": "Un salón para ella y para él en La Cala del Moral. Pide tu cita y sal como te gusta verte.",
+ "nota": {
+  "valor": "4,8",
+  "texto": "113 reseñas en Google"
+ },
+ "horario": {
+  "2": [
+   [
+    600,
+    1140
+   ]
+  ],
+  "3": [
+   [
+    600,
+    1140
+   ]
+  ],
+  "4": [
+   [
+    600,
+    1140
+   ]
+  ],
+  "5": [
+   [
+    600,
+    1140
+   ]
+  ],
+  "6": [
+   [
+    570,
+    840
+   ]
+  ]
+ },
+ "wow": "amp",
+ "wow_datos": [
+  "Nerea",
+  "Allende"
+ ],
+ "franja": [
+  "Salón unisex",
+  "Cita previa",
+  "4,8★ en Google",
+  "La Cala del Moral",
+  "Av. de Picasso, 3"
+ ],
+ "casa_kicker": "El salón",
+ "casa_titulo": "Dos nombres, <em>un mismo cuidado.</em>",
+ "casa_textos": [
+  "Nerea y Allende: un salón de barrio en La Cala donde se trabaja con cita y con calma.",
+  "Para ella y para él, con atención de tú a tú. Reserva tu hueco por WhatsApp y te esperamos en la Avenida de Picasso."
+ ],
+ "datos": [
+  {
+   "valor": "4,8★",
+   "texto": "valoración media en Google"
+  },
+  {
+   "valor": "113",
+   "texto": "reseñas de clientes"
+  },
+  {
+   "valor": "Unisex",
+   "texto": "para ella y para él"
+  }
+ ],
+ "serv_kicker": "Servicios",
+ "serv_titulo": "Lo que <em>hacemos.</em>",
+ "servicios": [
+  {
+   "id": "corte-ella",
+   "nombre": "Corte y peinado",
+   "texto": "Para ella: corte, lavado y peinado a tu medida.",
+   "info": "Precio a confirmar",
+   "min": 60
+  },
+  {
+   "id": "corte-el",
+   "nombre": "Corte de caballero",
+   "texto": "Para él: clásico o actual, con acabado limpio.",
+   "info": "Precio a confirmar",
+   "min": 30
+  },
+  {
+   "id": "color",
+   "nombre": "Color y mechas",
+   "texto": "Color, mechas y matices. Servicios exactos a confirmar con el salón.",
+   "info": "Precio a confirmar",
+   "min": 120
+  },
+  {
+   "id": "estetica",
+   "nombre": "Belleza",
+   "texto": "Servicios de estética del salón [PENDIENTE de confirmar].",
+   "info": "Precio a confirmar",
+   "min": 60
+  }
+ ],
+ "fotos": [
+  "el salón por dentro",
+  "un corte de ella",
+  "un corte de él",
+  "color y mechas",
+  "la fachada en la Av. de Picasso"
+ ],
+ "gal_titulo": "Así <em>salen.</em>",
+ "visita_titulo": "Av. de Picasso, <em>3.</em>",
+ "redes": [
+  {
+   "nombre": "Facebook",
+   "url": "https://www.facebook.com/p/Sal%C3%B3n-de-belleza-unisex-Nerea-y-Allende-100065127844218/"
+  }
+ ],
+ "final": "Tu sitio,<br><em>tu hora.</em>",
+ "final_texto": "Pide tu cita por WhatsApp y te confirmamos el hueco. Solo efectivo, según su ficha (a confirmar).",
+ "paleta": {
+  "bg": "#f6efe9",
+  "bg2": "#efe4dc",
+  "ink": "#2a1f1d",
+  "muted": "#7a6a64",
+  "line": "rgba(42,31,29,.12)",
+  "card": "#fffaf6",
+  "accent": "#a84a60",
+  "on_accent": "#ffffff",
+  "deep": "#2a1f1d",
+  "on_deep": "#f6efe9"
+ },
+ "fuentes": {
+  "display": "Cormorant Garamond",
+  "texto": "Figtree",
+  "url": "family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Figtree:wght@400;500;600"
+ }
+}

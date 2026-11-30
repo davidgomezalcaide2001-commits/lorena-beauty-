@@ -1,0 +1,166 @@
+{
+ "slug": "taperia-bulevar",
+ "nombre": "Tapería Bulevar",
+ "nombre_corto": "Bulevar",
+ "inicial": "B",
+ "tipo_web": "hosteleria",
+ "schema_tipo": "BarOrPub",
+ "seo_tipo": "Tapería",
+ "calle": "Paseo Adolfo Gálvez Toro, 3",
+ "cp": "29720",
+ "localidad": "La Cala del Moral",
+ "direccion": "Plaza de La Laguna, La Cala del Moral",
+ "telefono": "633 59 01 44",
+ "whatsapp": "34633590144",
+ "descripcion": "Tapería Bulevar, en la Plaza de La Laguna de La Cala del Moral. Tapas y terraza de 9 de la mañana a 1 de la noche.",
+ "lema": "Tapas y terraza en la Plaza de La Laguna, de nueve de la mañana a la una de la noche.",
+ "nota": null,
+ "horario": {
+  "0": [
+   [
+    540,
+    1500
+   ]
+  ],
+  "1": [
+   [
+    540,
+    1500
+   ]
+  ],
+  "2": [
+   [
+    540,
+    1500
+   ]
+  ],
+  "3": [
+   [
+    540,
+    1500
+   ]
+  ],
+  "4": [
+   [
+    540,
+    1500
+   ]
+  ],
+  "5": [
+   [
+    540,
+    1500
+   ]
+  ],
+  "6": [
+   [
+    540,
+    1500
+   ]
+  ]
+ },
+ "wow": "dia",
+ "wow_datos": [
+  "Tapería · La Cala del Moral",
+  "Bulevar"
+ ],
+ "dia_kicker": "De 9 a 1",
+ "dia_titulo": "Todo el día <em>en la plaza.</em>",
+ "momentos": [
+  {
+   "hora": "9:00",
+   "titulo": "Abrimos",
+   "texto": "La terraza se despierta con la plaza."
+  },
+  {
+   "hora": "Mediodía",
+   "titulo": "Tapeo",
+   "texto": "Tapas para compartir al sol."
+  },
+  {
+   "hora": "Tarde",
+   "titulo": "Terraza",
+   "texto": "La mejor hora para quedarse."
+  },
+  {
+   "hora": "Hasta la 1",
+   "titulo": "Noche",
+   "texto": "Última ronda en la plaza."
+  }
+ ],
+ "franja": [
+  "Tapas",
+  "Terraza",
+  "Plaza de La Laguna",
+  "De 9 a 1",
+  "Todos los días"
+ ],
+ "casa_kicker": "La casa",
+ "casa_titulo": "La terraza <em>de la plaza.</em>",
+ "casa_textos": [
+  "Bulevar está en la Plaza de La Laguna, frente al Asador La Carreta: tapas de siempre y una terraza al sol.",
+  "Abre todos los días de 9:00 a 1:00 según los directorios (horario a confirmar). Los domingos, paella según cuentan las opiniones."
+ ],
+ "datos": [
+  {
+   "valor": "9–1",
+   "texto": "abierto de mañana a noche"
+  },
+  {
+   "valor": "7/7",
+   "texto": "todos los días"
+  },
+  {
+   "valor": "Terraza",
+   "texto": "en la Plaza de La Laguna"
+  }
+ ],
+ "serv_kicker": "Lo de aquí",
+ "serv_titulo": "Para <em>compartir.</em>",
+ "servicios": [
+  {
+   "id": "tapas",
+   "nombre": "Tapas",
+   "texto": "Tapas tradicionales. Carta y precios [PENDIENTE de confirmar]."
+  },
+  {
+   "id": "terraza",
+   "nombre": "Terraza",
+   "texto": "Mesas fuera, en la plaza, con sol buena parte del día."
+  },
+  {
+   "id": "paella",
+   "nombre": "Paella de domingo",
+   "texto": "Según las opiniones, los domingos hay paella (a confirmar con la casa)."
+  }
+ ],
+ "fotos": [
+  "la terraza en la plaza",
+  "tapas en la barra",
+  "paella de domingo",
+  "la plaza al atardecer",
+  "la fachada"
+ ],
+ "gal_titulo": "En la <em>plaza.</em>",
+ "visita_titulo": "Plaza de <em>La Laguna.</em>",
+ "redes": [],
+ "final": "¿Una ronda<br><em>en la plaza?</em>",
+ "final_texto": "Escríbenos por WhatsApp para reservar mesa en la terraza.",
+ "paleta": {
+  "bg": "#f4efe4",
+  "bg2": "#ebe3d3",
+  "ink": "#1c2a33",
+  "muted": "#5f6a70",
+  "line": "rgba(28,42,51,.12)",
+  "card": "#fffaf1",
+  "accent": "#c75b22",
+  "on_accent": "#ffffff",
+  "deep": "#1c2a33",
+  "on_deep": "#f4efe4"
+ },
+ "fuentes": {
+  "display": "DM Serif Display",
+  "texto": "Hanken Grotesk",
+  "url": "family=DM+Serif+Display:ital@0;1&family=Hanken+Grotesk:wght@400;500;600"
+ }
+}

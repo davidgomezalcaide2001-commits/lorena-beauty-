@@ -25,6 +25,7 @@
   function esc(v) { return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function hm(min) { return Math.floor(min / 60) + ':' + pad(min % 60); }
+  function horaTxt() { return typeof st.hora === 'number' ? horaTxt() : String(st.hora); }
   function madrid() { return new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' })); }
 
   /* ---------- estilos (heredan los colores de la web vía variables) ---------- */
@@ -106,11 +107,12 @@
     var out = [], d = madrid(); d.setHours(0, 0, 0, 0);
     for (var i = 0; out.length < (C.diasVista || 8) && i < 30; i++) {
       var x = new Date(d); x.setDate(d.getDate() + i);
-      if ((C.horario[x.getDay()] || []).length) out.push(x);
+      if (C.horario ? (C.horario[x.getDay()] || []).length : (C.cerrados || [0]).indexOf(x.getDay()) < 0) out.push(x);
     }
     return out;
   }
   function horas(dia) {
+    if (!C.horario) return C.franjas || ['Mañana', 'Tarde'];
     var tramos = C.horario[dia.getDay()] || [], dur = (st.servicio && st.servicio.min) || C.intervalo || 30, paso = C.intervalo || 30, res = [];
     var ahora = madrid(), hoy = dia.toDateString() === ahora.toDateString(), mAhora = ahora.getHours() * 60 + ahora.getMinutes() + 30;
     tramos.forEach(function (t) { for (var m = t[0]; m + dur <= t[1]; m += paso) if (!hoy || m > mAhora) res.push(m); });
@@ -125,12 +127,12 @@
     body.innerHTML = '<p class="mr-l">' + esc(st.servicio ? st.servicio.nombre : '') + ' · elige día</p><div class="mr-g c4">' + ds.map(function (d, i) {
       return '<button class="mr-o day" type="button" data-d="' + i + '" aria-pressed="' + (st.dia && d.toDateString() === st.dia.toDateString()) + '"><small>' + D[d.getDay()].slice(0, 3) + '</small><b>' + d.getDate() + '</b><small>' + M[d.getMonth()] + '</small></button>';
     }).join('') + '</div><p class="mr-l">Hora</p>' + (hs.length ? '<div class="mr-g c4">' + hs.map(function (m) {
-      return '<button class="mr-o t" type="button" data-h="' + m + '" aria-pressed="' + (st.hora === m) + '">' + hm(m) + '</button>';
+      return '<button class="mr-o t" type="button" data-h="' + esc(m) + '" aria-pressed="' + (st.hora === m) + '">' + (typeof m === 'number' ? hm(m) : esc(m)) + '</button>';
     }).join('') + '</div>' : '<p class="mr-note">Ese día ya no quedan horas. Prueba otro.</p>') +
       '<div class="mr-row"><button class="mr-b sec" type="button" data-back>Atrás</button><button class="mr-b" type="button" data-next ' + (st.hora == null || hs.indexOf(st.hora) < 0 ? 'disabled' : '') + '>Continuar</button></div>' +
-      '<p class="mr-note">Horas según el horario del local. ' + (C.canal === 'booksy' ? 'La disponibilidad real la confirmas en Booksy.' : 'El local te confirma la cita.') + '</p>';
+      '<p class="mr-note">' + (C.horario ? 'Horas según el horario del local. ' : 'Elige si prefieres mañana o tarde. ') + (C.canal === 'booksy' ? 'La disponibilidad real la confirmas en Booksy.' : 'El local te confirma la cita.') + '</p>';
     body.querySelectorAll('[data-d]').forEach(function (b) { b.addEventListener('click', function () { st.dia = ds[+b.getAttribute('data-d')]; st.hora = null; paso2(); }); });
-    body.querySelectorAll('[data-h]').forEach(function (b) { b.addEventListener('click', function () { st.hora = +b.getAttribute('data-h'); paso2(); }); });
+    body.querySelectorAll('[data-h]').forEach(function (b) { b.addEventListener('click', function () { var v = b.getAttribute('data-h'); st.hora = C.horario ? +v : v; paso2(); }); });
     body.querySelector('[data-back]').addEventListener('click', paso1);
     var nx = body.querySelector('[data-next]'); nx && nx.addEventListener('click', paso3);
   }
@@ -151,13 +153,13 @@
     return 'Hola, quiero pedir cita en ' + C.negocio + ':\n' +
       '• Servicio: ' + st.servicio.nombre + '\n' +
       '• Día: ' + D[st.dia.getDay()] + ' ' + st.dia.getDate() + ' de ' + M[st.dia.getMonth()] + '\n' +
-      '• Hora: ' + hm(st.hora) + '\n' +
+      '• Hora: ' + horaTxt() + '\n' +
       '• Nombre: ' + st.nombre + (st.tel ? '\n• Teléfono: ' + st.tel : '') + '\n(Enviado desde la web)';
   }
   function paso3() {
     prog(3);
     var cta = C.canal === 'whatsapp' ? 'Enviar por WhatsApp' : C.canal === 'booksy' ? 'Confirmar en Booksy' : 'Ver cómo confirmarla';
-    body.innerHTML = '<div class="mr-sum"><div><span>Servicio</span><b>' + esc(st.servicio.nombre) + '</b></div><div><span>Día</span><b>' + D[st.dia.getDay()] + ' ' + st.dia.getDate() + ' ' + M[st.dia.getMonth()] + '</b></div><div><span>Hora</span><b>' + hm(st.hora) + '</b></div></div>' +
+    body.innerHTML = '<div class="mr-sum"><div><span>Servicio</span><b>' + esc(st.servicio.nombre) + '</b></div><div><span>Día</span><b>' + D[st.dia.getDay()] + ' ' + st.dia.getDate() + ' ' + M[st.dia.getMonth()] + '</b></div><div><span>Hora</span><b>' + horaTxt() + '</b></div></div>' +
       '<div class="mr-f"><label for="mr-n">Tu nombre</label><input id="mr-n" autocomplete="given-name" value="' + esc(st.nombre) + '"></div>' +
       '<div class="mr-f"><label for="mr-tel">Teléfono (opcional)</label><input id="mr-tel" type="tel" inputmode="tel" autocomplete="tel" value="' + esc(st.tel) + '"></div>' +
       '<p class="mr-err" role="alert"></p>' +
@@ -177,7 +179,7 @@
     body.innerHTML = '<div class="mr-ok"><div class="ic" aria-hidden="true">✓</div><b>' +
       (C.canal === 'whatsapp' ? '¡Solicitud lista!' : C.canal === 'booksy' ? 'Termina en Booksy' : 'Llámanos para cerrarla') + '</b><p class="mr-sub" style="margin:0 auto;max-width:34ch">' +
       (C.canal === 'whatsapp' ? 'Se ha abierto WhatsApp con tu mensaje. Pulsa enviar y te confirmamos la hora.' :
-        C.canal === 'booksy' ? 'Hemos abierto Booksy: elige allí ' + esc(st.servicio.nombre.toLowerCase()) + ' el ' + D[st.dia.getDay()] + ' a las ' + hm(st.hora) + ' y queda confirmada al momento.' :
+        C.canal === 'booksy' ? 'Hemos abierto Booksy: elige allí ' + esc(st.servicio.nombre.toLowerCase()) + ' el ' + D[st.dia.getDay()] + ' a las ' + horaTxt() + ' y queda confirmada al momento.' :
           'Llama al ' + esc(C.telefonoTxt || '') + ' y te la apuntamos.') + '</p></div>' +
       (C.canal !== 'booksy' ? '<p class="mr-l">' + (C.canal === 'whatsapp' ? '¿No se abrió WhatsApp?' : copiado) + '</p><div class="mr-sum" style="white-space:pre-line;padding:14px 16px;font-size:14px" id="mr-txt">' + esc(texto()) + '</div>' : '') +
       (C.telefono ? '<a class="mr-b' + (C.canal === 'telefono' ? '' : ' sec') + '" href="tel:' + esc(C.telefono) + '">Llamar al ' + esc(C.telefonoTxt || C.telefono) + '</a>' : '') +
