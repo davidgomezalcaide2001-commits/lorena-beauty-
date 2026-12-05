@@ -61,6 +61,12 @@ Genera `<slug>-movil.mp4` (vertical, para WhatsApp) y `<slug>-escritorio.mp4`. R
 Si no hay móvil: 👉 [Abrir su Instagram/Facebook](<url>) y pega esto:
 > <mensaje>
 ```
-Reglas del mensaje al negocio: 3 frases como máximo, de tú a tú, una cosa concreta suya (su nota, su especialidad), el enlace de la web y «Sin compromiso». Si no tiene ni móvil ni redes, una sola línea: «Llama al <teléfono> y pídele un WhatsApp para mandarle el vídeo».
+Reglas del mensaje al negocio (que suene a alguien de marketing que sabe lo que vende, no a un vendedor que suplica). Máximo 5 frases cortas, de tú a tú, en este orden:
+1. **Gancho con algo suyo**: su nota y sus reseñas, su especialidad o lo que repiten sus clientes. Que se note que lo has mirado.
+2. **El problema que de verdad le cuesta clientes**: quien le busca en Google o Maps («peluquería en Rincón de la Victoria», «tapas en La Cala») no encuentra una web suya y acaba en el negocio de al lado que sí la tiene; quien quiere pedir cita o reservar de noche, con el local cerrado, no puede. Dilo como un hecho de cómo busca la gente hoy, sin dramatizar.
+3. **La solución ya hecha**: «Te la he preparado ya, mírala:» + enlace. Lo que incluye: reservas o citas por WhatsApp, horario y cómo llegar, y su ficha de Google cuidada cada mes.
+4. **Oferta clara**: 50 €/mes, sin permanencia, sin pagar nada por adelantado.
+5. **Cierre fácil**: «Si te encaja, la dejo publicada esta semana. Sin compromiso.»
+Prohibido: inventar cifras («pierdes el 70 % de clientes»), amenazar con que el negocio va a cerrar, o prometer posiciones en Google. La urgencia sale de hechos reales (sus reseñas, cómo busca la gente, la competencia de su zona que ya tiene web). Si no tiene ni móvil ni redes, una sola línea: «Llama al <teléfono> y pídele un WhatsApp para mandarle el vídeo».
 
 Si algo falla (Vercel, GitHub, búsqueda), entrega igualmente lo que esté hecho y di exactamente qué falta.
