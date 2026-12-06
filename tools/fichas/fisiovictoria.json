@@ -1,0 +1,118 @@
+{
+ "slug": "fisiovictoria",
+ "nombre": "FisioVictoria",
+ "nombre_corto": "FisioVictoria",
+ "inicial": "F",
+ "tipo_web": "cita",
+ "schema_tipo": "Physiotherapy",
+ "seo_tipo": "Fisioterapia",
+ "calle": "Calle Ronda, 13 (Edif. Ronda)",
+ "cp": "29730",
+ "localidad": "Rincón de la Victoria",
+ "direccion": "Calle Ronda, 13, Rincón de la Victoria",
+ "telefono": "644 54 82 89",
+ "whatsapp": "34644548289",
+ "descripcion": "FisioVictoria, clínica de fisioterapia en Calle Ronda 13, Rincón de la Victoria. Fisioterapia deportiva, ATM y a domicilio. Pide cita por WhatsApp.",
+ "lema": "Fisioterapia en el centro del Rincón. Te escuchamos, te tratamos y te explicamos cómo seguir.",
+ "nota": {
+  "valor": "4,9★",
+  "texto": "con 125 opiniones en Google"
+ },
+ "horario": null,
+ "cerrados": [
+  0
+ ],
+ "wow": "amp",
+ "wow_datos": [
+  "Fisio",
+  "Victoria"
+ ],
+ "franja": [
+  "Fisioterapia",
+  "Deportiva",
+  "ATM",
+  "A domicilio",
+  "Calle Ronda, 13"
+ ],
+ "casa_kicker": "La clínica",
+ "casa_titulo": "Volver a <em>moverte bien.</em>",
+ "casa_textos": [
+  "Lo que más repiten sus pacientes es la atención personalizada: cada sesión pensada para tu lesión, no para la siguiente cita.",
+  "En Calle Ronda, en pleno Rincón. Pides cita por WhatsApp y llegas a tu hora."
+ ],
+ "datos": [
+  {
+   "valor": "4,9★",
+   "texto": "media en Google"
+  },
+  {
+   "valor": "125",
+   "texto": "opiniones de pacientes"
+  },
+  {
+   "valor": "WhatsApp",
+   "texto": "para pedir cita"
+  }
+ ],
+ "serv_kicker": "Tratamientos",
+ "serv_titulo": "Lo que <em>tratamos.</em>",
+ "servicios": [
+  {
+   "id": "primera",
+   "nombre": "Primera visita",
+   "texto": "Valoración y primer tratamiento.",
+   "info": "Desde 35 € (según directorio, a confirmar)",
+   "min": 60
+  },
+  {
+   "id": "deportiva",
+   "nombre": "Fisioterapia deportiva",
+   "texto": "Lesiones de deporte y vuelta a la actividad.",
+   "info": "Precio a confirmar",
+   "min": 60
+  },
+  {
+   "id": "atm",
+   "nombre": "Fisioterapia de ATM",
+   "texto": "Mandíbula, bruxismo y dolor cervical asociado.",
+   "info": "Precio a confirmar",
+   "min": 45
+  },
+  {
+   "id": "domicilio",
+   "nombre": "A domicilio",
+   "texto": "Fisioterapia en tu casa [PENDIENTE de confirmar zona].",
+   "info": "Precio a confirmar",
+   "min": 60
+  }
+ ],
+ "fotos": [
+  "la sala de tratamiento",
+  "una sesión",
+  "la entrada en Calle Ronda",
+  "el equipo",
+  "detalle de camilla"
+ ],
+ "gal_titulo": "La <em>clínica.</em>",
+ "visita_titulo": "Calle Ronda, <em>13.</em>",
+ "redes": [],
+ "final": "Pide tu<br><em>primera visita.</em>",
+ "final_texto": "Escribe por WhatsApp y te dan el primer hueco libre.",
+ "paleta": {
+  "bg": "#eef2f1",
+  "bg2": "#e1e9e7",
+  "ink": "#10211f",
+  "muted": "#5b6b68",
+  "line": "rgba(16,33,31,.12)",
+  "card": "#f8fbfa",
+  "accent": "#1f7a6d",
+  "on_accent": "#ffffff",
+  "deep": "#10211f",
+  "on_deep": "#eef2f1"
+ },
+ "fuentes": {
+  "display": "Instrument Serif",
+  "texto": "Inter Tight",
+  "url": "family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600"
+ }
+}

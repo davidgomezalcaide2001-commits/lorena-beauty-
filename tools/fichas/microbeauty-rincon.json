@@ -1,0 +1,114 @@
+{
+ "slug": "microbeauty-rincon",
+ "nombre": "MicrobeautyRincon",
+ "nombre_corto": "Microbeauty",
+ "inicial": "M",
+ "tipo_web": "cita",
+ "schema_tipo": "NailSalon",
+ "seo_tipo": "Uñas y estética",
+ "calle": "Calle Acebuche, 6",
+ "cp": "29720",
+ "localidad": "La Cala del Moral",
+ "direccion": "Calle Acebuche, 6, La Cala del Moral",
+ "telefono": "626 47 93 09",
+ "whatsapp": "34626479309",
+ "descripcion": "MicrobeautyRincon, uñas y estética en Calle Acebuche 6, La Cala del Moral. Uñas de gel y belleza. Pide cita por WhatsApp.",
+ "lema": "Uñas de gel con detalle de micro. En La Cala, a un mensaje de distancia.",
+ "nota": null,
+ "horario": null,
+ "cerrados": [
+  0
+ ],
+ "wow": "firma",
+ "wow_datos": [
+  "Uñas y belleza",
+  "Microbeauty"
+ ],
+ "franja": [
+  "Uñas de gel",
+  "Manicura",
+  "Pedicura",
+  "La Cala del Moral"
+ ],
+ "casa_kicker": "El estudio",
+ "casa_titulo": "El detalle <em>es todo.</em>",
+ "casa_textos": [
+  "Sus clientas destacan el trabajo en uñas de gel: limpio, duradero y cuidado al milímetro.",
+  "Un estudio de barrio en Calle Acebuche. Pides cita por WhatsApp y llegas a tu hora."
+ ],
+ "datos": [
+  {
+   "valor": "Gel",
+   "texto": "su especialidad según sus reseñas"
+  },
+  {
+   "valor": "1:1",
+   "texto": "atención personal"
+  },
+  {
+   "valor": "WhatsApp",
+   "texto": "para pedir cita"
+  }
+ ],
+ "serv_kicker": "Servicios",
+ "serv_titulo": "Para tus <em>manos.</em>",
+ "servicios": [
+  {
+   "id": "gel",
+   "nombre": "Uñas de gel",
+   "texto": "Esmaltado y construcción en gel.",
+   "info": "Precio a confirmar",
+   "min": 90
+  },
+  {
+   "id": "mani",
+   "nombre": "Manicura",
+   "texto": "Manicura [PENDIENTE de confirmar tipos].",
+   "info": "Precio a confirmar",
+   "min": 45
+  },
+  {
+   "id": "pedi",
+   "nombre": "Pedicura",
+   "texto": "Pedicura [PENDIENTE de confirmar].",
+   "info": "Precio a confirmar",
+   "min": 60
+  },
+  {
+   "id": "estetica",
+   "nombre": "Estética",
+   "texto": "Otros tratamientos [PENDIENTE de confirmar].",
+   "info": "Precio a confirmar",
+   "min": 60
+  }
+ ],
+ "fotos": [
+  "unas uñas de gel",
+  "diseño de temporada",
+  "el estudio",
+  "manicura",
+  "detalle"
+ ],
+ "gal_titulo": "Hechas <em>a mano.</em>",
+ "visita_titulo": "Calle Acebuche, <em>6.</em>",
+ "redes": [],
+ "final": "Tus manos,<br><em>a punto.</em>",
+ "final_texto": "Escribe por WhatsApp y te da el primer hueco libre.",
+ "paleta": {
+  "bg": "#f7efef",
+  "bg2": "#efe2e2",
+  "ink": "#2a1618",
+  "muted": "#7a6466",
+  "line": "rgba(42,22,24,.12)",
+  "card": "#fdf8f8",
+  "accent": "#b0475a",
+  "on_accent": "#ffffff",
+  "deep": "#2a1618",
+  "on_deep": "#f7efef"
+ },
+ "fuentes": {
+  "display": "Playfair Display",
+  "texto": "DM Sans",
+  "url": "family=Playfair+Display:ital,wght@0,400;1,400&family=DM+Sans:wght@400;500;600"
+ }
+}

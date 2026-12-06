@@ -1,0 +1,114 @@
+{
+ "slug": "barberia-jaime-jimenez",
+ "nombre": "Barbería Jaime Jiménez",
+ "nombre_corto": "Jaime Jiménez",
+ "inicial": "J",
+ "tipo_web": "cita",
+ "schema_tipo": "BarberShop",
+ "seo_tipo": "Barbería",
+ "calle": "Av. del Mediterráneo, 146",
+ "cp": "29730",
+ "localidad": "Rincón de la Victoria",
+ "direccion": "Av. del Mediterráneo, 146, Rincón de la Victoria",
+ "telefono": "666 79 76 45",
+ "whatsapp": "34666797645",
+ "descripcion": "Barbería Jaime Jiménez en Av. del Mediterráneo 146, Rincón de la Victoria. Corte, degradado y barba. Pide cita por WhatsApp.",
+ "lema": "Barbería en la Avenida del Mediterráneo. Corte, barba y cita sin esperar.",
+ "nota": null,
+ "horario": null,
+ "cerrados": [
+  0
+ ],
+ "wow": "amp",
+ "wow_datos": [
+  "Corte",
+  "Barba"
+ ],
+ "franja": [
+  "Corte",
+  "Degradado",
+  "Barba",
+  "Av. del Mediterráneo, 146"
+ ],
+ "casa_kicker": "La barbería",
+ "casa_titulo": "Oficio de <em>barbero.</em>",
+ "casa_textos": [
+  "Jaime Jiménez, barbería en la Avenida del Mediterráneo, frente al paseo del Rincón.",
+  "Pides tu cita por WhatsApp, eliges hora y te sientas sin esperar."
+ ],
+ "datos": [
+  {
+   "valor": "146",
+   "texto": "Av. del Mediterráneo"
+  },
+  {
+   "valor": "1:1",
+   "texto": "con tu barbero"
+  },
+  {
+   "valor": "WhatsApp",
+   "texto": "para pedir cita"
+  }
+ ],
+ "serv_kicker": "Servicios",
+ "serv_titulo": "En la <em>silla.</em>",
+ "servicios": [
+  {
+   "id": "corte",
+   "nombre": "Corte",
+   "texto": "Corte clásico o moderno.",
+   "info": "Precio a confirmar",
+   "min": 30
+  },
+  {
+   "id": "degradado",
+   "nombre": "Degradado",
+   "texto": "Fade a máquina y navaja [PENDIENTE de confirmar].",
+   "info": "Precio a confirmar",
+   "min": 30
+  },
+  {
+   "id": "barba",
+   "nombre": "Barba",
+   "texto": "Arreglo y perfilado de barba.",
+   "info": "Precio a confirmar",
+   "min": 20
+  },
+  {
+   "id": "combo",
+   "nombre": "Corte y barba",
+   "texto": "El servicio completo.",
+   "info": "Precio a confirmar",
+   "min": 45
+  }
+ ],
+ "fotos": [
+  "la silla",
+  "un degradado",
+  "barba",
+  "el local",
+  "herramientas"
+ ],
+ "gal_titulo": "Hecho <em>a navaja.</em>",
+ "visita_titulo": "Av. del Mediterráneo, <em>146.</em>",
+ "redes": [],
+ "final": "Tu silla<br><em>te espera.</em>",
+ "final_texto": "Escribe por WhatsApp y te da el primer hueco libre.",
+ "paleta": {
+  "bg": "#14130f",
+  "bg2": "#1d1b16",
+  "ink": "#efe9dc",
+  "muted": "#a39b8a",
+  "line": "rgba(239,233,220,.14)",
+  "card": "#1f1d18",
+  "accent": "#c9a24a",
+  "on_accent": "#14130f",
+  "deep": "#efe9dc",
+  "on_deep": "#14130f"
+ },
+ "fuentes": {
+  "display": "Archivo Black",
+  "texto": "Archivo",
+  "url": "family=Archivo+Black&family=Archivo:wght@400;500;600"
+ }
+}
