@@ -57,6 +57,8 @@ Genera `<slug>-movil.mp4` (vertical, para WhatsApp) y `<slug>-escritorio.mp4`. R
 **<Nombre del negocio>** · <tipo> · <nota>★ · sin web
 📎 Vídeo arriba
 👉 [Abrir WhatsApp con el mensaje](https://wa.me/34XXXXXXXXX?text=<mensaje codificado con la URL de la web>)
+🔁 [Si no contesta en 2 días](https://wa.me/34XXXXXXXXX?text=<seguimiento codificado>)
+🤝 En persona: <1 frase: qué enseñarle primero en su móvil> · <la objeción más probable y la respuesta en 1 frase>
 
 Si no hay móvil: 👉 [Abrir su Instagram/Facebook](<url>) y pega esto:
 > <mensaje>
@@ -66,7 +68,11 @@ Reglas del mensaje al negocio (que suene a alguien de marketing que sabe lo que 
 2. **El problema que de verdad le cuesta clientes**: quien le busca en Google o Maps («peluquería en Rincón de la Victoria», «tapas en La Cala») no encuentra una web suya y acaba en el negocio de al lado que sí la tiene; quien quiere pedir cita o reservar de noche, con el local cerrado, no puede. Dilo como un hecho de cómo busca la gente hoy, sin dramatizar.
 3. **La solución ya hecha**: «Te la he preparado ya, mírala:» + enlace. Lo que incluye: reservas o citas por WhatsApp, horario y cómo llegar, y su ficha de Google cuidada cada mes.
 4. **Oferta clara**: 50 €/mes, sin permanencia, sin pagar nada por adelantado.
-5. **Cierre fácil**: «Si te encaja, la dejo publicada esta semana. Sin compromiso.»
+5. **Cierre para quedar en persona** (el objetivo del mensaje es la visita, no vender por WhatsApp): proponer 10 minutos en su local con dos opciones concretas, por ejemplo «¿Te viene mejor que me pase el martes o el jueves por la mañana? Te la enseño en tu móvil en 10 minutos. Sin compromiso.» Elige días y franjas que encajen con su horario real (nunca en su hora punta).
+
+**Seguimiento (si no contesta en 2 días)**: una sola frase, sin reproche, con un dato nuevo. Por ejemplo: «Te escribo por si se te pasó: la web ya tiene tu horario y el botón de citas funcionando. ¿Me paso un momento esta semana y la ves? Sin compromiso.» Nunca más de un seguimiento.
+
+**Chuleta para la visita** (una línea por negocio en la entrega): qué enseñarle primero (su nombre y su nota en la portada, y pulsar el botón de reservar delante de él) y la objeción más probable con su respuesta. Objeciones habituales: «ya tengo Instagram» → Instagram no sale cuando alguien busca en Google, la web sí, y se enlazan; «no tengo tiempo» → yo lo hago todo, tú solo contestas los WhatsApp que entran; «es caro» → 50 €/mes es menos que lo que deja un cliente nuevo al mes, y sin permanencia. Cierre en la visita: «¿La publico esta semana con tus fotos?»
 Prohibido: inventar cifras («pierdes el 70 % de clientes»), amenazar con que el negocio va a cerrar, o prometer posiciones en Google. La urgencia sale de hechos reales (sus reseñas, cómo busca la gente, la competencia de su zona que ya tiene web). Si no tiene ni móvil ni redes, una sola línea: «Llama al <teléfono> y pídele un WhatsApp para mandarle el vídeo».
 
 Si algo falla (Vercel, GitHub, búsqueda), entrega igualmente lo que esté hecho y di exactamente qué falta.
