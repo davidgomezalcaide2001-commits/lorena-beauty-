@@ -24,8 +24,26 @@ Escribe `informes/AAAA-MM-DD-<slug>.md` con:
 - **Qué venderle**: plan de 50 €/mes (web + ficha de Google), o el de 99 € si encaja con reservas o carta semanal.
 - **Mensaje para enviar con el vídeo** (WhatsApp/Instagram, cercano, sin presión y mencionando algo concreto del negocio).
 
-## 3. Construir las webs (con todas las skills; repite los pasos 3–6 para cada negocio)
-Carga y sigue, en este orden: `demo-web-negocio-local`, `direccion-creativa-awwwards`, `web-design-engineer`, `web-hosteleria-premium` (si es hostelería) o `editorial-service-booking` (si es de cita), `high-end-visual-design`, `web-cinematica-marejada`, `gsap-animaciones`, `copywriting`, `cro`, `schema`, `seo-local-negocio`, `impeccable-craft`.
+## 3. Construir las webs: cada una distinta (repite los pasos 3–6 para cada negocio)
+**Prohibido usar la plantilla `tools/plantilla/generar.py` tal cual.** Cada web se diseña desde cero para ese negocio; el generador solo sirve como base técnica (estado abierto/cerrado, JSON-LD, barra móvil, reservas).
+
+### 3.1 Estudio de referencias (antes de escribir código)
+1. Busca con WebSearch **2–3 webs profesionales de referencia del mismo sector** (las mejores de España o de fuera: barberías de Madrid/Londres, clínicas de fisio premium, salones de uñas de autor, restaurantes con estrella o tabernas con mucho estilo, galerías de Awwwards/Siteinspire del sector).
+2. De cada referencia anota en el informe **qué patrón vas a tomar como inspiración**: estructura (hero partido, hero a pantalla completa, lista editorial, carta tipo menú impreso, agenda de citas visible...), ritmo tipográfico, tipo de foto, microinteracción. **Se toma la idea, nunca el código, los textos, las fotos ni la marca** de la referencia: copiar una web ajena es ilegal y además el cliente se daría cuenta.
+3. Mira el **registro de diseños** (`tools/registro-disenos.md`): la nueva web no puede repetir la estructura del hero, la pareja tipográfica, la paleta ni el momento wow de las **últimas 6 webs**. Al terminar, añade una línea al registro.
+
+### 3.2 Skills según el negocio (elige, no cargues todas)
+Siempre: `demo-web-negocio-local`, `direccion-creativa-awwwards`, `copywriting`, `schema`, `seo-local-negocio`, `impeccable-craft`.
+Además, según el caso:
+- **Peluquería, barbería, uñas, estética** → `editorial-service-booking` + `high-end-visual-design` (acabado de lujo táctil). Barbería con carácter → añade `gsap-animaciones` para un momento de navaja/degradado.
+- **Fisio, pilates, clínica, salud** → `editorial-service-booking` + `web-interface-guidelines` + `emil-design-eng` (claridad, confianza, cero ruido; animación mínima y elegante). Nada de efectos llamativos: transmite rigor.
+- **Bar, taberna, restaurante, chiringuito** → `web-hosteleria-premium` + `web-cinematica-marejada` + `gsap-animaciones` (carta en tarjetas, galería horizontal, ambiente).
+- **Negocio con mucha personalidad o muy visual** → `threejs-efectos-wow` solo si aporta algo de su identidad (por ejemplo el mar para un chiringuito), nunca por decorar.
+- **Talleres y oficios** → `landing-page-mastery` + `cro` (llamada y presupuesto por encima de todo).
+- Revisión final siempre con `design-taste-frontend` y `web-design-engineer` (modo crítica): si al ver la captura se parece a otra web de la colección, cámbiala.
+
+### 3.3 La idea de marca manda
+La idea del informe (sacada de su nombre, su calle o lo que repiten sus reseñas) decide el diseño entero: la portada, la tipografía y el momento wow salen de ahí. Ejemplos: «la cancela» → hero que se abre como una cancela; «la pizarra» → carta escrita a tiza; «uñas de gel» → brillo y reflejo en el hover. Si el dueño viera la web sin el nombre, debería reconocer que es la suya.
 - Carpeta nueva: `<slug>/index.html` (un solo archivo, como `barberia-cancela/` o `the-cut-shop-622/`). Copia `barberia-cancela/vercel.json` (cabecera noindex).
 - Obligatorio: etiqueta "Propuesta de Marejada Estudio", `noindex`, estado abierto/cerrado con hora de Madrid, barra fija en móvil, JSON-LD del tipo correcto, huecos marcados para fotos, precios y reseñas.
 - **Reservas** (negocios de cita): copia `shared/reservas.js` a la carpeta y configura `window.MAREJADA_RESERVAS` con su canal: `booksy` si usa Booksy, `whatsapp` si tiene móvil, `telefono` si solo tiene fijo. Pon `data-reservar` en los botones de reserva. Mira cómo está hecho en `the-cut-shop-622/` y `barberia-cancela/`.
