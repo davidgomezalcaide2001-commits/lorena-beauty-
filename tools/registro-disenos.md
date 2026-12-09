@@ -9,7 +9,10 @@
 | 6 dic | microbeauty-rincon | plantilla «firma» | Playfair + DM Sans | rosa empolvado | firma revelada | — |
 | 6 dic | barberia-jaime-jimenez | plantilla «amp» | Archivo Black + Archivo | negro y oro | ampersand | — |
 | 9 dic | puerto-niza | a mano «la brasa» | Bricolage Grotesque + Newsreader | carbón y brasa | brasas subiendo + carta impresa | asadores de autor |
-| 9 dic | plaza-narbona | a mano «paso a paso» | Manrope + Source Serif 4 | marino y lima | huellas en secuencia | clínicas de salud modernas |
-| 9 dic | la-biznaga | a mano «terraza frente al mar» | Young Serif + Outfit | azul mar, arena y jazmín | olas + sol + biznaga que florece | chiringuitos y beach clubs |
+| 9 dic | plaza-narbona | a mano «movimiento» (v2) | Manrope + Source Serif 4 | marino y lima | partículas WebGL: huella → pisada → columna → P&N | clínicas de salud modernas |
+| 9 dic | la-biznaga | a mano «el atardecer de la Torre» (v2) | Young Serif + Outfit | azul noche, arena y sol | mar WebGL de mediodía a noche + hora real del atardecer | chiringuitos y beach clubs |
 
 Las seis de arriba salieron de la plantilla: las próximas no pueden usar ni «amp» ni «firma» ni «día».
+
+## Nivel mínimo desde el 9 dic (pedido de David: "que digan wow")
+Cada web lleva UNA escena WebGL propia ligada al negocio (shader o partículas, sin dependencias, con fallback), pineada y contada con el scroll en 3–4 capítulos, más: preloader con el nombre, titulares por máscara, una sección interactiva útil para el cliente final y otra animada (carta apilada, galería horizontal, línea de proceso). Sin fotos reales, el 3D hace de imagen principal. Probar a 390×844 y 360×640.
