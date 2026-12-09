@@ -12,7 +12,7 @@
 <style>
 :root{--sky:#f4efe4;--sand:#ead9bd;--sea:#1d5b79;--deep:#0d2f40;--foam:#fbfaf6;--ink:#1d2a30;--muted:#62707a;--jas:#ffffff;--sun:#f2a541;--g:clamp(18px,4vw,64px)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--sky);color:var(--ink);font:300 clamp(16px,1.05vw,18px)/1.65 "Outfit",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html,body{overflow-x:clip}body{margin:0;background:var(--sky);color:var(--ink);font:300 clamp(16px,1.05vw,18px)/1.65 "Outfit",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
 .wrap{max-width:1320px;margin:0 auto;padding:0 var(--g)}
 .tag{position:fixed;top:14px;right:14px;z-index:60;background:var(--foam);border:1px solid rgba(29,42,48,.12);border-radius:99px;padding:7px 14px;font:500 11px/1 "Outfit",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
@@ -24,12 +24,13 @@ a{color:inherit}
 .hero{position:relative;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;overflow:hidden;background:linear-gradient(180deg,#f7e9d2 0%,#f4efe4 55%)}
 .top{display:flex;justify-content:space-between;align-items:center;padding:22px var(--g)}
 .logo{font:400 22px/1 "Young Serif",serif;text-decoration:none}
-.sun{position:absolute;left:50%;top:44%;width:min(46vw,420px);aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(circle,#ffd391,#f2a541 60%,rgba(242,165,65,0) 71%);opacity:.85}
-.sea{position:absolute;left:0;right:0;bottom:0;height:46%}
+.sol{position:absolute;left:50%;bottom:40%;width:min(62vw,440px);aspect-ratio:1;border-radius:50%;transform:translate(-50%,50%);background:radial-gradient(circle,#ffd391,#f2a541 58%,rgba(242,165,65,0) 71%);opacity:.9;z-index:0}
+.glow{position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 62%,rgba(242,165,65,.35),transparent 70%);pointer-events:none}
+.sea{position:absolute;left:0;right:0;bottom:0;height:42%;z-index:1}
 .sea svg{position:absolute;left:0;width:200%;height:100%}
 .sea .w1{animation:drift 14s linear infinite}.sea .w2{animation:drift 9s linear infinite reverse;opacity:.7}.sea .w3{animation:drift 20s linear infinite}
 @keyframes drift{to{transform:translateX(-50%)}}
-.hcopy{position:relative;z-index:2;align-self:center;text-align:center;padding:0 var(--g)}
+.hcopy{position:relative;z-index:2;align-self:start;padding-top:clamp(20px,7vh,90px)!important;text-align:center;padding:0 var(--g)}
 .hcopy h1{margin:0;font:400 clamp(3.6rem,13vw,12rem)/.9 "Young Serif",serif;letter-spacing:-.03em;color:var(--deep)}
 .hcopy p{margin:22px auto 0;max-width:30ch;font-size:clamp(1.05rem,1.5vw,1.35rem);color:var(--deep)}
 .flower{width:clamp(56px,7vw,86px);display:block;margin:0 auto 10px}
@@ -47,11 +48,14 @@ h2{margin:0 0 18px;font:400 clamp(2.4rem,5.4vw,4.8rem)/1 "Young Serif",serif;let
 .facts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 .facts span{background:var(--foam);border-radius:99px;padding:9px 16px;font-size:14px;border:1px solid rgba(29,42,48,.1)}
 /* Tapas como baldosas */
-.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:48px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:48px}
 .tile{background:var(--foam);border-radius:20px;padding:24px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid rgba(29,42,48,.08);transition:transform .5s cubic-bezier(.2,.9,.3,1.2),background .4s}
 .tile:hover{transform:translateY(-6px) rotate(-1deg);background:#fff}
 .tile b{font:400 1.6rem/1.1 "Young Serif",serif;color:var(--deep)}
 .tile small{color:var(--muted);font-size:14px}
+.tile.pend{background:transparent;border:1px dashed rgba(29,42,48,.25)}.tile.pend b{font:500 13px/1.3 "Outfit",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ocaso{position:relative;z-index:2;display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:rgba(255,255,255,.7);backdrop-filter:blur(6px);border-radius:99px;padding:10px 18px;font-size:15px;color:var(--deep)}
+.ocaso b{font-weight:600}
 .tile.star{background:var(--sea);color:var(--foam)}.tile.star b{color:var(--foam)}.tile.star small{color:#c3d8e3}
 /* Atardecer en la terraza */
 .terraza{background:var(--deep);color:var(--foam);border-radius:clamp(20px,3vw,40px);overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
@@ -78,7 +82,9 @@ footer{padding:30px var(--g) 110px;font-size:13px;color:var(--muted);display:fle
  .intro,.terraza,.visit,.rev{grid-template-columns:1fr}
  .tiles{grid-template-columns:1fr 1fr}
  .bar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:70;gap:8px}.bar .btn{flex:1;justify-content:center}
- .tag{top:auto;bottom:80px;right:12px}
+ .tag{top:12px;bottom:auto;right:12px}
+ .hbot .btn{display:none}.hbot{padding-bottom:92px}
+ .tiles .tile{min-height:170px;padding:20px}.tile b{font-size:1.3rem}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.flower path{transform:none}.rv{opacity:1;transform:none}}
 </style>
@@ -87,12 +93,13 @@ footer{padding:30px var(--g) 110px;font-size:13px;color:var(--muted);display:fle
 <div class="tag">Propuesta de Marejada Estudio</div>
 <header class="hero">
  <div class="top"><a class="logo" href="#">La Biznaga</a><a class="btn" href="https://wa.me/34663185303?text=Hola%2C%20quiero%20reservar%20mesa%20en%20La%20Biznaga">Reservar terraza</a></div>
- <div class="sun" aria-hidden="true"></div>
+ <div class="glow" aria-hidden="true"></div><div class="sol" aria-hidden="true"></div>
  <div class="hcopy">
   <svg class="flower" viewBox="0 0 100 100" aria-hidden="true"><g fill="#fff" stroke="#e7d7bb" stroke-width="1.5">
    <path d="M50 50C44 36 44 22 50 12c6 10 6 24 0 38z"/><path d="M50 50c14-6 28-6 38 0-10 6-24 6-38 0z" transform="rotate(-18 50 50)"/><path d="M50 50c6 14 6 28 0 38-6-10-6-24 0-38z" transform="rotate(18 50 50)"/><path d="M50 50C36 56 22 56 12 50c10-6 24-6 38 0z" transform="rotate(-18 50 50)"/><path d="M50 50c-10-10-16-22-14-34 10 4 16 18 14 34z" transform="rotate(40 50 50)"/></g><circle cx="50" cy="50" r="4" fill="#f2a541"/></svg>
   <h1>La Biznaga</h1>
   <p>Tapas y raciones con los pies casi en la arena. Terraza frente al mar en Torre de Benagalbón.</p>
+  <span class="ocaso" id="ocaso">🌅 Hoy el sol se pone a las <b id="oh">--:--</b></span>
  </div>
  <div class="sea" aria-hidden="true">
   <svg class="w3" viewBox="0 0 2400 300" preserveAspectRatio="none" style="top:0"><path fill="#4f8fa8" d="M0 60c200-40 400 40 600 0s400-40 600 0 400 40 600 0 400-40 600 0V300H0z"/></svg>
@@ -113,16 +120,16 @@ footer{padding:30px var(--g) 110px;font-size:13px;color:var(--muted);display:fle
  <h2>Lo que va al centro.</h2>
  <div class="tiles">
   <div class="tile star rv"><small>La que más se nombra</small><b>Croquetas caseras</b><small>[PRECIO]</small></div>
-  <div class="tile rv"><small>Tapa</small><b>[PLATO PENDIENTE]</b><small>[PRECIO]</small></div>
-  <div class="tile rv"><small>Ración</small><b>[PLATO PENDIENTE]</b><small>[PRECIO]</small></div>
-  <div class="tile rv"><small>Del día</small><b>[PLATO PENDIENTE]</b><small>[PRECIO]</small></div>
+  <div class="tile pend rv"><small>Tapa</small><b>[Plato pendiente]</b><small>[PRECIO]</small></div>
+  <div class="tile pend rv"><small>Ración</small><b>[Plato pendiente]</b><small>[PRECIO]</small></div>
+  <div class="tile pend rv"><small>Del día</small><b>[Plato pendiente]</b><small>[PRECIO]</small></div>
  </div>
  <p style="color:var(--muted);font-size:14px;margin-top:16px">Carta completa [PENDIENTE de confirmar con la casa]: solo se muestra lo que confirman sus clientes.</p>
 </div></section>
 
 <section style="padding-top:0"><div class="wrap">
  <div class="terraza rv">
-  <div class="txt"><span class="k" style="color:var(--sun)">La terraza</span><h2>El mar, a un paso de la mesa.</h2><p>Mesas al aire libre mirando al Mediterráneo. De día para la caña con tapa; al atardecer, para quedarse.</p><a class="btn sun" style="margin-top:20px" href="https://wa.me/34663185303?text=Hola%2C%20quiero%20reservar%20mesa%20en%20la%20terraza">Pedir mesa en terraza</a></div>
+  <div class="txt"><span class="k" style="color:var(--sun)">La terraza</span><h2>El mar, a un paso de la mesa.</h2><p>Mesas al aire libre mirando al Mediterráneo. De día para la caña con tapa; al atardecer, para quedarse.</p><p style="color:var(--foam);margin-top:18px">Hoy el atardecer es a las <b id="oh2">--:--</b>. Pide mesa media hora antes y lo ves entero.</p><a class="btn sun" id="ocasoBtn" style="margin-top:20px" href="https://wa.me/34663185303?text=Hola%2C%20quiero%20reservar%20mesa%20en%20la%20terraza">Pedir mesa para el atardecer</a></div>
   <div class="ph">Foto: la terraza al atardecer</div>
  </div>
  <div class="strip" aria-label="Galería"><div class="ph">Foto: croquetas</div><div class="ph">Foto: la terraza de día</div><div class="ph">Foto: una mesa para compartir</div><div class="ph">Foto: la barra</div></div>
@@ -146,7 +153,15 @@ footer{padding:30px var(--g) 110px;font-size:13px;color:var(--muted);display:fle
 <div class="bar"><a class="btn out" href="tel:+34663185303" style="background:var(--foam)">Llamar</a><a class="btn" href="https://wa.me/34663185303?text=Hola%2C%20quiero%20reservar%20mesa%20en%20La%20Biznaga">Reservar</a></div>
 <script>
 const io=new IntersectionObserver(e=>e.forEach(i=>{if(i.isIntersecting){i.target.classList.add('in');io.unobserve(i.target)}}),{threshold:.15});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
-addEventListener('scroll',()=>{const s=document.querySelector('.sun');if(s)s.style.transform=`translate(-50%,calc(-50% + ${Math.min(scrollY*.35,260)}px))`},{passive:true});
+addEventListener('scroll',()=>{const s=document.querySelector('.sol');if(s)s.style.transform=`translate(-50%,calc(50% + ${Math.min(scrollY*.25,200)}px))`},{passive:true});
+function ocaso(d){const lat=36.72*Math.PI/180,lon=-4.28;const n=Math.floor((d-Date.UTC(d.getUTCFullYear(),0,0))/864e5);const g=2*Math.PI/365*(n-1);
+const eq=229.18*(0.000075+0.001868*Math.cos(g)-0.032077*Math.sin(g)-0.014615*Math.cos(2*g)-0.040849*Math.sin(2*g));
+const de=0.006918-0.399912*Math.cos(g)+0.070257*Math.sin(g)-0.006758*Math.cos(2*g)+0.000907*Math.sin(2*g)-0.002697*Math.cos(3*g)+0.00148*Math.sin(3*g);
+const ha=Math.acos(Math.cos(90.833*Math.PI/180)/(Math.cos(lat)*Math.cos(de))-Math.tan(lat)*Math.tan(de))*180/Math.PI;
+return new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate())+(720-4*(lon-ha)-eq)*6e4)}
+try{const o=ocaso(new Date()),f=x=>x.toLocaleTimeString("es-ES",{timeZone:"Europe/Madrid",hour:"2-digit",minute:"2-digit"}),h=f(o),r=f(new Date(o-30*6e4));
+document.getElementById('oh').textContent=h;document.getElementById('oh2').textContent=h;
+document.getElementById('ocasoBtn').href="https://wa.me/34663185303?text="+encodeURIComponent("Hola, quiero reservar mesa en la terraza hoy sobre las "+r+" para ver el atardecer")}catch(e){document.getElementById('ocaso').hidden=true}
 </script>
 </body>
 </html>

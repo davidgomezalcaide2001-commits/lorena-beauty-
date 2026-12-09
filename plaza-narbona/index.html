@@ -27,7 +27,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;h
 .btn.lime{background:var(--lime);color:var(--ink)}
 .btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
 /* HERO partido con la huella */
-.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(30px,5vw,80px);align-items:center;padding:clamp(50px,8vw,110px) 0 clamp(40px,6vw,90px)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(30px,5vw,80px);align-items:center;padding-top:clamp(40px,8vw,110px);padding-bottom:clamp(40px,6vw,90px)}
 .pill{display:inline-flex;align-items:center;gap:8px;background:var(--soft);color:var(--navy);border-radius:99px;padding:7px 14px;font-size:13px;font-weight:600}
 .pill i{width:7px;height:7px;border-radius:50%;background:#8a96a5}
 .pill.open i{background:#3aa55d}
@@ -39,8 +39,21 @@ h1 em{color:var(--navy)}
 .trust span{font-size:13px;color:var(--muted)}
 .stage{position:relative;aspect-ratio:4/5;border-radius:22px;background:linear-gradient(160deg,#fff,var(--soft));border:1px solid var(--line);overflow:hidden}
 .stage svg{position:absolute;inset:0;width:100%;height:100%}
-.step{opacity:0;transform:translateY(10px);transition:opacity .6s,transform .6s}
-.step.on{opacity:1;transform:none}
+.step use{opacity:0;transform:translateY(14px) scale(.9);transform-box:fill-box;transform-origin:center;transition:opacity .5s,transform .6s cubic-bezier(.2,.9,.3,1.3)}
+.step.on use{opacity:1;transform:none}
+.step text{font:700 13px "Manrope",sans-serif;fill:#14365c;opacity:0;transition:opacity .5s .15s}.step.on text{opacity:1}
+.trail{fill:none;stroke:#14365c;stroke-opacity:.18;stroke-width:2;stroke-dasharray:4 8}
+/* ¿Dónde te duele? */
+.body{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,5vw,70px);align-items:center;margin-top:40px}
+.zones{display:flex;flex-wrap:wrap;gap:10px}
+.zones button{font:600 15px/1 "Manrope",sans-serif;padding:14px 18px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:all .25s}
+.zones button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.answer{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(24px,3vw,38px);min-height:230px;display:flex;flex-direction:column;gap:12px}
+.answer .who{display:flex;gap:8px;flex-wrap:wrap}
+.answer .who span{background:var(--soft);color:var(--navy);border-radius:8px;padding:6px 10px;font-size:13px;font-weight:700}
+.answer h3{margin:0;font:400 1.7rem/1.15 "Source Serif 4",serif}
+.answer p{margin:0;color:var(--muted)}
+.answer .btn{align-self:flex-start;margin-top:auto}
 .stage .cap{position:absolute;left:20px;right:20px;bottom:20px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;box-shadow:0 20px 40px -24px rgba(15,28,46,.35)}
 .stage .cap b{display:block;font-size:15px}
 .stage .cap span{color:var(--muted)}
@@ -79,14 +92,14 @@ footer{border-top:1px solid var(--line);padding:30px var(--g) 110px;font-size:13
 .rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}.rv.in{opacity:1;transform:none}
 @media (max-width:860px){
  .links,header.top .btn{display:none}
- .hero,.duo,.band,.info{grid-template-columns:1fr}
- .stage{aspect-ratio:1/1}
+ .hero,.duo,.band,.info,.body{grid-template-columns:1fr}
+ .stage{aspect-ratio:4/5}
  .proc,.rev,.gal{grid-template-columns:1fr 1fr}
  .bar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:70;gap:8px}.bar .btn{flex:1}
  .tag{bottom:auto;top:76px;left:12px}
 }
 @media (max-width:520px){.proc,.rev,.gal{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}.rv,.step{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.rv,.step use,.step text{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -108,13 +121,15 @@ footer{border-top:1px solid var(--line);padding:30px var(--g) 110px;font-size:13
  </div>
  <div class="stage" aria-hidden="true">
   <svg viewBox="0 0 400 500" id="steps">
-   <defs><path id="foot" d="M0-34c13 0 21 13 21 32 0 15-5 28-6 40-1 9-6 16-15 16s-14-7-15-16c-1-12-6-25-6-40 0-19 8-32 21-32z"/></defs>
+   <defs><g id="foot"><path d="M0-22c11 0 18 11 18 27 0 13-4 24-5 34-1 8-5 14-13 14s-12-6-13-14c-1-10-5-21-5-34 0-16 7-27 18-27z"/><circle cx="-11" cy="-33" r="5"/><circle cx="-2" cy="-38" r="5.5"/><circle cx="7" cy="-36" r="4.5"/><circle cx="14" cy="-30" r="4"/></g>
+   <g id="footR"><use href="#foot" transform="scale(-1 1)"/></g></defs>
+   <path class="trail" d="M150 440 C 250 400, 250 380, 240 360 S 140 300, 155 285 S 260 230, 245 210 S 150 150, 165 125"/>
    <g fill="#14365c">
-    <use href="#foot" class="step" transform="translate(150 430) rotate(-8)"/>
-    <use href="#foot" class="step" transform="translate(240 360) rotate(6)"/>
-    <use href="#foot" class="step" transform="translate(155 285) rotate(-6)"/>
-    <use href="#foot" class="step" transform="translate(245 210) rotate(8)"/>
-    <use href="#foot" class="step" transform="translate(165 135) rotate(-4)" fill="#c9e86b"/>
+    <g class="step" transform="translate(150 430) rotate(-8)"><use href="#foot"/><text x="34" y="6">Escuchamos</text></g>
+    <g class="step" transform="translate(240 355) rotate(6)"><use href="#footR"/><text x="-112" y="6">Valoramos</text></g>
+    <g class="step" transform="translate(155 280) rotate(-6)"><use href="#foot"/><text x="34" y="6">Tratamos</text></g>
+    <g class="step" transform="translate(245 205) rotate(8)"><use href="#footR"/><text x="-112" y="6">Autonomía</text></g>
+    <g class="step" transform="translate(165 125) rotate(-4)" fill="#9cc23a"><use href="#foot"/><text x="34" y="6" style="fill:#5b7a12">Sin dolor</text></g>
    </g>
   </svg>
   <div class="cap"><div><b>Primera visita</b><span>valoración + plan de tratamiento</span></div><button class="btn lime" data-reservar data-servicio="valoracion">Reservar</button></div>
@@ -131,6 +146,18 @@ footer{border-top:1px solid var(--line);padding:30px var(--g) 110px;font-size:13
    <ul><li>Quiropodia<span>[PRECIO]</span></li><li>Estudio de la pisada<span>[PRECIO]</span></li><li>Plantillas a medida<span>[PRECIO]</span></li><li>Otros tratamientos<span>[PENDIENTE]</span></li></ul></div>
  </div>
  <p style="color:var(--muted);font-size:14px;margin-top:16px">Servicios y precios exactos [PENDIENTE de confirmar con la clínica].</p>
+</div></section>
+
+<section id="donde" style="padding-top:0"><div class="wrap">
+ <span class="k">¿Dónde te duele?</span>
+ <h2>Toca la zona y te decimos <em>quién te ve.</em></h2>
+ <div class="body">
+  <div class="zones" role="group" aria-label="Zona del dolor">
+   <button aria-pressed="true" data-z="pie">Pie o tobillo</button><button aria-pressed="false" data-z="rodilla">Rodilla</button><button aria-pressed="false" data-z="espalda">Espalda</button><button aria-pressed="false" data-z="cuello">Cuello u hombro</button><button aria-pressed="false" data-z="deporte">Lesión deportiva</button><button aria-pressed="false" data-z="pisada">Cómo piso</button>
+  </div>
+  <div class="answer" aria-live="polite"><div class="who" id="zw"></div><h3 id="zh"></h3><p id="zp"></p><button class="btn" id="zb" data-reservar>Pedir cita</button></div>
+ </div>
+ <p style="color:var(--muted);font-size:13px;margin-top:14px">Orientativo. En la primera visita se valora cada caso.</p>
 </div></section>
 
 <section id="como" style="padding-top:0"><div class="wrap">
@@ -173,9 +200,20 @@ window.MAREJADA_RESERVAS={negocio:"Clínica Plaza & Narbona",canal:"whatsapp",wh
  servicios:[{id:"valoracion",nombre:"Primera visita",info:"Valoración y plan",min:45},{id:"fisio",nombre:"Fisioterapia",info:"Sesión",min:45},{id:"podologia",nombre:"Podología",info:"Consulta",min:30},{id:"pisada",nombre:"Estudio de la pisada",info:"Consulta",min:45}]};
 // Huellas que avanzan
 (function(){const s=[...document.querySelectorAll('.step')];let i=0;const R=matchMedia('(prefers-reduced-motion:reduce)').matches;if(R){s.forEach(e=>e.classList.add('on'));return}
-setInterval(()=>{if(i<s.length){s[i++].classList.add('on')}else{s.forEach(e=>e.classList.remove('on'));i=0}},650)})();
+setInterval(()=>{if(i<s.length){s[i].classList.add('on')}else if(i>s.length+4){s.forEach(e=>e.classList.remove('on'));i=-1}i++},650)})();
 const io=new IntersectionObserver(e=>e.forEach(i=>{if(i.isIntersecting){i.target.classList.add('in');io.unobserve(i.target)}}),{threshold:.15});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
 </script>
 <script src="reservas.js"></script>
+<script>
+(()=>{const Z={pie:[["Podología"],"Dolor en el pie, durezas, uñas o tobillo","Lo ve el podólogo; si el dolor sube o viene de cómo cargas, lo seguís con fisio en la misma clínica.","podologia"],
+rodilla:[["Fisioterapia","Podología"],"Rodilla que molesta al andar o al subir escaleras","Muchas veces empieza en la pisada: aquí se valoran las dos cosas sin cambiar de sitio.","valoracion"],
+espalda:[["Fisioterapia"],"Lumbares, dorsales o ciática","Valoración, tratamiento en sesiones y ejercicios para que no vuelva.","fisio"],
+cuello:[["Fisioterapia"],"Cuello cargado u hombro que no sube","Sesiones con un objetivo claro y pautas para el día a día.","fisio"],
+deporte:[["Fisioterapia","Podología"],"Lesión corriendo, en el gimnasio o jugando","Recuperación por fases y, si hace falta, estudio de la pisada.","valoracion"],
+pisada:[["Podología"],"Quieres saber cómo pisas","Estudio de la pisada y, si lo necesitas, plantillas a medida.","pisada"]};
+const bs=document.querySelectorAll('.zones button'),w=document.getElementById('zw'),h=document.getElementById('zh'),p=document.getElementById('zp'),b=document.getElementById('zb');
+function set(k){const z=Z[k];w.innerHTML=z[0].map(x=>'<span>'+x+'</span>').join('');h.textContent=z[1];p.textContent=z[2];b.dataset.servicio=z[3];bs.forEach(x=>x.setAttribute('aria-pressed',x.dataset.z===k))}
+bs.forEach(x=>x.addEventListener('click',()=>set(x.dataset.z)));set('pie')})();
+</script>
 </body>
 </html>
