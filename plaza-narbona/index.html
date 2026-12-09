@@ -2,218 +2,406 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f3f5f1">
 <title>Clínica Plaza &amp; Narbona · Fisioterapia y Podología · Rincón de la Victoria</title>
-<meta name="description" content="Clínica Plaza & Narbona: fisioterapia y podología en Av. del Mediterráneo 16, Rincón de la Victoria. Pide cita por WhatsApp.">
+<meta name="description" content="Fisioterapia y podología en la misma clínica, en Av. del Mediterráneo 16, Rincón de la Victoria. Pide cita por WhatsApp.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","name":"Clínica Plaza & Narbona","medicalSpecialty":["PhysicalTherapy","Podiatric"],"telephone":"+34639782436","address":{"@type":"PostalAddress","streetAddress":"Av. del Mediterráneo, 16, Local 1","postalCode":"29730","addressLocality":"Rincón de la Victoria","addressRegion":"Málaga","addressCountry":"ES"}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","name":"Clínica Plaza & Narbona","medicalSpecialty":["PhysicalTherapy","Podiatric"],"telephone":"+34639782436","address":{"@type":"PostalAddress","streetAddress":"Av. del Mediterráneo, 16, Local 1","addressLocality":"Rincón de la Victoria","addressRegion":"Málaga","addressCountry":"ES"}}</script>
+<script>document.documentElement.classList.add('js')</script>
 <style>
-:root{--bg:#f6f7f4;--card:#fff;--ink:#0f1c2e;--muted:#5d6878;--line:#dfe3e8;--navy:#14365c;--lime:#c9e86b;--soft:#e9efe0;--g:clamp(18px,4vw,64px)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 clamp(16px,1.02vw,17px)/1.65 "Manrope",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit}
-.wrap{max-width:1280px;margin:0 auto;padding:0 var(--g)}
-.tag{position:fixed;bottom:14px;left:14px;z-index:60;background:var(--ink);color:#fff;border-radius:6px;padding:7px 12px;font:600 11px/1 "Manrope",sans-serif;letter-spacing:.08em}
-header.top{position:sticky;top:0;z-index:50;background:rgba(246,247,244,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;letter-spacing:-.01em}
-.logo i{width:30px;height:30px;border-radius:8px;background:var(--navy);display:grid;place-items:center;color:var(--lime);font-style:normal;font-size:13px}
-.links{display:flex;gap:28px;font-size:14px;font-weight:500;color:var(--muted)}
-.links a{text-decoration:none}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 15px/1 "Manrope",sans-serif;padding:14px 20px;border-radius:10px;background:var(--navy);color:#fff;text-decoration:none;border:0;cursor:pointer;transition:background .2s,transform .2s}
-.btn:hover{background:#0c2744}.btn:active{transform:scale(.98)}
-.btn.lime{background:var(--lime);color:var(--ink)}
-.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
-/* HERO partido con la huella */
-.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(30px,5vw,80px);align-items:center;padding-top:clamp(40px,8vw,110px);padding-bottom:clamp(40px,6vw,90px)}
-.pill{display:inline-flex;align-items:center;gap:8px;background:var(--soft);color:var(--navy);border-radius:99px;padding:7px 14px;font-size:13px;font-weight:600}
-.pill i{width:7px;height:7px;border-radius:50%;background:#8a96a5}
-.pill.open i{background:#3aa55d}
-h1{margin:22px 0 20px;font:400 clamp(2.6rem,5.6vw,5rem)/1.02 "Source Serif 4",Georgia,serif;letter-spacing:-.025em}
-h1 em{color:var(--navy)}
-.lead{font-size:clamp(1.05rem,1.3vw,1.2rem);color:var(--muted);max-width:44ch;margin:0 0 30px}
-.trust{display:flex;gap:28px;margin-top:36px;padding-top:24px;border-top:1px solid var(--line);flex-wrap:wrap}
-.trust b{display:block;font-size:22px;letter-spacing:-.02em}
-.trust span{font-size:13px;color:var(--muted)}
-.stage{position:relative;aspect-ratio:4/5;border-radius:22px;background:linear-gradient(160deg,#fff,var(--soft));border:1px solid var(--line);overflow:hidden}
-.stage svg{position:absolute;inset:0;width:100%;height:100%}
-.step use{opacity:0;transform:translateY(14px) scale(.9);transform-box:fill-box;transform-origin:center;transition:opacity .5s,transform .6s cubic-bezier(.2,.9,.3,1.3)}
-.step.on use{opacity:1;transform:none}
-.step text{font:700 13px "Manrope",sans-serif;fill:#14365c;opacity:0;transition:opacity .5s .15s}.step.on text{opacity:1}
-.trail{fill:none;stroke:#14365c;stroke-opacity:.18;stroke-width:2;stroke-dasharray:4 8}
-/* ¿Dónde te duele? */
-.body{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,5vw,70px);align-items:center;margin-top:40px}
-.zones{display:flex;flex-wrap:wrap;gap:10px}
-.zones button{font:600 15px/1 "Manrope",sans-serif;padding:14px 18px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:all .25s}
+:root{--bg:#f3f5f1;--card:#fff;--ink:#0f1c2e;--navy:#14365c;--lime:#c9e86b;--sky:#8fb8e0;--muted:#5d6a7a;--line:rgba(15,28,46,.12);--g:clamp(18px,4.5vw,72px);--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 clamp(16px,1.02vw,17px)/1.65 "Manrope",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}button{font:inherit}
+.wrap{max-width:1360px;margin:0 auto;padding:0 var(--g)}
+.pre{position:fixed;inset:0;z-index:100;background:var(--navy);display:grid;place-items:center;color:#fff;transition:clip-path 1s cubic-bezier(.76,0,.24,1);clip-path:inset(0 0 0 0)}
+.pre.out{clip-path:inset(0 0 100% 0)}
+.pre .m{font:600 54px/1 "Source Serif 4",serif;letter-spacing:-.02em;display:flex;gap:4px;overflow:hidden}
+.pre .m span{display:inline-block;transform:translateY(110%);animation:up .9s var(--ease) forwards}
+.pre .m span:nth-child(2){animation-delay:.08s;color:var(--lime)}.pre .m span:nth-child(3){animation-delay:.16s}
+.pre i{display:block;width:120px;height:2px;background:rgba(255,255,255,.15);margin:20px auto 0;overflow:hidden;border-radius:2px}
+.pre i::after{content:"";display:block;height:100%;background:var(--lime);transform:scaleX(0);transform-origin:left;animation:bar 1.2s .2s var(--ease) forwards}
+@keyframes up{to{transform:none}}@keyframes bar{to{transform:scaleX(1)}}
+.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:60;width:min(1180px,calc(100% - 24px));display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 10px 10px 18px;border-radius:16px;background:rgba(255,255,255,.72);backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 1px 0 rgba(15,28,46,.06),0 20px 40px -30px rgba(15,28,46,.4);transition:transform .5s var(--ease)}
+.nav.hide{transform:translate(-50%,-140%)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;letter-spacing:-.01em;min-height:36px}
+.logo i{width:32px;height:32px;border-radius:9px;background:var(--navy);display:grid;place-items:center;color:var(--lime);font:600 13px/1 "Source Serif 4",serif;font-style:normal}
+.links{display:flex;gap:26px;font-size:14px;font-weight:600;color:var(--muted)}
+.links a{text-decoration:none;transition:color .2s}.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 15px/1 "Manrope",sans-serif;padding:15px 22px;border-radius:12px;background:var(--navy);color:#fff;text-decoration:none;border:0;cursor:pointer;transition:transform .35s var(--ease),background .25s,box-shadow .3s}
+.btn:hover{background:#0c2744;box-shadow:0 16px 32px -16px rgba(20,54,92,.7)}.btn:active{transform:scale(.97)}
+.btn.lime{background:var(--lime);color:var(--ink)}.btn.lime:hover{background:#d5f07c;box-shadow:0 16px 32px -16px rgba(150,190,40,.8)}
+.btn.line{background:rgba(255,255,255,.6);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.btn .ar{width:22px;height:22px;border-radius:7px;background:rgba(255,255,255,.14);display:grid;place-items:center;transition:transform .35s var(--ease)}
+.btn:hover .ar{transform:translate(2px,-2px)}
+.tagp{position:absolute;top:84px;right:var(--g);z-index:5;font:700 10px/1 "Manrope";letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:7px 11px;background:rgba(255,255,255,.5)}
+.scene{position:relative;height:400vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(60% 70% at 72% 50%,#ffffff 0%,var(--bg) 65%)}
+#pts{position:absolute;inset:0;width:100%;height:100%;display:block}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(45% 60% at 72% 50%,#000,transparent 80%);mask-image:radial-gradient(45% 60% at 72% 50%,#000,transparent 80%);opacity:.4;pointer-events:none}
+.chs{position:absolute;left:var(--g);top:52%;width:min(600px,44vw)}
+.ch{position:absolute;left:0;top:0;transform:translateY(-50%);width:100%;opacity:0;visibility:hidden;transition:opacity .6s var(--ease),visibility .6s}
+.ch.act{opacity:1;visibility:visible}
+.w-mask{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em}
+.w{display:inline-block;transform:translateY(105%);transition:transform .9s var(--ease)}
+.ch.act .w,.split.on .w{transform:none}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:700 12px/1 "Manrope";letter-spacing:.18em;text-transform:uppercase;color:var(--navy)}
+.eyebrow b{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;background:var(--lime);color:var(--ink);font-size:11px;letter-spacing:0}
+.ch h1,.ch h2{margin:20px 0 18px;font:400 clamp(2.8rem,5.6vw,5.6rem)/1 "Source Serif 4",Georgia,serif;letter-spacing:-.03em}
+.ch h2{font-size:clamp(2.4rem,4.8vw,4.6rem)}
+.ch em{font-style:italic;color:var(--navy)}
+.ch p{margin:0 0 26px;color:var(--muted);font-size:clamp(1.02rem,1.25vw,1.18rem);max-width:44ch}
+.ch .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.ch .tags span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:8px 13px;font-size:13px;font-weight:600}
+.ctas{display:flex;gap:10px;flex-wrap:wrap}
+.prog{position:absolute;right:var(--g);bottom:36px;display:flex;gap:8px;align-items:center}
+.prog span{width:34px;height:3px;border-radius:3px;background:var(--line);overflow:hidden;position:relative}
+.prog span i{position:absolute;inset:0;background:var(--navy);transform:scaleX(0);transform-origin:left}
+.legend{position:absolute;right:var(--g);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:12px;font:700 11px/1 "Manrope";letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-align:right}
+.legend span{opacity:.4;transition:opacity .4s}.legend span.act{opacity:1;color:var(--navy)}
+.trust{display:flex;gap:28px;margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
+.trust b{display:block;font:600 1.6rem/1 "Source Serif 4",serif;letter-spacing:-.02em}
+.trust span{font-size:12px;color:var(--muted);font-weight:600}
+section.s{padding:clamp(90px,12vw,170px) 0}
+.k{display:inline-flex;align-items:center;gap:10px;font:700 12px/1 "Manrope";letter-spacing:.18em;text-transform:uppercase;color:var(--navy)}
+.k::before{content:"";width:22px;height:2px;background:var(--lime)}
+h2.t{margin:20px 0 0;font:400 clamp(2.4rem,5.2vw,5rem)/1.02 "Source Serif 4",serif;letter-spacing:-.03em;max-width:17ch}
+h2.t em{font-style:italic;color:var(--navy)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:56px}
+.sp{position:relative;background:var(--card);border-radius:28px;padding:clamp(28px,3.4vw,48px);overflow:hidden;box-shadow:0 1px 0 var(--line),0 30px 60px -40px rgba(15,28,46,.35);transition:transform .5s var(--ease)}
+.sp.dark{background:var(--navy);color:#fff}
+.sp .num{font:400 clamp(5rem,9vw,8rem)/.8 "Source Serif 4",serif;opacity:.08;position:absolute;right:28px;top:24px}
+.sp h3{margin:0 0 8px;font:400 clamp(2.2rem,3.6vw,3.2rem)/1 "Source Serif 4",serif;letter-spacing:-.02em}
+.sp .sub{margin:0 0 28px;opacity:.7;max-width:34ch}
+.sp ul{margin:0;padding:0;list-style:none}
+.sp li{display:flex;justify-content:space-between;gap:12px;padding:15px 0;border-top:1px solid var(--line);font-weight:600}
+.sp.dark li{border-color:rgba(255,255,255,.14)}
+.sp li span{opacity:.55;font-size:13px;font-weight:500;white-space:nowrap}
+.sp svg.ic{width:56px;height:56px;margin-bottom:24px}
+.note{color:var(--muted);font-size:13px;margin-top:18px}
+.zone{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,5vw,80px);align-items:center;margin-top:50px}
+.figure{position:relative;aspect-ratio:3/4;max-height:560px;border-radius:28px;background:#fff;box-shadow:0 30px 60px -40px rgba(15,28,46,.35);display:grid;place-items:center;overflow:hidden}
+.figure svg{height:88%}
+.figure .pt{fill:var(--sky);opacity:.45;transition:all .4s var(--ease);cursor:pointer}
+.figure .pt.on{fill:var(--lime);opacity:1}
+.figure .ring{fill:none;stroke:#9cc23a;stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center;pointer-events:none}
+.figure .ring.on{opacity:1;animation:ring 1.6s infinite}
+@keyframes ring{from{transform:scale(1);opacity:.9}to{transform:scale(2.6);opacity:0}}
+.zones{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.zones button{padding:12px 16px;border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--ink);font-weight:700;font-size:14px;cursor:pointer;transition:all .25s}
+.zones button:hover{border-color:var(--navy)}
 .zones button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
-.answer{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(24px,3vw,38px);min-height:230px;display:flex;flex-direction:column;gap:12px}
-.answer .who{display:flex;gap:8px;flex-wrap:wrap}
-.answer .who span{background:var(--soft);color:var(--navy);border-radius:8px;padding:6px 10px;font-size:13px;font-weight:700}
-.answer h3{margin:0;font:400 1.7rem/1.15 "Source Serif 4",serif}
+.answer{background:#fff;border-radius:24px;padding:clamp(24px,3vw,38px);box-shadow:0 30px 60px -40px rgba(15,28,46,.35);min-height:250px;display:flex;flex-direction:column;gap:12px}
+.answer .who{display:flex;gap:8px}
+.answer .who span{background:#eef5d6;color:#3d5410;border-radius:8px;padding:6px 10px;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.answer h3{margin:0;font:400 clamp(1.6rem,2.4vw,2.1rem)/1.12 "Source Serif 4",serif}
 .answer p{margin:0;color:var(--muted)}
 .answer .btn{align-self:flex-start;margin-top:auto}
-.stage .cap{position:absolute;left:20px;right:20px;bottom:20px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;box-shadow:0 20px 40px -24px rgba(15,28,46,.35)}
-.stage .cap b{display:block;font-size:15px}
-.stage .cap span{color:var(--muted)}
-section{padding:clamp(70px,9vw,130px) 0}
-.k{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);display:block;margin-bottom:16px}
-h2{margin:0 0 16px;font:400 clamp(2rem,4.2vw,3.6rem)/1.08 "Source Serif 4",serif;letter-spacing:-.02em;max-width:20ch}
-h2 em{color:var(--navy)}
-/* Dos especialidades */
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:44px}
-.sp{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:14px}
-.sp .ic{width:48px;height:48px;border-radius:12px;background:var(--soft);display:grid;place-items:center}
-.sp h3{margin:0;font:400 1.9rem/1.1 "Source Serif 4",serif}
-.sp ul{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
-.sp li{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
-.sp li span{color:var(--muted);font-size:13px;white-space:nowrap}
-/* Proceso */
-.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px;counter-reset:p}
-.proc div{counter-increment:p;padding-top:20px;border-top:2px solid var(--ink)}
-.proc div::before{content:"0" counter(p);font-weight:700;color:var(--navy);font-size:14px}
-.proc h4{margin:10px 0 6px;font-size:17px}
-.proc p{margin:0;color:var(--muted);font-size:15px}
-.band{background:var(--navy);color:#fff;border-radius:24px;padding:clamp(30px,5vw,70px);display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
-.band h2{color:#fff}.band h2 em{color:var(--lime)}
-.band p{color:#b9c6d6;margin:0}
-.ph{background:repeating-linear-gradient(135deg,#eef1ea 0 12px,#e6eadf 12px 24px);border:1px dashed #c7cec0;border-radius:16px;display:grid;place-items:center;color:var(--muted);font-size:13px;font-weight:600;text-align:center;padding:12px}
-.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}.gal .ph{aspect-ratio:4/3}
-.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
-.rev div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
-.rev p{margin:0 0 14px;font:italic 400 1.1rem/1.5 "Source Serif 4",serif}
-.rev span{font-size:13px;color:var(--muted)}
-.info{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px}
+.proc{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:70px}
+.proc .line{position:absolute;left:0;right:0;top:21px;height:2px;background:var(--line)}
+.proc .line i{position:absolute;inset:0;background:var(--navy);transform:scaleX(0);transform-origin:left}
+.proc .st{position:relative}
+.proc .dot{width:44px;height:44px;border-radius:14px;background:#fff;border:2px solid var(--line);display:grid;place-items:center;font:700 14px/1 "Manrope";color:var(--muted);transition:all .4s var(--ease);position:relative;z-index:1}
+.proc .st.on .dot{background:var(--navy);border-color:var(--navy);color:var(--lime)}
+.proc h4{margin:22px 0 8px;font:400 1.6rem/1.1 "Source Serif 4",serif}
+.proc p{margin:0;color:var(--muted)}
+.band{position:relative;background:var(--navy);color:#fff;border-radius:36px;padding:clamp(40px,7vw,110px) clamp(28px,6vw,90px);overflow:hidden}
+.band h2{margin:0;font:400 clamp(2.8rem,7vw,7rem)/.95 "Source Serif 4",serif;letter-spacing:-.035em;max-width:12ch;position:relative}
+.band h2 em{font-style:italic;color:var(--lime)}
+.band p{color:#b9c6d6;max-width:46ch;margin:24px 0 32px;position:relative}
+.band svg{position:absolute;right:-40px;bottom:-30px;width:min(520px,60vw);opacity:.16}
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px;margin-top:50px}
+.ph{position:relative;border-radius:22px;overflow:hidden;min-height:300px;background:linear-gradient(160deg,#e9eee4,#dfe6d8);display:flex;align-items:flex-end;padding:20px;color:var(--muted);font-weight:700;font-size:13px}
+.ph::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 14px,rgba(15,28,46,.035) 14px 15px)}
+.ph span{position:relative;background:rgba(255,255,255,.85);border-radius:10px;padding:8px 12px}
+.gal .ph:first-child{grid-row:span 2;min-height:620px}
+.rev{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.rev div{background:#fff;border-radius:22px;padding:28px}
+.rev p{margin:0 0 16px;font:italic 400 1.2rem/1.45 "Source Serif 4",serif}
+.rev span{font-size:13px;color:var(--muted);font-weight:600}
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:50px}
+.vbox{background:#fff;border-radius:28px;padding:clamp(26px,3.4vw,48px)}
 .row{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
-.row span{color:var(--muted)}
+.row span{color:var(--muted)}.row b{font-weight:700;text-align:right}
+.map{position:relative;border-radius:28px;overflow:hidden;min-height:380px;background:#e8ede3}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map .pin{position:absolute;left:52%;top:52%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;gap:8px}
+.map .pin b{background:var(--navy);color:#fff;font-size:12px;padding:8px 12px;border-radius:10px;white-space:nowrap}
+.map .pin i{width:14px;height:14px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 6px rgba(201,232,107,.35);animation:pl 2s infinite}
+@keyframes pl{50%{box-shadow:0 0 0 14px rgba(201,232,107,.12)}}
 footer{border-top:1px solid var(--line);padding:30px var(--g) 110px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .bar{display:none}
-.rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}.rv.in{opacity:1;transform:none}
-@media (max-width:860px){
- .links,header.top .btn{display:none}
- .hero,.duo,.band,.info,.body{grid-template-columns:1fr}
- .stage{aspect-ratio:4/5}
- .proc,.rev,.gal{grid-template-columns:1fr 1fr}
- .bar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:70;gap:8px}.bar .btn{flex:1}
- .tag{bottom:auto;top:76px;left:12px}
+.js .rv{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.js .rv.on{opacity:1;transform:none}
+@media (max-width:900px){
+ .links,.nav>.btn{display:none}
+ .tagp{top:78px;right:12px}
+ .stage{background:radial-gradient(80% 45% at 50% 32%,#fff 0%,var(--bg) 75%)}
+ .grid-bg{-webkit-mask-image:radial-gradient(70% 35% at 50% 32%,#000,transparent 80%);mask-image:radial-gradient(70% 35% at 50% 32%,#000,transparent 80%)}
+ .chs{left:var(--g);right:var(--g);width:auto;top:auto;bottom:clamp(96px,13vh,130px)}
+ .ch{top:auto;bottom:0;transform:none}
+ .ch h1,.ch h2{font-size:clamp(2.1rem,9vw,2.9rem);margin:14px 0 10px}
+ .ch p{font-size:15px;margin-bottom:16px}
+ .ch .tags{margin-bottom:0}
+ .ch .ctas,.trust,.legend{display:none}
+ .prog{left:var(--g);right:auto;bottom:auto;top:86px}
+ .duo,.zone,.visit,.rev{grid-template-columns:1fr}
+ .figure{max-height:420px;width:100%}
+ .proc{grid-template-columns:1fr 1fr;row-gap:40px}.proc .line{display:none}
+ .gal{grid-template-columns:1fr 1fr}.gal .ph:first-child{grid-column:span 2;grid-row:auto;min-height:300px}.ph{min-height:200px}
+ .bar{display:flex;position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:80;gap:8px}.bar .btn{flex:1}
 }
-@media (max-width:520px){.proc,.rev,.gal{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}.rv,.step use,.step text{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.pre{display:none}.w,.js .rv{transform:none;opacity:1}}
 </style>
 </head>
 <body>
-<div class="tag">Propuesta de Marejada Estudio</div>
-<header class="top"><div class="wrap">
+<div class="pre" id="pre" aria-hidden="true"><div><div class="m"><span>P</span><span>&amp;</span><span>N</span></div><i></i></div></div>
+
+<nav class="nav" id="nav">
  <a class="logo" href="#"><i>P&amp;N</i>Plaza &amp; Narbona</a>
- <nav class="links"><a href="#esp">Especialidades</a><a href="#como">Cómo trabajamos</a><a href="#visita">Dónde estamos</a></nav>
+ <div class="links"><a href="#esp">Especialidades</a><a href="#donde">¿Dónde te duele?</a><a href="#como">Cómo trabajamos</a><a href="#visita">Dónde estamos</a></div>
  <button class="btn" data-reservar>Pedir cita</button>
-</div></header>
+</nav>
 
 <main>
-<div class="wrap hero">
- <div>
-  <span class="pill" id="st"><i></i>Horario [PENDIENTE]</span>
-  <h1>Fisioterapia y podología, <em>paso a paso.</em></h1>
-  <p class="lead">Una clínica en la Avenida del Mediterráneo donde tratamos lo que te duele de pies a cabeza, con un plan claro desde la primera visita.</p>
-  <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" data-reservar>Pedir cita por WhatsApp</button><a class="btn line" href="tel:+34639782436">639 78 24 36</a></div>
-  <div class="trust"><div><b>83</b><span>valoraciones en Google</span></div><div><b>2 en 1</b><span>fisio y podología</span></div><div><b>Av. Mediterráneo</b><span>número 16</span></div></div>
- </div>
- <div class="stage" aria-hidden="true">
-  <svg viewBox="0 0 400 500" id="steps">
-   <defs><g id="foot"><path d="M0-22c11 0 18 11 18 27 0 13-4 24-5 34-1 8-5 14-13 14s-12-6-13-14c-1-10-5-21-5-34 0-16 7-27 18-27z"/><circle cx="-11" cy="-33" r="5"/><circle cx="-2" cy="-38" r="5.5"/><circle cx="7" cy="-36" r="4.5"/><circle cx="14" cy="-30" r="4"/></g>
-   <g id="footR"><use href="#foot" transform="scale(-1 1)"/></g></defs>
-   <path class="trail" d="M150 440 C 250 400, 250 380, 240 360 S 140 300, 155 285 S 260 230, 245 210 S 150 150, 165 125"/>
-   <g fill="#14365c">
-    <g class="step" transform="translate(150 430) rotate(-8)"><use href="#foot"/><text x="34" y="6">Escuchamos</text></g>
-    <g class="step" transform="translate(240 355) rotate(6)"><use href="#footR"/><text x="-112" y="6">Valoramos</text></g>
-    <g class="step" transform="translate(155 280) rotate(-6)"><use href="#foot"/><text x="34" y="6">Tratamos</text></g>
-    <g class="step" transform="translate(245 205) rotate(8)"><use href="#footR"/><text x="-112" y="6">Autonomía</text></g>
-    <g class="step" transform="translate(165 125) rotate(-4)" fill="#9cc23a"><use href="#foot"/><text x="34" y="6" style="fill:#5b7a12">Sin dolor</text></g>
-   </g>
-  </svg>
-  <div class="cap"><div><b>Primera visita</b><span>valoración + plan de tratamiento</span></div><button class="btn lime" data-reservar data-servicio="valoracion">Reservar</button></div>
- </div>
-</div>
-
-<section id="esp" style="padding-top:0"><div class="wrap">
- <span class="k">Especialidades</span>
- <h2>Dos especialistas, <em>una misma clínica.</em></h2>
- <div class="duo">
-  <div class="sp rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14365c" stroke-width="2" stroke-linecap="round"><path d="M12 3v18M7 8l5-5 5 5M6 14h12"/></svg></div><h3>Fisioterapia</h3>
-   <ul><li>Dolor de espalda y cuello<span>[PRECIO]</span></li><li>Lesiones deportivas<span>[PRECIO]</span></li><li>Recuperación tras lesión<span>[PRECIO]</span></li><li>Otros tratamientos<span>[PENDIENTE]</span></li></ul></div>
-  <div class="sp rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="#14365c"><ellipse cx="12" cy="14" rx="5" ry="7"/><circle cx="8" cy="4" r="1.6"/><circle cx="12" cy="3" r="1.6"/><circle cx="16" cy="4" r="1.6"/></svg></div><h3>Podología</h3>
-   <ul><li>Quiropodia<span>[PRECIO]</span></li><li>Estudio de la pisada<span>[PRECIO]</span></li><li>Plantillas a medida<span>[PRECIO]</span></li><li>Otros tratamientos<span>[PENDIENTE]</span></li></ul></div>
- </div>
- <p style="color:var(--muted);font-size:14px;margin-top:16px">Servicios y precios exactos [PENDIENTE de confirmar con la clínica].</p>
-</div></section>
-
-<section id="donde" style="padding-top:0"><div class="wrap">
- <span class="k">¿Dónde te duele?</span>
- <h2>Toca la zona y te decimos <em>quién te ve.</em></h2>
- <div class="body">
-  <div class="zones" role="group" aria-label="Zona del dolor">
-   <button aria-pressed="true" data-z="pie">Pie o tobillo</button><button aria-pressed="false" data-z="rodilla">Rodilla</button><button aria-pressed="false" data-z="espalda">Espalda</button><button aria-pressed="false" data-z="cuello">Cuello u hombro</button><button aria-pressed="false" data-z="deporte">Lesión deportiva</button><button aria-pressed="false" data-z="pisada">Cómo piso</button>
+<section class="scene" id="scene" aria-label="Presentación">
+ <div class="stage">
+  <div class="grid-bg"></div>
+  <canvas id="pts" aria-hidden="true"></canvas>
+  <span class="tagp">Propuesta de Marejada Estudio</span>
+  <div class="chs" id="chs">
+   <div class="ch act">
+    <span class="eyebrow"><b>01</b>Rincón de la Victoria</span>
+    <h1>Fisioterapia y podología, <em>paso a paso.</em></h1>
+    <p>Una clínica en la Avenida del Mediterráneo donde se trata lo que te duele de los pies a la espalda, con un plan claro desde la primera visita.</p>
+    <div class="ctas"><button class="btn" data-reservar>Pedir cita <span class="ar">↗</span></button><a class="btn line" href="tel:+34639782436">639 78 24 36</a></div>
+    <div class="trust"><div><b>83</b><span>valoraciones en Google</span></div><div><b>2 en 1</b><span>fisio y podología</span></div><div><b>Av. Mediterráneo</b><span>número 16</span></div></div>
+   </div>
+   <div class="ch">
+    <span class="eyebrow"><b>02</b>Podología</span>
+    <h2>Todo empieza en <em>cómo pisas.</em></h2>
+    <p>Estudio de la pisada, plantillas a medida y quiropodia. Muchas molestias de rodilla o espalda nacen aquí abajo.</p>
+    <div class="tags"><span>Estudio de la pisada</span><span>Plantillas a medida</span><span>Quiropodia</span></div>
+   </div>
+   <div class="ch">
+    <span class="eyebrow"><b>03</b>Fisioterapia</span>
+    <h2>Y sube hasta <em>la espalda.</em></h2>
+    <p>Espalda y cuello, lesiones deportivas y recuperación tras una lesión, con sesiones que tienen un objetivo claro.</p>
+    <div class="tags"><span>Espalda y cuello</span><span>Lesiones deportivas</span><span>Recuperación</span></div>
+   </div>
+   <div class="ch">
+    <span class="eyebrow"><b>04</b>Juntos</span>
+    <h2>Dos especialistas, <em>una misma clínica.</em></h2>
+    <p>Se valora el pie y lo que sube hasta la rodilla, la cadera o la espalda, sin cambiar de sitio.</p>
+    <div class="ctas"><button class="btn lime" data-reservar data-servicio="valoracion">Reservar primera visita <span class="ar" style="background:rgba(15,28,46,.08)">↗</span></button></div>
+   </div>
   </div>
-  <div class="answer" aria-live="polite"><div class="who" id="zw"></div><h3 id="zh"></h3><p id="zp"></p><button class="btn" id="zb" data-reservar>Pedir cita</button></div>
+  <div class="legend" id="legend"><span class="act">Paso a paso</span><span>La pisada</span><span>La espalda</span><span>Juntos</span></div>
+  <div class="prog" id="prog"><span><i></i></span><span><i></i></span><span><i></i></span></div>
  </div>
- <p style="color:var(--muted);font-size:13px;margin-top:14px">Orientativo. En la primera visita se valora cada caso.</p>
+</section>
+
+<section class="s" id="esp"><div class="wrap">
+ <span class="k">Especialidades</span>
+ <h2 class="t split">Lo que tratamos, <em>con nombre y apellido.</em></h2>
+ <div class="duo">
+  <article class="sp dark rv" data-tilt><span class="num">01</span>
+   <svg class="ic" viewBox="0 0 56 56" fill="none" stroke="#c9e86b" stroke-width="2" stroke-linecap="round"><path d="M28 6v44"/><rect x="20" y="10" width="16" height="7" rx="3"/><rect x="19" y="21" width="18" height="7" rx="3"/><rect x="18" y="32" width="20" height="7" rx="3"/><rect x="17" y="43" width="22" height="7" rx="3"/></svg>
+   <h3>Fisioterapia</h3><p class="sub">Para el dolor que no se va solo y las lesiones que quieres dejar atrás.</p>
+   <ul><li>Dolor de espalda y cuello<span>[PRECIO]</span></li><li>Lesiones deportivas<span>[PRECIO]</span></li><li>Recuperación tras lesión<span>[PRECIO]</span></li><li>Otros tratamientos<span>[PENDIENTE]</span></li></ul></article>
+  <article class="sp rv" data-tilt><span class="num">02</span>
+   <svg class="ic" viewBox="0 0 56 56" fill="#14365c"><path d="M28 18c7 0 11 6 11 15 0 7-2 12-3 17-.5 3-3.5 5-8 5s-7.5-2-8-5c-1-5-3-10-3-17 0-9 4-15 11-15z"/><circle cx="19" cy="10" r="3.4"/><circle cx="26" cy="7" r="3"/><circle cx="32" cy="8" r="2.6"/><circle cx="37" cy="11" r="2.3"/></svg>
+   <h3>Podología</h3><p class="sub">Para pies que duelen, uñas que molestan y una pisada que se puede corregir.</p>
+   <ul><li>Quiropodia<span>[PRECIO]</span></li><li>Estudio de la pisada<span>[PRECIO]</span></li><li>Plantillas a medida<span>[PRECIO]</span></li><li>Otros tratamientos<span>[PENDIENTE]</span></li></ul></article>
+ </div>
+ <p class="note">Servicios y precios exactos [PENDIENTE de confirmar con la clínica].</p>
 </div></section>
 
-<section id="como" style="padding-top:0"><div class="wrap">
+<section class="s" id="donde" style="padding-top:0"><div class="wrap">
+ <span class="k">¿Dónde te duele?</span>
+ <h2 class="t split">Toca la zona y te decimos <em>quién te ve.</em></h2>
+ <div class="zone">
+  <div class="figure rv">
+   <svg viewBox="0 0 200 420" role="img" aria-label="Figura para elegir la zona del dolor">
+    <g fill="#e7ece2"><circle cx="100" cy="38" r="26"/><path d="M70 74h60c12 0 20 8 22 20l10 88c1 8-10 10-12 2l-12-70-4 92 6 150c0 10-14 12-16 2l-14-140-14 140c-2 10-16 8-16-2l6-150-4-92-12 70c-2 8-13 6-12-2l10-88c2-12 10-20 22-20z"/></g>
+    <circle class="pt" data-z="cuello" cx="100" cy="76" r="9"/><circle class="ring" data-r="cuello" cx="100" cy="76" r="9"/>
+    <circle class="pt" data-z="espalda" cx="100" cy="150" r="10"/><circle class="ring" data-r="espalda" cx="100" cy="150" r="10"/>
+    <circle class="pt" data-z="deporte" cx="146" cy="120" r="8"/><circle class="ring" data-r="deporte" cx="146" cy="120" r="8"/>
+    <circle class="pt" data-z="rodilla" cx="80" cy="300" r="9"/><circle class="ring" data-r="rodilla" cx="80" cy="300" r="9"/>
+    <circle class="pt" data-z="pie" cx="120" cy="398" r="9"/><circle class="ring" data-r="pie" cx="120" cy="398" r="9"/>
+    <circle class="pt" data-z="pisada" cx="80" cy="398" r="9"/><circle class="ring" data-r="pisada" cx="80" cy="398" r="9"/>
+   </svg>
+  </div>
+  <div class="rv">
+   <div class="zones" role="group" aria-label="Zona del dolor">
+    <button aria-pressed="true" data-z="pie">Pie o tobillo</button><button aria-pressed="false" data-z="rodilla">Rodilla</button><button aria-pressed="false" data-z="espalda">Espalda</button><button aria-pressed="false" data-z="cuello">Cuello u hombro</button><button aria-pressed="false" data-z="deporte">Lesión deportiva</button><button aria-pressed="false" data-z="pisada">Cómo piso</button>
+   </div>
+   <div class="answer" aria-live="polite"><div class="who" id="zw"></div><h3 id="zh"></h3><p id="zp"></p><button class="btn" id="zb" data-reservar>Pedir cita para esto <span class="ar">↗</span></button></div>
+   <p class="note">Orientativo. En la primera visita se valora cada caso.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="s" id="como" style="padding-top:0"><div class="wrap">
  <span class="k">Cómo trabajamos</span>
- <h2>Sabes lo que te pasa <em>y cuánto va a durar.</em></h2>
- <div class="proc">
-  <div class="rv"><h4>Escuchamos</h4><p>Nos cuentas qué te duele, desde cuándo y qué has probado.</p></div>
-  <div class="rv"><h4>Valoramos</h4><p>Exploración y, si hace falta, estudio de la pisada.</p></div>
-  <div class="rv"><h4>Tratamos</h4><p>Sesiones con un objetivo claro en cada una.</p></div>
-  <div class="rv"><h4>Te damos autonomía</h4><p>Ejercicios y pautas para que no vuelva.</p></div>
+ <h2 class="t split">Sabes lo que te pasa <em>y cuánto va a durar.</em></h2>
+ <div class="proc" id="proc">
+  <div class="line"><i id="procLine"></i></div>
+  <div class="st"><div class="dot">01</div><h4>Escuchamos</h4><p>Nos cuentas qué te duele, desde cuándo y qué has probado.</p></div>
+  <div class="st"><div class="dot">02</div><h4>Valoramos</h4><p>Exploración y, si hace falta, estudio de la pisada.</p></div>
+  <div class="st"><div class="dot">03</div><h4>Tratamos</h4><p>Sesiones con un objetivo claro en cada una.</p></div>
+  <div class="st"><div class="dot">04</div><h4>Autonomía</h4><p>Ejercicios y pautas para que no vuelva.</p></div>
  </div>
 </div></section>
 
-<section style="padding-top:0"><div class="wrap">
- <div class="band rv"><div><h2>¿Te duele al <em>caminar?</em></h2><p>Fisio y podólogo bajo el mismo techo: se valora el pie y lo que sube hasta la rodilla, la cadera o la espalda.</p></div><div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end"><button class="btn lime" data-reservar>Pedir primera visita</button></div></div>
+<section class="s" style="padding-top:0"><div class="wrap">
+ <div class="band rv">
+  <svg viewBox="0 0 200 200" fill="#c9e86b" aria-hidden="true"><path d="M70 70c18 0 28 16 28 40 0 18-5 32-8 44-1 8-9 14-20 14s-19-6-20-14c-3-12-8-26-8-44 0-24 10-40 28-40z"/><circle cx="48" cy="48" r="9"/><circle cx="66" cy="40" r="8"/><circle cx="82" cy="42" r="7"/><circle cx="95" cy="50" r="6"/><path d="M140 20c14 0 22 12 22 31 0 14-4 25-6 34-1 6-7 11-16 11s-15-5-16-11c-2-9-6-20-6-34 0-19 8-31 22-31z" opacity=".5"/></svg>
+  <h2 class="split">¿Te duele <em>al caminar?</em></h2>
+  <p>Fisio y podólogo bajo el mismo techo: se valora el pie y lo que sube hasta la rodilla, la cadera o la espalda.</p>
+  <button class="btn lime" data-reservar data-servicio="valoracion">Pedir primera visita <span class="ar" style="background:rgba(15,28,46,.08)">↗</span></button>
+ </div>
 </div></section>
 
-<section style="padding-top:0"><div class="wrap">
+<section class="s" style="padding-top:0"><div class="wrap">
  <span class="k">La clínica</span>
- <div class="gal rv"><div class="ph">Foto: la sala de tratamiento</div><div class="ph">Foto: la consulta de podología</div><div class="ph">Foto: la entrada en Av. del Mediterráneo</div></div>
- <div class="rev"><div class="rv"><p>[Opinión real de Google sobre la atención]</p><span>Paciente · Google</span></div><div class="rv"><p>[Opinión real sobre podología]</p><span>Paciente · Google</span></div><div class="rv"><p>[Opinión real sobre el ambiente de la clínica]</p><span>Paciente · Google</span></div></div>
+ <h2 class="t split">Así es <em>por dentro.</em></h2>
+ <div class="gal">
+  <div class="ph rv"><span>Foto: la sala de tratamiento</span></div>
+  <div class="ph rv"><span>Foto: la consulta de podología</span></div>
+  <div class="ph rv"><span>Foto: el equipo</span></div>
+  <div class="ph rv"><span>Foto: la entrada</span></div>
+  <div class="ph rv"><span>Foto: el estudio de la pisada</span></div>
+ </div>
+ <div class="rev"><div class="rv"><p>[Opinión real de Google sobre la atención]</p><span>Paciente · Google</span></div><div class="rv"><p>[Opinión real sobre podología]</p><span>Paciente · Google</span></div><div class="rv"><p>[Opinión real sobre el trato]</p><span>Paciente · Google</span></div></div>
 </div></section>
 
-<section id="visita" style="padding-top:0"><div class="wrap">
+<section class="s" id="visita" style="padding-top:0"><div class="wrap">
  <span class="k">Dónde estamos</span>
- <h2>Av. del Mediterráneo, <em>16.</em></h2>
- <div class="info">
-  <div><div class="row"><span>Dirección</span><b>Av. del Mediterráneo, 16, Local 1</b></div><div class="row"><span>Localidad</span><b>Rincón de la Victoria</b></div><div class="row"><span>Teléfono</span><a href="tel:+34639782436">639 78 24 36</a></div><div class="row"><span>Horario</span><b>[PENDIENTE]</b></div></div>
-  <div class="ph" style="min-height:240px">Mapa de Google</div>
+ <h2 class="t split">Av. del Mediterráneo, <em>16.</em></h2>
+ <div class="visit">
+  <div class="vbox rv">
+   <div class="row"><span>Dirección</span><b>Av. del Mediterráneo, 16, Local 1</b></div>
+   <div class="row"><span>Localidad</span><b>Rincón de la Victoria</b></div>
+   <div class="row"><span>Teléfono</span><a href="tel:+34639782436"><b>639 78 24 36</b></a></div>
+   <div class="row"><span>Horario</span><b>[PENDIENTE]</b></div>
+   <div class="ctas" style="margin-top:26px"><button class="btn" data-reservar>Pedir cita</button><a class="btn line" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica%20Plaza%20Narbona%20Av.%20del%20Mediterr%C3%A1neo%2016%20Rinc%C3%B3n%20de%20la%20Victoria">Cómo llegar</a></div>
+  </div>
+  <div class="map rv" aria-hidden="true">
+   <svg viewBox="0 0 400 380" preserveAspectRatio="xMidYMid slice"><rect width="400" height="380" fill="#e8ede3"/><path d="M0 300 C 120 290 260 310 400 296 V380 H0z" fill="#cfe0ea"/><path d="M-10 250 L410 236" stroke="#fff" stroke-width="18"/><path d="M-10 250 L410 236" stroke="#c9e86b" stroke-width="2" stroke-dasharray="6 8"/><path d="M120 0 L150 380M290 0 L260 380" stroke="#fff" stroke-width="10"/><g fill="#dde4d6"><rect x="20" y="30" width="80" height="60" rx="6"/><rect x="170" y="40" width="70" height="80" rx="6"/><rect x="290" y="20" width="90" height="70" rx="6"/><rect x="20" y="130" width="90" height="80" rx="6"/><rect x="170" y="150" width="70" height="60" rx="6"/><rect x="290" y="120" width="80" height="90" rx="6"/></g></svg>
+   <div class="pin"><b>Plaza &amp; Narbona</b><i></i></div>
+  </div>
  </div>
 </div></section>
 </main>
 
-<footer><span>Clínica Plaza &amp; Narbona · Fisioterapia y Podología · Rincón de la Victoria</span><span>Propuesta de web por Marejada Estudio</span></footer>
+<footer><span>Clínica Plaza &amp; Narbona · Fisioterapia y Podología · Av. del Mediterráneo 16, Rincón de la Victoria</span><span>Propuesta de web por Marejada Estudio</span></footer>
 <div class="bar"><a class="btn line" href="tel:+34639782436" style="background:#fff">Llamar</a><button class="btn" data-reservar>Pedir cita</button></div>
 
 <script>
 window.MAREJADA_RESERVAS={negocio:"Clínica Plaza & Narbona",canal:"whatsapp",whatsapp:"34639782436",telefono:"+34639782436",telefonoTxt:"639 78 24 36",diasVista:8,cerrados:[0,6],franjas:["Mañana","Tarde"],
  aviso:"Te escribimos por WhatsApp para confirmar la hora exacta.",
  servicios:[{id:"valoracion",nombre:"Primera visita",info:"Valoración y plan",min:45},{id:"fisio",nombre:"Fisioterapia",info:"Sesión",min:45},{id:"podologia",nombre:"Podología",info:"Consulta",min:30},{id:"pisada",nombre:"Estudio de la pisada",info:"Consulta",min:45}]};
-// Huellas que avanzan
-(function(){const s=[...document.querySelectorAll('.step')];let i=0;const R=matchMedia('(prefers-reduced-motion:reduce)').matches;if(R){s.forEach(e=>e.classList.add('on'));return}
-setInterval(()=>{if(i<s.length){s[i].classList.add('on')}else if(i>s.length+4){s.forEach(e=>e.classList.remove('on'));i=-1}i++},650)})();
-const io=new IntersectionObserver(e=>e.forEach(i=>{if(i.isIntersecting){i.target.classList.add('in');io.unobserve(i.target)}}),{threshold:.15});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
 </script>
 <script src="reservas.js"></script>
 <script>
-(()=>{const Z={pie:[["Podología"],"Dolor en el pie, durezas, uñas o tobillo","Lo ve el podólogo; si el dolor sube o viene de cómo cargas, lo seguís con fisio en la misma clínica.","podologia"],
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),mob=()=>innerWidth<=900;
+/* palabras con máscara */
+function split(el){const nodes=[...el.childNodes];el.setAttribute('aria-label',el.textContent.trim());el.textContent='';let i=0;
+ nodes.forEach(nd=>{const host=nd.nodeType===1?el.appendChild(nd.cloneNode(false)):el;nd.textContent.split(/(\s+)/).forEach(p=>{if(!p.trim()){host.append(p);return}const m=document.createElement('span');m.className='w-mask';m.setAttribute('aria-hidden','true');const w=document.createElement('span');w.className='w';w.textContent=p;w.style.transitionDelay=(i++*.045)+'s';m.append(w);host.append(m)})})}
+document.querySelectorAll('.ch h1,.ch h2,.split').forEach(split);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
+document.querySelectorAll('.split,.rv').forEach(e=>io.observe(e));
+
+/* preloader */
+const pre=document.getElementById('pre');let intro0=performance.now()+1e9;
+if(reduce){pre.remove();intro0=-1e9}else{let done=false;const out=()=>{if(done)return;done=true;pre.classList.add('out');setTimeout(()=>{intro0=performance.now()},200);setTimeout(()=>pre.remove(),1100)};setTimeout(out,1500);addEventListener('load',()=>setTimeout(out,1300))}
+
+/* ---- partículas WebGL: nube → huella → columna → P&N ---- */
+const cv=document.getElementById('pts');let gl=null;try{gl=cv.getContext('webgl',{antialias:true,premultipliedAlpha:false})}catch(e){}
+let P=0,Ps=0,mX=9,mY=9,mXs=9,mYs=9;
+function shape(draw,N){const S=320,c=document.createElement('canvas');c.width=c.height=S;const x=c.getContext('2d');x.fillStyle='#000';x.strokeStyle='#000';draw(x,S);
+ const d=x.getImageData(0,0,S,S).data,pts=[];for(let y=0;y<S;y+=2)for(let X=0;X<S;X+=2)if(d[(y*S+X)*4+3]>128)pts.push([X/S*2-1,1-y/S*2]);
+ const out=new Float32Array(N*2);for(let i=0;i<N;i++){const p=pts[(Math.random()*pts.length)|0]||[0,0];out[i*2]=p[0]+(Math.random()-.5)*.008;out[i*2+1]=p[1]+(Math.random()-.5)*.008}return out}
+function footAt(x,tx,ty,s,rot,mir){x.save();x.translate(tx,ty);x.rotate(rot);x.scale(s*(mir?-1:1),s);
+ x.beginPath();x.moveTo(0,-70);x.bezierCurveTo(46,-72,62,-30,58,10);x.bezierCurveTo(54,50,34,70,34,100);x.bezierCurveTo(34,130,20,148,0,148);x.bezierCurveTo(-24,148,-36,128,-34,100);x.bezierCurveTo(-32,72,-14,52,-22,22);x.bezierCurveTo(-30,-10,-50,-30,-40,-52);x.bezierCurveTo(-32,-68,-16,-70,0,-70);x.fill();
+ [[-30,-98,17],[0,-108,13],[24,-104,11],[42,-94,9.5],[56,-78,8]].forEach(([a,b,r])=>{x.beginPath();x.ellipse(a,b,r,r*1.2,0,0,7);x.fill()});x.restore()}
+function foot(x){footAt(x,160,176,1,.12,false)}
+function feet(x){footAt(x,108,196,.68,-.16,true);footAt(x,214,128,.68,.16,false)}
+function spine(x){x.beginPath();x.ellipse(160,28,24,22,0,0,7);x.fill();x.fillRect(152,48,16,10);
+ for(let i=0;i<12;i++){const y=62+i*19,w=30+i*2.8,cx=160+9*Math.sin(i/11*Math.PI*1.5-.3);x.beginPath();x.ellipse(cx,y+6,w/2,7,0,0,7);x.fill();x.fillRect(cx-w/2-6,y+3,6,5);x.fillRect(cx+w/2,y+3,6,5)}
+ x.lineWidth=5;x.lineCap='round';for(let i=0;i<5;i++){const y=84+i*19;x.beginPath();x.moveTo(146,y+4);x.bezierCurveTo(96,y,80,y+26,94,y+46);x.stroke();x.beginPath();x.moveTo(174,y+4);x.bezierCurveTo(224,y,240,y+26,226,y+46);x.stroke()}
+ x.beginPath();x.ellipse(124,298,46,24,-.4,0,7);x.fill();x.beginPath();x.ellipse(196,298,46,24,.4,0,7);x.fill()}
+function mono(x,S){x.font='600 '+(S*.38)+'px "Source Serif 4", Georgia, serif';x.textAlign='center';x.textBaseline='middle';x.fillText('P&N',S/2,S*.52)}
+function scatter(N){const o=new Float32Array(N*2);for(let i=0;i<N;i++){const a=Math.random()*6.283,r=1.3+Math.random()*1.5;o[i*2]=Math.cos(a)*r;o[i*2+1]=Math.sin(a)*r}return o}
+if(gl){(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{try{
+ const N=mob()?3400:6500;
+ const A=[scatter(N),shape(foot,N),shape(feet,N),shape(spine,N),shape(mono,N)];
+ const R=new Float32Array(N*3);for(let i=0;i<N*3;i++)R[i]=Math.random();
+ const vs=`attribute vec2 a0,a1,a2,a3,a4;attribute vec3 r;uniform float P,T,dpr,S,A;uniform vec2 C,M;varying vec3 col;varying float al;
+float e(float x){return x<.5?4.*x*x*x:1.-pow(-2.*x+2.,3.)/2.;}
+void main(){float k=min(P,3.999);float fk=fract(k);float f=e(clamp((fk-r.x*.35)/.65,0.,1.));
+ vec2 p=k<1.?mix(a0,a1,f):k<2.?mix(a1,a2,f):k<3.?mix(a2,a3,f):mix(a3,a4,f);
+ float tr=sin(f*3.1416);
+ p+=vec2(sin(r.y*6.28+T*1.3),cos(r.z*6.28+T))*.18*tr*step(1.,k);
+ p+=.007*vec2(sin(T*.8+r.z*30.),cos(T*.7+r.x*30.));
+ vec2 q=p*S*vec2(1./A,1.)+C;vec2 d=(q-M)*vec2(A,1.);float l=length(d);q+=d/(l+1e-4)*vec2(1./A,1.)*.1*exp(-l*l/.02);
+ gl_Position=vec4(q,0.,1.);gl_PointSize=dpr*(1.5+r.z*2.4)*(1.+tr*.7);
+ col=r.y>.93?vec3(.62,.80,.22):r.y>.80?vec3(.45,.64,.85):vec3(.08,.21,.36);al=.5+r.z*.5;}`;
+ const fs=`precision mediump float;varying vec3 col;varying float al;void main(){float d=length(gl_PointCoord-.5);if(d>.5)discard;gl_FragColor=vec4(col,al*smoothstep(.5,.15,d));}`;
+ const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(o);return o};
+ const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pr);gl.useProgram(pr);
+ const buf=(name,data,size)=>{const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,data,gl.STATIC_DRAW);const l=gl.getAttribLocation(pr,name);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,size,gl.FLOAT,false,0,0)};
+ A.forEach((a,i)=>buf('a'+i,a,2));buf('r',R,3);
+ const U=n=>gl.getUniformLocation(pr,n),uP=U('P'),uT=U('T'),uD=U('dpr'),uS=U('S'),uC=U('C'),uM=U('M'),uA=U('A');
+ gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.clearColor(0,0,0,0);
+ const q=Math.min(devicePixelRatio,2);
+ const size=()=>{cv.width=cv.clientWidth*q;cv.height=cv.clientHeight*q;gl.viewport(0,0,cv.width,cv.height);gl.uniform1f(uD,q);gl.uniform1f(uA,cv.clientWidth/cv.clientHeight)};size();addEventListener('resize',size);
+ const t0=performance.now();let vis=true,raf=0;
+ const loop=()=>{const now=performance.now();const intro=clamp((now-intro0)/1900,0,1);
+  Ps+=(P-Ps)*.07;mXs+=(mX-mXs)*.12;mYs+=(mY-mYs)*.12;
+  const k=reduce?1+P*3:(Ps<.002?intro:Math.max(intro,1+Ps*3));
+  const m=mob();
+  gl.uniform1f(uP,k);gl.uniform1f(uT,(now-t0)/1000);
+  gl.uniform2f(uC,m?0:.5,m?.42:-.02);gl.uniform1f(uS,m?.4:.74);gl.uniform2f(uM,mXs,mYs);
+  gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.POINTS,0,N);raf=vis?requestAnimationFrame(loop):0};
+ loop();
+ new IntersectionObserver(([e])=>{vis=e.isIntersecting;if(vis&&!raf)loop()}).observe(cv);
+ if(fine)addEventListener('mousemove',e=>{const r=cv.getBoundingClientRect();mX=(e.clientX-r.left)/r.width*2-1;mY=1-(e.clientY-r.top)/r.height*2});
+}catch(err){console.warn(err);cv.remove()}})}
+
+/* ---- scroll ---- */
+const scene=document.getElementById('scene'),chs=[...document.querySelectorAll('.ch')],leg=[...document.querySelectorAll('#legend span')],prog=[...document.querySelectorAll('#prog i')],nav=document.getElementById('nav');
+const proc=document.getElementById('proc'),pl=document.getElementById('procLine'),sts=[...proc.querySelectorAll('.st')];let ly=0;
+function onScroll(){const vh=innerHeight,y=scrollY,r=scene.getBoundingClientRect();P=clamp(-r.top/(r.height-vh),0,1);
+ const ix=P<.12?0:P<.45?1:P<.78?2:3;
+ chs.forEach((c,i)=>c.classList.toggle('act',i===ix));leg.forEach((c,i)=>c.classList.toggle('act',i===ix));
+ prog.forEach((p,i)=>p.style.transform=`scaleX(${clamp(P*3-i,0,1)})`);
+ nav.classList.toggle('hide',y>ly&&y>vh);ly=y;
+ const pr=proc.getBoundingClientRect();const k=clamp((vh*.8-pr.top)/(pr.height+vh*.15),0,1);pl.style.transform=`scaleX(${k})`;sts.forEach((s,i)=>s.classList.toggle('on',k>=i/3-.02||(mob()&&pr.top<vh*.8)));
+}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+
+if(fine&&!reduce)document.querySelectorAll('[data-tilt]').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(1000px) rotateY(${x*6}deg) rotateX(${-y*6}deg)`});c.addEventListener('mouseleave',()=>c.style.transform='')});
+
+/* ¿dónde te duele? */
+const Z={pie:[["Podología"],"Dolor en el pie, durezas, uñas o tobillo","Lo ve el podólogo; si el dolor sube o viene de cómo cargas, lo seguís con fisio en la misma clínica.","podologia"],
 rodilla:[["Fisioterapia","Podología"],"Rodilla que molesta al andar o al subir escaleras","Muchas veces empieza en la pisada: aquí se valoran las dos cosas sin cambiar de sitio.","valoracion"],
 espalda:[["Fisioterapia"],"Lumbares, dorsales o ciática","Valoración, tratamiento en sesiones y ejercicios para que no vuelva.","fisio"],
 cuello:[["Fisioterapia"],"Cuello cargado u hombro que no sube","Sesiones con un objetivo claro y pautas para el día a día.","fisio"],
 deporte:[["Fisioterapia","Podología"],"Lesión corriendo, en el gimnasio o jugando","Recuperación por fases y, si hace falta, estudio de la pisada.","valoracion"],
 pisada:[["Podología"],"Quieres saber cómo pisas","Estudio de la pisada y, si lo necesitas, plantillas a medida.","pisada"]};
 const bs=document.querySelectorAll('.zones button'),w=document.getElementById('zw'),h=document.getElementById('zh'),p=document.getElementById('zp'),b=document.getElementById('zb');
-function set(k){const z=Z[k];w.innerHTML=z[0].map(x=>'<span>'+x+'</span>').join('');h.textContent=z[1];p.textContent=z[2];b.dataset.servicio=z[3];bs.forEach(x=>x.setAttribute('aria-pressed',x.dataset.z===k))}
-bs.forEach(x=>x.addEventListener('click',()=>set(x.dataset.z)));set('pie')})();
+function set(k){const z=Z[k];w.innerHTML=z[0].map(x=>'<span>'+x+'</span>').join('');h.textContent=z[1];p.textContent=z[2];b.dataset.servicio=z[3];bs.forEach(x=>x.setAttribute('aria-pressed',x.dataset.z===k));
+ document.querySelectorAll('.figure .pt').forEach(c=>c.classList.toggle('on',c.dataset.z===k));document.querySelectorAll('.figure .ring').forEach(c=>c.classList.toggle('on',c.dataset.r===k))}
+bs.forEach(x=>x.addEventListener('click',()=>set(x.dataset.z)));document.querySelectorAll('.figure .pt').forEach(c=>c.addEventListener('click',()=>set(c.dataset.z)));set('pie');
+})();
 </script>
 </body>
 </html>
