@@ -36,7 +36,7 @@ async function grabar(tipo) {
   // Móvil: 360×640 a densidad 3 = vídeo vertical 1080×1920 (9:16, pantalla completa en cualquier teléfono)
   const vw = movil ? 360 : 1440, vh = movil ? 640 : 900, dsf = movil ? 3 : 1;
   const tmp = fs.mkdtempSync(path.join(require('os').tmpdir(), 'mrj-'));
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
   // El grabador de Playwright no respeta la densidad de píxeles (deja la web en una esquina):
   // en móvil se graba con el screencast de Chrome, que entrega los fotogramas a resolución real.
   const ctx = await browser.newContext({ viewport: { width: vw, height: vh }, deviceScaleFactor: dsf, isMobile: movil, hasTouch: movil,
