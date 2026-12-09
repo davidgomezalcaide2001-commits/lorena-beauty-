@@ -516,8 +516,41 @@ async function send(q){q=q.trim();if(!q||busy)return;busy=true;inp.value='';chip
  add(out.t,'b',out.r?'Hola, quiero reservar mesa en La Biznaga. '+ped:null);busy=false}
 f.onsubmit=e=>{e.preventDefault();send(inp.value)};
 chips.onclick=e=>{if(e.target.tagName==='BUTTON')send(e.target.textContent)};
+window.__chat=open;window.__chatOpen=()=>box.classList.contains('open');
 if(/[?&]chat=1/.test(location.search))setTimeout(()=>open(true),2600);
 })();
+</script>
+<style>
+.tour{position:fixed;left:20px;bottom:20px;z-index:96;width:min(400px,calc(100vw - 24px));padding:20px 20px 18px;border-radius:20px;background:var(--night);color:var(--foam);box-shadow:0 30px 70px -20px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.08);transform:translateY(20px);opacity:0;pointer-events:none;transition:transform .5s var(--ease),opacity .35s}
+.tour.on{transform:none;opacity:1;pointer-events:auto}
+.tour small{font:500 11px/1 "Outfit";letter-spacing:.25em;text-transform:uppercase;color:var(--sun)}
+.tour p{margin:10px 0 16px;font-size:16px;line-height:1.45}
+.tour p b{font-weight:500;color:var(--sun)}
+.tour .r{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tour .btn{padding:13px 18px;font-size:14px}
+.tour .sk{margin-left:auto;background:none;border:0;color:var(--foam);opacity:.55;font:400 13px "Outfit";cursor:pointer}
+.tour .dots{display:flex;gap:5px;margin-top:14px}.tour .dots i{width:18px;height:3px;border-radius:2px;background:rgba(255,255,255,.2)}.tour .dots i.a{background:var(--sun)}
+.tourhl{position:relative;z-index:2;animation:thl 1.6s var(--ease) 3}
+@keyframes thl{0%{box-shadow:0 0 0 0 rgba(246,165,74,.9),0 0 0 12px #7a5a3c}100%{box-shadow:0 0 0 28px rgba(246,165,74,0),0 0 0 12px #7a5a3c}}
+@media (max-width:860px){.tour{left:12px;bottom:calc(max(12px,env(safe-area-inset-bottom)) + 64px)}}
+</style>
+<div class="tour" id="tour" role="dialog" aria-live="polite"><small id="tS">Tu web · 1 de 4</small><p id="tP"></p><div class="r" id="tR"></div><div class="dots" id="tD"><i></i><i></i><i></i><i></i></div></div>
+<script>
+/* ---- Visita guiada para el dueño: ?tour=1 ---- */
+(()=>{if(!/[?&]tour=1/.test(location.search))return;
+const T=document.getElementById('tour'),P=document.getElementById('tP'),R=document.getElementById('tR'),S=document.getElementById('tS'),D=[...document.querySelectorAll('#tD i')];
+const go=el=>{const y=el.getBoundingClientRect().top+scrollY-90;scrollTo({top:y,behavior:'smooth'})};
+function btn(txt,fn,cls){const b=document.createElement(fn?'button':'a');b.className='btn'+(cls?' '+cls:'');b.textContent=txt;if(typeof fn==='function')b.onclick=fn;else{b.href=fn===null?'#':fn}return b}
+function step(i){T.classList.remove('on');setTimeout(()=>{R.innerHTML='';D.forEach((d,j)=>d.classList.toggle('a',j<=i));S.textContent='Tu web · '+(i+1)+' de 4';
+ const sk=document.createElement('button');sk.className='sk';sk.textContent='Cerrar';sk.onclick=()=>T.classList.remove('on');
+ if(i===0){P.innerHTML='Esta es <b>vuestra web</b>, así la ven los clientes. Baja despacio: el mar pasa del mediodía a la noche, con la hora real del atardecer de hoy.';R.append(btn('Siguiente',()=>step(1)),sk)}
+ if(i===1){const b=document.querySelector('#hoy .board');go(b);b.classList.remove('tourhl');void b.offsetWidth;b.classList.add('tourhl');
+  P.innerHTML='Esta <b>pizarra</b> la cambiáis mandándome un WhatsApp: «hoy se han acabado las croquetas» y en un rato sale aquí y en Google.';R.append(btn('Siguiente',()=>step(2)),sk)}
+ if(i===2){P.innerHTML='Y esta es vuestra <b>recepción 24 h</b>. Pregúntale algo como si fueras un cliente a las 2 de la mañana.';
+  R.append(btn('Probarla',()=>{T.classList.remove('on');window.__chat&&window.__chat(true);const w=setInterval(()=>{if(window.__chatOpen&&!window.__chatOpen()){clearInterval(w);step(3)}},500)}),sk)}
+ if(i===3){P.innerHTML='Las <b>reseñas con QR</b>, el <b>informe en vídeo</b> de cada mes y la <b>garantía de 90 días</b> están en vuestro panel.';R.append(btn('Ver mi panel','panel.html'),btn('Seguir mirando',()=>T.classList.remove('on'),'ghost'))}
+ T.classList.add('on')},T.classList.contains('on')?350:0)}
+setTimeout(()=>step(0),3000)})();
 </script>
 </body>
 </html>
