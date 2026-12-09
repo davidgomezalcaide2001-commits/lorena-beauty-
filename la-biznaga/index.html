@@ -491,28 +491,41 @@ function add(txt,who,res){const d=document.createElement('div');d.className='msg
  if(res){const a=document.createElement('a');a.className='btn';a.target='_blank';a.rel='noopener';a.href=wa(res);a.textContent='Reservar por WhatsApp';d.appendChild(document.createElement('br'));d.appendChild(a)}
  log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
 function open(v){box.classList.toggle('open',v);box.setAttribute('aria-hidden',!v);btn.setAttribute('aria-expanded',v);btn.style.visibility=v?'hidden':'';
- if(v&&!opened){opened=true;add('¡Hola! Soy la recepción de La Biznaga. Pregúntame lo que quieras o dime para cuándo quieres mesa.','b')}
+ if(v&&!opened){opened=true;add('¡Hola! 👋 Esto es La Biznaga. ¿Quieres reservar mesa o te resuelvo alguna duda?','b')}
  if(v&&matchMedia('(hover:hover)').matches)setTimeout(()=>inp.focus(),300)}
 btn.onclick=()=>open(true);document.getElementById('chatX').onclick=()=>open(false);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&box.classList.contains('open'))open(false)});
 /* Respuestas locales: solo datos confirmados. Se usan si el asistente no está conectado. */
 const n=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-function local(q){q=n(q);const oc=(document.querySelector('.oh')||{}).textContent;
- if(/reserv|mesa|somos|personas|cenar|comer hoy|sitio/.test(q))return{t:'¡Claro! Dime día, hora y cuántos sois y la casa te lo confirma por WhatsApp. Si quieres, pulsa aquí y ya va el mensaje preparado.',r:1};
- if(/horario|hora|abr|cierr|abiert/.test(q))return{t:'El horario lo estamos confirmando con la casa. Lo más rápido es preguntar por WhatsApp o llamar al 663 18 53 03.'+(oc?' Por cierto, hoy el sol se pone a las '+oc+'.':'')};
- if(/terraza|mar|vista|fuera|atardecer|puesta/.test(q))return{t:'Sí: terraza al aire libre frente al mar, en el paseo de la Torre.'+(oc?' Hoy el sol se pone a las '+oc+', buena hora para venir.':''),r:/atardecer|puesta/.test(q)?1:0};
- if(/donde|llego|direccion|aparc|ubica|maps/.test(q))return{t:'Estamos en la Av. de la Torre, 68, en Torre de Benagalbón (Rincón de la Victoria), frente al mar. En la web tienes el botón «Cómo llegar».'};
- if(/alerg|gluten|celia|intoler|lactosa|vegan|vegetar/.test(q))return{t:'Para alergias e intolerancias, mejor confírmalo directamente con la casa antes de pedir: 663 18 53 03 o WhatsApp.'};
- if(/carta|precio|cuesta|menu|plato|comida|tapa|racion|croquet/.test(q))return{t:'Tapas y raciones para compartir, y las croquetas caseras son lo que más nos piden. La carta completa con precios la está preparando la casa; pregunta lo que necesites por WhatsApp.'};
- if(/telefono|llamar|contact|whats/.test(q))return{t:'Teléfono y WhatsApp: 663 18 53 03.'};
- if(/hola|buenas|hey/.test(q))return{t:'¡Hola! ¿Quieres reservar mesa o tienes alguna pregunta sobre la terraza?'};
- return{t:'Eso prefiero que te lo confirme la casa para no decirte nada equivocado. Escríbeles por WhatsApp al 663 18 53 03 y te contestan.'}}
+const pick=a=>a[Math.floor(Math.random()*a.length)];let reservando=false,resIdx=0;
+function local(q){q=n(q);const oc=(document.querySelector('.oh')||{}).textContent,sol=oc?' Hoy el sol se pone a las '+oc+', por si te apetece venir a verlo 🌅':'';
+ if(/gracias|genial|perfecto|vale|ok\b|thank/.test(q)&&q.length<40)return{t:pick(['¡A ti! Aquí estamos para lo que necesites 😊','¡De nada! Ojalá nos veamos pronto por la terraza.','¡Nada! Cualquier cosa me dices.'])};
+ if(/adios|hasta luego|chao|bye/.test(q))return{t:pick(['¡Hasta pronto! Que tengas buen día 👋','¡Venga, hasta luego! Aquí te esperamos.'])};
+ if(/reserv|mesa|somos|personas|cenar|comer|sitio|book|table/.test(q)||(reservando&&/\d|hoy|manana|lunes|martes|miercoles|jueves|viernes|sabado|domingo|noche|tarde|mediodia/.test(q))){if(!reservando)resIdx=Math.max(0,hist.length-1);reservando=true;
+  const all=n(hist.slice(resIdx).filter(m=>m.role==='user').map(m=>m.content).join(' '));
+  const dia=/\b(hoy|manana|lunes|martes|miercoles|jueves|viernes|sabado|domingo|\d{1,2} de \w+)\b/.test(all);
+  const pax=/(somos|para|seremos|vamos)\s+\d+|\d+\s*(personas|pax|adultos)/.test(all);
+  const hora=/\b\d{1,2}([:.]\d{2})?\s*(h|horas|de la|y media)?\b(?!\s*(personas|pax))|mediodia|noche|tarde|atardecer|almuerzo|cena/.test(all.replace(/(somos|para|seremos|vamos)\s+\d+|\d+\s*(personas|pax|adultos)/g,''));
+  const falta=[!dia&&'qué día',!hora&&'a qué hora',!pax&&'cuántos sois'].filter(Boolean);
+  if(!falta.length){reservando=false;return{t:pick(['¡Perfecto, apuntado! Toca el botón y le mandas la reserva a la casa por WhatsApp, que te la confirman enseguida 😊','¡Genial! Ya lo tienes todo: dale al botón y le llega a la casa por WhatsApp para que te confirme.']),r:1}}
+  const f=falta.length>1?falta.slice(0,-1).join(', ')+' y '+falta[falta.length-1]:falta[0];
+  return{t:(falta.length===3?pick(['¡Qué bien, te esperamos! ','¡Genial! ']):'¡Estupendo! ')+'Dime '+f+' y te lo dejo listo para mandárselo a la casa.',r:falta.length<3?0:1}}
+ if(/terraza|mar|vista|fuera|atardecer|puesta|terrace/.test(q))return{t:'¡Sí! Tenemos terraza al aire libre justo frente al mar, en el paseo de la Torre.'+sol,r:/atardecer|puesta/.test(q)?1:0};
+ if(/horario|abr|cierr|abiert|a que hora/.test(q))return{t:'Uy, el horario exacto prefiero que te lo diga la casa para no liarte. Escríbeles al WhatsApp 663 18 53 03 y te contestan enseguida.'+sol};
+ if(/donde|llego|direccion|aparc|ubica|maps|where/.test(q))return{t:'Estamos en la Av. de la Torre, 68, en Torre de Benagalbón, frente al mar. Abajo del todo tienes el botón «Cómo llegar» y te lleva directo con el mapa 📍'};
+ if(/alerg|gluten|celia|intoler|lactosa|vegan|vegetar/.test(q))return{t:'Buena pregunta. Con las alergias prefiero no arriesgar: confírmalo con la casa antes de pedir, por WhatsApp o llamando al 663 18 53 03, y te dicen qué puedes tomar con tranquilidad.'};
+ if(/carta|precio|cuesta|menu|plato|comida|tapa|racion|croquet/.test(q))return{t:pick(['Tapas y raciones para compartir, y las croquetas caseras son lo que más nos piden, ¡la gente repite! La carta con precios te la pasa la casa por WhatsApp si quieres.','Lo nuestro es picar al centro: tapas, raciones… y las croquetas caseras, que tienen fama 😄 Para precios, mejor pregúntale a la casa por WhatsApp.'])};
+ if(/telefono|llamar|contact|whats/.test(q))return{t:'Claro, apunta: 663 18 53 03. Es teléfono y WhatsApp, lo que te venga mejor.'};
+ if(/robot|bot|humano|persona real|ia\b|inteligencia/.test(q))return{t:'Te soy sincera: soy el asistente automático de la web, para que nadie se quede sin respuesta fuera de horario. Para lo que no sepa, la casa te contesta por WhatsApp al 663 18 53 03 😊'};
+ if(/hola|buenas|hey|hello|hi\b/.test(q))return{t:pick(['¡Hola! ¿Qué tal? ¿Te ayudo con una mesa o tienes alguna pregunta?','¡Buenas! Dime, ¿en qué te echo una mano?'])};
+ return{t:pick(['Mmm, eso no lo sé seguro y no quiero decirte algo que no es. Pregúntaselo a la casa por WhatsApp al 663 18 53 03, que te contestan encantados.','Ahí no te sé decir, la verdad. Escríbele a la casa al 663 18 53 03 y te lo aclaran enseguida 😊'])}}
 async function send(q){q=q.trim();if(!q||busy)return;busy=true;inp.value='';chips.style.display='none';add(q,'u');hist.push({role:'user',content:q});
- const t=add('Escribiendo…','b t');let out;
+ const t=add('escribiendo…','b t');let out;const t0=Date.now();
  try{const r=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({historial:hist})});
-  if(!r.ok)throw 0;const d=await r.json();out={t:d.texto,r:d.reservar}}catch(e){await new Promise(r=>setTimeout(r,500));out=local(q)}
+  if(!r.ok)throw 0;const d=await r.json();out={t:d.texto,r:d.reservar}}catch(e){out=local(q)}
+ await new Promise(r=>setTimeout(r,Math.max(0,Math.min(2400,700+out.t.length*14)-(Date.now()-t0))));
  t.remove();hist.push({role:'assistant',content:out.t});
- const ped=hist.filter(m=>m.role==='user').map(m=>m.content).slice(-3).join('. ');
+ const ped=hist.slice(resIdx).filter(m=>m.role==='user').map(m=>m.content).slice(-4).join('. ');
  add(out.t,'b',out.r?'Hola, quiero reservar mesa en La Biznaga. '+ped:null);busy=false}
 f.onsubmit=e=>{e.preventDefault();send(inp.value)};
 chips.onclick=e=>{if(e.target.tagName==='BUTTON')send(e.target.textContent)};
