@@ -81,14 +81,18 @@ Genera `<slug>-movil.mp4` (vertical, para WhatsApp) y `<slug>-escritorio.mp4`. R
 Si no hay móvil: 👉 [Abrir su Instagram/Facebook](<url>) y pega esto:
 > <mensaje>
 ```
-Reglas del mensaje al negocio (que suene a alguien de marketing que sabe lo que vende, no a un vendedor que suplica). Máximo 5 frases cortas, de tú a tú, en este orden:
-1. **Gancho con algo suyo**: su nota y sus reseñas, su especialidad o lo que repiten sus clientes. Que se note que lo has mirado.
-2. **El problema que de verdad le cuesta clientes**: quien le busca en Google o Maps («peluquería en Rincón de la Victoria», «tapas en La Cala») no encuentra una web suya y acaba en el negocio de al lado que sí la tiene; quien quiere pedir cita o reservar de noche, con el local cerrado, no puede. Dilo como un hecho de cómo busca la gente hoy, sin dramatizar.
-3. **La solución ya hecha**: «Te la he preparado ya, mírala:» + enlace. Lo que incluye: reservas o citas por WhatsApp, horario y cómo llegar, y su ficha de Google cuidada cada mes.
-4. **Oferta clara**: 50 €/mes, sin permanencia, sin pagar nada por adelantado.
-5. **Cierre para quedar en persona** (el objetivo del mensaje es la visita, no vender por WhatsApp): proponer 10 minutos en su local con dos opciones concretas, por ejemplo «¿Te viene mejor que me pase el martes o el jueves por la mañana? Te la enseño en tu móvil en 10 minutos. Sin compromiso.» Elige días y franjas que encajen con su horario real (nunca en su hora punta).
+Reglas del mensaje al negocio (pedido de David, 9 dic: «que no se esmere tanto, simpático como una persona y sin inventar»):
+- **Corto**: 3 o 4 frases, como un WhatsApp normal entre vecinos. Nada de párrafos largos, escenas dramáticas ni frases de anuncio.
+- **Simpático y natural**: saludo normal («¡Hola! Soy David, de Marejada Estudio»), tuteo, alguna expresión cercana. Sin listas, sin negritas y como mucho un emoji.
+- **Algo suyo y real**: una sola cosa sacada del estudio (lo que repiten sus reseñas, su especialidad, su terraza…). Que se note que lo has mirado, sin exagerar.
+- **El enlace**: «Te he preparado una web, échale un ojo:» + enlace. Como mucho una frase sobre lo que hace (reservas por WhatsApp, cómo llegar…).
+- **Cierre suave**: «Si te gusta, me paso un día y te la enseño, sin compromiso.» El precio no va en el primer mensaje (se habla en la visita), salvo que David diga lo contrario.
+- **Sin inventar nada**: ni cifras, ni clientes perdidos, ni que David ha pasado por el local o vive en tal sitio, ni garantías o servicios que David no haya confirmado. Si dudas de algo, no lo pongas.
 
-**Seguimiento (si no contesta en 2 días)**: una sola frase, sin reproche, con un dato nuevo. Por ejemplo: «Te escribo por si se te pasó: la web ya tiene tu horario y el botón de citas funcionando. ¿Me paso un momento esta semana y la ves? Sin compromiso.» Nunca más de un seguimiento.
+Ejemplo del tono:
+> ¡Hola! Soy David, de Marejada Estudio. He visto que la gente no para de hablar de vuestras croquetas y os he preparado una web para La Biznaga, échale un ojo: <enlace>. Si os gusta, me paso un día y os la enseño, sin compromiso 🙂
+
+**Seguimiento (si no contesta en 2 días)**: una sola frase, simpática y sin reproche. Por ejemplo: «¡Hola! Te escribo por si se te pasó el mensaje de la web. Cuando quieras me paso y la ves 🙂» Nunca más de un seguimiento.
 
 **Chuleta para la visita** (una línea por negocio en la entrega): qué enseñarle primero (su nombre y su nota en la portada, y pulsar el botón de reservar delante de él) y la objeción más probable con su respuesta. Objeciones habituales: «ya tengo Instagram» → Instagram no sale cuando alguien busca en Google, la web sí, y se enlazan; «no tengo tiempo» → yo lo hago todo, tú solo contestas los WhatsApp que entran; «es caro» → 50 €/mes es menos que lo que deja un cliente nuevo al mes, y sin permanencia. Cierre en la visita: «¿La publico esta semana con tus fotos?»
 Prohibido: inventar cifras («pierdes el 70 % de clientes»), amenazar con que el negocio va a cerrar, o prometer posiciones en Google. La urgencia sale de hechos reales (sus reseñas, cómo busca la gente, la competencia de su zona que ya tiene web). Si no tiene ni móvil ni redes, una sola línea: «Llama al <teléfono> y pídele un WhatsApp para mandarle el vídeo».
