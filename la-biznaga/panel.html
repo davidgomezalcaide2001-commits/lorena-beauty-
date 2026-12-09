@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b2230">
+<title>Tu Marejada · La Biznaga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Caveat:wght@500;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0b2230;--deep:#0f3346;--sea:#1d5b79;--sand:#efe3cf;--foam:#fbf7ef;--ink:#13232c;--muted:#5d6b73;--sun:#f6a54a;--rose:#ff7d5c;--wa:#25d366;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--night);color:var(--foam);font:300 16px/1.6 "Outfit",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font-family:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+.serif{font-family:"Young Serif",Georgia,serif;font-weight:400}
+/* cabecera */
+.top{padding:28px 0 0;position:relative;overflow:hidden}
+.top:before{content:"";position:absolute;inset:-40% -10% auto;height:520px;background:radial-gradient(50% 60% at 70% 30%,rgba(246,165,74,.35),transparent 70%),radial-gradient(40% 50% at 20% 10%,rgba(29,91,121,.6),transparent 70%);pointer-events:none}
+.brand{display:flex;align-items:center;gap:12px;position:relative;font-size:13px;letter-spacing:.06em}
+.brand i{width:30px;height:30px;border-radius:50%;background:var(--sun);display:grid;place-items:center;color:var(--night);font:600 14px "Outfit";font-style:normal}
+.brand span{opacity:.7}
+.hero{position:relative;padding:clamp(48px,8vw,96px) 0 clamp(36px,5vw,56px)}
+.hero small{font:500 12px/1 "Outfit";letter-spacing:.3em;text-transform:uppercase;color:var(--sun)}
+.hero h1{font:400 clamp(2.5rem,7vw,5.6rem)/.98 "Young Serif",serif;letter-spacing:-.025em;margin:18px 0 18px;max-width:14ch}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.hero p{max-width:56ch;opacity:.8;margin:0;font-size:clamp(16px,1.3vw,19px)}
+.five{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:36px}
+.five button{all:unset;cursor:pointer;padding:16px;border-radius:16px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);transition:background .3s,transform .4s var(--ease)}
+.five button:hover{background:rgba(255,255,255,.1);transform:translateY(-3px)}
+.five b{display:block;font:400 17px/1.15 "Young Serif",serif;margin-top:10px}
+.five span{font-size:13px;opacity:.65;display:block;margin-top:4px;line-height:1.35}
+.five .n{font:500 11px/1 "Outfit";letter-spacing:.2em;color:var(--sun)}
+/* pestañas */
+.tabs{position:sticky;top:0;z-index:20;background:rgba(11,34,48,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+.tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.tabs .wrap::-webkit-scrollbar{display:none}
+.tabs button{flex:none;border:0;border-radius:99px;padding:11px 16px;background:transparent;color:var(--foam);opacity:.65;font:500 14px/1 "Outfit";cursor:pointer;transition:all .3s}
+.tabs button.on{background:var(--sun);color:var(--night);opacity:1}
+.pane{display:none;padding:clamp(40px,6vw,80px) 0 120px;animation:in .7s var(--ease)}
+.pane.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.ph{display:grid;grid-template-columns:1fr 1fr;}
+#wa .ph{grid-template-columns:.75fr 1.25fr;}
+#wa .lead h2{font-size:clamp(2rem,3.4vw,3rem)}
+.ph{gap:clamp(28px,5vw,72px);align-items:start}
+.lead small{font:500 12px/1 "Outfit";letter-spacing:.3em;text-transform:uppercase;color:var(--sun)}
+.lead h2{font:400 clamp(2rem,4.4vw,3.6rem)/1.02 "Young Serif",serif;letter-spacing:-.02em;margin:16px 0}
+.lead p{opacity:.8;margin:0 0 14px}
+.lead ol{padding-left:20px;margin:18px 0;opacity:.85}
+.lead ol li{margin-bottom:8px}
+.honest{margin-top:22px;padding:16px 18px;border-radius:14px;background:rgba(246,165,74,.1);box-shadow:inset 0 0 0 1px rgba(246,165,74,.3);font-size:14px;line-height:1.5}
+.honest b{color:var(--sun);font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:500 15px/1 "Outfit";text-decoration:none;padding:16px 24px;border-radius:99px;background:var(--sun);color:var(--night);border:0;cursor:pointer;transition:transform .4s var(--ease)}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:rgba(255,255,255,.08);color:var(--foam);box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+
+/* 1 · WhatsApp */
+.demo{display:grid;grid-template-columns:300px 1fr;gap:20px;align-items:start}
+.phone{background:#0b141a;border-radius:34px;padding:10px;box-shadow:0 0 0 2px #26343c,0 40px 80px -30px rgba(0,0,0,.7)}
+.phone .scr{border-radius:26px;overflow:hidden;background:#efe7dd;height:520px;display:flex;flex-direction:column}
+.phone .hd{background:#075e54;color:#fff;display:flex;align-items:center;gap:10px;padding:12px 14px}
+.phone .hd i{width:32px;height:32px;border-radius:50%;background:var(--sun);display:grid;place-items:center;color:var(--night);font:600 13px "Outfit";font-style:normal}
+.phone .hd b{font:500 14px/1.1 "Outfit";display:block}
+.phone .hd small{font-size:11px;opacity:.8}
+.wlog{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:6px;background:#efe7dd url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ccircle cx='4' cy='4' r='1' fill='%23d9cfc2'/%3E%3C/svg%3E")}
+.wb{max-width:85%;padding:7px 10px 16px;border-radius:9px;font-size:14px;line-height:1.35;color:#111b21;position:relative;background:#fff;align-self:flex-start;box-shadow:0 1px .5px rgba(0,0,0,.13);animation:pop .35s var(--ease)}
+.wb.me{align-self:flex-end;background:#d9fdd3}
+.wb time{position:absolute;right:8px;bottom:3px;font-size:10px;color:#667781}
+.wb.sys{align-self:center;background:#e1f2fb;font-size:12px;padding:5px 10px;color:#54656f}
+@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}
+.wsug{display:flex;gap:6px;overflow-x:auto;padding:8px 8px 0;background:#efe7dd;scrollbar-width:none}
+.wsug button{flex:none;border:0;background:#fff;color:#075e54;border-radius:99px;padding:8px 11px;font:500 12px/1 "Outfit";cursor:pointer;box-shadow:0 1px .5px rgba(0,0,0,.13)}
+.wf{display:flex;gap:6px;padding:8px;background:#efe7dd}
+.wf input{flex:1;min-width:0;border:0;border-radius:99px;padding:11px 14px;font:400 14px "Outfit";outline:none}
+.wf button{width:42px;height:42px;border-radius:50%;border:0;background:#00a884;cursor:pointer;flex:none;display:grid;place-items:center}
+.outs{display:grid;gap:16px}
+.out{border-radius:18px;overflow:hidden;background:var(--foam);color:var(--ink);box-shadow:0 30px 60px -30px rgba(0,0,0,.6);position:relative}
+.out .lab{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;font:500 11px/1 "Outfit";letter-spacing:.2em;text-transform:uppercase;color:var(--muted);background:#f2ebdf}
+.out .lab em{font-style:normal;letter-spacing:.05em;text-transform:none;color:#13a35a;opacity:0;transition:opacity .4s}
+.out.flash .lab em{opacity:1}
+.out.flash{animation:flash 1.2s var(--ease)}
+@keyframes flash{0%{box-shadow:0 0 0 0 rgba(246,165,74,.9)}100%{box-shadow:0 0 0 18px rgba(246,165,74,0)}}
+.mini-board{margin:16px;border-radius:12px;padding:18px 20px;background:radial-gradient(120% 90% at 30% 20%,#2e3b37,#1b2522 70%);box-shadow:0 0 0 6px #7a5a3c;color:#f4f1e8}
+.mini-board p{font:700 26px/1 "Caveat",cursive;color:#f6d38f;margin:0 0 8px}
+.mini-board li{list-style:none;display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dashed rgba(244,241,232,.25);font:500 20px/1.15 "Caveat",cursive}
+.mini-board ul{margin:0;padding:0}
+.mini-board li span{font-size:.8em;opacity:.75;text-align:right}
+.mini-board li.new{animation:chalk 1.2s var(--ease)}
+@keyframes chalk{from{opacity:0;filter:blur(5px);transform:translateX(-8px)}to{opacity:1;filter:none;transform:none}}
+.gpost{padding:16px}
+.gpost .who{display:flex;gap:10px;align-items:center;font-size:14px}
+.gpost .who i{width:36px;height:36px;border-radius:50%;background:var(--sea);display:grid;place-items:center;color:#fff;font:600 13px "Outfit";font-style:normal}
+.gpost .who small{display:block;color:var(--muted);font-size:12px}
+.gpost .txt{margin:12px 0 0;font-size:15px;line-height:1.45}
+.gpost .img{margin-top:12px;height:120px;border-radius:10px;background:linear-gradient(180deg,#f7c58a,#ff8f6b 45%,#1d5b79 46%,#0f3346);position:relative;overflow:hidden}
+.gpost .img:after{content:"";position:absolute;left:50%;top:22%;width:46px;height:46px;margin-left:-23px;border-radius:50%;background:#fff3d6;box-shadow:0 0 40px 10px rgba(255,220,160,.6)}
+.gpost .cta{display:inline-block;margin-top:12px;color:#1a73e8;font-weight:500;font-size:14px}
+
+/* 2 · Recepción */
+.convo{background:var(--foam);color:var(--ink);border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.convo .t{font:500 11px/1 "Outfit";letter-spacing:.2em;text-transform:uppercase;color:var(--muted);text-align:center;margin-bottom:6px}
+.cm{max-width:84%;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.45}
+.cm.u{align-self:flex-end;background:var(--sea);color:#fff;border-bottom-right-radius:4px}
+.cm.b{background:#fff;border-bottom-left-radius:4px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.cm .wa{display:inline-block;margin-top:8px;padding:9px 13px;border-radius:99px;background:var(--wa);color:#fff;font-size:13px;font-weight:500}
+.does{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.does div{padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);font-size:14px}
+.does b{display:block;font-weight:500;margin-bottom:6px;color:var(--sun)}
+.does ul{margin:0;padding-left:18px;opacity:.85}
+
+/* 3 · Reseñas */
+.rgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cardq{background:var(--foam);color:var(--ink);border-radius:18px;padding:22px;display:flex;gap:18px;align-items:center;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.cardq .q{flex:none;width:120px;height:120px;background:#fff;border-radius:12px;padding:8px;box-shadow:0 0 0 1px #e7dccb}
+.cardq .q svg{width:100%;height:100%;display:block}
+.cardq b{font:400 20px/1.15 "Young Serif",serif;display:block}
+.cardq p{margin:6px 0 12px;font-size:14px;color:var(--muted)}
+.cardq a{font-weight:500;color:var(--sea);font-size:14px}
+.gen{background:rgba(255,255,255,.05);border-radius:18px;padding:20px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+.gen label{display:block;font-size:13px;opacity:.7;margin-bottom:6px}
+.gen textarea{width:100%;min-height:100px;border:0;border-radius:12px;padding:12px 14px;font:400 15px/1.45 "Outfit";resize:vertical;background:var(--foam);color:var(--ink);outline:none}
+.stars{display:flex;gap:4px;margin:10px 0 14px}
+.stars button{border:0;background:none;font-size:26px;line-height:1;cursor:pointer;color:rgba(255,255,255,.25);padding:2px}
+.stars button.on{color:#fbbc04}
+.ans{margin-top:14px;padding:14px 16px;border-radius:12px;background:#fff;color:var(--ink);font-size:15px;line-height:1.5;display:none;white-space:pre-wrap}
+.ans.on{display:block;animation:in .5s var(--ease)}
+.ans small{display:block;margin-top:10px;color:var(--muted);font-size:12px}
+.alert{margin-top:20px;display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:16px;background:#fff;color:var(--ink);box-shadow:0 20px 40px -20px rgba(0,0,0,.5);max-width:420px}
+.alert i{flex:none;width:36px;height:36px;border-radius:10px;background:var(--wa);display:grid;place-items:center}
+.alert b{font-weight:600;font-size:14px;display:block}
+.alert p{margin:2px 0 0;font-size:13px;color:var(--muted);line-height:1.4}
+.alert .e{font:500 10px/1 "Outfit";letter-spacing:.15em;text-transform:uppercase;color:var(--rose);margin-bottom:4px;display:block}
+
+/* 4 · Informe */
+.rep{display:grid;grid-template-columns:1fr 340px;gap:clamp(28px,5vw,72px);align-items:center}
+.reel{width:100%;max-width:340px;aspect-ratio:9/16;border-radius:26px;overflow:hidden;position:relative;background:var(--deep);box-shadow:0 0 0 8px #0a1a24,0 50px 90px -30px rgba(0,0,0,.8);margin:0 auto}
+.reel .bg{position:absolute;inset:0;background:radial-gradient(80% 50% at 50% 100%,rgba(246,165,74,.55),transparent 70%),linear-gradient(#0b2230,#1d5b79)}
+.reel .bars{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:4px;z-index:3}
+.reel .bars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.25);overflow:hidden}
+.reel .bars i b{display:block;height:100%;width:0;background:#fff}
+.slide{position:absolute;inset:0;padding:48px 26px 30px;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateY(16px);transition:opacity .6s,transform .8s var(--ease);z-index:2}
+.slide.on{opacity:1;transform:none}
+.slide small{font:500 11px/1 "Outfit";letter-spacing:.25em;text-transform:uppercase;color:var(--sun)}
+.slide h3{font:400 34px/1.02 "Young Serif",serif;margin:14px 0 10px;letter-spacing:-.01em}
+.slide .num{font:400 76px/1 "Young Serif",serif;color:var(--sun);letter-spacing:-.03em}
+.slide .vs{align-self:flex-start;display:inline-block;margin-top:10px;padding:6px 10px;border-radius:99px;background:rgba(61,220,132,.18);color:#7ff0b0;font-size:13px;font-weight:500}
+.slide p{opacity:.85;font-size:15px;margin:10px 0 0}
+.slide .lst{margin-top:16px;display:grid;gap:8px}
+.slide .lst div{display:flex;justify-content:space-between;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.08);font-size:14px}
+.slide .lst b{color:var(--sun);font-weight:500}
+.stamp{position:absolute;z-index:4;right:-38px;top:26px;transform:rotate(35deg);background:var(--rose);color:#fff;font:600 10px/1 "Outfit";letter-spacing:.12em;text-transform:uppercase;padding:7px 44px}
+.reel .tap{position:absolute;inset:0;z-index:5;border:0;background:none;cursor:pointer}
+.reel .play{position:absolute;inset:0;z-index:6;display:grid;place-items:center;background:rgba(11,34,48,.55);border:0;color:#fff;cursor:pointer;font:500 15px "Outfit"}
+.reel .play span{display:flex;flex-direction:column;align-items:center;gap:12px}
+.reel .play i{width:64px;height:64px;border-radius:50%;background:var(--sun);display:grid;place-items:center}
+
+/* 5 · Garantía */
+.cert{position:relative;background:var(--foam);color:var(--ink);border-radius:8px;padding:clamp(28px,5vw,56px);box-shadow:0 40px 90px -30px rgba(0,0,0,.7);overflow:hidden}
+.cert:before{content:"";position:absolute;inset:12px;border:1px solid #d8c8ad;border-radius:4px;pointer-events:none}
+.cert:after{content:"";position:absolute;inset:18px;border:1px solid #e9dcc6;border-radius:2px;pointer-events:none}
+.cert .seal{position:absolute;right:clamp(18px,4vw,44px);top:clamp(18px,4vw,40px);width:clamp(84px,12vw,120px);height:clamp(84px,12vw,120px)}
+.cert small{font:500 11px/1 "Outfit";letter-spacing:.3em;text-transform:uppercase;color:var(--sea)}
+.cert h3{font:400 clamp(2rem,4.6vw,3.4rem)/1 "Young Serif",serif;margin:14px 0 18px;letter-spacing:-.02em;max-width:12ch}
+.cert h3 em{font-style:normal;color:var(--rose)}
+.cert p{max-width:58ch;margin:0 0 12px;color:#33434c}
+.cert .base{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}
+.cert .base div{padding:14px;border-radius:10px;background:#f2ebdf;font-size:13px;color:var(--muted)}
+.cert .base b{display:block;font:400 22px/1.1 "Young Serif",serif;color:var(--ink);margin-top:6px}
+.cert .sig{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px}
+.cert .sig div{flex:1;min-width:180px;border-top:1px solid #bfae92;padding-top:8px;font-size:13px;color:var(--muted)}
+.cert .sig .hand{font:700 28px/1 "Caveat",cursive;color:var(--sea);display:block;margin-bottom:-4px;height:28px}
+.foot{padding-top:28px;padding-bottom:40px;border-top:1px solid rgba(255,255,255,.08);font-size:13px;opacity:.6;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:900px){
+ .five{grid-template-columns:1fr 1fr}.five button:last-child{grid-column:span 2}
+ .ph,#wa .ph,.rgrid,.rep{grid-template-columns:1fr}
+ .demo{grid-template-columns:1fr}
+ .phone{max-width:340px;width:100%;margin:0 auto}
+ .phone .scr{height:470px}
+ .does{grid-template-columns:1fr}
+ .cert .base{grid-template-columns:1fr}
+ .cert h3{max-width:9ch}
+ .cardq{flex-direction:column;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+ <div class="brand"><i>M</i><div>Tu Marejada<br><span>Panel de La Biznaga · Propuesta de Marejada Estudio</span></div></div>
+ <div class="hero">
+  <small>Lo que nadie más te da</small>
+  <h1>Tu web no se queda quieta. <em>Trabaja contigo.</em></h1>
+  <p>Una web bonita la hace cualquiera. Esto es lo que pasa después: la cambias con un WhatsApp, contesta a tus clientes de madrugada, te trae reseñas, te cuenta cada mes cómo va y, si no funciona, no pagas.</p>
+  <div class="five">
+   <button data-go="wa"><span class="n">01</span><b>Cámbiala por WhatsApp</b><span>Escribes, y en tu web y en Google sale</span></button>
+   <button data-go="recep"><span class="n">02</span><b>Recepción 24 h</b><span>Contesta y prepara reservas mientras duermes</span></button>
+   <button data-go="resenas"><span class="n">03</span><b>Reseñas en automático</b><span>QR en la mesa y respuestas redactadas</span></button>
+   <button data-go="informe"><span class="n">04</span><b>Informe en vídeo</b><span>Cómo ha ido el mes, en 30 segundos</span></button>
+   <button data-go="garantia"><span class="n">05</span><b>Garantía 90 días</b><span>Si no mejora, te devolvemos el dinero</span></button>
+  </div>
+ </div>
+</div></header>
+
+<nav class="tabs" aria-label="Servicios"><div class="wrap" role="tablist">
+ <button role="tab" data-t="wa" class="on">01 · WhatsApp</button>
+ <button role="tab" data-t="recep">02 · Recepción 24 h</button>
+ <button role="tab" data-t="resenas">03 · Reseñas</button>
+ <button role="tab" data-t="informe">04 · Informe</button>
+ <button role="tab" data-t="garantia">05 · Garantía</button>
+</div></nav>
+
+<main class="wrap">
+
+<!-- 01 -->
+<section class="pane on" id="wa" role="tabpanel">
+ <div class="ph">
+  <div class="lead">
+   <small>01 · Cámbiala por WhatsApp</small>
+   <h2>Si sabes mandar un WhatsApp, sabes cambiar tu web.</h2>
+   <p>Nada de contraseñas ni paneles. Escribes como le escribirías a un amigo y lo ponemos en tu web (en la pizarra de hoy) y en tu ficha de Google.</p>
+   <ol><li>«Hoy se han acabado las croquetas»</li><li>«Esta noche cerramos la terraza por el viento»</li><li>«El domingo hay [lo que quieras anunciar]»</li></ol>
+   <p><b style="font-weight:500">Pruébalo aquí al lado:</b> escribe algo o toca una sugerencia.</p>
+   <div class="honest"><b>Cómo funciona de verdad:</b> el mensaje llega al WhatsApp de Marejada y lo publicamos nosotros en tu web y en Google, normalmente en minutos durante el día. Tú no tocas nada.</div>
+  </div>
+  <div class="demo">
+   <div class="phone"><div class="scr">
+    <div class="hd"><i>M</i><div><b>Marejada · tu web</b><small>en línea</small></div></div>
+    <div class="wlog" id="wlog"><div class="wb sys">Hoy</div><div class="wb">¡Buenas! Escríbeme lo que quieras cambiar en la web o en Google y lo publico yo.<time>12:00</time></div></div>
+    <div class="wsug" id="wsug"><button>Se han acabado las croquetas por hoy</button><button>Esta noche cerramos la terraza por el viento</button><button>Hoy abrimos la terraza hasta el atardecer</button></div>
+    <form class="wf" id="wf"><input id="wi" maxlength="120" placeholder="Escribe un mensaje" autocomplete="off" aria-label="Mensaje"><button aria-label="Enviar"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M3 20.5v-6l8-2.5-8-2.5v-6L22 12z"/></svg></button></form>
+   </div></div>
+   <div class="outs">
+    <div class="out" id="oWeb"><div class="lab">Tu web · Pizarra de hoy <em>✓ Actualizado</em></div>
+     <div class="mini-board"><p>Pizarra de hoy</p><ul id="mb"><li><b>Croquetas caseras</b><span>Recién hechas</span></li><li><b>Terraza abierta</b><span>Frente al mar</span></li></ul></div></div>
+    <div class="out" id="oG"><div class="lab">Tu ficha de Google · Novedad <em>✓ Publicado</em></div>
+     <div class="gpost"><div class="who"><i>LB</i><div>Restaurante La Biznaga<small id="gt">Hace 2 días</small></div></div>
+      <p class="txt" id="gtxt">Terraza frente al mar en la Av. de la Torre, 68. Reserva por WhatsApp: 663 18 53 03.</p><div class="img"></div><span class="cta">Llamar</span></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 02 -->
+<section class="pane" id="recep" role="tabpanel">
+ <div class="ph">
+  <div class="lead">
+   <small>02 · Recepción 24 h</small>
+   <h2>Son las 2 de la mañana y alguien quiere mesa para el sábado.</h2>
+   <p>Hoy ese cliente se va a otro sitio. Con tu recepción, le contestan al momento con los datos de tu casa y le dejan la reserva preparada en tu WhatsApp para que tú solo confirmes.</p>
+   <div class="does">
+    <div><b>Lo que hace</b><ul><li>Responde dudas: terraza, cómo llegar, contacto</li><li>Pide día, hora y personas</li><li>Te pasa la reserva por WhatsApp</li><li>Habla el idioma del turista</li></ul></div>
+    <div><b>Lo que nunca hace</b><ul><li>Inventar precios ni platos</li><li>Confirmar una mesa sin ti</li><li>Dar alérgenos: eso lo confirma la casa</li></ul></div>
+   </div>
+   <div class="row"><a class="btn" href="./?chat=1">Pruébala en la web</a></div>
+   <div class="honest"><b>Ojo:</b> solo responde con lo que nos confirmes (horario, carta, precios). Lo que aún no sabemos, lo dice y manda al cliente a tu WhatsApp.</div>
+  </div>
+  <div class="convo" aria-label="Ejemplo de conversación">
+   <div class="t">Ejemplo · 02:14 de la madrugada</div>
+   <div class="cm u">Hello! Do you have a terrace? We are 4 people for Saturday</div>
+   <div class="cm b">Hi! Yes, we have an outdoor terrace right in front of the sea, on the Torre promenade. What time would you like on Saturday? The restaurant will confirm your table on WhatsApp.</div>
+   <div class="cm u">Around 8pm, sunset if possible 🙂</div>
+   <div class="cm b">Lovely choice. I've prepared your request: Saturday, 4 people, around 8pm on the terrace.<br><span class="wa">Send booking on WhatsApp</span></div>
+   <div class="cm u">¿Las croquetas llevan gluten?</div>
+   <div class="cm b">Para alergias e intolerancias prefiero que te lo confirme la casa antes de pedir: 663 18 53 03 o WhatsApp.</div>
+  </div>
+ </div>
+</section>
+
+<!-- 03 -->
+<section class="pane" id="resenas" role="tabpanel">
+ <div class="lead" style="max-width:720px">
+  <small>03 · Reseñas en automático</small>
+  <h2>Más reseñas, todas contestadas, y nunca una mala sin enterarte.</h2>
+  <p>El cliente contento casi nunca escribe porque nadie se lo pide. Le ponemos el QR en la mesa, te avisamos de cada reseña nueva y te damos la respuesta ya redactada: la apruebas con un «ok».</p>
+ </div>
+ <div class="rgrid" style="margin-top:28px">
+  <div>
+   <div class="cardq"><div class="q"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 49 49"><use href="#qrp"/></svg></div>
+    <div><b>Cartel de mesa con QR</b><p>Dos caras: una pide la reseña y la otra da tu teléfono por si algo no ha ido bien, para arreglarlo en la mesa.</p><a href="mesa.html">Ver e imprimir el cartel →</a></div></div>
+   <div class="alert"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></i>
+    <div><span class="e">Ejemplo de aviso</span><b>Marejada · Nueva reseña de 2★ en Google</b><p>«Tardaron mucho en traer la cuenta…». Te dejamos la respuesta preparada. ¿La publicamos? Responde OK.</p></div></div>
+  </div>
+  <div class="gen">
+   <label for="rt">Pega una reseña (o escribe una de prueba)</label>
+   <textarea id="rt" placeholder="Ej.: Las croquetas buenísimas y la terraza con unas vistas preciosas. Volveremos."></textarea>
+   <div class="stars" id="stars" aria-label="Estrellas"><button data-s="1">★</button><button data-s="2">★</button><button data-s="3">★</button><button data-s="4">★</button><button data-s="5">★</button></div>
+   <button class="btn" id="rgo">Redactar respuesta</button>
+   <div class="ans" id="ans"></div>
+  </div>
+ </div>
+</section>
+
+<!-- 04 -->
+<section class="pane" id="informe" role="tabpanel">
+ <div class="rep">
+  <div class="lead">
+   <small>04 · Informe mensual en vídeo</small>
+   <h2>Nada de PDFs que no lee nadie. Un vídeo de 30 segundos en tu WhatsApp.</h2>
+   <p>El día 1 de cada mes te llega cómo ha ido: cuánta gente te ha encontrado en Google, cuántos te han llamado o han pedido cómo llegar, cuántas reseñas nuevas… y comparado con el mes anterior. Como un story, en el móvil.</p>
+   <div class="honest"><b>Cifras de ejemplo.</b> Los números de este vídeo son inventados para que veas el formato. Los de verdad salen de tu ficha de Google y de tu web cuando nos des acceso.</div>
+  </div>
+  <div class="reel" id="reel">
+   <div class="bg"></div>
+   <div class="bars" id="rbars"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+   <div class="stamp">Cifras de ejemplo</div>
+   <div class="slide on"><small>Tu mes · Marejada</small><h3>Así ha ido noviembre en La Biznaga</h3><p>30 segundos. Dale.</p></div>
+   <div class="slide"><small>Te han encontrado</small><div class="num" data-n="3420">0</div><p>personas vieron tu ficha en Google Maps y Búsqueda.</p><span class="vs">+18 % que octubre</span></div>
+   <div class="slide"><small>Y han hecho algo</small><div class="lst"><div>Llamadas <b data-n="64">0</b></div><div>«Cómo llegar» <b data-n="212">0</b></div><div>WhatsApp desde la web <b data-n="47">0</b></div><div>Preguntas a la recepción 24 h <b data-n="38">0</b></div></div></div>
+   <div class="slide"><small>Reseñas</small><div class="num" data-n="11">0</div><p>reseñas nuevas, todas contestadas. 4 llegaron por el QR de la mesa.</p><span class="vs">+7 que octubre</span></div>
+   <div class="slide"><small>Para diciembre</small><h3>Subimos fotos de la terraza de noche y anunciamos Nochevieja.</h3><p>¿Te parece? Responde OK y nos ponemos.</p></div>
+   <button class="tap" id="rtap" aria-label="Siguiente"></button>
+   <button class="play" id="rplay"><span><i><svg width="22" height="22" viewBox="0 0 24 24" fill="#0b2230"><path d="M7 4l13 8-13 8z"/></svg></i>Ver el informe de ejemplo</span></button>
+  </div>
+ </div>
+</section>
+
+<!-- 05 -->
+<section class="pane" id="garantia" role="tabpanel">
+ <div class="cert">
+  <svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="cp" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><circle cx="60" cy="60" r="56" fill="#f6a54a"/><circle cx="60" cy="60" r="50" fill="none" stroke="#0b2230" stroke-width=".8" stroke-dasharray="2 3"/><text font-family="Outfit" font-size="9.5" letter-spacing="2.6" fill="#0b2230"><textPath href="#cp">GARANTÍA MAREJADA · 90 DÍAS · </textPath></text><text x="60" y="68" text-anchor="middle" font-family="Young Serif" font-size="30" fill="#0b2230">90</text></svg>
+  <small>Certificado · Restaurante La Biznaga</small>
+  <h3>Si en 90 días no se nota, <em>no pagas.</em></h3>
+  <p>El día que empezamos medimos tu punto de partida en Google: cuántas personas te llaman, te piden cómo llegar o te escriben. Si a los 90 días esas acciones no han subido, te devolvemos lo que hayas pagado en esos tres meses.</p>
+  <p>Sin letra pequeña rara: los números los ves tú mismo en tu ficha de Google, y te los mandamos cada mes en el informe.</p>
+  <div class="base">
+   <div>Llamadas al mes (punto de partida)<b>[PENDIENTE]</b></div>
+   <div>«Cómo llegar» al mes<b>[PENDIENTE]</b></div>
+   <div>Mensajes y reservas al mes<b>[PENDIENTE]</b></div>
+  </div>
+  <p style="font-size:13px;color:#5d6b73">Condiciones [PENDIENTE de cerrar con Marejada]: qué se compara, cuánto tiene que subir y qué se devuelve.</p>
+  <div class="sig"><div><span class="hand">Marejada Estudio</span>Por Marejada Estudio</div><div><span class="hand"></span>Por La Biznaga · fecha de inicio [PENDIENTE]</div></div>
+ </div>
+</section>
+
+</main>
+<div class="wrap foot"><span>Tu Marejada · panel de demostración para Restaurante La Biznaga</span><span>Propuesta de Marejada Estudio</span></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="qrp"><path class="qrline" stroke="#0b2230" d="M0 0.5h7m3 0h2m3 0h1m1 0h4m4 0h5m2 0h2m1 0h1m1 0h1m2 0h1m1 0h7m-49 1h1m5 0h1m2 0h1m1 0h3m4 0h1m2 0h2m1 0h1m3 0h1m1 0h5m1 0h5m1 0h1m5 0h1m-49 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h4m2 0h1m1 0h2m1 0h6m2 0h1m2 0h1m3 0h2m1 0h1m1 0h3m1 0h1m-49 1h1m1 0h3m1 0h1m1 0h1m2 0h3m1 0h3m3 0h3m1 0h3m1 0h3m2 0h1m1 0h2m1 0h1m2 0h1m1 0h3m1 0h1m-49 1h1m1 0h3m1 0h1m1 0h5m1 0h3m2 0h9m2 0h1m1 0h1m2 0h3m4 0h1m1 0h3m1 0h1m-49 1h1m5 0h1m1 0h1m3 0h1m1 0h1m5 0h1m1 0h1m3 0h3m4 0h6m3 0h1m5 0h1m-49 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-41 1h7m3 0h3m1 0h1m3 0h1m1 0h3m1 0h1m2 0h1m1 0h2m-39 1h1m1 0h5m4 0h2m1 0h14m1 0h2m4 0h3m1 0h2m1 0h5m-46 1h1m1 0h1m3 0h1m1 0h1m7 0h2m3 0h1m2 0h1m4 0h2m3 0h3m3 0h2m1 0h2m1 0h1m-48 1h2m1 0h1m1 0h2m1 0h1m2 0h2m1 0h1m2 0h1m2 0h1m1 0h2m1 0h2m2 0h1m1 0h1m2 0h1m1 0h2m2 0h1m4 0h1m2 0h1m-49 1h1m2 0h2m3 0h4m1 0h1m1 0h4m8 0h4m1 0h2m3 0h1m5 0h2m2 0h2m-48 1h1m2 0h1m1 0h2m2 0h4m5 0h1m2 0h3m1 0h2m1 0h3m1 0h5m1 0h2m4 0h1m-45 1h1m1 0h1m5 0h1m2 0h1m4 0h2m2 0h1m2 0h1m3 0h1m1 0h4m1 0h1m3 0h1m2 0h2m3 0h1m-48 1h1m1 0h5m1 0h1m2 0h2m4 0h3m3 0h5m3 0h2m1 0h2m1 0h2m4 0h1m3 0h2m-47 1h1m1 0h1m2 0h1m1 0h3m2 0h1m1 0h3m2 0h1m1 0h1m1 0h1m4 0h1m4 0h1m5 0h5m2 0h1m-47 1h2m1 0h3m2 0h1m2 0h5m1 0h2m2 0h3m1 0h1m1 0h2m5 0h2m2 0h4m1 0h2m-47 1h1m2 0h1m4 0h2m3 0h2m1 0h3m2 0h1m1 0h2m5 0h1m4 0h1m1 0h1m1 0h1m1 0h3m-43 1h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h1m4 0h2m2 0h1m2 0h3m1 0h2m2 0h1m2 0h1m1 0h1m6 0h1m1 0h2m-48 1h1m5 0h1m2 0h2m1 0h4m1 0h2m3 0h1m4 0h2m1 0h2m1 0h1m2 0h1m1 0h2m1 0h3m3 0h1m-49 1h3m2 0h3m1 0h1m3 0h1m1 0h1m1 0h2m1 0h6m1 0h1m1 0h1m1 0h1m1 0h1m2 0h3m1 0h1m5 0h3m-49 1h3m2 0h1m3 0h3m6 0h1m3 0h3m2 0h4m1 0h1m2 0h2m5 0h3m1 0h2m-46 1h8m1 0h2m1 0h2m3 0h1m2 0h5m6 0h2m1 0h1m1 0h1m1 0h5m3 0h1m-46 1h2m3 0h2m2 0h3m1 0h1m1 0h1m2 0h2m3 0h3m1 0h1m1 0h2m6 0h1m3 0h2m-45 1h4m1 0h1m1 0h1m2 0h5m4 0h3m1 0h1m1 0h2m3 0h1m1 0h4m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m-49 1h2m2 0h1m3 0h1m1 0h2m1 0h1m2 0h1m1 0h2m2 0h1m3 0h1m3 0h1m5 0h2m1 0h2m3 0h2m-45 1h2m1 0h5m1 0h1m1 0h3m4 0h2m1 0h6m1 0h1m1 0h1m1 0h4m1 0h7m2 0h2m-49 1h1m1 0h1m1 0h1m2 0h1m3 0h2m1 0h1m1 0h1m2 0h3m2 0h2m2 0h3m1 0h2m6 0h2m6 0h1m-47 1h1m1 0h1m1 0h3m2 0h1m1 0h2m8 0h2m4 0h3m1 0h1m1 0h2m1 0h5m3 0h1m1 0h1m-44 1h1m2 0h2m1 0h2m1 0h1m1 0h6m2 0h4m2 0h3m2 0h1m3 0h1m1 0h3m-44 1h3m1 0h3m1 0h4m1 0h4m1 0h1m1 0h1m1 0h4m1 0h1m1 0h1m5 0h1m1 0h3m1 0h2m4 0h2m-47 1h1m1 0h2m1 0h1m1 0h2m3 0h1m4 0h2m1 0h1m1 0h1m1 0h2m1 0h1m3 0h1m2 0h3m1 0h1m4 0h1m-46 1h3m1 0h1m1 0h4m2 0h1m1 0h1m2 0h2m1 0h1m1 0h3m3 0h1m4 0h4m2 0h1m1 0h1m2 0h1m1 0h3m-49 1h1m2 0h2m2 0h1m2 0h1m5 0h2m5 0h2m2 0h3m2 0h2m1 0h3m1 0h3m-41 1h3m1 0h2m2 0h1m1 0h4m2 0h1m1 0h1m1 0h2m1 0h2m2 0h1m1 0h3m1 0h3m1 0h3m1 0h1m1 0h2m1 0h2m-49 1h2m1 0h1m1 0h1m3 0h1m1 0h1m1 0h4m2 0h1m4 0h1m3 0h2m1 0h2m4 0h2m1 0h1m2 0h2m3 0h1m-48 1h2m3 0h2m3 0h1m4 0h3m1 0h2m5 0h1m1 0h3m3 0h2m1 0h2m1 0h4m1 0h1m1 0h1m-49 1h4m4 0h1m1 0h1m1 0h2m1 0h3m1 0h1m1 0h1m1 0h2m1 0h2m1 0h5m2 0h2m3 0h3m1 0h1m1 0h1m-47 1h1m3 0h2m1 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h2m6 0h1m3 0h5m2 0h5m1 0h1m3 0h1m-48 1h3m4 0h1m5 0h2m3 0h1m1 0h1m2 0h5m1 0h4m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h2m-49 1h3m3 0h1m2 0h1m1 0h2m3 0h1m1 0h9m3 0h2m3 0h3m1 0h10m-41 1h4m2 0h1m1 0h1m1 0h1m2 0h2m3 0h2m1 0h2m1 0h1m2 0h1m1 0h1m2 0h1m3 0h1m2 0h1m-48 1h7m6 0h1m4 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h5m1 0h3m1 0h1m1 0h1m1 0h5m-49 1h1m5 0h1m1 0h1m7 0h2m1 0h4m3 0h1m1 0h1m1 0h1m1 0h1m7 0h1m3 0h2m1 0h2m-49 1h1m1 0h3m1 0h1m1 0h1m2 0h1m3 0h1m3 0h1m2 0h5m4 0h1m1 0h1m1 0h2m3 0h7m1 0h1m-49 1h1m1 0h3m1 0h1m1 0h3m1 0h1m1 0h3m4 0h2m2 0h2m3 0h1m1 0h1m2 0h1m1 0h1m1 0h2m1 0h4m2 0h1m-49 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h4m2 0h1m1 0h1m1 0h2m1 0h2m1 0h1m1 0h6m1 0h1m3 0h2m1 0h2m-47 1h1m5 0h1m4 0h4m1 0h3m2 0h6m3 0h1m1 0h2m5 0h4m2 0h1m2 0h1m-49 1h7m1 0h2m1 0h1m2 0h1m5 0h1m2 0h2m2 0h1m1 0h3m2 0h1m1 0h1m1 0h1m1 0h1m5 0h3"/></g></defs></svg>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* pestañas */
+function tab(id,scroll){$$('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===id));$$('.pane').forEach(p=>p.classList.toggle('on',p.id===id));
+ history.replaceState(null,'','#'+id);
+ if(scroll)$('.tabs').scrollIntoView({behavior:reduce?'auto':'smooth'});
+ const b=$('.tabs button.on');b&&b.scrollIntoView({inline:'center',block:'nearest'});
+ if(id==='informe')reelReset()}
+$$('.tabs button').forEach(b=>b.onclick=()=>tab(b.dataset.t,true));
+$$('[data-go]').forEach(b=>b.onclick=()=>tab(b.dataset.go,true));
+const h=location.hash.slice(1);if(h&&document.getElementById(h)&&$('#'+h).classList.contains('pane'))tab(h,false);
+
+/* 01 · WhatsApp */
+const wlog=$('#wlog'),wi=$('#wi'),mb=$('#mb');
+const esc=v=>String(v).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const now=()=>new Date().toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
+function bub(t,me){const d=document.createElement('div');d.className='wb'+(me?' me':'');d.innerHTML=esc(t)+'<time>'+now()+(me?' ✓✓':'')+'</time>';wlog.appendChild(d);wlog.scrollTop=wlog.scrollHeight}
+function interpreta(t){const s=t.trim().replace(/\.$/,'');const l=s.toLowerCase();
+ if(/acabad|agotad|no qued|se acab/.test(l))return{t:s.replace(/^se han acabado (las |los )?/i,'').replace(/ por hoy/i,'')||s,d:'Agotado por hoy',full:s};
+ if(/cerr/.test(l))return{t:'Aviso',d:s,full:s};
+ return{t:s.length>34?s.slice(0,32)+'…':s,d:'Hoy',full:s}}
+let busy=false;
+function enviar(t){t=t.trim();if(!t||busy)return;busy=true;wi.value='';bub(t,true);
+ setTimeout(()=>{const ty=document.createElement('div');ty.className='wb';ty.textContent='escribiendo…';wlog.appendChild(ty);wlog.scrollTop=wlog.scrollHeight;
+  setTimeout(()=>{ty.remove();const x=interpreta(t);
+   x.t=x.t.charAt(0).toUpperCase()+x.t.slice(1);const k=x.t.toLowerCase().split(' ')[0];const prev=[...mb.children].find(li=>li.querySelector('b').textContent.toLowerCase().includes(k));if(prev)prev.remove();const li=document.createElement('li');li.className='new';li.innerHTML='<b'+(x.d==='Agotado por hoy'?' style="text-decoration:line-through;opacity:.7"':'')+'>'+esc(prev&&x.d==='Agotado por hoy'?prev.querySelector('b').textContent:x.t)+'</b><span>'+esc(x.d)+'</span>';mb.prepend(li);while(mb.children.length>3)mb.lastElementChild.remove();
+   $('#gtxt').textContent=x.full.charAt(0).toUpperCase()+x.full.slice(1)+(/[.!?]$/.test(x.full)?'':'.')+' Te esperamos en la terraza de la Av. de la Torre, 68.';$('#gt').textContent='Ahora mismo';
+   ['#oWeb','#oG'].forEach((s,i)=>setTimeout(()=>{const o=$(s);o.classList.remove('flash');void o.offsetWidth;o.classList.add('flash')},i*350));
+   bub('Hecho ✅ Ya está en tu web y en Google.');busy=false},1100)},400)}
+$('#wf').onsubmit=e=>{e.preventDefault();enviar(wi.value)};
+$('#wsug').onclick=e=>{if(e.target.tagName==='BUTTON')enviar(e.target.textContent)};
+
+/* 03 · Reseñas */
+let st=5;const sb=$$('#stars button');const paint=()=>sb.forEach(b=>b.classList.toggle('on',+b.dataset.s<=st));paint();
+sb.forEach(b=>b.onclick=()=>{st=+b.dataset.s;paint()});
+function plantilla(r,s){const l=r.toLowerCase();const men=[];
+ if(/croquet/.test(l))men.push('las croquetas');if(/terraza|vista|mar/.test(l))men.push('la terraza');if(/servicio|atenci|camarer|trato/.test(l))men.push('el trato');
+ const m=men.length?men.join(' y ').replace(/ y ([^y]+)$/,' y $1'):'';
+ if(s>=4)return'¡Muchísimas gracias por tu reseña!'+(m?' Nos alegra un montón que disfrutaras de '+m+'.':' Nos alegra mucho que te sintieras a gusto con nosotros.')+' Aquí tienes tu mesa frente al mar para la próxima.\n\nEl equipo de La Biznaga';
+ if(s===3)return'Gracias por contarnos tu experiencia.'+(m?' Nos alegra que te gustara '+m+',':'')+' y tomamos nota de lo que podemos mejorar. Si quieres contarnos más, escríbenos al 663 18 53 03.\n\nEl equipo de La Biznaga';
+ return'Sentimos mucho que tu visita no fuera como esperabas. Gracias por decírnoslo: lo vamos a revisar con el equipo. Nos gustaría hablarlo contigo con calma: llámanos o escríbenos al 663 18 53 03.\n\nEl equipo de La Biznaga'}
+$('#rgo').onclick=async()=>{const r=$('#rt').value.trim()||$('#rt').placeholder.replace(/^Ej\.:\s*/,'');const a=$('#ans');a.className='ans on';a.textContent='Redactando…';
+ let txt,ia=false;
+ try{const x=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({modo:'resena',resena:r,estrellas:st})});if(!x.ok)throw 0;txt=(await x.json()).texto;ia=!!txt}catch(e){}
+ if(!txt){await new Promise(r=>setTimeout(r,500));txt=plantilla(r,st)}
+ a.textContent=txt;const sm=document.createElement('small');sm.textContent=ia?'Redactada con IA a partir de los datos de La Biznaga. Tú la apruebas antes de publicarla.':'Borrador de plantilla (modo demostración). Tú la apruebas antes de publicarla.';a.appendChild(sm)};
+
+/* 04 · Informe (story) */
+const slides=$$('.slide'),bars=$$('#rbars b');let idx=0,timer=null,playing=false;const DUR=5200;
+function count(el){const n=+el.dataset.n,t0=performance.now(),d=reduce?0:1200;(function f(t){const k=d?Math.min(1,(t-t0)/d):1;el.textContent=Math.round(n*(1-Math.pow(1-k,3))).toLocaleString('es-ES');if(k<1)requestAnimationFrame(f)})(t0)}
+function go(i){idx=i;slides.forEach((s,j)=>s.classList.toggle('on',j===i));
+ bars.forEach((b,j)=>{b.style.transition='none';b.style.width=j<i?'100%':'0';});
+ slides[i].querySelectorAll('[data-n]').forEach(count);
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{const b=bars[i];b.style.transition='width '+DUR+'ms linear';b.style.width='100%'}));
+ clearTimeout(timer);timer=setTimeout(()=>{if(idx<slides.length-1)go(idx+1);else{playing=false;$('#rplay').style.display='';$('#rplay span').lastChild.textContent='Volver a verlo'}},DUR)}
+function reelReset(){clearTimeout(timer);playing=false;idx=0;slides.forEach((s,j)=>s.classList.toggle('on',j===0));bars.forEach(b=>{b.style.transition='none';b.style.width='0'});$('#rplay').style.display=''}
+$('#rplay').onclick=()=>{playing=true;$('#rplay').style.display='none';go(0)};
+$('#rtap').onclick=()=>{if(playing&&idx<slides.length-1)go(idx+1)};
+})();
+</script>
+</body>
+</html>

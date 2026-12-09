@@ -1,0 +1,10 @@
+{
+  "actualizado": "2026-12-09T12:00:00+01:00",
+  "titulo": "Pizarra de hoy",
+  "nota": "Ejemplo de cómo se ve. El dueño la cambia mandando un WhatsApp.",
+  "lineas": [
+    { "t": "Croquetas caseras", "d": "Las de siempre, recién hechas" },
+    { "t": "[Sugerencia del día]", "d": "La manda la casa por WhatsApp" },
+    { "t": "Terraza abierta", "d": "Hoy el sol se pone a las {ocaso}" }
+  ]
+}
