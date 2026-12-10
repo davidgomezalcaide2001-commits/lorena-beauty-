@@ -11,6 +11,9 @@
 | 9 dic | puerto-niza | a mano «la brasa» | Bricolage Grotesque + Newsreader | carbón y brasa | brasas subiendo + carta impresa | asadores de autor |
 | 9 dic | plaza-narbona | a mano «movimiento» (v2) | Manrope + Source Serif 4 | marino y lima | partículas WebGL: huella → pisada → columna → P&N | clínicas de salud modernas |
 | 9 dic | la-biznaga | a mano «el atardecer de la Torre» (v2) | Young Serif + Outfit | azul noche, arena y sol | mar WebGL de mediodía a noche + hora real del atardecer | chiringuitos y beach clubs |
+| 10 dic | nora-arifi-estilistas | a mano «del encrespado al brillo» | Gloock + Hanken Grotesk | vino, ciruela y dorado | mechones WebGL: frizz → balayage brillante | salones de color de autor |
+| 10 dic | juethalma-estilismo-canino | a mano «un baño con calma» | Unbounded + Nunito Sans | turquesa, coral y sol | pompas de jabón iridiscentes + agua que sube | marcas de mascotas modernas |
+| 10 dic | matias-racing | a mano «del box a la pista» | Big Shoulders Display + IBM Plex Sans | asfalto, naranja racing y pianos | carretera nocturna WebGL + cuentarrevoluciones | equipos de carreras |
 
 Las seis de arriba salieron de la plantilla: las próximas no pueden usar ni «amp» ni «firma» ni «día».
 

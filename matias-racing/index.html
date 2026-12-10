@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Matías Racing · Taller de motos en Rincón de la Victoria</title>
+<meta name="description" content="Matías Racing, taller de motos en Rincón de la Victoria: mecánica, restauración, tuning, motocross y ciclomotores. Pide presupuesto por WhatsApp.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MotorcycleRepair","name":"Matías Racing","telephone":"+34605882829","address":{"@type":"PostalAddress","streetAddress":"Lugar Cortijo los Martínez, 1","postalCode":"29730","addressLocality":"Rincón de la Victoria","addressRegion":"Málaga","addressCountry":"ES"},"sameAs":["https://www.instagram.com/matiasracingteam/","https://www.tiktok.com/@matiasracing18"]}
+</script>
+<style>
+:root{--ink:#0b0b0d;--asph:#16171b;--steel:#2a2c33;--mut:#8a8f98;--paper:#f2efe8;--org:#ff5a1f;--amb:#ffb020;--red:#e8262c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--paper);font:400 16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.d{font-family:"Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.88}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+/* preloader */
+#pre{position:fixed;inset:0;z-index:99;background:var(--ink);display:grid;place-items:center;transition:opacity .6s,visibility .6s}
+#pre.out{opacity:0;visibility:hidden}
+#pre .in{width:min(320px,80vw)}
+#pre .d{font-size:3.2rem}
+#pre .d b{color:var(--org)}
+#pre .bar{height:6px;background:var(--steel);margin-top:14px;overflow:hidden}
+#pre .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--amb),var(--org) 70%,var(--red));transition:width .9s cubic-bezier(.3,.7,.2,1)}
+#pre .mono{margin-top:10px;color:var(--mut);display:flex;justify-content:space-between}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;transition:transform .4s;background:linear-gradient(#0b0b0dcc,transparent)}
+nav.hide{transform:translateY(-110%)}
+nav .logo{font-size:1.6rem;text-decoration:none}
+nav .logo b{color:var(--org)}
+nav .cta{font:600 .85rem "IBM Plex Sans";background:var(--org);color:#111;padding:10px 16px;text-decoration:none;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+/* stage */
+#stage{height:420vh;position:relative}
+#stage .pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.pin:after{content:"";position:absolute;inset:auto 0 0 0;height:60%;background:linear-gradient(transparent,#0b0b0dd9 70%);pointer-events:none}
+.ch,.prog,.rev{z-index:2}
+.fallback{position:absolute;inset:0;background:radial-gradient(120% 60% at 50% 40%,#ff5a1f33,transparent 60%),linear-gradient(#0b0b0d,#16171b)}
+.ch{position:absolute;left:20px;right:20px;bottom:150px;max-width:640px;opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s;pointer-events:none}
+.ch.on{opacity:1;transform:none}
+.ch .mono{color:var(--org)}
+.ch h2{font-size:clamp(3rem,11vw,7.5rem);margin:.15em 0 .2em}
+.ch p{max-width:30em;color:#d9d6cf;text-shadow:0 1px 12px #000}
+#c0 .kick{color:var(--mut)}
+#c0 h1{font-size:clamp(3.6rem,15vw,10rem);margin:.1em 0 .15em}
+#c0 h1 b{color:var(--org)}
+/* rev counter */
+.rev{position:absolute;right:16px;top:74px;width:150px;text-align:center}
+.rev svg{width:100%;display:block}
+.rev .rpm{font:500 .95rem "IBM Plex Mono";margin-top:4px}
+.rev .rpm small{display:block;font-size:.6rem;color:var(--mut);letter-spacing:.12em}
+.rev .gear{position:absolute;top:36px;left:0;right:0;font:800 2.2rem "Big Shoulders Display"}
+.prog{position:absolute;left:20px;right:20px;bottom:110px;display:flex;gap:6px}
+.prog i{flex:1;height:3px;background:#ffffff26;position:relative;overflow:hidden}
+.prog i b{position:absolute;inset:0;background:var(--org);transform-origin:left;transform:scaleX(0)}
+/* masks */
+[data-split] .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em}
+[data-split] .w>span{display:inline-block;transform:translateY(105%);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+[data-split].in .w>span{transform:none}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+section{padding:96px 0}
+.eyebrow{color:var(--org);margin-bottom:14px;display:block}
+h2.big{font-size:clamp(2.8rem,9vw,6rem);margin-bottom:22px}
+/* services */
+.svc{display:grid;gap:2px;margin-top:30px;background:var(--steel)}
+.svc article{background:var(--asph);padding:24px 20px;display:grid;grid-template-columns:52px 1fr;gap:4px 16px;transition:background .3s}
+.svc article:hover{background:#1d1e23}
+.svc .n{font:800 2.4rem "Big Shoulders Display";color:var(--org);grid-row:span 2;line-height:1}
+.svc h3{font:800 1.7rem "Big Shoulders Display";text-transform:uppercase}
+.svc p{color:#bdb9b1;font-size:.95rem}
+.svc .pr{grid-column:2;margin-top:8px;color:var(--amb)}
+/* presupuesto */
+#presu{background:var(--paper);color:var(--ink)}
+#presu .eyebrow{color:#c2410c}
+.form{display:grid;gap:22px;margin-top:26px;max-width:720px}
+.form label.t{display:block;font-weight:600;margin-bottom:10px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{font:500 .95rem "IBM Plex Sans";border:2px solid var(--ink);background:transparent;color:var(--ink);padding:10px 14px;cursor:pointer;transition:background .2s,color .2s}
+.opts button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.form input{width:100%;font:400 1rem "IBM Plex Sans";padding:13px 14px;border:2px solid var(--ink);background:#fff}
+.ticket{background:var(--ink);color:var(--paper);padding:18px 20px;font:500 .9rem/1.6 "IBM Plex Mono";white-space:pre-wrap;position:relative}
+.ticket:before{content:"ORDEN DE TRABAJO";display:block;color:var(--org);font-size:.7rem;letter-spacing:.14em;margin-bottom:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 1rem "IBM Plex Sans";background:var(--org);color:#111;padding:16px 22px;text-decoration:none;border:0;cursor:pointer;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.btn.dark{background:var(--ink);color:var(--paper)}
+/* resto */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}
+.ph{aspect-ratio:4/5;background:repeating-linear-gradient(135deg,#1d1e23 0 14px,#18191d 14px 28px);display:grid;place-items:end start;padding:14px;color:var(--mut);border:1px solid var(--steel)}
+.score{display:flex;gap:28px;flex-wrap:wrap;align-items:flex-end;margin-top:18px}
+.score .d{font-size:5rem;color:var(--org)}
+.quotes{display:grid;gap:14px;margin-top:28px}
+.quotes blockquote{border-left:3px solid var(--org);padding:6px 0 6px 18px;color:#bdb9b1;font-style:italic}
+.visit{display:grid;gap:30px}
+.visit dl{display:grid;gap:18px}
+.visit dt{color:var(--mut)}
+.visit dd{font-size:1.15rem}
+.ticker{overflow:hidden;border-block:1px solid var(--steel);padding:14px 0;white-space:nowrap}
+.ticker div{display:inline-block;animation:tk 26s linear infinite}
+.ticker span{font:800 2rem "Big Shoulders Display";text-transform:uppercase;margin-right:34px;color:#3a3c44}
+.ticker span:nth-child(odd){color:var(--paper)}
+@keyframes tk{to{transform:translateX(-50%)}}
+footer{padding:40px 0 120px;color:var(--mut);font-size:.85rem;border-top:1px solid var(--steel)}
+.bb{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1.4fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0b0b0de6;backdrop-filter:blur(8px)}
+.bb a{text-align:center;padding:14px;font-weight:600;text-decoration:none;border:1px solid #ffffff33}
+.bb a.w{background:var(--org);color:#111;border-color:var(--org)}
+@media(min-width:860px){
+  .ch{left:6vw;bottom:16vh}
+  .prog{left:6vw;right:6vw;bottom:8vh}
+  .rev{right:5vw;top:auto;bottom:14vh;width:220px}
+  .rev .gear{top:58px;font-size:3rem}
+  .svc{grid-template-columns:1fr 1fr}
+  .visit{grid-template-columns:1fr 1fr}
+  .ba{grid-template-columns:1fr 1fr 1fr 1fr}
+  .quotes{grid-template-columns:1fr 1fr 1fr}
+  .bb{display:none}
+  footer{padding-bottom:40px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  [data-split] .w>span,.rv{transform:none;opacity:1}
+}
+</style>
+</head>
+<body>
+<div id="pre" aria-hidden="true"><div class="in"><div class="d">Matías <b>Racing</b></div><div class="bar"><i></i></div><div class="mono"><span>Calentando motor</span><span id="preN">0</span></div></div></div>
+
+<nav id="nav"><a class="logo d" href="#top">Matías <b>Racing</b></a><a class="cta" href="#presu">Pedir presupuesto</a></nav>
+
+<main id="top">
+<div id="stage">
+  <div class="pin">
+    <div class="fallback"></div>
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <div class="rev" aria-hidden="true">
+      <svg viewBox="0 0 200 130"><path d="M20 120 A80 80 0 1 1 180 120" fill="none" stroke="#ffffff22" stroke-width="10"/><path d="M152 46 A80 80 0 0 1 180 120" fill="none" stroke="#e8262c" stroke-width="10"/><path id="arc" d="M20 120 A80 80 0 1 1 180 120" fill="none" stroke="#ff5a1f" stroke-width="10" pathLength="100" stroke-dasharray="0 100"/><line id="needle" x1="100" y1="120" x2="100" y2="52" stroke="#f2efe8" stroke-width="3" stroke-linecap="round" transform="rotate(-120 100 120)"/></svg>
+      <div class="gear" id="gear">N</div>
+      <div class="rpm"><span id="rpm">1.000</span><small>RPM</small></div>
+    </div>
+    <div class="ch on" id="c0"><span class="mono kick">Taller de motos · Rincón de la Victoria</span><h1 class="d">Matías<br><b>Racing</b></h1><p>Mecánica, restauración, tuning, motocross y ciclomotores. Baja y arrancamos.</p></div>
+    <div class="ch" id="c1"><span class="mono">01 · Diagnóstico</span><h2 class="d">Primero, escuchar la moto</h2><p>Antes de tocar nada, ver qué le pasa: si no arranca, si hace un ruido raro o si toca revisión.</p></div>
+    <div class="ch" id="c2"><span class="mono">02 · Mecánica</span><h2 class="d">Manos al motor</h2><p>De ciclomotores a motos grandes, de la revisión al arreglo de verdad.</p></div>
+    <div class="ch" id="c3"><span class="mono">03 · Restauración</span><h2 class="d">Lo viejo vuelve a rodar</h2><p>Esa moto que estaba olvidada en el garaje, otra vez en la carretera.</p></div>
+    <div class="ch" id="c4"><span class="mono">04 · Tuning y motocross</span><h2 class="d">Y a darle gas</h2><p>Puesta a punto, preparación y motos de cross listas para el barro.</p></div>
+    <div class="prog" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+  </div>
+</div>
+
+<div class="ticker" aria-hidden="true"><div><span>Mecánica</span><span>Restauración</span><span>Tuning</span><span>Motocross</span><span>Ciclomotores</span><span>Mecánica</span><span>Restauración</span><span>Tuning</span><span>Motocross</span><span>Ciclomotores</span></div></div>
+
+<section id="servicios">
+  <div class="wrap">
+    <span class="mono eyebrow">Lo que hacemos</span>
+    <h2 class="big d" data-split>Cualquier moto, cualquier lío</h2>
+    <div class="svc">
+      <article class="rv"><span class="n">01</span><h3>Mecánica y revisiones</h3><p>Mantenimiento, averías y puesta a punto.</p><span class="pr mono">[PRECIO]</span></article>
+      <article class="rv"><span class="n">02</span><h3>Ciclomotores y scooters</h3><p>Los de diario, para que no te dejen tirado.</p><span class="pr mono">[PRECIO]</span></article>
+      <article class="rv"><span class="n">03</span><h3>Restauración</h3><p>Motos clásicas o abandonadas, de vuelta a la vida.</p><span class="pr mono">Presupuesto a medida</span></article>
+      <article class="rv"><span class="n">04</span><h3>Tuning y motocross</h3><p>Preparación, mejoras y motos de cross.</p><span class="pr mono">Presupuesto a medida</span></article>
+    </div>
+  </div>
+</section>
+
+<section id="presu">
+  <div class="wrap">
+    <span class="mono eyebrow">Presupuesto en un minuto</span>
+    <h2 class="big d" data-split>¿Qué le pasa a tu moto?</h2>
+    <p>Marca tres cosas y te sale el mensaje hecho para mandarlo por WhatsApp.</p>
+    <div class="form">
+      <div><label class="t">Tu moto es…</label><div class="opts" data-g="tipo"><button type="button" aria-pressed="false">Ciclomotor / scooter</button><button type="button" aria-pressed="false">Moto de calle</button><button type="button" aria-pressed="false">Moto de cross</button><button type="button" aria-pressed="false">Clásica</button></div></div>
+      <div><label class="t">Lo que necesitas</label><div class="opts" data-g="que"><button type="button" aria-pressed="false">No arranca</button><button type="button" aria-pressed="false">Hace un ruido raro</button><button type="button" aria-pressed="false">Revisión</button><button type="button" aria-pressed="false">Restaurarla</button><button type="button" aria-pressed="false">Tuning / preparación</button></div></div>
+      <div><label class="t" for="modelo">Marca y modelo (si lo sabes)</label><input id="modelo" placeholder="Ej.: Yamaha Aerox, KTM SX 125…" autocomplete="off"></div>
+      <div class="ticket" id="ticket">Elige el tipo de moto y lo que necesitas.</div>
+      <a class="btn dark" id="sendWa" href="https://wa.me/34605882829" target="_blank" rel="noopener">Enviar por WhatsApp →</a>
+    </div>
+  </div>
+</section>
+
+<section id="resto">
+  <div class="wrap">
+    <span class="mono eyebrow">Antes y después</span>
+    <h2 class="big d" data-split>Del garaje a la carretera</h2>
+    <p class="rv" style="color:#bdb9b1;max-width:36em">Aquí van fotos reales de motos del taller (las que ya enseñan en Instagram y TikTok).</p>
+    <div class="ba"><div class="ph mono rv">[Foto antes]</div><div class="ph mono rv">[Foto después]</div><div class="ph mono rv">[Foto taller]</div><div class="ph mono rv">[Foto cross]</div></div>
+  </div>
+</section>
+
+<section id="opiniones" style="padding-top:0">
+  <div class="wrap">
+    <span class="mono eyebrow">En Google</span>
+    <div class="score rv"><span class="d">+55</span><p>reseñas de clientes en Google<br><span class="mono" style="color:var(--mut)">nota exacta [CONFIRMAR]</span></p></div>
+    <div class="quotes"><blockquote class="rv">[Reseña real de Google 1]</blockquote><blockquote class="rv">[Reseña real de Google 2]</blockquote><blockquote class="rv">[Reseña real de Google 3]</blockquote></div>
+  </div>
+</section>
+
+<section id="visita" style="background:var(--asph)">
+  <div class="wrap visit">
+    <div>
+      <span class="mono eyebrow">Dónde estamos</span>
+      <h2 class="big d" data-split>Pásate por el taller</h2>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Mat%C3%ADas%20Racing%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Cómo llegar →</a>
+    </div>
+    <dl class="rv">
+      <div><dt class="mono">Dirección</dt><dd>Lugar Cortijo los Martínez, 1<br>29730 Rincón de la Victoria</dd></div>
+      <div><dt class="mono">Teléfono / WhatsApp</dt><dd><a href="tel:+34605882829">605 882 829</a></dd></div>
+      <div><dt class="mono">Horario</dt><dd>[PENDIENTE: confirmar con Matías]</dd></div>
+      <div><dt class="mono">Redes</dt><dd><a href="https://www.instagram.com/matiasracingteam/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@matiasracing18" target="_blank" rel="noopener">TikTok</a></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Matías Racing · Taller de motos en Rincón de la Victoria · Propuesta de Marejada Estudio</div></footer>
+<div class="bb"><a href="tel:+34605882829">Llamar</a><a class="w" href="#presu">Pedir presupuesto</a></div>
+
+<script>
+(function(){
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// preloader
+var bar=document.querySelector('#pre .bar i'),pn=document.getElementById('preN'),k=0;
+var iv=setInterval(function(){k=Math.min(100,k+9);bar.style.width=k+'%';pn.textContent=k;if(k>=100){clearInterval(iv);setTimeout(function(){document.getElementById('pre').classList.add('out')},250)}},60);
+// split
+document.querySelectorAll('[data-split]').forEach(function(el){el.innerHTML=el.textContent.trim().split(/\s+/).map(function(w,i){return '<span class="w"><span style="transition-delay:'+(i*60)+'ms">'+w+'</span></span>'}).join(' ')});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('[data-split],.rv').forEach(function(el){io.observe(el)});
+// nav
+var nav=document.getElementById('nav'),ly=0;
+addEventListener('scroll',function(){var y=scrollY;nav.classList.toggle('hide',y>ly&&y>200);ly=y},{passive:true});
+// stage progress
+var st=document.getElementById('stage'),P=0,chs=[0,1,2,3,4].map(function(i){return document.getElementById('c'+i)}),th=[.06,.3,.55,.8];
+var bars=document.querySelectorAll('.prog b'),needle=document.getElementById('needle'),arc=document.getElementById('arc'),rpm=document.getElementById('rpm'),gear=document.getElementById('gear');
+function upd(){var r=st.getBoundingClientRect();P=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));
+  var idx=0;th.forEach(function(t,i){if(P>=t)idx=i+1});chs.forEach(function(c,i){c.classList.toggle('on',i===idx)});
+  bars.forEach(function(b,i){var a=i?th[i-1]:0,z=th[i];b.style.transform='scaleX('+Math.min(1,Math.max(0,(P-a)/(z-a)))+')'});
+  var seg=idx?(P-th[idx-1])/((th[idx]||1)-th[idx-1]):P/th[0];var v=Math.min(1,.12+.88*(idx===0?seg*.3:Math.min(1,.35+seg*.65)));
+  needle.setAttribute('transform','rotate('+(-120+240*v)+' 100 120)');arc.setAttribute('stroke-dasharray',(v*100).toFixed(1)+' 100');
+  rpm.textContent=Math.round(1000+v*12000).toLocaleString('es-ES');gear.textContent=idx?String(idx+1):'N';}
+addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+// presupuesto
+var sel={tipo:'',que:''};
+document.querySelectorAll('.opts').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});sel[g.dataset.g]=b.textContent;msg()})});
+var mod=document.getElementById('modelo');mod.addEventListener('input',msg);
+function msg(){var t='¡Hola, Matías! Te escribo desde la web.';
+  if(sel.tipo)t+='\nMoto: '+sel.tipo.toLowerCase()+(mod.value.trim()?' ('+mod.value.trim()+')':'')+'.';
+  else if(mod.value.trim())t+='\nMoto: '+mod.value.trim()+'.';
+  if(sel.que)t+='\nNecesito: '+sel.que.toLowerCase()+'.';
+  t+='\n¿Cuándo puedo llevarla para que le eches un vistazo?';
+  document.getElementById('ticket').textContent=(sel.tipo||sel.que||mod.value)?t:'Elige el tipo de moto y lo que necesitas.';
+  document.getElementById('sendWa').href='https://wa.me/34605882829?text='+encodeURIComponent(t);}
+msg();
+// WebGL: carretera nocturna
+var cv=document.getElementById('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:false});
+if(!gl){cv.remove();return}
+var vs='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+var fs=['precision highp float;uniform vec2 R;uniform float T,P,D;',
+'float h(float n){return fract(sin(n)*43758.5453);}',
+'void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/R.y;float hz=.08+.04*sin(P*3.14);',
+'vec3 sky=mix(vec3(.02,.02,.03),vec3(.16,.06,.03),smoothstep(.6,hz,uv.y));',
+'sky+=vec3(1.,.35,.1)*.55*exp(-abs(uv.y-hz)*14.)*(.5+P);',
+'vec2 sg=floor(gl_FragCoord.xy/2.);float st=step(.9985,h(sg.x*1.31+sg.y*91.7))*step(hz+.05,uv.y);sky+=st*.7;',
+'vec3 c=sky;',
+'if(uv.y<hz){float y=hz-uv.y;float z=.32/y;float x=uv.x*z;float curve=sin(D*.15)*.6*(z*z*.004);x-=curve;',
+'float fog=exp(-z*.045);',
+'vec3 asf=vec3(.05,.05,.06)+.008*h(floor(x*60.)+floor((z+D)*60.)*7.);',
+'float lane=step(abs(x),.022)*step(.55,fract((z+D)*.25))*smoothstep(.6,3.,z);',
+'float kerb=step(1.05,abs(x))*step(abs(x),1.3);float kc=step(.5,fract((z+D)*.5));',
+'vec3 kcol=mix(vec3(.9,.12,.12),vec3(.95),kc);',
+'vec3 road=asf+lane*vec3(.55,.45,.3);road=mix(road,kcol,kerb);',
+'vec3 grass=vec3(.02,.03,.025);if(abs(x)>1.3)road=grass;',
+'float beam=exp(-x*x*1.6)*exp(-z*.05)*(.6+.8*P);road*=.25+beam*1.4;',
+'float streak=step(.97,h(floor(x*3.)+floor((z+D*2.)*.6)*5.))*step(1.4,abs(x))*smoothstep(0.,1.,P);road+=streak*vec3(1.,.4,.1)*.6;',
+'c=mix(sky,road,fog);}',
+'float vg=1.-.55*length(uv*vec2(.8,1.1));c*=vg;c+=vec3(1.,.35,.1)*.06*P;',
+'gl_FragColor=vec4(pow(c,vec3(.85)),1.);}'].join('\n');
+function sh(t,s){var o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+var pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pr);
+if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.remove();return}
+gl.useProgram(pr);var b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+var lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+var uR=gl.getUniformLocation(pr,'R'),uT=gl.getUniformLocation(pr,'T'),uP=gl.getUniformLocation(pr,'P'),uD=gl.getUniformLocation(pr,'D');
+function rs(){var d=Math.min(devicePixelRatio||1,1.5);cv.width=innerWidth*d;cv.height=innerHeight*d;gl.viewport(0,0,cv.width,cv.height)}
+rs();addEventListener('resize',rs);
+var dist=0,last=performance.now(),sp=P;
+function fr(now){var dt=Math.min(.05,(now-last)/1000);last=now;sp+=(P-sp)*.08;var speed=RM?0:(1.5+sp*sp*38);dist+=dt*speed;
+  gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,now/1000);gl.uniform1f(uP,sp);gl.uniform1f(uD,dist);gl.drawArrays(gl.TRIANGLES,0,3);requestAnimationFrame(fr)}
+requestAnimationFrame(fr);
+})();
+</script>
+</body>
+</html>

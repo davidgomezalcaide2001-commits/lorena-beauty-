@@ -25,7 +25,7 @@
   function esc(v) { return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function hm(min) { return Math.floor(min / 60) + ':' + pad(min % 60); }
-  function horaTxt() { return typeof st.hora === 'number' ? horaTxt() : String(st.hora); }
+  function horaTxt() { return typeof st.hora === 'number' ? hm(st.hora) : String(st.hora); }
   function madrid() { return new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' })); }
 
   /* ---------- estilos (heredan los colores de la web vía variables) ---------- */
