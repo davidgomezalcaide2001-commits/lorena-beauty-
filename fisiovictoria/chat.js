@@ -20,6 +20,19 @@
   var C = window.MAREJADA_CHAT; if (!C || document.getElementById('mjc')) return;
   var K = C.color || {}, AC = K.accent || '#1f6f5c', INK = K.ink || '#16181a', PAP = K.paper || '#ffffff';
   var CORTO = C.corto || C.nombre;
+  if (!C.horario) {
+    var RH = (window.MAREJADA_RESERVAS || {}).horario;
+    if (RH) C.horario = RH;
+    else {
+      var lis = document.querySelectorAll('#hours li[data-d]'), HH = {}, alg = false;
+      [].forEach.call(lis, function (li) {
+        var t = li.textContent, fr = [], re = /(\d{1,2}):(\d{2})\s*[–-]\s*(\d{1,2}):(\d{2})/g, m;
+        while ((m = re.exec(t))) { var a = +m[1] * 60 + +m[2], b = +m[3] * 60 + +m[4]; if (b <= a) b += 1440; fr.push([a, b]); }
+        HH[li.getAttribute('data-d')] = fr; if (fr.length) alg = true;
+      });
+      if (alg) C.horario = HH;
+    }
+  }
   var T = ({
     restaurante: { cita: 'reservar mesa', verbo: 'reservar', que: '¿Para qué día, a qué hora y cuántos seríais?' },
     cafeteria: { cita: 'hacer un encargo', verbo: 'encargar', que: '¿Qué te apetece encargar y para cuándo?' },
@@ -50,6 +63,9 @@
     '#mjc form{display:flex;gap:8px;padding:10px 12px 12px;border-top:1px solid #00000012}' +
     '#mjc input{flex:1;min-width:0;border:1px solid #00000022;border-radius:99px;padding:11px 14px;font:16px system-ui,sans-serif;background:#fff;color:#111}' +
     '#mjc form button{border:0;border-radius:50%;width:42px;height:42px;background:' + AC + ';color:#fff;font-size:18px;cursor:pointer}' +
+    '#mjc .m.b.op{max-width:94%}#mjc .ops{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}#mjc .ops.h{display:grid;grid-template-columns:repeat(4,1fr)}' +
+    '#mjc .ops button{border:1px solid ' + AC + ';background:#fff;color:' + INK + ';border-radius:12px;padding:9px 10px;font:500 14px/1.1 system-ui,sans-serif;cursor:pointer;text-align:center}#mjc .ops button:hover{background:' + AC + ';color:#fff}' +
+    '#mjc .ops.done button{opacity:.4;pointer-events:none}#mjc .ops.done button.sel{opacity:1;background:' + AC + ';color:#fff}#mjc .ops small{display:block;font-size:11px;opacity:.7;margin-top:2px}' +
     '#mjc .legal{font-size:11px;opacity:.55;text-align:center;padding:0 12px 8px}' +
     '@keyframes mjcin{from{opacity:0;transform:translateY(6px)}}@keyframes mjcd{50%{opacity:.25}}' +
     '@media(min-width:860px){#mjc-b,#mjc{bottom:24px;right:24px}}' +
@@ -81,14 +97,27 @@
   }
 
   function add(html, who) { var d = document.createElement('div'); d.className = 'm ' + who; d.innerHTML = html; log.appendChild(d); log.scrollTop = log.scrollHeight; }
-  function say(html) {
+  function say(html, list, hora) {
     var t = document.createElement('div'); t.className = 'm b dots'; t.innerHTML = '<span></span><span></span><span></span>'; log.appendChild(t); log.scrollTop = log.scrollHeight;
     var plain = html.replace(/<[^>]+>/g, '');
-    setTimeout(function () { t.remove(); add(html, 'b'); }, Math.min(2200, 500 + plain.length * 14));
+    pend = list || null;
+    setTimeout(function () {
+      t.remove();
+      if (!list) return add(html, 'b');
+      add(html + '<div class="ops' + (hora ? ' h' : '') + '">' + list.map(function (o, i) { return '<button type="button" data-op="' + i + '">' + o[0] + '</button>'; }).join('') + '</div>', 'b op');
+    }, Math.min(1600, 400 + plain.length * 10));
   }
+  var pend = null;
+  log.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-op]'); if (!b) return;
+    var g = b.parentNode; if (g.classList.contains('done') || !pend || g !== log.querySelector('.ops:not(.done)')) return;
+    g.classList.add('done'); b.classList.add('sel');
+    var o = pend[+b.dataset.op]; pend = null;
+    add(esc(b.textContent), 'u'); o[1]();
+  });
 
   var D = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
-  function hm(m) { var h = Math.floor(m / 60), mm = m % 60; return h + ':' + (mm < 10 ? '0' : '') + mm; }
+  function hm(m) { m = m % 1440; var h = Math.floor(m / 60), mm = m % 60; return h + ':' + (mm < 10 ? '0' : '') + mm; }
   function franja(a) { return a && a.length ? a.map(function (f) { return hm(f[0]) + '–' + hm(f[1]); }).join(' y ') : 'cerrado'; }
   function ahora() {
     var d = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' }));
@@ -112,8 +141,71 @@
   var conPrecio = (C.servicios || []).filter(function (s) { return s[1]; });
 
   var paso = null;
+  /* Cita guiada: servicio → día con hueco → hora libre → mensaje escrito.
+     Los huecos salen del horario del negocio (o de una franja habitual si no lo hay)
+     y el negocio los confirma por WhatsApp. */
+  var R = window.MAREJADA_RESERVAS || {}, cita = {};
+  var LIBRE = { restaurante: 1, canina: 1, veterinaria: 1, fisio: 1, peluqueria: 1, barberia: 1, unas: 1, estetica: 1, gimnasio: 1 };
+  function durDe(n) {
+    var s = (R.servicios || []).filter(function (x) { return norm(x.nombre) === norm(n || ''); })[0];
+    return s && s.min ? s.min : (C.tipo === 'restaurante' ? 60 : (R.intervalo || 30));
+  }
+  function huecos(fr, desde, min) {
+    var paso = R.intervalo || 30, out = [];
+    fr.forEach(function (f) { for (var t = Math.ceil(f[0] / paso) * paso; t + min <= f[1]; t += paso) if (t >= desde) out.push(t); });
+    return out;
+  }
+  function diasLibres() {
+    var H = C.horario && typeof C.horario === 'object' ? C.horario : null, n = ahora(), out = [];
+    var base = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' }));
+    for (var k = 0; k < 21 && out.length < 6; k++) {
+      var d = new Date(base); d.setDate(base.getDate() + k); var w = d.getDay();
+      var fr = H ? (H[w] || []) : (w === 0 ? [] : (w === 6 ? [[600, 840]] : [[600, 840], [1020, 1200]]));
+      var hs = huecos(fr, k === 0 ? n.min + 60 : 0, cita.min); if (!hs.length) continue;
+      var et = k === 0 ? 'Hoy' : k === 1 ? 'Mañana' : cap(D[w]).slice(0, 3) + ' ' + d.getDate();
+      out.push({ sab: w === 6, et: et, txt: k === 0 ? 'hoy' : k === 1 ? 'mañana' : 'el ' + D[w] + ' ' + d.getDate(), hs: hs });
+    }
+    return out;
+  }
+  function pideDia() {
+    var ds = diasLibres(), H = C.horario && typeof C.horario === 'object';
+    if (!ds.length) return say('Ahora mismo no veo huecos en el horario. Escríbele a ' + CORTO + ' y te busca uno:\n' + contacto('¡Hola! Quería ' + T.cita + '. ¿Qué huecos tenéis?'));
+    say((H ? 'Estos son los próximos días con hueco:' : '¿Qué día te viene mejor?'),
+      ds.map(function (d) { return [d.et, function () { cita.dia = d; pideHora(); }]; }));
+  }
+  function pideHora() {
+    if (!(C.horario && typeof C.horario === 'object')) {
+      var fr = cita.dia.sab ? [['Por la mañana', 'por la mañana']] : [['Por la mañana', 'por la mañana'], ['Por la tarde', 'por la tarde']];
+      return say('¿Mejor por la mañana o por la tarde? ' + CORTO + ' te dice la hora exacta que tiene libre:',
+        fr.map(function (f) { return [f[0], function () { cita.franja = f[1]; C.tipo === 'restaurante' ? pidePax() : cierra(); }]; }));
+    }
+    var hs = cita.dia.hs, man = hs.filter(function (t) { return t % 1440 < 900; }), tar = hs.filter(function (t) { return t % 1440 >= 900; });
+    var lista = hs;
+    if (hs.length > 16) lista = hs.filter(function (t, i) { return i % Math.ceil(hs.length / 16) === 0; });
+    say('Horas libres para ' + cita.dia.txt + ':',
+      lista.map(function (t) { return [hm(t), function () { cita.hora = t; C.tipo === 'restaurante' ? pidePax() : cierra(); }]; }), true);
+  }
+  function pidePax() {
+    say('¿Cuántos seríais?', ['1', '2', '3', '4', '5', '6', 'Más de 6'].map(function (x) { return [x, function () { cita.pax = x; cierra(); }]; }));
+  }
+  function cierra() {
+    var lo = (cita.serv ? ' para ' + cita.serv.toLowerCase() : '') + ' ' + cita.dia.txt + (cita.franja ? ' ' + cita.franja : ' a las ' + hm(cita.hora)) + (cita.pax ? ', para ' + cita.pax + (cita.pax === '1' ? ' persona' : ' personas') : '');
+    var txt = '¡Hola! Te escribo desde la web. Quería ' + T.cita + lo + '. ¿Me lo confirmáis?' + (C.tipo === 'canina' ? ' Mi perro se llama: ' : '');
+    var fin = C.wa ? go(waLink(txt), 'Enviar por WhatsApp') : contacto('');
+    say('¡Perfecto! Quedaría así: ' + T.cita + lo + ' 📅\n' + (C.wa ? 'Dale a enviar y ' + CORTO + ' te confirma el hueco:' : 'Llama y te lo confirman al momento:') + '\n' + fin);
+    cita = {};
+  }
   function citaInicio() {
     if (C.booksy) return say(pick(['¡Genial! Los huecos libres los ves aquí y reservas en un momento:', '¡Perfecto! Aquí ves los huecos y eliges el que te venga:']) + '\n' + go(C.booksy, 'Ver huecos en Booksy'));
+    if ((C.wa || C.tel) && LIBRE[C.tipo || 'peluqueria']) {
+      cita = {};
+      var sv = (C.servicios || []).map(function (x) { return x[0]; }).slice(0, 8);
+      if (sv.length && C.tipo !== 'restaurante') {
+        return say(pick(['¡Claro! ', '¡Vamos a ello! ']) + '¿Qué te quieres hacer?', sv.map(function (n) { return [esc(n), function () { cita.serv = n; cita.min = durDe(n); pideDia(); }]; })
+          .concat([['Otra cosa', function () { cita.min = durDe(); pideDia(); }]]));
+      }
+      cita.min = durDe(); return pideDia();
+    }
     if (C.wa) { paso = 'cita'; return say(pick(['¡Claro! ', '¡Vamos a ello! ']) + T.que); }
     say('Para ' + T.cita + ' lo más rápido es hablar con ' + CORTO + ':\n' + contacto(''));
   }
@@ -157,7 +249,7 @@
 
   var hist = [];
   function enviar(q) {
-    q = q.trim(); if (!q) return; add(esc(q), 'u'); hist.push({ role: 'user', content: q });
+    q = q.trim(); if (!q) return; if (pend) { pend = null; var og = log.querySelector('.ops:not(.done)'); og && og.classList.add('done'); } add(esc(q), 'u'); hist.push({ role: 'user', content: q });
     if (C.api && paso === null) {
       fetch(C.api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: hist.slice(-10), negocio: C }) })
         .then(function (r) { if (!r.ok) throw 0; return r.json(); })
