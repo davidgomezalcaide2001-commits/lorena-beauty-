@@ -14,6 +14,9 @@
 | 10 dic | nora-arifi-estilistas | a mano «del encrespado al brillo» | Gloock + Hanken Grotesk | vino, ciruela y dorado | mechones WebGL: frizz → balayage brillante | salones de color de autor |
 | 10 dic | juethalma-estilismo-canino | a mano «un baño con calma» | Unbounded + Nunito Sans | turquesa, coral y sol | pompas de jabón iridiscentes + agua que sube | marcas de mascotas modernas |
 | 10 dic | matias-racing | a mano «del box a la pista» | Big Shoulders Display + IBM Plex Sans | asfalto, naranja racing y pianos | carretera nocturna WebGL + cuentarrevoluciones | equipos de carreras |
+| 11 dic | cafe-y-chocolate | a mano «del obrador a tu mesa» | Fraunces + Figtree | cacao, mantequilla y pistacho | hojaldre WebGL: capas → horno → café con vapor | obradores de especialidad |
+| 11 dic | calma-beauty-nails | a mano «calma» | Bodoni Moda + Jost | leche, nude y malva | uña WebGL que se pinta + selector de color en vivo | nail studios de autor |
+| 11 dic | rocio-perez-beauty | a mano «la mirada» | DM Serif Display + Sora | negro, rubor y oro rosa | pestañas WebGL que crecen y se rizan | lash studios de lujo |
 
 Las seis de arriba salieron de la plantilla: las próximas no pueden usar ni «amp» ni «firma» ni «día».
 
