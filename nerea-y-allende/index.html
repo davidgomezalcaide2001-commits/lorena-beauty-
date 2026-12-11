@@ -39,6 +39,9 @@ a{color:inherit}
 .hours li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,currentColor 14%,transparent)}
 .hours li.today{font-weight:700}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}[data-reveal]{opacity:1;transform:none;clip-path:none}}
+.btn{white-space:nowrap;max-width:100%}
+@media (max-width:400px){.btn{padding-left:20px!important;padding-right:20px!important}}
+h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 
 :root{--bg:#f3ebe1;--paper:#faf5ee;--sand:#e7d6c3;--ink:#2b1d16;--mute:#7a6558;--terra:#b4552e;--terra-d:#8f3f1f;--serif:'Fraunces',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--pad:clamp(20px,5vw,72px)}
 body{background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--sans)}
@@ -208,7 +211,7 @@ em{font-style:italic;color:var(--terra)}
 </main>
 
 <footer class="end"><div class="wrap">
-  <p class="kick" style="color:rgba(250,245,238,.6)">Cita previa</p>
+  <p class="kick" style="color:rgba(250,245,238,.6);margin-bottom:22px">Cita previa</p>
   <h2 data-reveal>¿Te hacemos <em>hueco?</em></h2>
   <div class="ctas"><a class="btn btn--fill" href="https://wa.me/34684140615" data-reservar>Reservar cita <i>→</i></a><a class="btn btn--line" href="tel:+34684140615">Llamar</a></div>
   <div class="foot"><span>Salón de belleza unisex Nerea y Allende · Av. de Picasso, 3 · La Cala del Moral</span><span>Web de propuesta · fotos de ejemplo</span></div>

@@ -14,7 +14,7 @@
 {"@context":"https://schema.org","@type":"BeautySalon","name":"Rocío Pérez Beauty Salón","address":{"@type":"PostalAddress","streetAddress":"Av. de la Axarquía, Edificio Luymar, bloque 2, local 3C","postalCode":"29738","addressLocality":"Torre de Benagalbón","addressRegion":"Málaga","addressCountry":"ES"}}
 </script>
 <style>
-:root{--ink:#141012;--soot:#221b1e;--ivory:#fbf7f3;--blush:#f3d6d1;--rose:#c98f7a;--gold:#e2b69c;--mut:#9b8a90}
+:root{--ink:#141012;--soot:#221b1e;--ivory:#fbf7f3;--blush:#f3d6d1;--rose:#c98f7a;--gold:#e2b69c;--mut:#776870}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
 body{background:var(--ivory);color:var(--ink);font:300 16px/1.65 Sora,system-ui,sans-serif;overflow-x:hidden}
@@ -42,6 +42,7 @@ nav .cta{font:600 .8rem Sora;background:var(--blush);color:var(--ink);padding:10
 .ch{position:absolute;z-index:2;left:22px;right:22px;bottom:140px;max-width:600px;opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s;pointer-events:none}
 .ch.on{opacity:1;transform:none}
 .ch .lbl{color:var(--gold)}
+main .lbl:not(.ch .lbl){color:#9c5a45}
 .ch h2{font-size:clamp(2.8rem,10.5vw,6.4rem);margin:.18em 0 .22em}
 .ch h2 em{color:var(--gold)}
 .ch p{max-width:27em;color:#d9cdd1}
@@ -78,14 +79,15 @@ h2.big{font-size:clamp(2.5rem,8vw,4.8rem);margin:14px 0 18px}
 .card h3{font:400 1.7rem "DM Serif Display";margin:auto 0 8px}
 .card p{color:#cbbfc3;font-size:.92rem}
 .card .pr{margin-top:12px;font:600 .75rem Sora;letter-spacing:.12em;color:var(--gold)}
-.score{display:flex;gap:28px;flex-wrap:wrap;align-items:flex-end}
-.score div .s{font-size:5rem;color:var(--rose)}
+.score{display:flex;gap:28px;flex-wrap:wrap;align-items:flex-end;margin-top:18px}
+.score small{margin-top:6px}
+.score div .s{font-size:5rem;color:#a8644e}
 .score small{display:block;color:var(--mut);font-size:.85rem}
 .quotes{display:grid;gap:16px;margin-top:26px}
 .quotes blockquote{padding:22px;border-radius:22px;background:#fff;font:400 1.15rem/1.45 "DM Serif Display";color:#5a4a50}
 .visit{display:grid;gap:30px}
 .visit dl{display:grid;gap:18px}
-.visit dt{font:600 .68rem Sora;letter-spacing:.2em;text-transform:uppercase;color:var(--rose)}
+.visit dt{font:600 .68rem Sora;letter-spacing:.2em;text-transform:uppercase;color:#9c5a45}
 .visit dd{font-size:1.1rem}
 footer{padding:36px 0 120px;color:var(--mut);font-size:.82rem;border-top:1px solid #eadfdb}
 .bb{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fbf7f3e8;backdrop-filter:blur(8px)}

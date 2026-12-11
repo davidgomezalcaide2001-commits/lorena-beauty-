@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <!-- rediseno -->
-<!-- tema: {"accent":"#7d8a3e","ink":"#3a2318","paper":"#fbf3e3","muted":"#7d6656","card":"#fffaf0","r":"18px","title":"900 italic 28px/1.05 'Playfair Display',Georgia,serif"} -->
+<!-- tema: {"accent":"#7d8a3e","ink":"#3a2318","paper":"#fbf3e3","muted":"#6e5849","card":"#fffaf0","r":"18px","title":"900 italic 28px/1.05 'Playfair Display',Georgia,serif"} -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Café y Chocolate · Obrador y cafetería en Torre de Benagalbón</title>
@@ -37,12 +37,15 @@ a{color:inherit}
 .hours li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,currentColor 14%,transparent)}
 .hours li.today{font-weight:700}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}[data-reveal]{opacity:1;transform:none;clip-path:none}}
+.btn{white-space:nowrap;max-width:100%}
+@media (max-width:400px){.btn{padding-left:20px!important;padding-right:20px!important}}
+h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 
-:root{--cream:#fbf3e3;--butter:#f3e2bd;--cacao:#3a2318;--cacao2:#5a3a28;--pist:#7d8a3e;--pist-l:#c9d199;--mute:#7d6656;--serif:'Playfair Display',Georgia,serif;--sans:'Work Sans',system-ui,sans-serif;--pad:clamp(20px,5vw,72px)}
+:root{--cream:#fbf3e3;--butter:#f3e2bd;--cacao:#3a2318;--cacao2:#5a3a28;--pist:#7d8a3e;--pist-l:#c9d199;--mute:#6e5849;--pist-d:#59652a;--serif:'Playfair Display',Georgia,serif;--sans:'Work Sans',system-ui,sans-serif;--pad:clamp(20px,5vw,72px)}
 body{background:var(--cream);color:var(--cacao);font:400 16px/1.65 var(--sans)}
 .wrap{max-width:1280px;margin:0 auto;padding:0 var(--pad)}
 .it{font-family:var(--serif);font-style:italic;font-weight:800}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--pist)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--pist-d)}
 .eyebrow::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 28px;border-radius:99px;font:600 15px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform .3s,background .3s}
 .btn--c{background:var(--cacao);color:var(--cream)}.btn--c:hover{background:var(--pist);transform:translateY(-2px)}
@@ -88,7 +91,7 @@ body{background:var(--cream);color:var(--cacao);font:400 16px/1.65 var(--sans)}
 .vlist b{font:800 italic 28px/1.1 var(--serif)}
 .vlist small{display:block;color:var(--mute);font-size:14px;margin-top:4px}
 .vlist .dots{flex:1}
-.vlist .p{font-weight:600;font-size:14px;color:var(--pist);white-space:nowrap}
+.vlist .p{font-weight:600;font-size:14px;color:var(--pist-d);white-space:nowrap}
 /* encargo */
 .enc{background:var(--cacao);color:var(--cream);border-radius:36px;margin:0 clamp(10px,2vw,24px);overflow:hidden}
 .enc .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
@@ -111,7 +114,7 @@ body{background:var(--cream);color:var(--cacao);font:400 16px/1.65 var(--sans)}
 /* visita */
 .visit{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:50px}
 .vc{background:var(--butter);border-radius:26px;padding:clamp(24px,3vw,36px)}
-.vc h3{font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--pist);margin:0 0 16px}
+.vc h3{font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--cacao2);margin:0 0 16px}
 .vc p.big{font:800 italic 26px/1.25 var(--serif);margin:0 0 14px}
 .lk{font-weight:600;text-underline-offset:4px}
 .end{padding:clamp(90px,12vw,170px) 0 40px;text-align:center}

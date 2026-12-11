@@ -20,7 +20,7 @@ a{color:inherit}
 .wrap{max-width:1320px;margin:0 auto;padding:0 var(--g)}
 h1,h2,h3{font-family:"Unbounded",system-ui,sans-serif;font-weight:600;letter-spacing:-.03em}
 .k{display:inline-block;font:700 12px/1 "Nunito Sans";letter-spacing:.24em;text-transform:uppercase;color:var(--teal)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 15px/1 "Nunito Sans";text-decoration:none;padding:17px 26px;border-radius:99px;background:var(--coral);color:#fff;border:0;cursor:pointer;transition:transform .5s var(--spring)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 15px/1 "Nunito Sans";text-decoration:none;padding:17px 26px;border-radius:99px;background:var(--coral);color:var(--ink);border:0;cursor:pointer;transition:transform .5s var(--spring)}
 .btn:hover{transform:translateY(-3px) scale(1.02)}
 .btn.light{background:var(--foam);color:var(--deep)}
 .btn.line{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
@@ -61,7 +61,7 @@ h1,h2,h3{font-family:"Unbounded",system-ui,sans-serif;font-weight:600;letter-spa
 .steps{position:absolute;right:var(--g);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:14px}
 .steps span{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:600 11px/1 "Unbounded";background:rgba(255,255,255,.08);transition:all .5s var(--spring)}
 .steps span.act{background:var(--aqua);color:var(--deep);transform:scale(1.15)}
-.cue{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;opacity:.8;transition:opacity .4s}
+.cue{position:absolute;left:50%;bottom:26px;white-space:nowrap;transform:translateX(-50%);font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;opacity:.8;transition:opacity .4s}
 /* palabras */
 .w-mask{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em}
 .w{display:inline-block;transform:translateY(110%) rotate(6deg);transition:transform .9s var(--spring)}
@@ -105,7 +105,7 @@ h1,h2,h3{font-family:"Unbounded",system-ui,sans-serif;font-weight:600;letter-spa
 .size button.on{background:var(--aqua);transform:translateY(-3px)}
 .size button.on svg{transform:scale(1.15)}
 .prev{margin-top:18px;padding:14px 16px;border-radius:16px;background:#e7f6f2;font-size:15px;line-height:1.45}
-.tag-card .btn{width:100%;margin-top:16px;background:#25d366}
+.tag-card .btn{width:100%;margin-top:16px;background:#1f8a4c;color:#fff}
 /* horario */
 .hor{padding:clamp(80px,11vw,150px) 0;background:var(--cream)}
 .hor .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:start}
@@ -129,12 +129,13 @@ h1,h2,h3{font-family:"Unbounded",system-ui,sans-serif;font-weight:600;letter-spa
 .ph{scroll-snap-align:start;aspect-ratio:4/5;border-radius:30px;display:flex;align-items:flex-end;padding:22px;font:600 1.05rem/1.2 "Unbounded";color:var(--deep);position:relative;overflow:hidden}
 .ph small{display:block;font:700 12px/1 "Nunito Sans";letter-spacing:.18em;text-transform:uppercase;opacity:.6;margin-bottom:8px}
 .ph:nth-child(3n+1){background:#d9f4ef}.ph:nth-child(3n+2){background:#ffe6dc}.ph:nth-child(3n){background:#fff1c9}
-.final{padding:clamp(100px,14vw,190px) 0;text-align:center;background:var(--coral);color:#fff}
+.final{padding:clamp(100px,14vw,190px) 0;text-align:center;background:var(--coral);color:var(--ink)}
 .final h2{font-size:clamp(2.6rem,7vw,6.4rem);line-height:.95;margin:0 0 30px;font-weight:800}
-.final .btn{background:var(--deep)}
+.final .btn{background:var(--deep);color:#fff}
 footer{background:var(--deep);color:rgba(242,251,248,.7);font-size:13px;padding:28px var(--g) 110px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .bar{display:none}
 @media (max-width:860px){
+ .cue{display:none}
  .nav .tag,.nav .btn{display:none}
  .tagm{display:block;position:absolute;top:72px;right:12px;z-index:59;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:7px 10px;border-radius:99px;background:rgba(13,58,66,.6);color:var(--foam)}
  .steps{display:none}
