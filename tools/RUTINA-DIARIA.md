@@ -27,6 +27,10 @@ Escribe `informes/AAAA-MM-DD-<slug>.md` con:
 ## 3. Construir las webs: cada una distinta (repite los pasos 3–6 para cada negocio)
 **Prohibido usar la plantilla `tools/plantilla/generar.py` tal cual.** Cada web se diseña desde cero para ese negocio; el generador solo sirve como base técnica (estado abierto/cerrado, JSON-LD, barra móvil, reservas).
 
+### Chat «Recepción 24 h» (obligatorio en todas las webs, pedido de David 11 dic)
+Cada web lleva el chat automático `shared/chat.js`: contesta al momento horario, precios, dirección y citas con los datos confirmados del negocio, y lo que no sabe se lo pasa al dueño por WhatsApp (o teléfono / Booksy) con la pregunta ya escrita. Nunca inventa.
+Al terminar la web: añade el negocio a `tools/chat/datos.json` (corto, tipo, color y, si los hay, servicios con precio confirmado y horario) y ejecuta `python3 tools/chat/poner-chat.py <slug>`. Comprueba en el móvil que el botón no tapa nada y que «Horario», «Precios» y «Pedir cita» responden bien. En el mensaje al negocio, menciona el chat en una frase sencilla («y lleva un chat que contesta a tus clientes solo, a cualquier hora»).
+
 ### 3.1 Estudio de referencias (antes de escribir código)
 1. Busca con WebSearch **2–3 webs profesionales de referencia del mismo sector** (las mejores de España o de fuera: barberías de Madrid/Londres, clínicas de fisio premium, salones de uñas de autor, restaurantes con estrella o tabernas con mucho estilo, galerías de Awwwards/Siteinspire del sector).
 2. De cada referencia anota en el informe **qué patrón vas a tomar como inspiración**: estructura (hero partido, hero a pantalla completa, lista editorial, carta tipo menú impreso, agenda de citas visible...), ritmo tipográfico, tipo de foto, microinteracción. **Se toma la idea, nunca el código, los textos, las fotos ni la marca** de la referencia: copiar una web ajena es ilegal y además el cliente se daría cuenta.
