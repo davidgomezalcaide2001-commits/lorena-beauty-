@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- rediseno -->
+<!-- tema: {"accent":"#8d6577","ink":"#2f2228","paper":"#f5efea","muted":"#857680","card":"#fbf8f5","r":"22px","title":"500 30px/1.05 'Cormorant Garamond',Georgia,serif"} -->
+{{HEAD}}
+<meta name="theme-color" content="#f5efea">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Karla:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+{{CSS}}
+:root{--milk:#f5efea;--milk2:#ece2da;--mauve:#8d6577;--mauve-l:#d9c3cb;--sage:#9aa592;--ink:#2f2228;--mute:#857680;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Karla',system-ui,sans-serif;--pad:clamp(20px,5vw,80px)}
+body{background:var(--milk);color:var(--ink);font:300 17px/1.75 var(--sans)}
+.wrap{max-width:1300px;margin:0 auto;padding:0 var(--pad)}
+.ey{font:500 12px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--mauve)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 30px;border-radius:99px;font:500 15px/1 var(--sans);text-decoration:none;transition:background .6s,color .6s,box-shadow .6s}
+.btn--m{background:var(--mauve);color:#fff;box-shadow:0 14px 30px -16px rgba(141,101,119,.8)}.btn--m:hover{background:var(--ink)}
+.btn--l{background:rgba(255,255,255,.6);color:var(--ink)}.btn--l:hover{background:#fff}
+.nav{position:fixed;inset:0 0 auto;z-index:60;transition:background .6s,transform .6s}
+.nav.solid{background:rgba(245,239,234,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav.is-hidden{transform:translateY(-100%)}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;height:82px}
+.logo{font:500 italic 30px/1 var(--serif);text-decoration:none}
+.nav ul{display:flex;gap:34px;list-style:none;margin:0;padding:0}.nav ul a{text-decoration:none;font-size:15px}
+.nav .btn{min-height:44px;padding:0 22px;font-size:14px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;align-items:center;padding:110px 0 60px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,80px);align-items:center;width:100%}
+.hero h1{font:400 clamp(64px,9vw,148px)/.92 var(--serif);letter-spacing:-.02em;margin:24px 0 24px}
+.hero h1 em{color:var(--mauve)}
+.hero h1 span{display:block;animation:soft 2.2s cubic-bezier(.2,.7,.2,1) both}.hero h1 span:nth-child(2){animation-delay:.25s}
+@keyframes soft{from{opacity:0;filter:blur(10px);transform:translateY(16px)}to{opacity:1;filter:none;transform:none}}
+.hero p.l{max-width:38ch;color:var(--mute);margin:0 0 34px}
+.ctas{display:flex;gap:10px;flex-wrap:wrap}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;z-index:-1;animation:drift 18s ease-in-out infinite}
+.blob.a{width:44vw;height:44vw;background:var(--mauve-l);right:-12vw;top:-10vw}.blob.b{width:30vw;height:30vw;background:#dfe3d6;left:-10vw;bottom:-10vw;animation-delay:-6s}
+@keyframes drift{50%{transform:translate(4vw,3vw) scale(1.08)}}
+.hpic{position:relative}
+.hpic .ph{aspect-ratio:4/5;border-radius:240px 240px 24px 24px;box-shadow:0 50px 80px -50px rgba(47,34,40,.6)}
+.hpic .rating{position:absolute;left:-30px;bottom:40px;background:#fff;border-radius:22px;padding:18px 22px;box-shadow:0 30px 60px -30px rgba(47,34,40,.45);animation:soft 1.6s ease both .9s}
+.rating b{font:500 40px/1 var(--serif)}.rating span{display:block;font-size:13px;color:var(--mute);line-height:1.3}
+/* respira */
+.resp{text-align:center;padding:clamp(100px,13vw,190px) 0}
+.circle{width:clamp(200px,26vw,320px);aspect-ratio:1;border-radius:50%;margin:0 auto 50px;background:radial-gradient(circle at 35% 30%,#fff,var(--mauve-l) 60%,var(--mauve));animation:breathe 8s ease-in-out infinite;display:grid;place-items:center;box-shadow:0 40px 90px -40px rgba(141,101,119,.8)}
+.circle span{font:500 italic 30px/1 var(--serif);color:#5e3f4d}
+@keyframes breathe{0%,100%{transform:scale(.82)}50%{transform:scale(1)}}
+.resp p.q{font:400 clamp(36px,4.6vw,70px)/1.1 var(--serif);max-width:20ch;margin:18px auto 0}
+.resp p.q em{color:var(--mauve)}
+/* pasos */
+.pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,30px)}
+.paso{border-top:1px solid rgba(47,34,40,.2);padding-top:26px}
+.paso i{font:400 italic 22px/1 var(--serif);color:var(--mauve)}
+.paso b{display:block;font:500 32px/1.05 var(--serif);margin:18px 0 10px}
+.paso p{margin:0;color:var(--mute);font-size:15px}
+/* servicios */
+.sec{padding:clamp(80px,11vw,150px) 0}
+.h2{font:400 clamp(46px,6vw,92px)/.95 var(--serif);letter-spacing:-.02em;margin:18px 0 0}.h2 em{color:var(--mauve)}
+.svs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:start;margin-top:60px}
+.svs .ph{aspect-ratio:4/5;border-radius:24px}
+.svs .ph+.ph{margin-top:20px;aspect-ratio:16/11}
+.sv{display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding:26px 0;border-bottom:1px solid rgba(47,34,40,.14)}
+.sv b{font:500 32px/1.1 var(--serif)}
+.sv p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.sv span{font-size:13px;color:var(--mute);white-space:nowrap}
+.bk{margin-top:34px;padding:26px;border-radius:22px;background:#fff;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.bk b{font:500 26px/1.2 var(--serif)}
+/* opinión */
+.score{background:var(--ink);color:var(--milk);border-radius:36px;margin:0 clamp(10px,2vw,24px);text-align:center}
+.score .n{font:400 clamp(120px,18vw,260px)/.85 var(--serif);color:var(--mauve-l)}
+.score p{font:400 italic clamp(26px,3vw,40px)/1.3 var(--serif);max-width:24ch;margin:24px auto 0}
+.score small{display:block;margin-top:14px;opacity:.6;font-size:14px}
+/* visita */
+.visit{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:50px}
+.vc{background:rgba(255,255,255,.6);border-radius:24px;padding:clamp(24px,3vw,36px)}
+.vc h3{margin:0 0 16px}
+.vc p.big{font:500 28px/1.2 var(--serif);margin:0 0 14px}
+.lk{font-weight:500;color:var(--mauve);text-underline-offset:5px}
+.end{padding:clamp(100px,13vw,190px) 0 40px;text-align:center}
+.end h2{font:400 clamp(64px,11vw,180px)/.9 var(--serif);letter-spacing:-.02em;margin:0 0 40px}.end h2 em{color:var(--mauve)}
+.end .ctas{justify-content:center}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:110px;font-size:13px;color:var(--mute)}
+.mbar{background:rgba(245,239,234,.94);box-shadow:0 10px 30px -10px rgba(47,34,40,.35)}.mbar a{color:var(--ink)}.mbar a:first-child{background:var(--mauve);color:#fff}
+@media (max-width:900px){
+  .nav ul{display:none}.hero .wrap,.svs,.visit{grid-template-columns:1fr}.pasos{grid-template-columns:1fr 1fr}.hpic .rating{left:12px}
+  .hpic{max-width:440px}
+}
+@media (max-width:520px){.pasos{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<span class="proposal">Propuesta de Marejada Estudio</span>
+<header class="nav" data-nav><div class="wrap">
+  <a class="logo" href="#top">Calma</a>
+  <ul><li><a href="#servicios">Servicios</a></li><li><a href="#visita">El salón</a></li></ul>
+  <a class="btn btn--m" href="https://booksy.com/es-es/167103_calma-beauty-nails_salon-de-unas_29417_rincon-de-la-victoria" target="_blank" rel="noopener">Reservar</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <span class="blob a" aria-hidden="true"></span><span class="blob b" aria-hidden="true"></span>
+  <div class="wrap">
+    <div>
+      <span class="ey">Calma beauty nails · Rincón de la Victoria</span>
+      <h1><span>Tus manos,</span><span><em>sin prisa.</em></span></h1>
+      <p class="l">Manicura semipermanente, gel y pedicura en un salón tranquilo de la calle Sierra de las Nieves. Una hora para ti.</p>
+      <div class="ctas"><a class="btn btn--m" href="https://booksy.com/es-es/167103_calma-beauty-nails_salon-de-unas_29417_rincon-de-la-victoria" target="_blank" rel="noopener">Ver huecos en Booksy</a><a class="btn btn--l" href="#servicios">Servicios</a></div>
+    </div>
+    <div class="hpic">
+      <figure class="ph"><img src="img/manos.jpg" alt="Manos con manicura malva sobre una toalla de lino (imagen de ejemplo)" width="928" height="1152" fetchpriority="high"><span class="ej">Imagen de ejemplo</span></figure>
+      <div class="rating"><b>5,0</b><span>en Booksy<br>más de 100 reseñas</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="resp"><div class="wrap">
+  <div class="circle" aria-hidden="true"><span>respira</span></div>
+  <span class="ey" data-reveal>Una hora para ti</span>
+  <p class="q" data-reveal>Te sientas, dejas el móvil y alguien se ocupa <em>de tus manos.</em></p>
+</div></section>
+
+<section class="wrap">
+  <div class="pasos">
+    <div class="paso" data-reveal><i>01</i><b>Respira</b><p>Te sientas y te olvidas del reloj.</p></div>
+    <div class="paso" data-reveal data-delay="80"><i>02</i><b>La base</b><p>Cutículas, forma y refuerzo si lo necesitas, antes de cualquier color.</p></div>
+    <div class="paso" data-reveal data-delay="160"><i>03</i><b>El color</b><p>Capa a capa, sin prisa, como tiene que ser.</p></div>
+    <div class="paso" data-reveal data-delay="240"><i>04</i><b>El brillo</b><p>Y sales con las uñas perfectas y la cabeza más tranquila.</p></div>
+  </div>
+</section>
+
+<section class="sec" id="servicios"><div class="wrap">
+  <span class="ey" data-reveal>Servicios</span>
+  <h2 class="h2" data-reveal>Lo que <em>hacemos.</em></h2>
+  <div class="svs">
+    <div>
+      <figure class="ph" data-reveal="clip"><img src="img/salon.jpg" alt="Mesa de manicura en un salón en tonos malva (imagen de ejemplo)" width="1264" height="848" loading="lazy" data-par=".05"><span class="ej">Imagen de ejemplo</span></figure>
+      <figure class="ph" data-reveal="clip" data-delay="120"><img src="img/pedicura.jpg" alt="Pies con pedicura nude junto a un cuenco con pétalos (imagen de ejemplo)" width="928" height="1152" loading="lazy" style="object-position:50% 60%"><span class="ej">Imagen de ejemplo</span></figure>
+    </div>
+    <div data-reveal data-delay="100">
+      <div class="sv"><div><b>Manicura semipermanente</b><p>Color que aguanta semanas.</p></div><span>[precio]</span></div>
+      <div class="sv"><div><b>Refuerzo con gel</b><p>Para uñas que se rompen o se doblan.</p></div><span>[precio]</span></div>
+      <div class="sv"><div><b>Pedicura</b><p>Pies cuidados de verdad.</p></div><span>[precio]</span></div>
+      <div class="sv"><div><b>Depilación de cejas</b><p>El remate.</p></div><span>[precio]</span></div>
+      <div class="bk"><div><b>Precios y huecos, en Booksy.</b><p style="margin:4px 0 0;color:var(--mute);font-size:15px">Eliges servicio, día y hora en un minuto.</p></div><a class="btn btn--m" href="https://booksy.com/es-es/167103_calma-beauty-nails_salon-de-unas_29417_rincon-de-la-victoria" target="_blank" rel="noopener">Reservar</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec score"><div class="wrap">
+  <span class="ey" style="color:var(--mauve-l)" data-reveal>En Booksy</span>
+  <div class="n" data-reveal>5,0</div>
+  <p data-reveal>La nota media que le dan sus clientas en Booksy.</p>
+  <small data-reveal>Con más de 100 reseñas (número exacto a confirmar).</small>
+</div></section>
+
+<section class="sec" id="visita"><div class="wrap">
+  <span class="ey" data-reveal>Dónde estamos</span>
+  <h2 class="h2" data-reveal>Te <em>esperamos.</em></h2>
+  <div class="visit">
+    <div class="vc" data-reveal><h3 class="ey">Dirección</h3><p class="big">C. Sierra de las Nieves, 16<br>Rincón de la Victoria</p><a class="lk" href="https://www.google.com/maps/search/?api=1&query=Calma%20Beauty%20Nails%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <div class="vc" data-reveal data-delay="100"><h3 class="ey">Reservas</h3><p class="big">Booksy</p><a class="lk" href="https://booksy.com/es-es/167103_calma-beauty-nails_salon-de-unas_29417_rincon-de-la-victoria" target="_blank" rel="noopener">Ver huecos</a><p style="margin:14px 0 0"><a class="lk" href="https://www.instagram.com/calmabyana/" target="_blank" rel="noopener">@calmabyana en Instagram</a></p></div>
+    <div class="vc" data-reveal data-delay="200"><h3 class="ey">Horario</h3><!-- HORARIO: pendiente -->{{HOURS}}</div>
+  </div>
+</div></section>
+</main>
+
+<footer class="end"><div class="wrap">
+  <h2 data-reveal>Date <em>una hora.</em></h2>
+  <div class="ctas"><a class="btn btn--m" href="https://booksy.com/es-es/167103_calma-beauty-nails_salon-de-unas_29417_rincon-de-la-victoria" target="_blank" rel="noopener">Reservar en Booksy</a><a class="btn btn--l" href="https://www.instagram.com/calmabyana/" target="_blank" rel="noopener">Instagram</a></div>
+  <div class="foot"><span>Calma Beauty Nails · C. Sierra de las Nieves, 16 · Rincón de la Victoria</span><span>Web de propuesta · fotos de ejemplo</span></div>
+</div></footer>
+
+<nav class="mbar" aria-label="Acciones rápidas"><a href="https://booksy.com/es-es/167103_calma-beauty-nails_salon-de-unas_29417_rincon-de-la-victoria" target="_blank" rel="noopener">Reservar</a><a href="https://www.instagram.com/calmabyana/" target="_blank" rel="noopener">Instagram</a><a href="https://www.google.com/maps/search/?api=1&query=Calma%20Beauty%20Nails%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Llegar</a></nav>
+<script>
+{{JS}}
+</script>
+{{TAIL}}
+</body>
+</html>

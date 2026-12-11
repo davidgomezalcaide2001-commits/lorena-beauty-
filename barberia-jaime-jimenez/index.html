@@ -203,7 +203,7 @@ body::before{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;o
     if (open) { const r = rs.find(([a, b]) => m >= a && m < b) || prev.find(([a, b]) => b > 1440); if (r) txt += ' · cierra a las ' + hhmm(r[1]); }
     else { const nx = rs.find(([a]) => a > m); if (nx) txt += ' · abre a las ' + hhmm(nx[0]); }
     $$('[data-status]').forEach(s => { s.textContent = txt; s.classList.toggle('open', open); });
-  } else $$('[data-status]').forEach(s => s.textContent = 'Cita por WhatsApp');
+  }
   const nav = document.querySelector('[data-nav]');
   if (nav) { let last = 0; addEventListener('scroll', () => { const y = scrollY; nav.classList.toggle('solid', y > 40); nav.classList.toggle('is-hidden', y > last && y > 600); last = y; }, { passive: true }); }
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });

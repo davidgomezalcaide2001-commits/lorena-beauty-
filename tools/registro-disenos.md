@@ -25,6 +25,9 @@
 | 11 dic | microbeauty-rincon | rediseño «lujo» | Italiana + Jost | marfil, rubor y cereza | óvalo con brillo + muestras de esmalte · pinceladas: Didot y aire, brillo especular, paleta interactiva (sin repetir la uña WebGL de Calma) | nail studios de lujo |
 | 11 dic | barberia-jaime-jimenez | rediseño «pizarra» | Anton + Archivo + Caveat | negro con grano, hueso y latón | sello giratorio + ritual en 4 pasos + pizarra · pinceladas: textura de oficio, carta corta, ritual paso a paso, WhatsApp directo | barberías clásicas |
 
+| 11 dic | cafe-y-chocolate | rediseño «obrador» | Playfair Display + Work Sans | crema, mantequilla, cacao y pistacho | foto apilada con sello «la palmera» + oficio en 4 tiempos + encargo por WhatsApp · pinceladas: que dé hambre, encarga para mañana, oficio en 3 tiempos | obradores de barrio |
+| 11 dic | calma-beauty-nails | rediseño «respira» | Cormorant Garamond + Karla | leche, malva y salvia | círculo que respira + manchas de color en movimiento · pinceladas: neutros cálidos y serif fina, reserva en un toque (Booksy), duración y cuidado | salones-spa |
+
 Rediseño del 11 dic: las 6 de plantilla se rehicieron una a una, con fotos de ejemplo generadas con IA y marcadas «Imagen de ejemplo» (se cambian por las del negocio cuando digan que sí). Fuente de cada rediseño en tools/rediseno/<slug>.html; se monta con `python3 tools/rediseno/build.py <slug>`.
 
 Las seis de arriba salieron de la plantilla: las próximas no pueden usar ni «amp» ni «firma» ni «día».

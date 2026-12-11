@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Café y Chocolate · Obrador y cafetería en Torre de Benagalbón</title>
+<meta name="description" content="Café y Chocolate, cafetería y obrador en Torre de Benagalbón: desayunos, croissants y palmeras de pistacho. Encarga por WhatsApp.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2b1a12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Café y Chocolate","telephone":"+34673694431","address":{"@type":"PostalAddress","streetAddress":"Calle Albatros, 1 (Urb. Pueblo Lago)","addressLocality":"Torre de Benagalbón, Rincón de la Victoria","addressRegion":"Málaga","addressCountry":"ES"}}
+</script>
+<style>
+:root{--cocoa:#2b1a12;--bean:#4a2c1d;--cream:#fbf3e6;--paper:#f4e7d3;--butter:#f2c46d;--crust:#c9873e;--pist:#9bbf6a;--ink:#1d120c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.f{font-family:Fraunces,Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1}
+.f i,.f em{font-style:italic;color:var(--crust)}
+.lbl{font:600 .72rem Figtree;letter-spacing:.16em;text-transform:uppercase;color:var(--crust)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+#pre{position:fixed;inset:0;z-index:99;background:var(--cocoa);color:var(--cream);display:grid;place-items:center;transition:opacity .7s,visibility .7s}
+#pre.out{opacity:0;visibility:hidden}
+#pre .f{font-size:2.6rem;text-align:center}
+#pre .cup{width:60px;height:60px;margin:0 auto 18px;position:relative}
+#pre .cup:before{content:"";position:absolute;left:8px;right:8px;bottom:0;height:34px;border:3px solid var(--butter);border-top:0;border-radius:0 0 18px 18px}
+#pre .cup i{position:absolute;bottom:38px;width:3px;height:16px;background:var(--butter);border-radius:3px;opacity:.7;animation:steam 1.4s ease-in-out infinite}
+#pre .cup i:nth-child(1){left:20px}#pre .cup i:nth-child(2){left:29px;animation-delay:.3s}#pre .cup i:nth-child(3){left:38px;animation-delay:.6s}
+@keyframes steam{0%{transform:translateY(6px) scaleY(.6);opacity:0}50%{opacity:.8}100%{transform:translateY(-10px) scaleY(1);opacity:0}}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;transition:transform .4s;color:var(--cream)}
+nav.hide{transform:translateY(-110%)}
+nav .logo{font-size:1.35rem;text-decoration:none}
+nav .logo em{color:var(--butter)}
+nav .cta{font:600 .85rem Figtree;background:var(--butter);color:var(--cocoa);padding:10px 16px;border-radius:99px;text-decoration:none}
+#stage{height:420vh;position:relative;background:var(--cocoa)}
+#stage .pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;color:var(--cream)}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.pin:before{content:"";position:absolute;inset:0 0 auto;height:22%;z-index:1;background:linear-gradient(#2b1a12b3,transparent);pointer-events:none}
+.pin:after{content:"";position:absolute;inset:auto 0 0;height:55%;background:linear-gradient(transparent,#2b1a12e6 75%);pointer-events:none}
+.ch{position:absolute;z-index:2;left:20px;right:20px;bottom:140px;max-width:620px;opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s;pointer-events:none}
+.ch.on{opacity:1;transform:none}
+.ch .lbl{color:var(--butter)}
+.ch h2{font-size:clamp(2.8rem,10vw,6.4rem);margin:.18em 0 .25em}
+.ch h2 em{color:var(--butter)}
+.ch p{max-width:28em;color:#f1e4cf}
+#c0 h1{font-size:clamp(3.4rem,14vw,8.6rem);margin:.15em 0 .2em}
+#c0 h1 em{color:var(--butter)}
+.prog{position:absolute;z-index:2;left:20px;right:20px;bottom:100px;display:flex;gap:6px}
+.prog i{flex:1;height:2px;background:#ffffff2e;position:relative;overflow:hidden;border-radius:2px}
+.prog i b{position:absolute;inset:0;background:var(--butter);transform-origin:left;transform:scaleX(0)}
+[data-split] .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+[data-split] .w>span{display:inline-block;transform:translateY(105%);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+[data-split].in .w>span{transform:none}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+section{padding:96px 0}
+h2.big{font-size:clamp(2.6rem,8vw,5rem);margin:14px 0 20px}
+/* vitrina */
+.shelf{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 20px 24px;margin:26px -20px 0;scrollbar-width:none}
+.shelf::-webkit-scrollbar{display:none}
+.item{flex:0 0 78%;max-width:320px;scroll-snap-align:start;background:#fff;border-radius:22px;padding:20px;box-shadow:0 1px 0 #e9dac2,0 14px 30px -18px #4a2c1d55}
+.item .art{aspect-ratio:1;border-radius:16px;margin-bottom:16px;display:grid;place-items:center;overflow:hidden}
+.item h3{font:700 1.5rem Fraunces;margin-bottom:4px}
+.item p{color:#6b5444;font-size:.95rem}
+.item .pr{display:inline-block;margin-top:10px;font:600 .8rem Figtree;color:var(--crust)}
+/* encargo */
+#encargo{background:var(--cocoa);color:var(--cream)}
+#encargo .lbl{color:var(--butter)}
+.order{display:grid;gap:14px;margin-top:28px;max-width:640px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;border:1px solid #ffffff22;border-radius:16px}
+.row b{font:400 1.25rem Fraunces}
+.row small{display:block;color:#cdb79c;font-size:.8rem}
+.qty{display:flex;align-items:center;gap:10px}
+.qty button{width:40px;height:40px;border-radius:50%;border:1px solid var(--butter);background:transparent;color:var(--butter);font-size:1.3rem;cursor:pointer}
+.qty span{min-width:20px;text-align:center;font-weight:600}
+.when{display:flex;gap:8px;flex-wrap:wrap}
+.when button{border:1px solid #ffffff44;background:transparent;color:var(--cream);padding:10px 16px;border-radius:99px;font:500 .95rem Figtree;cursor:pointer}
+.when button[aria-pressed=true]{background:var(--butter);color:var(--cocoa);border-color:var(--butter)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 1rem Figtree;background:var(--butter);color:var(--cocoa);padding:16px 24px;border-radius:99px;text-decoration:none;border:0}
+.btn.dark{background:var(--cocoa);color:var(--cream)}
+.note{color:#cdb79c;font-size:.9rem}
+.score{display:flex;align-items:flex-end;gap:22px;flex-wrap:wrap;margin-top:12px}
+.score .f{font-size:5.5rem;color:var(--crust)}
+.quotes{display:grid;gap:16px;margin-top:26px}
+.quotes blockquote{background:#fff;border-radius:20px;padding:22px;font:400 1.2rem/1.4 Fraunces}
+.quotes blockquote em{color:var(--crust)}
+.quotes cite{display:block;margin-top:10px;font:500 .8rem Figtree;color:#8a7260;font-style:normal}
+.visit{display:grid;gap:28px}
+.visit dl{display:grid;gap:16px}
+.visit dt{font:600 .72rem Figtree;letter-spacing:.14em;text-transform:uppercase;color:#8a7260}
+.visit dd{font-size:1.15rem}
+footer{padding:36px 0 120px;color:#8a7260;font-size:.85rem;border-top:1px solid #e9dac2}
+.bb{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1.5fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fbf3e6ee;backdrop-filter:blur(8px);border-top:1px solid #e9dac2}
+.bb a{text-align:center;padding:14px;border-radius:99px;font-weight:600;text-decoration:none;border:1px solid var(--cocoa)}
+.bb a.w{background:var(--cocoa);color:var(--cream)}
+@media(min-width:860px){
+ .ch{left:7vw;bottom:15vh}.prog{left:7vw;right:7vw;bottom:8vh}
+ .item{flex-basis:300px}.shelf{margin:26px 0 0;padding:10px 0 24px}
+ .quotes{grid-template-columns:1fr 1fr}.visit{grid-template-columns:1fr 1fr}
+ .bb{display:none}footer{padding-bottom:36px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}[data-split] .w>span,.rv{transform:none;opacity:1}}
+</style>
+</head>
+<body>
+<div id="pre" aria-hidden="true"><div><div class="cup"><i></i><i></i><i></i></div><div class="f">Café <em>y</em> Chocolate</div></div></div>
+<nav id="nav"><a class="logo f" href="#top">Café <em>y</em> Chocolate</a><a class="cta" href="#encargo">Encargar</a></nav>
+<main id="top">
+<div id="stage"><div class="pin">
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="ch on" id="c0"><span class="lbl">Cafetería y obrador · Torre de Benagalbón</span><h1 class="f">Café <em>y</em><br>Chocolate</h1><p>Desayunos, croissants y palmeras recién hechas en Pueblo Lago.</p></div>
+ <div class="ch"><span class="lbl">01 · La masa</span><h2 class="f">Todo empieza <em>en frío</em></h2><p>Harina, mantequilla y paciencia, antes de que abra la puerta.</p></div>
+ <div class="ch"><span class="lbl">02 · Las capas</span><h2 class="f">Doblar, estirar, <em>repetir</em></h2><p>Capa a capa, hasta que el hojaldre tiene dónde crujir.</p></div>
+ <div class="ch"><span class="lbl">03 · El horno</span><h2 class="f">Del blanco <em>al dorado</em></h2><p>Unos minutos de horno y el barrio entero huele a desayuno.</p></div>
+ <div class="ch"><span class="lbl">04 · El café</span><h2 class="f">Y ahora, <em>siéntate</em></h2><p>Un café, algo dulce y la mañana ya va bien.</p></div>
+ <div class="prog" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+</div></div>
+
+<section id="vitrina"><div class="wrap">
+ <span class="lbl">En la vitrina</span>
+ <h2 class="big f" data-split>Lo que más se pide</h2>
+ <p class="rv" style="max-width:34em;color:#6b5444">Lo que más nombran los clientes en sus reseñas. El resto de la vitrina, cuando nos lo cuentes.</p>
+ <div class="shelf">
+  <article class="item rv"><div class="art" style="background:radial-gradient(circle at 50% 55%,#b8d48f,#9bbf6a 45%,#e9f0d8 46%)"><svg width="120" height="120" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 20c-24 0-40 14-40 34 0 14 10 22 22 22-6-8-6-18 0-24 8-8 18-4 18 6 0-10 10-14 18-6 6 6 6 16 0 24 12 0 22-8 22-22 0-20-16-34-40-34z" fill="#e3a752" stroke="#9c6428" stroke-width="3"/><path d="M60 26v40" stroke="#9c6428" stroke-width="3"/></svg></div><h3>Palmera de pistacho</h3><p>La que más sale en las reseñas.</p><span class="pr">[PRECIO]</span></article>
+  <article class="item rv"><div class="art" style="background:radial-gradient(circle at 50% 55%,#f6d99a,#f2c46d 45%,#fbeed2 46%)"><svg width="130" height="100" viewBox="0 0 130 100" aria-hidden="true"><path d="M10 70C20 30 45 18 65 18s45 12 55 52c-14 6-28-2-34-10-6 10-14 14-21 14s-15-4-21-14c-6 8-20 16-34 10z" fill="#d8913f" stroke="#8f5622" stroke-width="3"/><path d="M44 30l8 44M86 30l-8 44M65 20v52" stroke="#8f5622" stroke-width="3"/></svg></div><h3>Croissant</h3><p>De mantequilla, del obrador.</p><span class="pr">[PRECIO]</span></article>
+  <article class="item rv"><div class="art" style="background:radial-gradient(circle at 50% 55%,#6b4532,#4a2c1d 45%,#efe2cf 46%)"><svg width="110" height="110" viewBox="0 0 110 110" aria-hidden="true"><path d="M25 45h52v24a26 26 0 0 1-52 0z" fill="#fbf3e6" stroke="#2b1a12" stroke-width="3"/><path d="M77 52h8a10 10 0 0 1 0 20h-9" fill="none" stroke="#2b1a12" stroke-width="3"/><ellipse cx="51" cy="47" rx="24" ry="5" fill="#7a4a2c"/></svg></div><h3>Café</h3><p>Para acompañar lo dulce.</p><span class="pr">[PRECIO]</span></article>
+  <article class="item rv"><div class="art" style="background:repeating-linear-gradient(45deg,#f4e7d3 0 12px,#efe0c8 12px 24px)"><span class="lbl">[FOTO]</span></div><h3>Desayunos y más</h3><p>Tostadas, bocadillos y tés: [PENDIENTE].</p><span class="pr">[PRECIO]</span></article>
+ </div>
+</div></section>
+
+<section id="encargo"><div class="wrap">
+ <span class="lbl">Encarga para mañana</span>
+ <h2 class="big f" data-split>Que no se acaben antes de llegar</h2>
+ <p class="note rv">Elige y te sale el mensaje hecho para mandarlo por WhatsApp.</p>
+ <div class="order">
+  <div class="row" data-k="Palmeras de pistacho"><div><b>Palmera de pistacho</b><small>[PRECIO]</small></div><div class="qty"><button type="button" aria-label="Quitar">−</button><span>0</span><button type="button" aria-label="Añadir">+</button></div></div>
+  <div class="row" data-k="Croissants"><div><b>Croissant</b><small>[PRECIO]</small></div><div class="qty"><button type="button" aria-label="Quitar">−</button><span>0</span><button type="button" aria-label="Añadir">+</button></div></div>
+  <div><p class="note" style="margin:6px 0 10px">¿Cuándo pasas?</p><div class="when"><button type="button" aria-pressed="true">Mañana temprano</button><button type="button" aria-pressed="false">Mañana a media mañana</button><button type="button" aria-pressed="false">Para el fin de semana</button></div></div>
+  <a class="btn" id="sendWa" href="https://wa.me/34673694431" target="_blank" rel="noopener">Enviar encargo por WhatsApp →</a>
+ </div>
+</div></section>
+
+<section id="opiniones"><div class="wrap">
+ <span class="lbl">En Google</span>
+ <div class="score rv"><span class="f">4,5</span><p>de media, con más de 200 opiniones<br><span class="note" style="color:#8a7260">nota y número exactos [CONFIRMAR en la ficha]</span></p></div>
+ <div class="quotes"><blockquote class="rv">Lo que más repiten las reseñas: las <em>palmeras de pistacho</em> y los croissants.<cite>Resumen de opiniones · [aquí va una reseña real con nombre]</cite></blockquote><blockquote class="rv">[Reseña real de Google 2]<cite>[Nombre]</cite></blockquote></div>
+</div></section>
+
+<section id="visita" style="background:var(--paper)"><div class="wrap visit">
+ <div><span class="lbl">Ven a vernos</span><h2 class="big f" data-split>En Pueblo Lago</h2><a class="btn dark" href="https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20y%20Chocolate%20Torre%20de%20Benagalb%C3%B3n" target="_blank" rel="noopener">Cómo llegar →</a></div>
+ <dl class="rv">
+  <div><dt>Dirección</dt><dd>Calle Albatros, 1 · Urb. Pueblo Lago<br>Torre de Benagalbón</dd></div>
+  <div><dt>Teléfono / WhatsApp</dt><dd><a href="tel:+34673694431">673 69 44 31</a> <span class="note" style="color:#8a7260">[CONFIRMAR]</span></dd></div>
+  <div><dt>Horario</dt><dd>[PENDIENTE]</dd></div>
+ </dl>
+</div></section>
+</main>
+<footer><div class="wrap">Café y Chocolate · Torre de Benagalbón · Propuesta de Marejada Estudio</div></footer>
+<div class="bb"><a href="tel:+34673694431">Llamar</a><a class="w" href="#encargo">Encargar</a></div>
+<script>(function(){
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;window.__RM=RM;
+var pre=document.getElementById('pre');if(pre){setTimeout(function(){pre.classList.add('out')},RM?100:1500)}
+document.querySelectorAll('[data-split]').forEach(function(el){el.innerHTML=el.textContent.trim().split(/\s+/).map(function(w,i){return '<span class="w"><span style="transition-delay:'+(i*60)+'ms">'+w+'</span></span>'}).join(' ')});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('[data-split],.rv').forEach(function(el){io.observe(el)});
+var nav=document.getElementById('nav'),ly=0;
+addEventListener('scroll',function(){var y=scrollY;if(nav)nav.classList.toggle('hide',y>ly&&y>200);ly=y},{passive:true});
+var st=document.getElementById('stage'),chs=[].slice.call(document.querySelectorAll('.ch')),th=[.06,.3,.55,.8],dots=document.querySelectorAll('.prog b');
+window.__P=0;window.__idx=0;
+function upd(){var r=st.getBoundingClientRect();var P=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));window.__P=P;
+ var idx=0;th.forEach(function(t,i){if(P>=t)idx=i+1});window.__idx=idx;chs.forEach(function(c,i){c.classList.toggle('on',i===idx)});
+ dots.forEach(function(b,i){var a=i?th[i-1]:0,z=th[i];b.style.transform='scaleX('+Math.min(1,Math.max(0,(P-a)/(z-a)))+')'});
+ if(window.__onP)window.__onP(P,idx)}
+addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+window.__gl=function(fs,extra){var cv=document.getElementById('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:false});if(!gl){cv.remove();return}
+ function sh(t,s){var o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ var pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}'));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.remove();return}
+ gl.useProgram(pr);var b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ var lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ var U={};['R','T','P','C'].forEach(function(n){U[n]=gl.getUniformLocation(pr,n)});
+ function rs(){var d=Math.min(devicePixelRatio||1,1.5);cv.width=innerWidth*d;cv.height=innerHeight*d;gl.viewport(0,0,cv.width,cv.height)}
+ rs();addEventListener('resize',rs);var sp=0;
+ function fr(now){sp+=(window.__P-sp)*.08;gl.uniform2f(U.R,cv.width,cv.height);gl.uniform1f(U.T,RM?0.:now/1000);gl.uniform1f(U.P,sp);var c=window.__col||[1,1,1];gl.uniform3f(U.C,c[0],c[1],c[2]);gl.drawArrays(gl.TRIANGLES,0,3);requestAnimationFrame(fr)}
+ requestAnimationFrame(fr)};
+})();
+</script>
+<script>
+(function(){
+var q={},when='Mañana temprano';
+document.querySelectorAll('.row').forEach(function(r){var s=r.querySelector('span'),k=r.dataset.k;q[k]=0;var b=r.querySelectorAll('button');
+ b[0].onclick=function(){q[k]=Math.max(0,q[k]-1);s.textContent=q[k];msg()};b[1].onclick=function(){q[k]++;s.textContent=q[k];msg()}});
+var wb=document.querySelectorAll('.when button');wb.forEach(function(b){b.onclick=function(){wb.forEach(function(x){x.setAttribute('aria-pressed',x===b)});when=b.textContent;msg()}});
+function msg(){var it=Object.keys(q).filter(function(k){return q[k]}).map(function(k){return q[k]+' × '+k.toLowerCase()});
+ var t='¡Hola! Quería hacer un encargo'+(it.length?': '+it.join(' y ')+'.':'.')+'\nPaso: '+when.toLowerCase()+'. ¿Me lo podéis guardar?';
+ document.getElementById('sendWa').href='https://wa.me/34673694431?text='+encodeURIComponent(t)}
+msg();
+window.__gl(['precision highp float;uniform vec2 R;uniform float T,P;',
+'float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}',
+'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}',
+'void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/R.y;',
+'float layers=mix(3.,26.,smoothstep(.05,.5,P));',
+'float bake=smoothstep(.45,.78,P);float cof=smoothstep(.8,1.,P);',
+'float w=n(vec2(uv.x*1.6,T*.05))*.25+sin(uv.x*2.+T*.3)*.06;',
+'float y=uv.y+w*(1.-cof)+.1*sin(uv.x*3.1+T*.2)*P;',
+'float f=fract(y*layers*.5);float sheet=smoothstep(0.,.08,f)*smoothstep(1.,.75,f);',
+'float puff=1.+.6*bake*n(vec2(uv.x*6.,y*layers));',
+'vec3 dough=mix(vec3(.93,.86,.74),vec3(.98,.93,.84),sheet);',
+'vec3 baked=mix(vec3(.55,.29,.1),vec3(.93,.64,.28),sheet*puff*.8);',
+'vec3 butter=vec3(.96,.8,.45);',
+'vec3 c=mix(dough,butter,(1.-sheet)*.55*(1.-bake));c=mix(c,baked,bake);',
+'float lit=.65+.35*(sheet)+.25*n(uv*8.+T*.1);c*=lit;',
+'vec3 coffee=mix(vec3(.17,.1,.07),vec3(.36,.2,.12),.5+.5*sin(length(uv-vec2(.2,0.))*30.-T*1.5)*exp(-length(uv)*1.5));',
+'float swirl=smoothstep(.0,.6,n(uv*3.+vec2(T*.1,0.))+.3*sin(atan(uv.y,uv.x)*3.+length(uv)*10.-T));',
+'coffee=mix(coffee,vec3(.82,.66,.48),swirl*.35);',
+'c=mix(c,coffee,cof);',
+'float steam=0.;for(int i=0;i<3;i++){float fi=float(i);vec2 s=uv-vec2(-.25+fi*.25,-.1);s.x+=.05*sin(s.y*8.-T*1.5+fi);steam+=exp(-abs(s.x)*40.)*smoothstep(-.1,.5,s.y)*smoothstep(.7,.2,s.y);}',
+'c+=steam*.18*cof;',
+'c*=1.-.45*length(uv*vec2(.7,1.));',
+'c=mix(c,c*vec3(.55,.42,.36),.35);',
+'gl_FragColor=vec4(c,1.);}'].join('\n'));
+})();
+</script>
+<!-- chat:inicio -->
+<script>window.MAREJADA_CHAT={"nombre": "Café y Chocolate", "direccion": "Calle Albatros, 1 (Urb. Pueblo Lago), Torre de Benagalbón, Rincón de la Victoria", "maps": "https://www.google.com/maps/search/?api=1&query=Café%20y%20Chocolate%20Torre%20de%20Benagalbón,%20Rincón%20de%20la%20Victoria", "wa": "34673694431", "tel": "673 69 44 31", "corto": "la cafetería", "tipo": "cafeteria", "color": {"accent": "#c9873e", "ink": "#2b1a12", "paper": "#fbf3e6"}, "servicios": [["Palmera de pistacho", ""], ["Croissant", ""], ["Café y desayunos", ""]]};</script>
+<script src="chat.js" defer></script>
+<!-- chat:fin -->
+</body>
+</html>
