@@ -81,19 +81,19 @@ Genera `<slug>-movil.mp4` (vertical, para WhatsApp) y `<slug>-escritorio.mp4`. R
 Si no hay móvil: 👉 [Abrir su Instagram/Facebook](<url>) y pega esto:
 > <mensaje>
 ```
-Reglas del mensaje al negocio (pedido de David, 11 dic: «que no parezca un robot, que hable un chaval que quiere venderle algo que necesitan mucho, pero con simpatía»):
-- **Voz de chaval cercano**: «¡Buenas!» o «¡Hola!», «Soy David, de Marejada Estudio», tuteo (o vosotros si es un equipo), expresiones normales («que es una pasada», «si os mola», «me parecía una pena»). Escrito como un WhatsApp de verdad, nada de frases de anuncio ni de plantilla.
+Reglas del mensaje al negocio (pedido de David, 11 dic: «que no parezca que vengo de una empresa a vender, sino un chaval que está empezando algo y les ofrece algo que necesitan»):
+- **Un chaval, no una empresa**: «¡Buenas! Soy David» y «estoy empezando a hacer webs para negocios de la zona». Sin nombre de empresa, sin «nuestros servicios», sin tono comercial. Tuteo (o vosotros si es un equipo).
 - **Algo suyo y real primero**: lo que repiten sus reseñas, su nota, su especialidad. Un halago sincero y concreto.
-- **El «lo necesitas», con cariño**: una frase que diga lo que le falta HOY y sea verdad comprobada (no tiene web, no sale su teléfono, solo está en Booksy, no se puede encargar…). Dicho como una pena, no como una amenaza.
-- **El enlace con gancho**: «Así que te he hecho una web» + lo más chulo en pocas palabras (se pinta la uña, crecen las pestañas, encargas por WhatsApp) + enlace.
-- **Cierre ligero**: «Si te gusta, me paso un día y te la enseño, sin compromiso.» Sin precio en el primer mensaje.
+- **Lo que le falta, con cariño**: una frase verdadera y comprobada (no tiene web, no sale su teléfono, solo está en Booksy, no se puede encargar…), dicha como «me dio pena», nunca como amenaza.
+- **La web como detalle**: «así que te he hecho una» + lo más chulo en pocas palabras + enlace. Que suene a ilusión por enseñarla («me haría ilusión saber qué te parece»).
+- **Cierre ligero**: «Si te gusta, me paso y te la enseño, sin compromiso.» Sin precio en el primer mensaje.
 - **Largo**: 3–5 frases. Hasta 2 emojis.
-- **Sin inventar nada**: ni cifras de clientes perdidos, ni visitas que no han pasado, ni garantías sin confirmar. Si no está comprobado, no se dice.
+- **Sin inventar nada**: ni edad, ni que es su primera web, ni que vive en el pueblo, ni cifras de clientes perdidos, ni visitas que no han pasado. Si no está comprobado, no se dice.
 
 Ejemplo del tono:
-> ¡Buenas! Soy David, de Marejada Estudio 👋 Os escribo porque he visto que la gente habla maravillas de vuestras palmeras de pistacho, y me ha dado pena que si alguien os busca en Google no os salga una web. Así que os he hecho una, con botón para encargar por WhatsApp y todo: <enlace>. Echadle un vistazo y me decís. Si os mola, me paso a por un café y os la enseño 😊
+> ¡Buenas! Soy David, estoy empezando a hacer webs para negocios de la zona 👋 Vi que la gente habla maravillas de vuestras palmeras de pistacho y me dio pena que no tengáis web, así que os he hecho una, con botón para encargar por WhatsApp y todo: <enlace>. Me haría ilusión saber qué os parece. Si os gusta, me paso y os la enseño, sin compromiso 😊
 
-**Seguimiento (si no contesta en 2 días)**: una o dos frases, simpáticas y sin reproche, con un pequeño gancho nuevo. Por ejemplo: «¡Buenas otra vez! ¿Os dio tiempo a mirar la web? Sin prisa, eh, pero creo que os puede venir genial para los encargos 🙂» Nunca más de un seguimiento.
+**Seguimiento (si no contesta en 2 días)**: una o dos frases, simpáticas y sin reproche. Por ejemplo: «¡Buenas otra vez! ¿Os dio tiempo a ver la web? Sin prisa, eh, me hace ilusión saber qué os parece 🙂» Nunca más de un seguimiento.
 
 **Chuleta para la visita** (una línea por negocio en la entrega): qué enseñarle primero (su nombre y su nota en la portada, y pulsar el botón de reservar delante de él) y la objeción más probable con su respuesta. Objeciones habituales: «ya tengo Instagram» → Instagram no sale cuando alguien busca en Google, la web sí, y se enlazan; «no tengo tiempo» → yo lo hago todo, tú solo contestas los WhatsApp que entran; «es caro» → 50 €/mes es menos que lo que deja un cliente nuevo al mes, y sin permanencia. Cierre en la visita: «¿La publico esta semana con tus fotos?»
 Prohibido: inventar cifras («pierdes el 70 % de clientes»), amenazar con que el negocio va a cerrar, o prometer posiciones en Google. La urgencia sale de hechos reales (sus reseñas, cómo busca la gente, la competencia de su zona que ya tiene web). Si no tiene ni móvil ni redes, una sola línea: «Llama al <teléfono> y pídele un WhatsApp para mandarle el vídeo».
