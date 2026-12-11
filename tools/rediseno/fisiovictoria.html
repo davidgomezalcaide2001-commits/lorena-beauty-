@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- rediseno -->
+{{HEAD}}
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+{{CSS}}
+:root{--w:#fff;--mist:#eef5f4;--mist2:#dcebe9;--teal:#0e766f;--teal-d:#0a5853;--ink:#0d2628;--mute:#5b6f70;--line:#dde7e6;--sans:'Plus Jakarta Sans',system-ui,sans-serif;--it:'Instrument Serif',Georgia,serif;--pad:clamp(20px,5vw,64px)}
+body{background:var(--w);color:var(--ink);font:400 16px/1.65 var(--sans)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.it{font-family:var(--it);font-style:italic;font-weight:400;color:var(--teal);letter-spacing:0}
+.pill{display:inline-flex;align-items:center;gap:8px;font:600 12px/1 var(--sans);letter-spacing:.04em;color:var(--teal);background:var(--mist);padding:8px 12px;border-radius:99px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:14px;font:700 15px/1 var(--sans);text-decoration:none;transition:background .25s,transform .25s,box-shadow .25s}
+.btn--t{background:var(--teal);color:#fff;box-shadow:0 10px 24px -12px rgba(14,118,111,.7)}.btn--t:hover{background:var(--teal-d);transform:translateY(-1px)}
+.btn--l{background:var(--mist);color:var(--ink)}.btn--l:hover{background:var(--mist2)}
+/* top + nav */
+.top{background:var(--ink);color:#cfe1df;font-size:13px}
+.top .wrap{display:flex;justify-content:space-between;gap:12px;height:38px;align-items:center}
+.top a{color:#fff;font-weight:600;text-decoration:none}
+.nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+.nav.solid{border-color:var(--line)}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font:800 20px/1 var(--sans);text-decoration:none;letter-spacing:-.02em}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--teal);display:grid;place-items:center;color:#fff;font:700 17px/1 var(--sans);font-style:normal}
+.nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0}.nav ul a{text-decoration:none;font-weight:500;font-size:15px;color:var(--mute)}.nav ul a:hover{color:var(--ink)}
+.nav .btn{min-height:44px;padding:0 18px;font-size:14px}
+/* hero */
+.hero{padding:clamp(40px,6vw,80px) 0 clamp(60px,8vw,100px)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.hero h1{font:800 clamp(44px,5.3vw,78px)/1 var(--sans);letter-spacing:-.045em;margin:22px 0 22px}
+.hero h1 .it{font-size:1.08em}
+.hero .l{font-size:18px;color:var(--mute);max-width:42ch;margin:0 0 30px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;font-size:14px;color:var(--mute)}
+.trust b{display:block;font:800 26px/1.1 var(--sans);color:var(--ink);letter-spacing:-.03em}
+.himg{position:relative}
+.himg .ph{border-radius:28px;aspect-ratio:5/5.4}
+.himg .ph img{animation:fade 1.4s ease both}
+@keyframes fade{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
+.float{position:absolute;left:-26px;bottom:34px;z-index:3;background:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 24px 50px -20px rgba(13,38,40,.35);display:flex;gap:14px;align-items:center;animation:pop .9s cubic-bezier(.2,.9,.3,1.3) both .8s}
+.float b{font:800 30px/1 var(--sans);letter-spacing:-.03em}
+.float small{display:block;font-size:12px;color:var(--mute);line-height:1.3}
+.float .st{color:#f2a900;font-size:13px;letter-spacing:2px}
+@keyframes pop{from{opacity:0;transform:translateY(20px) scale(.9)}to{opacity:1;transform:none}}
+.status{font-weight:600;color:var(--ink)}.status::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#c9483b;margin-right:8px}.status.open::before{background:#1f9d6b}
+/* dónde te duele */
+.zona{background:var(--mist);border-radius:32px;margin:0 clamp(10px,2vw,24px);padding:clamp(60px,8vw,110px) 0}
+.h2{font:800 clamp(36px,4.6vw,64px)/1.02 var(--sans);letter-spacing:-.04em;margin:16px 0 0}
+.zona .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:center;margin-top:50px}
+.body{position:relative;max-width:340px;margin:0 auto;width:100%}
+.body svg{width:100%;height:auto}
+.body .sil{fill:#fff;stroke:#bcd3d1;stroke-width:2}
+.dot{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:0;background:transparent;cursor:pointer;display:grid;place-items:center}
+.dot::before{content:"";width:16px;height:16px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 6px rgba(14,118,111,.18);transition:transform .3s}
+.dot::after{content:"";position:absolute;inset:6px;border-radius:50%;border:2px solid var(--teal);opacity:0;animation:ping 2.2s ease-out infinite}
+.dot[aria-pressed="true"]::before{transform:scale(1.35);background:var(--ink)}
+@keyframes ping{0%{transform:scale(.5);opacity:.8}100%{transform:scale(1.5);opacity:0}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chips button{font:600 14px/1 var(--sans);padding:12px 16px;border-radius:99px;border:1.5px solid var(--mist2);background:#fff;color:var(--ink);cursor:pointer;transition:.25s}
+.chips button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.panel{background:#fff;border-radius:22px;padding:clamp(24px,3vw,36px);box-shadow:0 30px 60px -40px rgba(13,38,40,.35);min-height:250px}
+.panel h3{font:800 28px/1.1 var(--sans);letter-spacing:-.03em;margin:0 0 10px}
+.panel p{color:var(--mute);margin:0 0 20px}
+.panel .svc{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:18px;border-top:1px solid var(--line)}
+.panel .svc span{font-size:14px;color:var(--mute)}.panel .svc b{color:var(--ink);display:block;font-size:16px}
+.fade-in{animation:fi .45s ease both}@keyframes fi{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+/* método */
+.sec{padding:clamp(80px,10vw,140px) 0}
+.metodo{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.paso{border:1px solid var(--line);border-radius:22px;padding:30px;position:relative;overflow:hidden}
+.paso .n{font:800 14px/1 var(--sans);color:var(--teal);background:var(--mist);width:38px;height:38px;border-radius:12px;display:grid;place-items:center}
+.paso h3{font:800 24px/1.15 var(--sans);letter-spacing:-.03em;margin:26px 0 8px}
+.paso p{margin:0;color:var(--mute);font-size:15px}
+/* servicios */
+.svs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
+.sv{border-radius:22px;background:var(--mist);overflow:hidden;display:flex;flex-direction:column}
+.sv .ph{aspect-ratio:4/3.3}
+.sv .ph.none{display:grid;place-items:center;background:linear-gradient(135deg,var(--mist2),var(--mist));font:400 italic 64px/1 var(--it);color:var(--teal)}
+.sv div.c{padding:22px;display:flex;flex-direction:column;flex:1}
+.sv h3{font:800 19px/1.2 var(--sans);letter-spacing:-.02em;margin:0 0 6px}
+.sv p{margin:0 0 16px;color:var(--mute);font-size:14px}
+.sv .m{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mute)}
+.sv button{font:700 13px/1 var(--sans);color:var(--teal);background:#fff;border:0;border-radius:10px;padding:10px 12px;cursor:pointer}
+.sv button:hover{background:var(--teal);color:#fff}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+/* visita */
+.visit{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,4vw,50px);margin-top:50px}
+.vcard{border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3vw,40px)}
+.vcard h3{font:700 13px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 14px}
+.vcard p.big{font:800 26px/1.25 var(--sans);letter-spacing:-.03em;margin:0 0 12px}
+.lk{font-weight:700;color:var(--teal);text-underline-offset:4px}
+.vimg{border-radius:24px;aspect-ratio:16/9;margin-top:18px}
+.end{background:var(--ink);color:#fff;border-radius:32px 32px 0 0;padding:clamp(80px,10vw,140px) 0 40px}
+.end .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:end}
+.end h2{font:800 clamp(40px,6vw,84px)/1 var(--sans);letter-spacing:-.045em;margin:0}.end h2 .it{color:#7fd6cc}
+.end .ctas{justify-content:flex-end}
+.end .btn--l{background:rgba(255,255,255,.1);color:#fff}
+.foot{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:80px;font-size:13px;opacity:.6}
+.mbar{background:rgba(255,255,255,.95);box-shadow:0 10px 30px -10px rgba(13,38,40,.35)}.mbar a{color:var(--ink)}.mbar a:first-child{background:var(--teal);color:#fff}
+@media (max-width:980px){.svs{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){
+  .nav ul,.top .hide{display:none}
+  .hero .wrap,.zona .grid,.visit,.end .wrap{grid-template-columns:1fr}.float{left:12px}
+  .metodo{grid-template-columns:1fr}.end .ctas{justify-content:flex-start}
+}
+@media (max-width:520px){.svs{grid-template-columns:1fr}.body{max-width:260px}}
+</style>
+</head>
+<body>
+<span class="proposal">Propuesta de Marejada Estudio</span>
+<div class="top"><div class="wrap"><span class="hide">Calle Ronda, 13 · Rincón de la Victoria</span><span>Cita: <a href="tel:+34644548289">644 54 82 89</a></span></div></div>
+<header class="nav" data-nav><div class="wrap">
+  <a class="logo" href="#top"><i>+</i>FisioVictoria</a>
+  <ul><li><a href="#zona">¿Dónde te duele?</a></li><li><a href="#servicios">Tratamientos</a></li><li><a href="#visita">Centro</a></li></ul>
+  <a class="btn btn--t" href="https://wa.me/34644548289" data-reservar>Pedir cita</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="pill">Fisioterapia · Rincón de la Victoria</span>
+    <h1>Vuelve a moverte <span class="it">a gusto.</span></h1>
+    <p class="l">Fisioterapia con atención personalizada en Calle Ronda: deportiva, de mandíbula (ATM) y también a domicilio.</p>
+    <div class="ctas"><a class="btn btn--t" href="https://wa.me/34644548289" data-reservar data-servicio="primera">Reservar primera visita</a><a class="btn btn--l" href="#zona">¿Dónde te duele? ↓</a></div>
+    <div class="trust"><div><b>4,9</b>en Google</div><div><b>125</b>opiniones</div><div style="align-self:end"><span class="status" data-status>Cita por WhatsApp</span></div></div>
+  </div>
+  <div class="himg">
+    <figure class="ph"><img src="img/sala.jpg" alt="Sala de fisioterapia luminosa con camilla y material de ejercicio (imagen de ejemplo)" width="1264" height="848" fetchpriority="high"><span class="ej">Imagen de ejemplo</span></figure>
+    <div class="float"><b>4,9</b><div><span class="st" aria-hidden="true">★★★★★</span><small>125 opiniones<br>en Google</small></div></div>
+  </div>
+</div></section>
+
+<section class="zona" id="zona"><div class="wrap">
+  <span class="pill" data-reveal>Empieza por aquí</span>
+  <h2 class="h2" data-reveal>¿Dónde te <span class="it">duele?</span></h2>
+  <div class="grid">
+    <div class="body" data-reveal>
+      <svg viewBox="0 0 200 420" aria-hidden="true"><path class="sil" d="M100 12c17 0 29 13 29 30s-12 32-29 32-29-15-29-32 12-30 29-30zm-22 66h44c22 0 36 12 40 32l12 92c2 12-14 16-17 4l-13-74-4 2v98l6 160c1 14-18 16-20 2l-18-150h-4l-18 150c-2 14-21 12-20-2l6-160v-98l-4-2-13 74c-3 12-19 8-17-4l12-92c4-20 18-32 40-32z"/></svg>
+      <button class="dot" style="left:50%;top:19%" type="button" data-z="cuello" aria-label="Cuello y mandíbula"></button>
+      <button class="dot" style="left:30%;top:25%" type="button" data-z="hombro" aria-label="Hombro"></button>
+      <button class="dot" style="left:50%;top:40%" type="button" data-z="espalda" aria-label="Espalda"></button>
+      <button class="dot" style="left:39%;top:76%" type="button" data-z="rodilla" aria-label="Rodilla"></button>
+    </div>
+    <div data-reveal data-delay="120">
+      <div class="chips" role="group" aria-label="Zona">
+        <button type="button" data-z="cuello" aria-pressed="true">Mandíbula y cuello</button>
+        <button type="button" data-z="hombro" aria-pressed="false">Hombro</button>
+        <button type="button" data-z="espalda" aria-pressed="false">Espalda</button>
+        <button type="button" data-z="rodilla" aria-pressed="false">Rodilla y deporte</button>
+      </div>
+      <div class="panel" id="panel" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <span class="pill" data-reveal>Cómo trabajamos</span>
+  <h2 class="h2" data-reveal>Tres pasos, <span class="it">sin prisas.</span></h2>
+  <div class="metodo">
+    <div class="paso" data-reveal><span class="n">01</span><h3>Valorar</h3><p>En la primera visita vemos qué te pasa y desde cuándo.</p></div>
+    <div class="paso" data-reveal data-delay="100"><span class="n">02</span><h3>Tratar</h3><p>Tratamiento adaptado a ti, con atención personalizada.</p></div>
+    <div class="paso" data-reveal data-delay="200"><span class="n">03</span><h3>Que no vuelva</h3><p>Pautas y ejercicios para seguir en casa.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="servicios" style="padding-top:0"><div class="wrap">
+  <span class="pill" data-reveal>Tratamientos</span>
+  <h2 class="h2" data-reveal>Lo que podemos <span class="it">hacer por ti.</span></h2>
+  <div class="svs">
+    <article class="sv" data-reveal><figure class="ph"><img src="img/sala.jpg" alt="Camilla en la sala de tratamiento (imagen de ejemplo)" width="1264" height="848" loading="lazy" style="object-position:60% 50%"><span class="ej">Imagen de ejemplo</span></figure><div class="c"><h3>Primera visita</h3><p>Valoración y primer tratamiento.</p><div class="m"><span>60 min · desde 35 €*</span><button type="button" data-reservar data-servicio="primera">Reservar</button></div></div></article>
+    <article class="sv" data-reveal data-delay="80"><figure class="ph"><img src="img/rodilla.jpg" alt="Rodilla con vendaje neuromuscular en camilla (imagen de ejemplo)" width="928" height="1152" loading="lazy"><span class="ej">Imagen de ejemplo</span></figure><div class="c"><h3>Fisioterapia deportiva</h3><p>Lesiones y recuperación.</p><div class="m"><span>Precio a confirmar</span><button type="button" data-reservar data-servicio="deportiva">Reservar</button></div></div></article>
+    <article class="sv" data-reveal data-delay="160"><figure class="ph"><img src="img/hombro.jpg" alt="Fisioterapeuta tratando el hombro de una paciente (imagen de ejemplo)" width="928" height="1152" loading="lazy" style="object-position:50% 30%"><span class="ej">Imagen de ejemplo</span></figure><div class="c"><h3>Fisioterapia de ATM</h3><p>Mandíbula y zona cervical.</p><div class="m"><span>45 min</span><button type="button" data-reservar data-servicio="atm">Reservar</button></div></div></article>
+    <article class="sv" data-reveal data-delay="240"><div class="ph none" aria-hidden="true">a casa</div><div class="c"><h3>A domicilio</h3><p>Si no puedes desplazarte, vamos a tu casa.</p><div class="m"><span>Precio a confirmar</span><button type="button" data-reservar data-servicio="domicilio">Reservar</button></div></div></article>
+  </div>
+  <p class="note">* Primera visita desde 35 € según directorio (a confirmar). Resto de precios [PENDIENTE].</p>
+</div></section>
+
+<section class="sec" id="visita" style="padding-top:0"><div class="wrap">
+  <span class="pill" data-reveal>El centro</span>
+  <h2 class="h2" data-reveal>En pleno <span class="it">Rincón.</span></h2>
+  <div class="visit">
+    <div data-reveal>
+      <div class="vcard"><h3>Dirección</h3><p class="big">Calle Ronda, 13 (Edif. Ronda)<br>29730 Rincón de la Victoria</p><a class="lk" href="https://www.google.com/maps/search/?api=1&query=FisioVictoria%20Calle%20Ronda%2013%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Cómo llegar →</a></div>
+      <figure class="ph vimg"><img src="img/sala.jpg" alt="Sala de fisioterapia (imagen de ejemplo)" width="1264" height="848" loading="lazy" data-par=".05"><span class="ej">Imagen de ejemplo</span></figure>
+    </div>
+    <div class="vcard" data-reveal data-delay="120"><h3>Cita y horario</h3><p class="big"><a href="tel:+34644548289" style="text-decoration:none">644 54 82 89</a></p><p style="color:var(--mute);margin:0 0 18px">Teléfono y WhatsApp</p><!-- HORARIO: pendiente de confirmar -->{{HOURS}}<p style="color:var(--mute);font-size:14px;margin-top:14px">Domingo cerrado.</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer class="end"><div class="wrap">
+  <h2 data-reveal>Cuéntanos qué te pasa. <span class="it">Te ayudamos.</span></h2>
+  <div class="ctas"><a class="btn btn--t" href="https://wa.me/34644548289" data-reservar>Pedir cita</a><a class="btn btn--l" href="tel:+34644548289">Llamar</a></div>
+  <div class="foot"><span>FisioVictoria · Calle Ronda, 13 · Rincón de la Victoria</span><span>Web de propuesta · fotos de ejemplo</span></div>
+</div></footer>
+
+<nav class="mbar" aria-label="Acciones rápidas"><a href="https://wa.me/34644548289" data-reservar>Pedir cita</a><a href="tel:+34644548289">Llamar</a><a href="https://www.google.com/maps/search/?api=1&query=FisioVictoria%20Calle%20Ronda%2013%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Llegar</a></nav>
+<script>
+{{JS}}
+(() => {
+  const Z = {
+    cuello: ['Mandíbula y cuello', 'Dolor al masticar, chasquidos, tensión en la mandíbula o en la zona cervical. En FisioVictoria tratan la ATM (articulación de la mandíbula).', 'atm', 'Fisioterapia de ATM', '45 min'],
+    hombro: ['Hombro', 'Molestias al levantar el brazo, rigidez o dolor tras el deporte o el trabajo. Lo valoramos en la primera visita.', 'primera', 'Primera visita', '60 min · desde 35 € (a confirmar)'],
+    espalda: ['Espalda', 'Lumbares, dorsales, contracturas o esa tensión que no se va. Empezamos con una valoración y un primer tratamiento.', 'primera', 'Primera visita', '60 min · desde 35 € (a confirmar)'],
+    rodilla: ['Rodilla y deporte', 'Lesiones deportivas, sobrecargas o una vuelta a entrenar sin miedo. Fisioterapia deportiva adaptada a tu caso.', 'deportiva', 'Fisioterapia deportiva', 'Precio a confirmar']
+  };
+  const panel = document.getElementById('panel'), btns = [...document.querySelectorAll('[data-z]')];
+  const set = z => { const [t, p, id, n, m] = Z[z];
+    panel.innerHTML = `<div class="fade-in"><h3>${t}</h3><p>${p}</p><div class="svc"><span><b>${n}</b>${m}</span><a class="btn btn--t" href="https://wa.me/34644548289" data-reservar data-servicio="${id}">Reservar</a></div></div>`;
+    btns.forEach(b => b.setAttribute('aria-pressed', b.dataset.z === z)); };
+  btns.forEach(b => b.addEventListener('click', () => set(b.dataset.z))); set('cuello');
+})();
+</script>
+{{TAIL}}
+</body>
+</html>

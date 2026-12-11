@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- rediseno -->
+{{HEAD}}
+<meta name="theme-color" content="#0f0f0f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+{{CSS}}
+:root{--k:#0f0f0f;--k2:#1a1a1a;--w:#f3f1ee;--g:#8c8984;--line:rgba(243,241,238,.14);--hair:#b8834f;--serif:'Bodoni Moda',Didot,serif;--sans:'Inter',system-ui,sans-serif;--pad:clamp(20px,5vw,80px)}
+body{background:var(--k);color:var(--w);font:300 16px/1.7 var(--sans)}
+.wrap{max-width:1400px;margin:0 auto;padding:0 var(--pad)}
+.cap{font:500 11px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 30px;font:500 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:1px solid var(--w);transition:background .4s,color .4s}
+.btn--w{background:var(--w);color:var(--k)}.btn--w:hover{background:var(--hair);border-color:var(--hair);color:var(--w)}
+.btn--o:hover{background:var(--w);color:var(--k)}
+.nav{position:fixed;inset:0 0 auto;z-index:60;mix-blend-mode:difference;transition:transform .5s}
+.nav.is-hidden{transform:translateY(-100%)}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;height:84px}
+.nav a{text-decoration:none;color:#fff}
+.mark{font:400 italic 26px/1 var(--serif)}
+.nav ul{display:flex;gap:40px;list-style:none;margin:0;padding:0;font:500 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:100svh}
+.hero__t{display:flex;flex-direction:column;justify-content:flex-end;padding:120px var(--pad) clamp(40px,6vw,80px)}
+.hero h1{font:400 clamp(72px,11vw,180px)/.86 var(--serif);letter-spacing:-.04em;margin:28px 0 34px}
+.hero h1 i{display:block;font-style:italic;padding-left:.6em}
+.hero h1 span{display:block;overflow:hidden}.hero h1 span>*{display:block;animation:rise 1.4s cubic-bezier(.2,.8,.2,1) both}.hero h1 span:nth-child(2)>*{animation-delay:.15s}
+@keyframes rise{from{transform:translateY(100%)}to{transform:none}}
+.hero p.l{max-width:38ch;color:var(--g);margin:0 0 36px;font-size:17px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero__img{position:relative;min-height:70vh}
+.hero__img .ph{position:absolute;inset:0}
+.hero__img img{animation:zoom 2.4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes zoom{from{transform:scale(1.15);filter:grayscale(1) brightness(.6)}to{transform:none;filter:none}}
+.tag{position:absolute;left:24px;top:110px;z-index:2;writing-mode:vertical-rl;transform:rotate(180deg);font:500 11px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+.row{display:flex;gap:28px;flex-wrap:wrap;margin-top:44px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--g)}
+.row b{color:var(--w);font-weight:500}
+.status::before{content:"● ";color:#7d7a75}.status.open::before{color:#79c08a}
+/* manifiesto */
+.mani{padding:clamp(110px,16vw,240px) 0;text-align:center;background:var(--w);color:var(--k)}
+.mani p.q{font:400 clamp(44px,7.5vw,124px)/1 var(--serif);letter-spacing:-.035em;margin:24px auto 0;max-width:14ch}
+.mani p.q i{color:var(--hair)}
+.mani .cap{color:#77736d}
+/* galería */
+.gal{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(12px,2vw,24px);padding:clamp(80px,10vw,140px) 0}
+.gal .ph{border-radius:2px}
+.gal .a{aspect-ratio:3/2}.gal .b{aspect-ratio:4/5}
+.gal .b img{filter:grayscale(1)}
+.gal figcaption{position:absolute;left:18px;bottom:16px;z-index:2;font:500 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+/* servicios */
+.sv-h{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.sv-h h2{font:400 clamp(48px,6vw,96px)/.95 var(--serif);letter-spacing:-.035em;margin:16px 0 0}
+.sv{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.sv article{position:relative;padding:34px 26px 30px;border-right:1px solid var(--line);min-height:340px;display:flex;flex-direction:column;transition:background .5s,color .5s;overflow:hidden}
+.sv article:last-child{border-right:0}
+.sv article:hover{background:var(--w);color:var(--k)}
+.sv .n{font:400 italic 64px/1 var(--serif);color:var(--hair)}
+.sv h3{font:400 30px/1.05 var(--serif);margin:auto 0 12px;letter-spacing:-.02em}
+.sv p{margin:0 0 22px;font-size:14px;color:var(--g)}
+.sv button{align-self:flex-start;background:none;border:0;border-bottom:1px solid currentColor;color:inherit;font:500 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;padding:0 0 6px;cursor:pointer}
+.note{font-size:13px;color:var(--g);margin:22px 0 0}
+/* cita */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);padding:clamp(90px,12vw,170px) 0}
+.steps li{list-style:none;border-top:1px solid var(--w);padding-top:22px}
+.steps b{display:block;font:400 clamp(28px,3vw,40px)/1.1 var(--serif);margin:12px 0 10px}
+.steps p{margin:0;color:var(--g);font-size:15px}
+.steps ol{display:contents}
+/* banda imagen */
+.band{position:relative;height:clamp(380px,62vw,760px)}
+.band .ph{position:absolute;inset:0}
+.band img{filter:grayscale(1) contrast(1.05)}
+.band .stars{position:absolute;inset:auto auto clamp(24px,5vw,60px) var(--pad);z-index:2}
+.band .stars b{display:block;font:400 clamp(80px,12vw,180px)/.8 var(--serif);letter-spacing:-.05em}
+.band .stars span{font-size:14px;color:rgba(255,255,255,.8)}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(0,0,0,.65))}
+/* visita */
+.visit{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:clamp(24px,4vw,60px);padding:clamp(90px,12vw,170px) 0}
+.visit h2{font:400 clamp(44px,5vw,76px)/.95 var(--serif);letter-spacing:-.035em;margin:0}
+.visit h3{margin:0 0 16px}
+.visit p{font:400 24px/1.35 var(--serif);margin:0 0 14px}
+.visit a.lk{font:500 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;text-underline-offset:6px}
+.end{background:var(--w);color:var(--k);padding:clamp(90px,13vw,190px) 0 40px}
+.end h2{font:400 clamp(64px,12vw,200px)/.85 var(--serif);letter-spacing:-.05em;margin:0 0 50px}
+.end h2 i{color:var(--hair)}
+.end .btn{border-color:var(--k)}.end .btn--w{background:var(--k);color:var(--w)}.end .btn--o{color:var(--k)}.end .btn--o:hover{background:var(--k);color:var(--w)}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:120px;font-size:12px;color:#77736d;letter-spacing:.06em}
+.mbar{background:rgba(15,15,15,.9);border:1px solid var(--line)}.mbar a{color:var(--w)}.mbar a:first-child{background:var(--w);color:var(--k)}
+@media (max-width:900px){
+  .nav ul{display:none}
+  .hero{grid-template-columns:1fr}.hero__img{order:-1;min-height:62svh}.hero__t{padding-top:36px}
+  .gal{grid-template-columns:1fr}
+  .sv{grid-template-columns:1fr 1fr}.sv article{min-height:260px;border-bottom:1px solid var(--line)}.sv article:nth-child(2n){border-right:0}
+  .steps,.visit{grid-template-columns:1fr}
+}
+@media (max-width:520px){.sv{grid-template-columns:1fr}.sv article{border-right:0;min-height:0}.sv h3{margin-top:28px}}
+</style>
+</head>
+<body>
+<span class="proposal">Propuesta de Marejada Estudio</span>
+<header class="nav" data-nav><div class="wrap">
+  <a class="mark" href="#top">Desi Muñoz</a>
+  <ul><li><a href="#servicios">Servicios</a></li><li><a href="#cita">Tu cita</a></li><li><a href="#visita">Estudio</a></li></ul>
+  <a href="https://wa.me/34697887247" data-reservar style="font:500 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase">Reservar</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero__t">
+    <p class="cap">Hair stylist · La Cala del Moral</p>
+    <h1><span><span>Desi</span></span><span><i>Muñoz</i></span></h1>
+    <p class="l">Corte, color y mechas pensados para ti. Primero te escuchamos; después, las tijeras.</p>
+    <div class="ctas"><a class="btn btn--w" href="https://wa.me/34697887247" data-reservar>Reservar cita</a><a class="btn btn--o" href="tel:+34697887247">697 88 72 47</a></div>
+    <div class="row"><span><b>5★</b> en reseñas de directorios</span><span>Av. de Málaga, 77</span><span class="status" data-status>Cita por WhatsApp</span></div>
+  </div>
+  <div class="hero__img">
+    <figure class="ph"><img src="img/melena.jpg" alt="Melena castaña con ondas y reflejos caramelo vista de espaldas (imagen de ejemplo)" width="928" height="1152" fetchpriority="high" style="object-position:50% 30%"><span class="ej">Imagen de ejemplo</span></figure>
+    <span class="tag">Corte · Color · Mechas · Tratamientos</span>
+  </div>
+</section>
+
+<section class="mani">
+  <p class="cap" data-reveal>La forma de trabajar</p>
+  <p class="q" data-reveal>Escuchar primero, <i>cortar</i> después.</p>
+</section>
+
+<section class="wrap">
+  <div class="gal">
+    <figure class="ph a" data-reveal="clip"><img src="img/estudio.jpg" alt="Estudio de peluquería minimalista con un sillón frente al espejo (imagen de ejemplo)" width="1264" height="848" loading="lazy" data-par=".05"><figcaption>El estudio</figcaption><span class="ej">Imagen de ejemplo</span></figure>
+    <figure class="ph b" data-reveal="clip" data-delay="150"><img src="img/cepillo.jpg" alt="Manos de estilista dando forma a una melena con cepillo redondo (imagen de ejemplo)" width="928" height="1152" loading="lazy" data-par=".05"><figcaption>El oficio</figcaption><span class="ej">Imagen de ejemplo</span></figure>
+  </div>
+</section>
+
+<section class="wrap" id="servicios">
+  <div class="sv-h" data-reveal><div><p class="cap">Servicios</p><h2>Lo que hacemos.</h2></div><a class="btn btn--o" href="https://wa.me/34697887247" data-reservar>Pedir cita</a></div>
+  <div class="sv">
+    <article data-reveal><span class="n">01</span><h3>Corte y peinado</h3><p>Corte a medida y peinado.</p><button type="button" data-reservar data-servicio="corte">Reservar</button></article>
+    <article data-reveal data-delay="80"><span class="n">02</span><h3>Color</h3><p>Tinte y matices.</p><button type="button" data-reservar data-servicio="color">Reservar</button></article>
+    <article data-reveal data-delay="160"><span class="n">03</span><h3>Mechas</h3><p>Mechas y reflejos.</p><button type="button" data-reservar data-servicio="mechas">Reservar</button></article>
+    <article data-reveal data-delay="240"><span class="n">04</span><h3>Tratamientos</h3><p>Cuidado del cabello.</p><button type="button" data-reservar data-servicio="tratamiento">Reservar</button></article>
+  </div>
+  <p class="note">Servicios exactos y precios [PENDIENTE de confirmar con Desi].</p>
+</section>
+
+<section class="wrap" id="cita">
+  <ol class="steps">
+    <li data-reveal><span class="cap">Paso 01</span><b>Nos cuentas</b><p>Qué quieres, qué no te gusta y cómo te peinas en el día a día.</p></li>
+    <li data-reveal data-delay="100"><span class="cap">Paso 02</span><b>Te proponemos</b><p>Te decimos qué te va a quedar bien antes de empezar.</p></li>
+    <li data-reveal data-delay="200"><span class="cap">Paso 03</span><b>Sales lista</b><p>Y sabiendo cómo mantenerlo en casa.</p></li>
+  </ol>
+</section>
+
+<section class="band">
+  <figure class="ph"><img src="img/tijeras.jpg" alt="Tijeras de peluquería y peine sobre mármol en blanco y negro (imagen de ejemplo)" width="1264" height="848" loading="lazy" data-par=".06"><span class="ej" style="top:16px;bottom:auto">Imagen de ejemplo</span></figure>
+  <div class="stars" data-reveal><b>5★</b><span>Valoración en reseñas de directorios</span></div>
+</section>
+
+<section class="wrap" id="visita">
+  <div class="visit">
+    <h2 data-reveal>Ven al <i>estudio.</i></h2>
+    <div data-reveal data-delay="100"><h3 class="cap">Dirección</h3><p>Av. de Málaga, 77, local 1<br>29720 La Cala del Moral</p><a class="lk" href="https://www.google.com/maps/search/?api=1&query=Hair%20Stylist%20by%20Desi%20Mu%C3%B1oz%20La%20Cala%20del%20Moral" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <div data-reveal data-delay="200"><h3 class="cap">Horario</h3><!-- HORARIO: pendiente de confirmar -->{{HOURS}}<p style="font:300 14px/1.6 var(--sans);color:var(--g);margin-top:14px">Domingo cerrado.</p></div>
+  </div>
+</section>
+</main>
+
+<footer class="end"><div class="wrap">
+  <h2 data-reveal>Tu próximo <i>corte.</i></h2>
+  <div class="ctas"><a class="btn btn--w" href="https://wa.me/34697887247" data-reservar>Reservar por WhatsApp</a><a class="btn btn--o" href="tel:+34697887247">Llamar</a></div>
+  <div class="foot"><span>Hair Stylist by Desi Muñoz · Av. de Málaga, 77 · La Cala del Moral</span><span>Web de propuesta · fotos de ejemplo</span></div>
+</div></footer>
+
+<nav class="mbar" aria-label="Acciones rápidas"><a href="https://wa.me/34697887247" data-reservar>Reservar</a><a href="tel:+34697887247">Llamar</a><a href="https://www.google.com/maps/search/?api=1&query=Hair%20Stylist%20by%20Desi%20Mu%C3%B1oz%20La%20Cala%20del%20Moral" target="_blank" rel="noopener">Llegar</a></nav>
+<script>
+{{JS}}
+</script>
+{{TAIL}}
+</body>
+</html>

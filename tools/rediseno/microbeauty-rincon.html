@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- rediseno -->
+{{HEAD}}
+<meta name="theme-color" content="#f6f0e9">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+{{CSS}}
+:root{--iv:#f6f0e9;--iv2:#efe5da;--blush:#e8cbc0;--ch:#6d1d2b;--ink:#251a1a;--mute:#8a7b74;--disp:'Italiana',Didot,serif;--sans:'Jost',system-ui,sans-serif;--pad:clamp(20px,5vw,80px);--tint:#c99a8c}
+body{background:var(--iv);color:var(--ink);font:300 16px/1.75 var(--sans)}
+.wrap{max-width:1360px;margin:0 auto;padding:0 var(--pad)}
+.disp{font-family:var(--disp);font-weight:400;letter-spacing:.01em}
+.cap{font:400 11px/1 var(--sans);letter-spacing:.38em;text-transform:uppercase;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 34px;border-radius:99px;font:400 13px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;transition:background .5s,color .5s,border-color .5s;position:relative;overflow:hidden}
+.btn--c{background:var(--ch);color:var(--iv)}.btn--c:hover{background:var(--ink)}
+.btn--o{border:1px solid var(--ink)}.btn--o:hover{background:var(--ink);color:var(--iv)}
+.btn--c::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .8s}.btn--c:hover::after{left:130%}
+.nav{position:fixed;inset:0 0 auto;z-index:60;transition:background .5s,transform .5s}
+.nav.solid{background:rgba(246,240,233,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.nav.is-hidden{transform:translateY(-100%)}
+.nav .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:86px}
+.nav ul{display:flex;gap:34px;list-style:none;margin:0;padding:0}.nav ul a{text-decoration:none;font:400 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase}
+.nav .logo{font:400 28px/1 var(--disp);text-decoration:none;letter-spacing:.06em}
+.nav .r{justify-self:end;font:400 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;padding:120px 0 70px;overflow:hidden}
+.hero h1{position:relative;z-index:3;font:400 clamp(70px,15vw,250px)/.85 var(--disp);letter-spacing:-.01em;margin:0}
+.hero h1 span{display:block;animation:blur 1.8s cubic-bezier(.2,.8,.2,1) both}
+.hero h1 span:nth-child(2){animation-delay:.2s;color:var(--ch)}
+@keyframes blur{from{opacity:0;filter:blur(18px);letter-spacing:.2em}to{opacity:1;filter:none}}
+.oval{position:absolute;left:50%;top:50%;width:clamp(220px,24vw,360px);aspect-ratio:3/4.2;border-radius:999px;transform:translate(-50%,-46%);z-index:1;box-shadow:0 40px 80px -30px rgba(109,29,43,.4);animation:ov 1.6s cubic-bezier(.7,0,.2,1) both .5s}
+@keyframes ov{from{clip-path:inset(50% 0 50% 0 round 999px)}to{clip-path:inset(0 0 0 0 round 999px)}}
+.oval::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.35) 50%,transparent 60%);background-size:250% 100%;animation:gloss 5s ease-in-out infinite 2s;z-index:1;pointer-events:none}
+@keyframes gloss{0%,60%{background-position:120% 0}100%{background-position:-120% 0}}
+.hero .bottom{position:absolute;left:0;right:0;bottom:34px;z-index:3}
+.hero .bottom .wrap{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.hero .bottom p{max-width:30ch;text-align:left;margin:0;font-size:15px}
+.status{font:400 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase}.status::before{content:"◆ ";color:var(--mute)}.status.open::before{color:#5a9a6d}
+/* intro */
+.sec{padding:clamp(90px,12vw,180px) 0}
+.intro{text-align:center;max-width:960px;margin:0 auto}
+.intro p.big{font:400 clamp(34px,4.4vw,66px)/1.12 var(--disp);margin:26px 0 0}
+.intro em{font-style:normal;color:var(--ch)}
+/* paleta */
+.pal{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,80px);align-items:center}
+.pal .ph{aspect-ratio:3/2;border-radius:6px}
+.pal h2{font:400 clamp(48px,6vw,96px)/.95 var(--disp);margin:20px 0 22px}
+.sw{display:flex;gap:12px;margin:30px 0 14px}
+.sw button{width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;background:var(--c);box-shadow:inset 0 -6px 12px rgba(0,0,0,.18),inset 0 6px 10px rgba(255,255,255,.35);transition:transform .35s}
+.sw button[aria-pressed="true"]{transform:scale(1.18);outline:1px solid var(--ink);outline-offset:4px}
+.nail{display:flex;align-items:center;gap:16px;margin-top:20px;font-size:14px;color:var(--mute)}
+.nail i{width:34px;height:48px;border-radius:17px 17px 12px 12px;background:var(--tint);box-shadow:inset 0 -8px 10px rgba(0,0,0,.18),inset 6px 6px 8px rgba(255,255,255,.45);transition:background .6s}
+/* servicios */
+.svc{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid rgba(37,26,26,.15)}
+.svc article{position:relative;padding:clamp(28px,4vw,52px) clamp(10px,2vw,30px);border-bottom:1px solid rgba(37,26,26,.15);overflow:hidden}
+.svc article:nth-child(odd){border-right:1px solid rgba(37,26,26,.15)}
+.svc article::after{content:"";position:absolute;top:0;left:-50%;width:30%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);transform:skewX(-18deg);transition:left 1s;pointer-events:none}
+.svc article:hover::after{left:130%}
+.svc .n{font:400 14px/1 var(--sans);letter-spacing:.3em;color:var(--mute)}
+.svc h3{font:400 clamp(36px,4vw,56px)/1 var(--disp);margin:18px 0 12px}
+.svc p{margin:0 0 22px;color:var(--mute);max-width:36ch}
+.svc .row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.svc button{background:none;border:0;border-bottom:1px solid var(--ch);color:var(--ch);font:400 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;padding:0 0 5px;cursor:pointer}
+.note{font-size:13px;color:var(--mute);text-align:center;margin-top:24px}
+/* galería */
+.gal{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:clamp(10px,1.6vw,22px);align-items:center}
+.gal .ph{border-radius:4px}
+.gal .a,.gal .c{aspect-ratio:3/4}.gal .b{aspect-ratio:3/4.4}
+.quote{text-align:center;padding:clamp(70px,9vw,130px) 0 0}
+.quote p{font:400 clamp(30px,3.6vw,52px)/1.2 var(--disp);max-width:24ch;margin:22px auto 0}
+/* visita */
+.visit{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,60px);text-align:center}
+.visit h3{margin:0 0 18px}
+.visit p.big{font:400 28px/1.3 var(--disp);margin:0 0 14px}
+.visit .hours{text-align:left}
+.lk{font:400 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;text-underline-offset:6px;color:var(--ch)}
+.end{background:var(--ch);color:var(--iv);padding:clamp(90px,13vw,190px) 0 40px;text-align:center}
+.end h2{font:400 clamp(60px,10vw,170px)/.9 var(--disp);margin:0 0 44px}
+.end .btn--c{background:var(--iv);color:var(--ch)}.end .btn--o{border-color:var(--iv)}.end .btn--o:hover{background:var(--iv);color:var(--ch)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:110px;font-size:12px;letter-spacing:.08em;opacity:.7}
+.mbar{background:rgba(246,240,233,.94);box-shadow:0 10px 30px -10px rgba(37,26,26,.3)}.mbar a{color:var(--ink);font-weight:400}.mbar a:first-child{background:var(--ch);color:var(--iv)}
+@media (max-width:900px){
+  .nav .wrap{grid-template-columns:1fr auto}.nav ul{display:none}
+  .pal,.visit{grid-template-columns:1fr}.svc{grid-template-columns:1fr}.svc article:nth-child(odd){border-right:0}
+  .gal{grid-template-columns:1fr 1fr}.gal .b{grid-column:1/-1;grid-row:1;aspect-ratio:4/3}
+  .hero h1{font-size:27vw}.oval{width:46vw;transform:translate(-50%,-44%)}.hero .bottom p{display:none}.hero .bottom .btn{display:none}
+}
+</style>
+</head>
+<body>
+<span class="proposal">Propuesta de Marejada Estudio</span>
+<header class="nav" data-nav><div class="wrap">
+  <ul><li><a href="#servicios">Servicios</a></li><li><a href="#paleta">Paleta</a></li><li><a href="#visita">Estudio</a></li></ul>
+  <a class="logo" href="#top">Microbeauty</a>
+  <a class="r" href="https://wa.me/34626479309" data-reservar>Reservar</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <h1><span>Micro</span><span>beauty</span></h1>
+  <figure class="ph oval"><img src="img/manos.jpg" alt="Manos con uñas de gel en tono nude sobre seda marfil (imagen de ejemplo)" width="928" height="1152" fetchpriority="high"><span class="ej" style="right:50%;transform:translateX(50%);top:16px;bottom:auto">Imagen de ejemplo</span></figure>
+  <div class="bottom"><div class="wrap">
+    <p>Uñas de gel, manicura, pedicura y estética en La Cala del Moral.</p>
+    <span class="status" data-status>Cita por WhatsApp</span>
+    <a class="btn btn--c" href="https://wa.me/34626479309" data-reservar data-servicio="gel">Reservar cita</a>
+  </div></div>
+</section>
+
+<section class="sec"><div class="wrap intro">
+  <span class="cap" data-reveal>Nail studio · La Cala del Moral</span>
+  <p class="big" data-reveal>Un estudio pequeño en la Calle Acebuche donde lo que más destacan sus clientas son <em>las uñas de gel.</em></p>
+</div></section>
+
+<section class="sec" id="paleta" style="padding-top:0"><div class="wrap pal">
+  <figure class="ph" data-reveal="clip"><img src="img/esmaltes.jpg" alt="Fila de esmaltes en tonos nude, rosa y cereza (imagen de ejemplo)" width="1264" height="848" loading="lazy" data-par=".05"><span class="ej">Imagen de ejemplo</span></figure>
+  <div data-reveal data-delay="120">
+    <span class="cap">Elige tu tono</span>
+    <h2>Tu color, <br>tu momento.</h2>
+    <p style="color:var(--mute);max-width:40ch">Prueba un tono y tráelo pensado a tu cita. La carta de colores real del estudio [PENDIENTE].</p>
+    <div class="sw" role="group" aria-label="Tonos">
+      <button type="button" style="--c:#e9cfc2" data-t="#e9cfc2" data-n="Nude" aria-label="Nude" aria-pressed="false"></button>
+      <button type="button" style="--c:#c99a8c" data-t="#c99a8c" data-n="Rosa palo" aria-label="Rosa palo" aria-pressed="true"></button>
+      <button type="button" style="--c:#8e5a63" data-t="#8e5a63" data-n="Malva" aria-label="Malva" aria-pressed="false"></button>
+      <button type="button" style="--c:#6d1d2b" data-t="#6d1d2b" data-n="Cereza" aria-label="Cereza" aria-pressed="false"></button>
+      <button type="button" style="--c:#2a1a22" data-t="#2a1a22" data-n="Noche" aria-label="Noche" aria-pressed="false"></button>
+    </div>
+    <div class="nail"><i aria-hidden="true"></i><span>Tono elegido: <b id="tn">Rosa palo</b></span></div>
+  </div>
+</div></section>
+
+<section class="sec" id="servicios" style="padding-top:0"><div class="wrap">
+  <div style="text-align:center;margin-bottom:60px"><span class="cap" data-reveal>Servicios</span><h2 class="disp" style="font-size:clamp(52px,7vw,110px);line-height:.95;margin:18px 0 0" data-reveal>La carta</h2></div>
+  <div class="svc">
+    <article data-reveal><span class="n">I</span><h3>Uñas de gel</h3><p>Esmaltado y construcción en gel.</p><div class="row"><span>90 min</span><button type="button" data-reservar data-servicio="gel">Reservar</button></div></article>
+    <article data-reveal data-delay="100"><span class="n">II</span><h3>Manicura</h3><p>Cuidado y esmaltado de manos.</p><div class="row"><span>45 min</span><button type="button" data-reservar data-servicio="mani">Reservar</button></div></article>
+    <article data-reveal><span class="n">III</span><h3>Pedicura</h3><p>Cuidado de pies y esmaltado.</p><div class="row"><span>60 min</span><button type="button" data-reservar data-servicio="pedi">Reservar</button></div></article>
+    <article data-reveal data-delay="100"><span class="n">IV</span><h3>Estética</h3><p>Otros tratamientos del estudio (a confirmar).</p><div class="row"><span>60 min</span><button type="button" data-reservar data-servicio="estetica">Reservar</button></div></article>
+  </div>
+  <p class="note">Precios y duración de cada servicio [PENDIENTE de confirmar con el estudio].</p>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+  <div class="gal">
+    <figure class="ph a" data-reveal="clip"><img src="img/manos.jpg" alt="Detalle de manicura nude (imagen de ejemplo)" width="928" height="1152" loading="lazy" style="object-position:60% 60%"><span class="ej">Imagen de ejemplo</span></figure>
+    <figure class="ph b" data-reveal="clip" data-delay="120"><img src="img/estudio.jpg" alt="Mesa de manicura con sillón rosa y espejo en arco (imagen de ejemplo)" width="928" height="1152" loading="lazy" data-par=".05"><span class="ej">Imagen de ejemplo</span></figure>
+    <figure class="ph c" data-reveal="clip" data-delay="240"><img src="img/esmaltes.jpg" alt="Esmaltes sobre piedra (imagen de ejemplo)" width="1264" height="848" loading="lazy" style="object-position:70% 50%"><span class="ej">Imagen de ejemplo</span></figure>
+  </div>
+  <div class="quote"><span class="cap" data-reveal>Calle Acebuche, 6</span><p data-reveal>Reserva tu hueco por WhatsApp y llega sin esperas.</p></div>
+</div></section>
+
+<section class="sec" id="visita" style="padding-top:0"><div class="wrap">
+  <div class="visit">
+    <div data-reveal><h3 class="cap">Estudio</h3><p class="big">Calle Acebuche, 6<br>La Cala del Moral</p><a class="lk" href="https://www.google.com/maps/search/?api=1&query=MicrobeautyRincon%20Calle%20Acebuche%206%20La%20Cala%20del%20Moral" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <div data-reveal data-delay="100"><h3 class="cap">Cita</h3><p class="big">626 47 93 09</p><a class="lk" href="https://wa.me/34626479309">WhatsApp</a></div>
+    <div data-reveal data-delay="200"><h3 class="cap">Horario</h3><!-- HORARIO: pendiente de confirmar -->{{HOURS}}</div>
+  </div>
+</div></section>
+</main>
+
+<footer class="end"><div class="wrap">
+  <span class="cap" style="color:rgba(246,240,233,.65)">Microbeauty Rincón</span>
+  <h2 data-reveal>Tus manos, <br>en buenas manos.</h2>
+  <div class="ctas"><a class="btn btn--c" href="https://wa.me/34626479309" data-reservar>Reservar cita</a><a class="btn btn--o" href="tel:+34626479309">Llamar</a></div>
+  <div class="foot"><span>MicrobeautyRincon · Calle Acebuche, 6 · La Cala del Moral</span><span>Web de propuesta · fotos de ejemplo</span></div>
+</div></footer>
+
+<nav class="mbar" aria-label="Acciones rápidas"><a href="https://wa.me/34626479309" data-reservar>Reservar</a><a href="tel:+34626479309">Llamar</a><a href="https://www.google.com/maps/search/?api=1&query=MicrobeautyRincon%20Calle%20Acebuche%206%20La%20Cala%20del%20Moral" target="_blank" rel="noopener">Llegar</a></nav>
+<script>
+{{JS}}
+(() => { const bs = [...document.querySelectorAll('.sw button')], tn = document.getElementById('tn');
+  bs.forEach(b => b.addEventListener('click', () => { document.documentElement.style.setProperty('--tint', b.dataset.t); tn.textContent = b.dataset.n; bs.forEach(x => x.setAttribute('aria-pressed', x === b)); })); })();
+</script>
+{{TAIL}}
+</body>
+</html>

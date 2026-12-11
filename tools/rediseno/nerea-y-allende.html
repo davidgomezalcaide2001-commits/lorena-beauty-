@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- rediseno -->
+{{HEAD}}
+<meta name="theme-color" content="#f3ebe1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+{{CSS}}
+:root{--bg:#f3ebe1;--paper:#faf5ee;--sand:#e7d6c3;--ink:#2b1d16;--mute:#7a6558;--terra:#b4552e;--terra-d:#8f3f1f;--serif:'Fraunces',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--pad:clamp(20px,5vw,72px)}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--sans)}
+.wrap{max-width:1320px;margin:0 auto;padding:0 var(--pad)}
+.serif{font-family:var(--serif);font-weight:300;letter-spacing:-.02em}
+em{font-style:italic;color:var(--terra)}
+.kick{font:600 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 26px;border-radius:99px;font:600 14px/1 var(--sans);text-decoration:none;border:1px solid var(--ink);transition:background .35s,color .35s,transform .35s}
+.btn--fill{background:var(--ink);color:var(--paper)}
+.btn--fill:hover{background:var(--terra);border-color:var(--terra)}
+.btn--line:hover{background:var(--ink);color:var(--paper)}
+.btn i{font-style:normal;transition:transform .35s}.btn:hover i{transform:translateX(4px)}
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:60;transition:background .4s,transform .5s,box-shadow .4s}
+.nav.solid{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(43,29,22,.08)}
+.nav.is-hidden{transform:translateY(-100%)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{font:400 22px/1 var(--serif);text-decoration:none;letter-spacing:-.01em}.logo em{font-weight:300}
+.nav ul{display:flex;gap:34px;list-style:none;margin:0;padding:0}.nav ul a{text-decoration:none;font-size:14px;font-weight:500;position:relative}
+.nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .4s}.nav ul a:hover::after{transform:scaleX(1);transform-origin:left}
+.nav .btn{min-height:42px;padding:0 20px}
+/* hero */
+.hero{padding:120px 0 60px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,5vw,90px);align-items:end}
+.hero h1{font:300 clamp(58px,9.4vw,150px)/.9 var(--serif);letter-spacing:-.045em;margin:26px 0 30px}
+.hero h1 span{display:block;overflow:hidden}.hero h1 span b{display:inline-block;font-weight:inherit;animation:up 1.3s cubic-bezier(.2,.8,.2,1) both}.hero h1 span:nth-child(2) b{animation-delay:.12s}
+@keyframes up{from{transform:translateY(105%)}to{transform:none}}
+.lede{max-width:44ch;font-size:clamp(16px,1.3vw,18px);color:var(--mute);margin:0 0 34px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.meta{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:44px;padding-top:24px;border-top:1px solid rgba(43,29,22,.14);font-size:14px}
+.meta b{font:400 30px/1 var(--serif);display:block;margin-bottom:6px}
+.status{display:inline-flex;align-items:center;gap:8px}.status::before{content:"";width:8px;height:8px;border-radius:50%;background:#c4472f}.status.open::before{background:#3f8f5a;box-shadow:0 0 0 4px rgba(63,143,90,.18)}
+.arch{aspect-ratio:4/5.4;border-radius:999px 999px 18px 18px;animation:archin 1.6s cubic-bezier(.7,0,.2,1) both .2s}
+@keyframes archin{from{clip-path:inset(100% 0 0 0 round 999px 999px 18px 18px)}to{clip-path:inset(0 0 0 0 round 999px 999px 18px 18px)}}
+.arch-cap{display:flex;justify-content:space-between;margin-top:14px;font-size:12px;color:var(--mute)}
+/* marquee */
+.marq{border-block:1px solid rgba(43,29,22,.14);overflow:hidden;padding:22px 0;margin-top:40px}
+.marq div{display:flex;gap:48px;width:max-content;animation:mq 38s linear infinite;font:300 italic clamp(26px,3vw,40px)/1 var(--serif)}
+.marq span::after{content:"✦";font-style:normal;font-size:.5em;color:var(--terra);margin-left:48px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* sección */
+.sec{padding:clamp(80px,11vw,160px) 0}
+.sec-h{display:grid;grid-template-columns:auto 1fr;gap:20px 40px;align-items:baseline;margin-bottom:clamp(40px,6vw,80px)}
+.sec-h .num{font:300 italic 20px/1 var(--serif);color:var(--terra)}
+.sec-h h2{font:300 clamp(40px,5.6vw,84px)/1 var(--serif);letter-spacing:-.035em;margin:0}
+/* duo */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,60px)}
+.duo article:nth-child(2){margin-top:clamp(40px,10vw,160px)}
+.duo .ph{aspect-ratio:4/5;border-radius:14px}
+.duo h3{font:300 clamp(34px,4vw,56px)/1 var(--serif);letter-spacing:-.03em;margin:26px 0 10px;display:flex;align-items:baseline;gap:16px}
+.duo h3 small{font:600 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.duo p{color:var(--mute);max-width:40ch;margin:0}
+/* carta de servicios */
+.carta{background:var(--paper);border-radius:28px;padding:clamp(28px,5vw,72px)}
+.carta ol{list-style:none;margin:0;padding:0;counter-reset:s}
+.carta li{display:grid;grid-template-columns:60px 1fr auto auto;gap:20px;align-items:center;padding:28px 0;border-bottom:1px solid rgba(43,29,22,.12);counter-increment:s}
+.carta li:last-child{border:0}
+.carta li::before{content:"0" counter(s);font:300 italic 18px/1 var(--serif);color:var(--terra)}
+.carta h3{font:400 clamp(24px,2.6vw,36px)/1.1 var(--serif);letter-spacing:-.02em;margin:0 0 6px}
+.carta p{margin:0;color:var(--mute);font-size:15px}
+.carta .t{font-size:13px;color:var(--mute);white-space:nowrap;text-align:right}.carta .t b{display:block;font:400 18px/1.2 var(--serif);color:var(--ink)}
+.res{font:600 13px/1 var(--sans);background:none;border:1px solid var(--ink);border-radius:99px;padding:12px 18px;cursor:pointer;color:var(--ink);transition:.3s}.res:hover{background:var(--ink);color:var(--paper)}
+.note{font-size:13px;color:var(--mute);margin:26px 0 0}
+/* nota */
+.score{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,80px);align-items:center}
+.score .big{font:300 clamp(120px,18vw,280px)/.8 var(--serif);letter-spacing:-.06em;color:var(--terra)}
+.score .big sup{font-size:.25em;color:var(--ink);letter-spacing:0;vertical-align:top;margin-left:6px}
+.score p{font:300 clamp(24px,2.8vw,40px)/1.2 var(--serif);letter-spacing:-.02em;margin:0;max-width:22ch}
+.stars{color:var(--terra);letter-spacing:4px;font-size:18px;margin-bottom:18px}
+.wide{aspect-ratio:21/9;border-radius:22px;margin-top:clamp(60px,8vw,110px)}
+/* visita */
+.visit{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(24px,4vw,60px)}
+.visit h3{font:600 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin:0 0 18px}
+.visit p{font:300 clamp(22px,2vw,28px)/1.3 var(--serif);margin:0 0 16px}
+.visit a.lk{font-weight:600;font-size:14px;text-underline-offset:4px}
+.end{background:var(--ink);color:var(--paper);border-radius:32px 32px 0 0;padding:clamp(80px,12vw,170px) 0 50px;text-align:center}
+.end h2{font:300 clamp(54px,9vw,140px)/.95 var(--serif);letter-spacing:-.045em;margin:0 0 40px}
+.end em{color:#e59a73}
+.end .btn{border-color:var(--paper)}.end .btn--fill{background:var(--paper);color:var(--ink)}.end .btn--fill:hover{background:#e59a73;border-color:#e59a73}.end .btn--line{color:var(--paper)}.end .btn--line:hover{background:var(--paper);color:var(--ink)}
+.end .ctas{justify-content:center}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:110px;padding-top:24px;border-top:1px solid rgba(250,245,238,.16);font-size:13px;opacity:.7}
+.mbar{background:rgba(43,29,22,.92)}.mbar a{color:var(--paper)}.mbar a:first-child{background:var(--terra)}
+@media (max-width:900px){
+  .nav ul{display:none}
+  .hero{padding-top:100px}.hero .wrap{grid-template-columns:1fr}.arch{max-width:420px;width:100%;justify-self:center;aspect-ratio:4/5}
+  .duo{grid-template-columns:1fr}.duo article:nth-child(2){margin-top:20px}
+  .carta li{grid-template-columns:36px 1fr;gap:8px 14px}.carta .t{grid-column:2;text-align:left}.carta .res{grid-column:2;justify-self:start}
+  .score{grid-template-columns:1fr}.visit{grid-template-columns:1fr}.wide{aspect-ratio:4/3}
+}
+</style>
+</head>
+<body>
+<span class="proposal">Propuesta de Marejada Estudio</span>
+<header class="nav" data-nav><div class="wrap">
+  <a class="logo" href="#top">Nerea <em>&amp;</em> Allende</a>
+  <ul><li><a href="#salon">El salón</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#visita">Visítanos</a></li></ul>
+  <a class="btn btn--fill" href="https://wa.me/34684140615" data-reservar>Reservar</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="kick">Salón de belleza unisex · La Cala del Moral</p>
+    <h1><span><b>Para ella.</b></span><span><b><em>Para él.</em></b></span></h1>
+    <p class="lede">Un salón de barrio en la Av. de Picasso para cortarte, darte color o ponerte a punto sin prisas. Pide cita y te guardamos el hueco.</p>
+    <div class="ctas"><a class="btn btn--fill" href="https://wa.me/34684140615" data-reservar>Reservar cita <i>→</i></a><a class="btn btn--line" href="tel:+34684140615">684 14 06 15</a></div>
+    <div class="meta">
+      <div><b>4,8</b>en Google</div>
+      <div><b>113</b>reseñas</div>
+      <div><b>♀ ♂</b>unisex</div>
+      <div style="align-self:end"><span class="status" data-status>Horario</span></div>
+    </div>
+  </div>
+  <div>
+    <figure class="ph arch"><img src="img/salon.jpg" alt="Interior de un salón de belleza en tonos terracota (imagen de ejemplo)" width="1264" height="848" fetchpriority="high" style="object-position:40% 50%"><span class="ej">Imagen de ejemplo</span></figure>
+    <div class="arch-cap"><span>Av. de Picasso, 3</span><span>La Cala del Moral</span></div>
+  </div>
+</div>
+<div class="marq" aria-hidden="true"><div><span>Corte y peinado</span><span>Caballero</span><span>Color y mechas</span><span>Belleza</span><span>Corte y peinado</span><span>Caballero</span><span>Color y mechas</span><span>Belleza</span></div></div>
+</section>
+
+<section class="sec" id="salon"><div class="wrap">
+  <div class="sec-h" data-reveal><span class="num">01</span><h2>Un mismo salón, <em>dos maneras</em> de salir guapo.</h2></div>
+  <div class="duo">
+    <article data-reveal>
+      <figure class="ph"><img src="img/color.jpg" alt="Cuenco de tinte y papel de aluminio sobre una encimera (imagen de ejemplo)" width="928" height="1152" loading="lazy" data-par=".05"><span class="ej">Imagen de ejemplo</span></figure>
+      <h3>Ella <small>Corte · color · mechas</small></h3>
+      <p>Corte y peinado a tu medida, color y mechas con tiempo para hacerlo bien, y servicios de belleza.</p>
+    </article>
+    <article data-reveal data-delay="120">
+      <figure class="ph"><img src="img/caballero.jpg" alt="Máquina, peine y toalla de barbero sobre un mostrador de madera (imagen de ejemplo)" width="928" height="1152" loading="lazy" data-par=".05"><span class="ej">Imagen de ejemplo</span></figure>
+      <h3>Él <small>Corte de caballero</small></h3>
+      <p>Corte de caballero en media hora, sin salir de La Cala, con cita para no esperar.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="sec" id="servicios" style="padding-top:0"><div class="wrap">
+  <div class="sec-h" data-reveal><span class="num">02</span><h2>La carta.</h2></div>
+  <div class="carta" data-reveal>
+    <ol>
+      <li><div><h3>Corte y peinado</h3><p>Para ella: corte, lavado y peinado a tu medida.</p></div><span class="t"><b>60 min</b>precio a confirmar</span><button class="res" type="button" data-reservar data-servicio="corte-ella">Reservar</button></li>
+      <li><div><h3>Corte de caballero</h3><p>Para él: corte clásico o actual.</p></div><span class="t"><b>30 min</b>precio a confirmar</span><button class="res" type="button" data-reservar data-servicio="corte-el">Reservar</button></li>
+      <li><div><h3>Color y mechas</h3><p>Tinte, mechas y matices.</p></div><span class="t"><b>120 min</b>precio a confirmar</span><button class="res" type="button" data-reservar data-servicio="color">Reservar</button></li>
+      <li><div><h3>Belleza</h3><p>Servicios de estética del salón (a confirmar).</p></div><span class="t"><b>60 min</b>precio a confirmar</span><button class="res" type="button" data-reservar data-servicio="estetica">Reservar</button></li>
+    </ol>
+  </div>
+  <p class="note">Precios [PENDIENTE de confirmar con el salón]. Solo efectivo, según su ficha (a confirmar).</p>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+  <div class="score" data-reveal>
+    <div class="big">4,8<sup>/5</sup></div>
+    <div><div class="stars" aria-hidden="true">★★★★★</div><p>Es la nota media que le dan <em>113 personas</em> en Google. La mejor carta de presentación es la de los vecinos.</p></div>
+  </div>
+  <figure class="ph wide" data-reveal="clip"><img src="img/salon.jpg" alt="Salón con ventana en arco y espejo redondo (imagen de ejemplo)" width="1264" height="848" loading="lazy" data-par=".06"><span class="ej">Imagen de ejemplo</span></figure>
+</div></section>
+
+<section class="sec" id="visita" style="padding-top:0"><div class="wrap">
+  <div class="sec-h" data-reveal><span class="num">03</span><h2>Ven a vernos.</h2></div>
+  <div class="visit">
+    <div data-reveal><h3>Dirección</h3><p>Av. de Picasso, 3<br>29720 La Cala del Moral</p><a class="lk" href="https://www.google.com/maps/search/?api=1&query=Sal%C3%B3n%20de%20belleza%20Nerea%20y%20Allende%20La%20Cala%20del%20Moral" target="_blank" rel="noopener">Abrir en Google Maps →</a></div>
+    <div data-reveal data-delay="100"><h3>Teléfono y WhatsApp</h3><p>684 14 06 15</p><a class="lk" href="https://wa.me/34684140615">Escribir por WhatsApp →</a></div>
+    <div data-reveal data-delay="200"><h3>Horario</h3><!-- HORARIO: datos de directorios, confirmar -->{{HOURS}}</div>
+  </div>
+</div></section>
+</main>
+
+<footer class="end"><div class="wrap">
+  <p class="kick" style="color:rgba(250,245,238,.6)">Cita previa</p>
+  <h2 data-reveal>¿Te hacemos <em>hueco?</em></h2>
+  <div class="ctas"><a class="btn btn--fill" href="https://wa.me/34684140615" data-reservar>Reservar cita <i>→</i></a><a class="btn btn--line" href="tel:+34684140615">Llamar</a></div>
+  <div class="foot"><span>Salón de belleza unisex Nerea y Allende · Av. de Picasso, 3 · La Cala del Moral</span><span>Web de propuesta · fotos de ejemplo</span></div>
+</div></footer>
+
+<nav class="mbar" aria-label="Acciones rápidas"><a href="https://wa.me/34684140615" data-reservar>Reservar</a><a href="tel:+34684140615">Llamar</a><a href="https://www.google.com/maps/search/?api=1&query=Sal%C3%B3n%20de%20belleza%20Nerea%20y%20Allende%20La%20Cala%20del%20Moral" target="_blank" rel="noopener">Cómo llegar</a></nav>
+<script>
+{{JS}}
+</script>
+{{TAIL}}
+</body>
+</html>

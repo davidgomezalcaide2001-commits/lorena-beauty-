@@ -18,6 +18,15 @@
 | 11 dic | calma-beauty-nails | a mano «calma» | Bodoni Moda + Jost | leche, nude y malva | uña WebGL que se pinta + selector de color en vivo | nail studios de autor |
 | 11 dic | rocio-perez-beauty | a mano «la mirada» | DM Serif Display + Sora | negro, rubor y oro rosa | pestañas WebGL que crecen y se rizan | lash studios de lujo |
 
+| 11 dic | nerea-y-allende | rediseño «revista» | Fraunces + Manrope | crema y terracota | foto en arco + carta numerada + nota 4,8 gigante · pinceladas: carta de moda, reserva siempre visible, prueba social grande | salones editoriales |
+| 11 dic | desi-munoz | rediseño «firma» | Bodoni Moda + Inter | negro, hueso y caramelo | el pelo es lo único con color + manifiesto · pinceladas: color solo en el pelo, galería antes que servicios, cita en 3 pasos | estilistas de autor |
+| 11 dic | taperia-bulevar | rediseño «ticket» | DM Serif Display + DM Sans + DM Mono | marino, mostaza y tomate | terraza a sangre + ticket + carta de papel con puntos guía · pinceladas: carta impresa, reservar en el primer pantallazo, cómo llegar concreto | tabernas con terraza |
+| 11 dic | fisiovictoria | rediseño «clínica» | Plus Jakarta Sans + Instrument Serif | blanco, bruma y teal | «¿Dónde te duele?» con cuerpo y zonas · pinceladas: selector por zona, método en 3 pasos, teléfono en la cabecera, rigor visual | clínicas modernas |
+| 11 dic | microbeauty-rincon | rediseño «lujo» | Italiana + Jost | marfil, rubor y cereza | óvalo con brillo + muestras de esmalte · pinceladas: Didot y aire, brillo especular, paleta interactiva (sin repetir la uña WebGL de Calma) | nail studios de lujo |
+| 11 dic | barberia-jaime-jimenez | rediseño «pizarra» | Anton + Archivo + Caveat | negro con grano, hueso y latón | sello giratorio + ritual en 4 pasos + pizarra · pinceladas: textura de oficio, carta corta, ritual paso a paso, WhatsApp directo | barberías clásicas |
+
+Rediseño del 11 dic: las 6 de plantilla se rehicieron una a una, con fotos de ejemplo generadas con IA y marcadas «Imagen de ejemplo» (se cambian por las del negocio cuando digan que sí). Fuente de cada rediseño en tools/rediseno/<slug>.html; se monta con `python3 tools/rediseno/build.py <slug>`.
+
 Las seis de arriba salieron de la plantilla: las próximas no pueden usar ni «amp» ni «firma» ni «día».
 
 ## Nivel mínimo desde el 9 dic (pedido de David: "que digan wow")
