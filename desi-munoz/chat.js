@@ -23,7 +23,9 @@
   var T = ({
     restaurante: { cita: 'reservar mesa', verbo: 'reservar', que: '¿Para qué día, a qué hora y cuántos seríais?' },
     cafeteria: { cita: 'hacer un encargo', verbo: 'encargar', que: '¿Qué te apetece encargar y para cuándo?' },
-    taller: { cita: 'pedir presupuesto', verbo: 'pedir presupuesto', que: '¿Qué moto es y qué le pasa?' },
+    taller: { cita: 'pedir presupuesto', verbo: 'pedir presupuesto', que: '¿Qué vehículo es y qué le pasa?' },
+    veterinaria: { cita: 'pedir cita', verbo: 'pedir cita', que: '¿Cómo se llama tu mascota, qué le pasa y qué día te viene bien?' },
+    gimnasio: { cita: 'apuntarte o probar una clase', verbo: 'apuntarte', que: '¿Qué te gustaría hacer y qué días te vienen bien?' },
     canina: { cita: 'pedir cita', verbo: 'pedir cita', que: '¿Cómo se llama tu perro, qué raza es y qué día te viene bien?' },
     fisio: { cita: 'pedir cita', verbo: 'pedir cita', que: '¿Qué te pasa y qué día te viene bien?' }
   })[C.tipo] || { cita: 'pedir cita', verbo: 'pedir cita', que: '¿Qué te quieres hacer y qué día te viene bien?' };
