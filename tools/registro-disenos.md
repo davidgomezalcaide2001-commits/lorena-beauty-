@@ -28,6 +28,7 @@
 | 11 dic | cafe-y-chocolate | rediseño «obrador» | Playfair Display + Work Sans | crema, mantequilla, cacao y pistacho | foto apilada con sello «la palmera» + oficio en 4 tiempos + encargo por WhatsApp · pinceladas: que dé hambre, encarga para mañana, oficio en 3 tiempos | obradores de barrio |
 | 11 dic | calma-beauty-nails | rediseño «respira» | Cormorant Garamond + Karla | leche, malva y salvia | círculo que respira + manchas de color en movimiento · pinceladas: neutros cálidos y serif fina, reserva en un toque (Booksy), duración y cuidado | salones-spa |
 | 12 dic | esquina-de-miguel | rediseño «diario de la lonja» | Abril Fatface + Libre Franklin + Courier Prime | papel de periódico, cobalto, limón | cabecera de periódico + cenefa de azulejo + oficio en 4 pasos sobre cobalto · pinceladas: portada con titular, pizarra de lonja semanal, «local pequeño: llama antes» | tabernas de pescaíto |
+| 12 dic | juethalma-estilismo-canino | rediseño «carnet de baño» | Gabarito + Atkinson Hyperlegible | arena, salvia, menta y tomate | foto en burbuja que respira + carnet del perro que se rellena en vivo y sale por WhatsApp · pinceladas: tono cercano y redondo, 4 pasos del baño, nota 5,0 gigante | peluquerías caninas modernas |
 
 Rediseño del 11 dic: las 6 de plantilla se rehicieron una a una, con fotos de ejemplo generadas con IA y marcadas «Imagen de ejemplo» (se cambian por las del negocio cuando digan que sí). Fuente de cada rediseño en tools/rediseno/<slug>.html; se monta con `python3 tools/rediseno/build.py <slug>`.
 

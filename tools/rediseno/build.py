@@ -60,6 +60,9 @@ for slug in sys.argv[1:]:
     if '/* RESERVAS' in src:
         r0 = src.rindex('<script', 0, src.index('/* RESERVAS')) if '<script>/* RESERVAS' not in src else src.index('<script>/* RESERVAS')
         parts.append(src[r0:src.index('reservas.js', r0)] + 'reservas.js" defer></script>')
+    elif 'window.MAREJADA_RESERVAS' in src:
+        r0 = src.rindex('<script', 0, src.index('window.MAREJADA_RESERVAS'))
+        parts.append(src[r0:src.index('reservas.js', r0)] + 'reservas.js" defer></script>')
     if '<!-- chat:inicio -->' in src:
         parts.append(src[src.index('<!-- chat:inicio -->'):src.index('<!-- chat:fin -->') + len('<!-- chat:fin -->')])
     tail = '\n'.join(parts)
