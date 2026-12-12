@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- rediseno -->
+<!-- tema: {"accent": "#0f5f6b", "ink": "#11262b", "paper": "#f5f8f8", "muted": "#4f6267", "card": "#ffffff", "r": "10px", "title": "600 26px/1.15 Spectral,Georgia,serif"} -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Clínica López & Cruzado · Fisioterapia en La Cala del Moral</title>
+<meta name="description" content="Clínica López & Cruzado, Av. Manuel Altolaguirre 27, La Cala del Moral. Fisioterapia de lunes a viernes de 9:00 a 21:00. Pide cita: 952 40 68 28.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "medicalSpecialty": "PhysicalTherapy", "name": "Clínica López & Cruzado", "telephone": "+34952406828", "address": {"@type": "PostalAddress", "streetAddress": "Av. Manuel Altolaguirre, 27", "addressLocality": "La Cala del Moral", "addressRegion": "Málaga", "postalCode": "29720", "addressCountry": "ES"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "21:00"}], "url": "https://clinica-lopez-cruzado.vercel.app"}</script>
+<meta name="theme-color" content="#0f3d47">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;1,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* base común de los rediseños (Marejada) */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.ph{position:relative;overflow:hidden;margin:0}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ej{position:absolute;right:10px;bottom:10px;z-index:2;font:600 9px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.42);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:6px 8px;border-radius:99px;pointer-events:none}
+.proposal{position:fixed;left:12px;bottom:12px;z-index:80;font:600 10px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:99px;background:rgba(255,255,255,.86);color:#222;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 12px rgba(0,0,0,.12)}
+.mbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:70;display:none;grid-template-columns:1.4fr 1fr 1fr;gap:6px;padding:6px;border-radius:18px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.mbar a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:13px;text-decoration:none;font-weight:600;font-size:14px}
+@media (max-width:820px){.mbar{display:grid}.proposal{display:none}body{padding-bottom:76px}}
+[data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+[data-reveal].in{opacity:1;transform:none}
+[data-reveal="clip"]{opacity:1;transform:none;clip-path:inset(0 0 100% 0);transition:clip-path 1.3s cubic-bezier(.7,0,.2,1)}
+[data-reveal="clip"].in{clip-path:inset(0 0 0 0)}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,currentColor 14%,transparent)}
+.hours li.today{font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}[data-reveal]{opacity:1;transform:none;clip-path:none}}
+.btn{white-space:nowrap;max-width:100%}
+@media (max-width:400px){.btn{padding-left:20px!important;padding-right:20px!important}}
+h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
+
+:root{--petrol:#0f3d47;--teal:#0f5f6b;--mint:#d7ece8;--mint2:#b8ddd6;--paper:#f5f8f8;--ink:#11262b;--mute:#4f6267;--line:rgba(17,38,43,.12);--disp:'Spectral',Georgia,serif;--sans:'Public Sans',system-ui,sans-serif;--pad:clamp(18px,4.5vw,64px)}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--sans)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--pad)}
+.k{display:inline-flex;align-items:center;gap:10px;font:600 13px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+.k::before{content:"";width:18px;height:2px;background:currentColor}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:10px;font:600 16px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:background .25s,transform .25s}
+.btn:hover{transform:translateY(-1px)}
+.btn--p{background:var(--teal);color:#fff}.btn--p:hover{background:var(--petrol)}
+.btn--l{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.nav{position:fixed;inset:0 0 auto;z-index:60;background:rgba(245,248,248,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s,transform .4s}
+.nav.solid{border-color:var(--line)}.nav.is-hidden{transform:translateY(-100%)}
+.nav .in{max-width:1200px;margin:0 auto;padding:0 var(--pad);height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:600 20px/1.1 var(--disp)}
+.brand i{width:36px;height:36px;border-radius:9px;background:var(--teal);color:#fff;display:grid;place-items:center;font:600 15px/1 var(--sans);font-style:normal}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}.nav ul a{text-decoration:none;font-weight:500;font-size:15px}
+.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media (max-width:860px){.nav ul,.nav .btn{display:none}}
+.hero{padding:clamp(110px,13vw,150px) 0 clamp(50px,7vw,90px)}
+.hero .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.hero h1{font:500 clamp(44px,6vw,84px)/1.04 var(--disp);letter-spacing:-.015em;margin:20px 0 22px}
+.hero h1 em{color:var(--teal)}
+.hero p{font-size:19px;color:var(--mute);max-width:42ch;margin:0 0 28px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:12px 34px;margin-top:34px}
+.facts div{font-size:14px;color:var(--mute)}.facts b{display:block;font:600 26px/1.2 var(--disp);color:var(--ink)}
+.status::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#c2553f;margin-right:8px;vertical-align:1px}.status.open::before{background:#2f9a6a}
+.shot{position:relative}
+.shot .ph{aspect-ratio:4/4.4;border-radius:18px}
+.card{position:absolute;left:-28px;bottom:28px;z-index:3;background:#fff;border-radius:14px;padding:16px 20px;box-shadow:0 24px 50px -24px rgba(15,61,71,.45);font-size:14px;color:var(--mute);max-width:240px}
+.card b{display:block;font:600 30px/1 var(--disp);color:var(--teal);margin-bottom:4px}
+/* mapa */
+.mapa{background:#fff;border-block:1px solid var(--line);padding:clamp(70px,9vw,120px) 0}
+.mapa .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,80px);align-items:center}
+.mapa h2,.como h2,.visita h2{font:500 clamp(34px,4.2vw,56px)/1.08 var(--disp);margin:14px 0 16px}
+.mapa p.lead{color:var(--mute);max-width:40ch}
+.body{position:relative;max-width:360px;margin:0 auto;width:100%}
+.body svg{width:100%;height:auto;display:block}
+.body .sil{fill:var(--mint)}
+.dot{cursor:pointer}
+.dot circle{fill:#fff;stroke:var(--teal);stroke-width:3;transition:fill .25s,r .25s}
+.dot.on circle,.dot:hover circle{fill:var(--teal)}
+.dot:focus-visible{outline:none}.dot:focus-visible circle{stroke-width:5}
+.zones{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.zones button{font:500 15px/1 var(--sans);padding:12px 16px;border-radius:99px;border:1px solid var(--line);background:var(--paper);cursor:pointer;color:var(--ink)}
+.zones button[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.zcard{border-radius:14px;background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.zcard h3{font:600 24px/1.2 var(--disp);margin:0 0 8px}
+.zcard p{margin:0 0 18px;color:var(--mute)}
+/* como */
+.como{padding:clamp(70px,9vw,120px) 0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px;counter-reset:s}
+.steps li{list-style:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px 26px}
+.steps li::before{counter-increment:s;content:"0" counter(s);display:block;font:500 44px/1 var(--disp);color:var(--mint2);margin-bottom:16px}
+.steps h3{font:600 22px/1.2 var(--disp);margin:0 0 8px}.steps p{margin:0;color:var(--mute);font-size:16px}
+.steps{padding:0}
+/* nota */
+.nota{background:var(--petrol);color:#eaf4f2;padding:clamp(70px,9vw,120px) 0}
+.nota .grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.nota .big{font:500 clamp(100px,14vw,200px)/.85 var(--disp);color:#fff}
+.nota .big small{font-size:.3em;color:var(--mint2)}
+.nota p{font-size:19px;max-width:42ch;color:#c4dcd8;margin:0 0 18px}
+.nota q{display:block;font:500 italic clamp(22px,2.4vw,30px)/1.35 var(--disp);color:#fff;quotes:"«" "»"}
+.nota .k{color:var(--mint2)}
+.visita{padding:clamp(70px,9vw,120px) 0}
+.visita .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(24px,4vw,56px)}
+.visita .ph{aspect-ratio:4/5;border-radius:16px}
+.lbl{display:block;font:600 13px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+.lk{font:600 28px/1.3 var(--disp);color:var(--ink);text-decoration:none}
+.end{background:#fff;border-top:1px solid var(--line);padding:clamp(70px,9vw,110px) 0 30px}
+.end h2{font:500 clamp(40px,6vw,80px)/1.04 var(--disp);margin:16px 0 28px;max-width:16ch}.end h2 em{color:var(--teal)}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:64px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+.mbar{background:rgba(255,255,255,.95);box-shadow:0 10px 30px -10px rgba(15,61,71,.35)}
+.mbar a{color:var(--ink)}.mbar a:first-child{background:var(--teal);color:#fff}
+@media (max-width:900px){.hero .grid,.mapa .grid,.visita .grid,.nota .grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.card{left:12px}.facts{grid-template-columns:repeat(2,auto)}}
+</style>
+</head>
+<body>
+<div class="proposal">Propuesta de Marejada Estudio</div>
+<header class="nav" data-nav><div class="in">
+  <a class="brand" href="#"><i>L&amp;C</i>Clínica López &amp; Cruzado</a>
+  <ul><li><a href="#mapa">¿Dónde te duele?</a></li><li><a href="#como">Primera visita</a></li><li><a href="#visita">Contacto</a></li></ul>
+  <a class="btn btn--p" href="tel:+34952406828" data-reservar>Pedir cita</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap grid">
+  <div>
+    <span class="k" data-reveal>Fisioterapia en La Cala del Moral</span>
+    <h1 data-reveal data-delay="80">Vuelve a moverte <em>sin pensar</em> en el dolor.</h1>
+    <p data-reveal data-delay="160">Valoramos qué te pasa, lo tratamos y te explicamos qué hacer en casa. De lunes a viernes, de 9:00 a 21:00, para que encaje con tu trabajo.</p>
+    <div class="ctas" data-reveal data-delay="220"><a class="btn btn--p" href="tel:+34952406828" data-reservar>Pedir cita</a><a class="btn btn--l" href="#mapa">¿Dónde te duele?</a></div>
+    <div class="facts" data-reveal data-delay="280">
+      <div><b>4,9</b>86 opiniones</div>
+      <div><b>9–21 h</b>lunes a viernes</div>
+      <div><span class="status" data-status>Horario</span></div>
+    </div>
+  </div>
+  <div class="shot">
+    <figure class="ph" data-reveal="clip"><img src="img/sala.jpg" alt="Sala de tratamiento luminosa con camilla" width="1264" height="848" style="object-position:40% 50%"><span class="ej">Imagen de ejemplo</span></figure>
+    <div class="card"><b>12 h</b>abierto cada día laborable: antes o después del trabajo.</div>
+  </div>
+</div></section>
+
+<section class="mapa" id="mapa"><div class="wrap grid">
+  <div class="body" data-reveal>
+    <svg viewBox="0 0 200 420" role="img" aria-label="Silueta con zonas del cuerpo">
+      <g class="sil"><circle cx="100" cy="40" r="26"/><rect x="88" y="62" width="24" height="18" rx="6"/><path d="M58 84h84q16 0 18 18l10 110q1 10-9 10h-6l-9-90-2 100-4 170q0 10-10 10h-6q-9 0-10-10l-6-150-6 150q-1 10-10 10h-6q-10 0-10-10l-4-170-2-100-9 90h-6q-10 0-9-10l10-110q2-18 18-18z"/></g>
+      <g class="dot" data-z="0" tabindex="0" role="button" aria-label="Cuello"><circle cx="100" cy="72" r="9"/></g>
+      <g class="dot" data-z="1" tabindex="0" role="button" aria-label="Hombro"><circle cx="64" cy="96" r="9"/></g>
+      <g class="dot" data-z="2" tabindex="0" role="button" aria-label="Espalda"><circle cx="100" cy="160" r="9"/></g>
+      <g class="dot" data-z="3" tabindex="0" role="button" aria-label="Rodilla"><circle cx="82" cy="320" r="9"/></g>
+      <g class="dot" data-z="4" tabindex="0" role="button" aria-label="Tobillo"><circle cx="120" cy="395" r="9"/></g>
+    </svg>
+  </div>
+  <div>
+    <span class="k">¿Dónde te duele?</span>
+    <h2 data-reveal>Toca la zona y te contamos cómo empezamos.</h2>
+    <p class="lead">Así llegas a la primera cita sabiendo qué va a pasar.</p>
+    <div class="zones" role="group" aria-label="Zonas"><button data-z="0">Cuello</button><button data-z="1">Hombro</button><button data-z="2">Espalda</button><button data-z="3">Rodilla</button><button data-z="4">Tobillo</button></div>
+    <div class="zcard" aria-live="polite"><h3 id="zh">Cuello</h3><p id="zp"></p><a class="btn btn--p" href="tel:+34952406828" data-reservar>Pedir cita para esto</a></div>
+  </div>
+</div></section>
+
+<section class="como" id="como"><div class="wrap">
+  <span class="k">Tu primera visita</span>
+  <h2 data-reveal>Tres pasos, sin sorpresas.</h2>
+  <ol class="steps">
+    <li data-reveal><h3>Nos cuentas</h3><p>Qué te pasa, desde cuándo y qué te lo empeora. Trae informes o pruebas si los tienes.</p></li>
+    <li data-reveal data-delay="100"><h3>Valoramos y tratamos</h3><p>Exploramos la zona y empezamos el tratamiento en la misma sesión.</p></li>
+    <li data-reveal data-delay="200"><h3>Te vas con un plan</h3><p>Sabes cuántas sesiones calculamos y qué ejercicios hacer en casa.</p></li>
+  </ol>
+</div></section>
+
+<section class="nota"><div class="wrap grid">
+  <div class="big" data-reveal>4,9<small> / 5</small></div>
+  <div><span class="k">Opiniones de pacientes</span>
+    <p style="margin-top:16px">Nota media de 86 opiniones publicadas.</p>
+    <q>[PENDIENTE: una reseña real de Google, copiada tal cual con su nombre]</q></div>
+</div></section>
+
+<section class="visita" id="visita"><div class="wrap grid">
+  <div><span class="k">Contacto</span><h2 data-reveal>Av. Manuel Altolaguirre, 27.</h2><p style="color:var(--mute);margin:0 0 24px">La Cala del Moral, Rincón de la Victoria.</p>
+    <a class="btn btn--p" href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica%20L%C3%B3pez%20Cruzado%20La%20Cala%20del%20Moral" target="_blank" rel="noopener">Cómo llegar</a></div>
+  <div data-reveal data-delay="100"><span class="lbl">Teléfono</span><a class="lk" href="tel:+34952406828">952 40 68 28</a><span class="lbl" style="margin-top:30px">Horario</span><ul class="hours" id="hours"><li data-d="1"><span>Lunes</span><span>9:00–21:00</span></li><li data-d="2"><span>Martes</span><span>9:00–21:00</span></li><li data-d="3"><span>Miércoles</span><span>9:00–21:00</span></li><li data-d="4"><span>Jueves</span><span>9:00–21:00</span></li><li data-d="5"><span>Viernes</span><span>9:00–21:00</span></li><li data-d="6"><span>Sábado</span><span>Cerrado</span></li><li data-d="0"><span>Domingo</span><span>Cerrado</span></li></ul></div>
+  <figure class="ph" data-reveal data-delay="180"><img src="img/manos.jpg" alt="Terapia manual en el hombro" width="928" height="1152" loading="lazy"><span class="ej">Imagen de ejemplo</span></figure>
+</div></section>
+</main>
+
+<footer class="end"><div class="wrap">
+  <span class="k">Clínica López &amp; Cruzado</span>
+  <h2 data-reveal>Cuanto antes lo miramos, <em>antes</em> se pasa.</h2>
+  <div class="ctas"><a class="btn btn--p" href="tel:+34952406828" data-reservar>Pedir cita</a><a class="btn btn--l" href="tel:+34952406828">Llamar al 952 40 68 28</a></div>
+  <div class="foot"><span>Clínica López &amp; Cruzado · Av. Manuel Altolaguirre, 27 · La Cala del Moral</span><span>Web de propuesta · fotos de ejemplo</span></div>
+</div></footer>
+
+<nav class="mbar" aria-label="Acciones rápidas"><a href="tel:+34952406828" data-reservar>Pedir cita</a><a href="tel:+34952406828">Llamar</a><a href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica%20L%C3%B3pez%20Cruzado%20La%20Cala%20del%20Moral" target="_blank" rel="noopener">Llegar</a></nav>
+<script>
+(() => {
+  const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+  const HOR = {"1": [[540, 1260]], "2": [[540, 1260]], "3": [[540, 1260]], "4": [[540, 1260]], "5": [[540, 1260]]};
+  const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' })), d = now.getDay(), m = now.getHours() * 60 + now.getMinutes();
+  $$('#hours li[data-d]').forEach(li => li.classList.toggle('today', +li.dataset.d === d));
+  if (HOR) {
+    const prev = HOR[(d + 6) % 7] || [], late = prev.some(([a, b]) => b > 1440 && m < b - 1440);
+    const rs = HOR[d] || [], open = late || rs.some(([a, b]) => m >= a && m < b);
+    const hhmm = x => Math.floor((x % 1440) / 60) + ':' + String(x % 60).padStart(2, '0');
+    let txt = open ? 'Abierto ahora' : 'Cerrado ahora';
+    if (open) { const r = rs.find(([a, b]) => m >= a && m < b) || prev.find(([a, b]) => b > 1440); if (r) txt += ' · cierra a las ' + hhmm(r[1]); }
+    else { const nx = rs.find(([a]) => a > m); if (nx) txt += ' · abre a las ' + hhmm(nx[0]); }
+    $$('[data-status]').forEach(s => { s.textContent = txt; s.classList.toggle('open', open); });
+  }
+  const nav = document.querySelector('[data-nav]');
+  if (nav) { let last = 0; addEventListener('scroll', () => { const y = scrollY; nav.classList.toggle('solid', y > 40); nav.classList.toggle('is-hidden', y > last && y > 600); last = y; }, { passive: true }); }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  $$('[data-reveal]').forEach(el => { el.style.transitionDelay = (+el.dataset.delay || 0) + 'ms'; io.observe(el); });
+  document.documentElement.classList.add('ready');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const par = $$('[data-par]');
+  if (par.length) {
+    let tick = false;
+    const run = () => { par.forEach(el => { const r = el.parentNode.getBoundingClientRect(), k = +el.dataset.par || .08, lim = r.height * .06; const y = Math.max(-lim, Math.min(lim, (r.top + r.height / 2 - innerHeight / 2) * -k)); el.style.transform = `translate3d(0,${y}px,0) scale(1.14)`; }); tick = false; };
+    addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(run); } }, { passive: true }); run();
+  }
+})();
+
+</script>
+<script>
+(() => {
+  const Z = [
+    ['Cuello', 'Rigidez, tensión por el ordenador o dolor que sube a la cabeza. Miramos postura y movilidad, y empezamos a soltar la zona desde el primer día.'],
+    ['Hombro', 'Dolor al levantar el brazo o por la noche. Valoramos qué movimiento duele y trabajamos para recuperar el rango poco a poco.'],
+    ['Espalda', 'Lumbago, dorsales cargadas o dolor que baja a la pierna. Buscamos el origen y te damos pautas para el día a día.'],
+    ['Rodilla', 'Después de un golpe, al subir escaleras o al correr. Exploramos la articulación y planificamos la vuelta a la actividad.'],
+    ['Tobillo', 'Esguinces que no terminan de curar o molestias al caminar. Trabajamos movilidad, fuerza y equilibrio.']
+  ];
+  const set = i => {
+    document.getElementById('zh').textContent = Z[i][0];
+    document.getElementById('zp').textContent = Z[i][1];
+    document.querySelectorAll('.zones button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.z === i));
+    document.querySelectorAll('.dot').forEach(d => d.classList.toggle('on', +d.dataset.z === i));
+  };
+  document.querySelectorAll('[data-z]').forEach(el => {
+    el.addEventListener('click', () => set(+el.dataset.z));
+    el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); set(+el.dataset.z); } });
+  });
+  set(0);
+})();
+</script>
+<script>
+window.MAREJADA_RESERVAS = {
+  negocio: "Clínica López & Cruzado", canal: "telefono",
+  telefono: "+34952406828", telefonoTxt: "952 40 68 28", intervalo: 60, diasVista: 10,
+  horario: {1:[[540,1260]],2:[[540,1260]],3:[[540,1260]],4:[[540,1260]],5:[[540,1260]],6:[],0:[]},
+  aviso: "Es una solicitud: llama a la clínica y te confirman la hora.",
+  servicios: [
+    {id:"valoracion", nombre:"Primera visita", info:"Valoración y tratamiento", min:60},
+    {id:"sesion", nombre:"Sesión de fisioterapia", info:"Si ya eres paciente", min:60},
+    {id:"otro", nombre:"Otra consulta", info:"Cuéntalo al llamar", min:30}
+  ]
+};
+</script>
+<script src="reservas.js" defer></script>
+<style>:root{--mr-bg:#f5f8f8;--mr-fg:#11262b;--mr-muted:#4f6267;--mr-line:#11262b22;--mr-card:#ffffff;--mr-accent:#0f5f6b;--mr-on-accent:#ffffff;--mr-r:10px;--mr-title:600 26px/1.15 Spectral,Georgia,serif}</style>
+<!-- chat:inicio -->
+<script>window.MAREJADA_CHAT={"nombre": "Clínica López & Cruzado", "direccion": "Av. Manuel Altolaguirre, 27, La Cala del Moral", "maps": "https://www.google.com/maps/search/?api=1&query=Clínica%20López%20&%20Cruzado%20La%20Cala%20del%20Moral", "tel": "952 40 68 28", "horario": {"1": [[540, 1260]], "2": [[540, 1260]], "3": [[540, 1260]], "4": [[540, 1260]], "5": [[540, 1260]], "6": [], "0": []}, "servicios": [["Primera visita", ""], ["Sesión de fisioterapia", ""], ["Otra consulta", ""]], "corto": "la clínica", "tipo": "fisio", "color": {"accent": "#0f5f6b", "ink": "#11262b", "paper": "#f5f8f8"}};</script>
+<script src="chat.js" defer></script>
+<!-- chat:fin -->
+</body>
+</html>
