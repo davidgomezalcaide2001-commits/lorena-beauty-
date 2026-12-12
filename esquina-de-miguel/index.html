@@ -1,361 +1,260 @@
 <!doctype html>
 <html lang="es">
 <head>
+<!-- rediseno -->
+<!-- tema: {"accent": "#1f3fa0", "ink": "#141414", "paper": "#f3efe4", "muted": "#5c5648", "card": "#fbf9f3", "r": "2px", "title": "400 30px/1.05 'Abril Fatface',Georgia,serif"} -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Taberna Esquina de Miguel · Pescaíto frito en Rincón de la Victoria</title>
 <meta name="description" content="Taberna Esquina de Miguel, Calle Ronda 12, Rincón de la Victoria (Málaga). Pescaíto frito, género de lonja y tapas. Local pequeño: llama y reserva.">
 <meta name="robots" content="noindex"><!-- PROPUESTA: quitar noindex cuando el cliente acepte -->
-<meta name="theme-color" content="#f2efe7">
 <meta property="og:title" content="Taberna Esquina de Miguel · Rincón de la Victoria">
 <meta property="og:description" content="El pescaíto, como se fríe en Málaga. Calle Ronda 12.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f2efe7'/%3E%3Cpath d='M14 14h36v8H22v28h-8z' fill='%23c7322e'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Restaurant","name":"Taberna Esquina de Miguel","servesCuisine":["Pescado frito","Tapas","Cocina malagueña"],"telephone":"+34952404634","acceptsReservations":"True",
 "address":{"@type":"PostalAddress","streetAddress":"Calle Ronda, 12","postalCode":"29730","addressLocality":"Rincón de la Victoria","addressRegion":"Málaga","addressCountry":"ES"},
 "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"12:00","closes":"16:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Thursday","Friday","Saturday"],"opens":"20:00","closes":"23:30"}]}
 </script>
-<script>document.documentElement.classList.add('js')</script>
+<meta name="theme-color" content="#1f3fa0">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Libre+Franklin:wght@400;500;700;800&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --paper:#f2efe7; --paper-2:#e9e4d8; --ink:#1a1a1a; --ink-2:#3b3a36; --ink-3:#6c695f; --ink-4:#9a958a;
-  --red:#c7322e; --red-2:#a92823; --olive:#5e6347; --slate:#1f2420; --slate-2:#2a302b; --chalk:#ece8dc;
-  --line:#c8c2b0; --line-soft:rgba(26,26,26,.1);
-  --serif:"Gloock", Georgia, serif; --sans:"Hanken Grotesk", system-ui, sans-serif;
-  --out:cubic-bezier(0.16,1,0.3,1); --g:clamp(16px,4vw,56px);
-}
+/* base común de los rediseños (Marejada) */
 *,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 clamp(16px,1.08vw,18px)/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit} p{margin:0}
-::selection{background:var(--red);color:var(--paper)}
-:focus-visible{outline:2px solid var(--red);outline-offset:3px}
-.skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--ink);color:var(--paper);padding:10px 16px}
-.skip:focus{left:8px}
-.wrap{width:min(1320px,100%);margin-inline:auto;padding-inline:var(--g)}
-h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.025em;line-height:.92}
-h2{font-size:clamp(2.8rem,7vw,7rem)}
-em{font-style:italic;color:var(--red)}
-.kicker{font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.06;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.proposal{position:fixed;left:12px;bottom:12px;z-index:80;font:600 10px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:99px;background:rgba(242,239,231,.85);border:1px solid var(--line);color:var(--ink-3);backdrop-filter:blur(6px)}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.ph{position:relative;overflow:hidden;margin:0}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ej{position:absolute;right:10px;bottom:10px;z-index:2;font:600 9px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.42);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:6px 8px;border-radius:99px;pointer-events:none}
+.proposal{position:fixed;left:12px;bottom:12px;z-index:80;font:600 10px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:99px;background:rgba(255,255,255,.86);color:#222;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 12px rgba(0,0,0,.12)}
+.mbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:70;display:none;grid-template-columns:1.4fr 1fr 1fr;gap:6px;padding:6px;border-radius:18px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.mbar a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:13px;text-decoration:none;font-weight:600;font-size:14px}
+@media (max-width:820px){.mbar{display:grid}.proposal{display:none}body{padding-bottom:76px}}
+[data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+[data-reveal].in{opacity:1;transform:none}
+[data-reveal="clip"]{opacity:1;transform:none;clip-path:inset(0 0 100% 0);transition:clip-path 1.3s cubic-bezier(.7,0,.2,1)}
+[data-reveal="clip"].in{clip-path:inset(0 0 0 0)}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,currentColor 14%,transparent)}
+.hours li.today{font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}[data-reveal]{opacity:1;transform:none;clip-path:none}}
+.btn{white-space:nowrap;max-width:100%}
+@media (max-width:400px){.btn{padding-left:20px!important;padding-right:20px!important}}
+h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 
+:root{--co:#1f3fa0;--co2:#16307d;--np:#f3efe4;--np2:#e9e3d3;--lem:#f2c230;--ink:#141414;--mute:#5c5648;--disp:'Abril Fatface',Georgia,serif;--sans:'Libre Franklin',system-ui,sans-serif;--type:'Courier Prime',ui-monospace,monospace;--pad:clamp(18px,4.5vw,64px)}
+body{background:var(--np);color:var(--ink);font:400 16px/1.6 var(--sans)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.k{font:700 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase}
+.ty{font:400 14px/1.5 var(--type)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;font:800 14px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:2px solid var(--ink);transition:transform .25s,box-shadow .25s,background .25s}
+.btn--c{background:var(--co);color:#fff;border-color:var(--co);box-shadow:4px 4px 0 var(--ink)}.btn--c:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn--o{color:var(--ink);background:transparent}.btn--o:hover{background:var(--ink);color:var(--np)}
+/* azulejo */
+.az{height:34px;background-color:var(--co);background-image:radial-gradient(circle at 50% 50%,transparent 6px,#fff 6.5px,#fff 8px,transparent 8.5px),linear-gradient(45deg,transparent 46%,rgba(255,255,255,.9) 46%,rgba(255,255,255,.9) 54%,transparent 54%),linear-gradient(-45deg,transparent 46%,rgba(255,255,255,.9) 46%,rgba(255,255,255,.9) 54%,transparent 54%);background-size:34px 34px}
 /* nav */
-.nav{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;justify-content:space-between;align-items:center;padding:16px var(--g);transition:background .4s,transform .5s var(--out);}
-.nav.solid{background:rgba(242,239,231,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line-soft)}
+.nav{position:fixed;inset:0 0 auto;z-index:60;background:var(--np);border-bottom:2px solid var(--ink);transition:transform .45s}
 .nav.is-hidden{transform:translateY(-100%)}
-.nav__logo{font:400 22px/1 var(--serif);text-decoration:none;letter-spacing:-.02em}
-.nav__logo em{font-size:.9em}
-.nav__links{display:flex;gap:28px;font-size:14px}
-.nav__links a{text-decoration:none;color:var(--ink-2);position:relative}
-.nav__links a::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;background:var(--red);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--out)}
-.nav__links a:hover::after{transform:scaleX(1);transform-origin:left}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:99px;font:600 15px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform .2s var(--out),background .3s,color .3s}
-.btn:active{transform:scale(.98)}
-.btn--red{background:var(--red);color:#fff}
-.btn--red:hover{background:var(--red-2)}
-.btn--line{border:1px solid var(--ink);color:var(--ink)}
-.btn--line:hover{background:var(--ink);color:var(--paper)}
-.nav .btn{min-height:44px;padding:0 20px;font-size:14px}
-@media (max-width:820px){.nav__links{display:none}}
-
-/* HERO: la esquina */
-.hero{min-height:100dvh;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,64px);align-items:end;padding:120px var(--g) clamp(32px,6vh,64px);position:relative}
-.corner{position:relative;display:inline-block;padding:0 clamp(70px,7.5vw,120px) 0 0}
-.corner__h{font-size:clamp(4.2rem,11.5vw,12rem);line-height:.8;letter-spacing:-.045em}
-.corner__v{position:absolute;right:0;top:0;bottom:0;writing-mode:vertical-rl;white-space:nowrap;font:italic 400 clamp(1.9rem,4.2vw,4.4rem)/1 var(--serif);color:var(--red);letter-spacing:-.02em;display:flex;align-items:flex-end}
-.corner__rule{position:absolute;left:0;right:clamp(70px,7.5vw,120px);bottom:-18px;height:2px;background:var(--ink);transform-origin:left}
-.corner__rule-v{position:absolute;right:clamp(58px,6.3vw,104px);top:0;bottom:-18px;width:2px;background:var(--ink);transform-origin:bottom}
-.hero__lead{margin-top:56px;font:italic 400 clamp(1.3rem,2vw,1.8rem)/1.3 var(--serif);max-width:24ch;color:var(--ink-2)}
-.hero__ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
-.hero__note{margin-top:18px;font-size:14px;color:var(--ink-3)}
-.plate{display:inline-flex;align-items:center;gap:14px;margin-top:32px;padding:10px 18px 10px 12px;border:2px solid #1d3a7a;border-radius:6px;background:#f7f5ef;color:#1d3a7a;font:600 13px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;box-shadow:0 1px 0 rgba(0,0,0,.08)}
-.plate b{display:grid;place-items:center;width:38px;height:38px;border-radius:4px;background:#1d3a7a;color:#f7f5ef;font:400 20px/1 var(--serif);letter-spacing:0}
-.hero__media{position:relative;align-self:stretch;min-height:420px;overflow:hidden;border-radius:2px}
-.ph{position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 55%,rgba(232,170,90,.55),transparent 70%),linear-gradient(170deg,#d8b98a,#8a5a2e 55%,#3b2616);display:flex;align-items:flex-end;padding:18px;color:rgba(255,255,255,.9);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
-.ph::after{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.45'/%3E%3C/svg%3E");mix-blend-mode:overlay}
-.ph span{position:relative;z-index:1}
-@media (max-width:900px){.hero{grid-template-columns:1fr;padding-top:100px}.hero__media{min-height:300px;order:-1}.corner{padding-right:0;display:block}.corner__h{font-size:clamp(4.4rem,22vw,8rem)}.corner__v{position:static;writing-mode:horizontal-tb;display:block;font-size:clamp(2rem,10vw,3.4rem);margin-top:4px}.corner__rule{right:0;bottom:-14px}.corner__rule-v{display:none}.hero__lead{margin-top:44px}}
-
-/* franja */
-.strip{background:var(--red);color:var(--paper);overflow:hidden;padding:14px 0}
-.strip__t{display:flex;width:max-content;animation:m 40s linear infinite}
-.strip span{font:italic 400 clamp(20px,2.4vw,30px)/1 var(--serif);white-space:nowrap;padding-right:40px;display:flex;align-items:center;gap:40px}
-.strip span::after{content:"";width:8px;height:8px;background:var(--paper);transform:rotate(45deg)}
-@keyframes m{to{transform:translateX(-50%)}}
-
-/* la casa: texto a dos columnas estilo editorial */
-.casa{padding:clamp(100px,14vw,190px) 0}
-.casa__grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,100px)}
-.casa__cols{columns:2;column-gap:48px;column-rule:1px solid var(--line);color:var(--ink-2)}
-.casa__cols p{margin-bottom:1em;break-inside:avoid}
-.casa__cols p:first-child::first-letter{font:400 4.2em/.8 var(--serif);float:left;margin:.06em .08em 0 0;color:var(--red)}
-.casa__quote{margin-top:48px;padding-top:28px;border-top:1px solid var(--line);font:italic 400 clamp(1.5rem,2.6vw,2.4rem)/1.2 var(--serif)}
-.casa__quote small{display:block;margin-top:14px;font:500 13px/1.4 var(--sans);font-style:normal;color:var(--ink-3)}
-@media (max-width:900px){.casa__grid{grid-template-columns:1fr}.casa__cols{columns:1}}
-
-/* la pizarra (wow) */
-.board{background:var(--slate);color:var(--chalk);padding:clamp(100px,13vw,180px) 0;position:relative;overflow:hidden}
-.board::before{content:"";position:absolute;inset:0;background:radial-gradient(80% 60% at 30% 20%,rgba(255,255,255,.06),transparent 60%),radial-gradient(60% 50% at 80% 90%,rgba(255,255,255,.04),transparent 60%);pointer-events:none}
-.board .kicker{color:#e8a39f}
-.board h2 em{color:#f0c9a0}
-.board__grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:start;position:relative}
-.board__intro{color:rgba(236,232,220,.75);margin-top:28px;max-width:40ch}
-.slate{border:10px solid #5a3e25;border-radius:4px;background:linear-gradient(160deg,#2b322c,#1d221e);padding:clamp(24px,4vw,48px);box-shadow:inset 0 0 60px rgba(0,0,0,.45),0 30px 60px -30px rgba(0,0,0,.6)}
-.slate__title{font:italic 400 clamp(1.8rem,3vw,2.6rem)/1 var(--serif);display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed rgba(236,232,220,.3);padding-bottom:16px;margin-bottom:8px}
-.slate__title small{font:500 12px/1 var(--sans);font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:rgba(236,232,220,.55)}
-.slate ul{list-style:none;margin:0;padding:0}
-.slate li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px dashed rgba(236,232,220,.14)}
-.slate li b{font:400 clamp(1.3rem,2vw,1.7rem)/1.15 var(--serif);font-weight:400}
-.slate li span{font-variant-numeric:tabular-nums;color:#f0c9a0;font-size:15px}
-.slate li i{grid-column:1/-1;font-size:14px;color:rgba(236,232,220,.55);font-style:normal}
-.slate__foot{margin-top:18px;font-size:13px;color:rgba(236,232,220,.5)}
-.chalk{clip-path:inset(0 100% 0 0)}
-html:not(.js) .chalk{clip-path:none}
-@media (max-width:900px){.board__grid{grid-template-columns:1fr}}
-
-/* visita */
-.visit{padding:clamp(100px,13vw,180px) 0}
-.visit__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);margin-top:clamp(40px,5vw,64px)}
-.info>div{padding:22px 0;border-top:1px solid var(--line)}
-.info h3{font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);margin-bottom:12px}
-.info .big{font:400 clamp(1.6rem,2.6vw,2.4rem)/1.15 var(--serif);text-decoration:none}
-.info a.big:hover{color:var(--red)}
-.hours{list-style:none;margin:0;padding:0;font-size:15px}
-.hours li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dotted var(--line);color:var(--ink-2);font-variant-numeric:tabular-nums}
-.hours li.today{color:var(--ink);font-weight:600}
-.hours li.today span:first-child::after{content:" · hoy";color:var(--red)}
-.status{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-size:13px;padding:7px 12px;border-radius:99px;background:var(--paper-2)}
-.status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ink-4)}
-.status.open::before{background:#3f9a5a;box-shadow:0 0 0 4px rgba(63,154,90,.18)}
-.map{min-height:440px;border:1px solid var(--line);background:var(--paper-2)}
-.map iframe{width:100%;height:100%;min-height:440px;border:0;filter:sepia(.35) saturate(.8) contrast(.95)}
-@media (max-width:900px){.visit__grid{grid-template-columns:1fr}}
-
-/* final */
-.end{background:var(--ink);color:var(--paper);padding:clamp(110px,15vw,210px) 0 calc(40px + env(safe-area-inset-bottom));overflow:hidden}
-.end__big{font:400 clamp(4rem,14vw,14rem)/.85 var(--serif);letter-spacing:-.045em}
-.end__big em{color:#f0a19c}
-.end__row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-top:48px}
-.end__row p{max-width:34ch;color:rgba(242,239,231,.7)}
-.end .btn--line{border-color:rgba(242,239,231,.4);color:var(--paper)}
-.end .btn--line:hover{background:var(--paper);color:var(--ink)}
-.end__foot{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:clamp(80px,10vw,140px);padding-top:22px;border-top:1px solid rgba(242,239,231,.14);font-size:13px;color:rgba(242,239,231,.5)}
-.end__foot a{text-decoration:none}
-
-.mbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:70;display:none;grid-template-columns:1.3fr 1fr 1fr;gap:6px;padding:6px;border-radius:18px;background:rgba(26,26,26,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-.mbar a{display:grid;place-items:center;min-height:50px;border-radius:13px;text-decoration:none;font:600 14px/1 var(--sans);color:var(--paper)}
-.mbar a:first-child{background:var(--red)}
-@media (max-width:820px){.mbar{display:grid}.end{padding-bottom:120px}.proposal{display:none}}
-
-.w-mask{display:inline-block;overflow:hidden;vertical-align:top;padding:.14em 0 .06em;margin:-.14em 0 -.06em}
-.w{display:inline-block}
-.js [data-reveal]{opacity:0;transform:translateY(30px)}
-@media (prefers-reduced-motion:reduce){.js [data-reveal]{opacity:1;transform:none}.chalk{clip-path:none}.strip__t{animation:none}}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;height:66px;gap:16px}
+.brand{font:400 24px/1 var(--disp);text-decoration:none;white-space:nowrap}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}.nav ul a{text-decoration:none;font:700 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase}
+.nav .btn{min-height:40px;padding:0 16px;font-size:12px;box-shadow:3px 3px 0 var(--ink)}
+/* cabecera de periódico */
+.mast{padding:96px 0 0}
+.mast .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--ink)}
+.mast h1{font:400 clamp(58px,13vw,196px)/.95 var(--disp);text-align:center;margin:18px 0 26px;letter-spacing:-.01em;padding-top:.05em}
+.mast h1 span{color:var(--co)}
+.mast .bot{display:flex;justify-content:space-between;align-items:center;gap:10px 24px;flex-wrap:wrap;border-top:4px double var(--ink);border-bottom:1px solid var(--ink);padding:10px 0}
+.status::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#c0392b;margin-right:8px;vertical-align:1px}.status.open::before{background:#2e9b55}
+/* portada */
+.front{display:grid;grid-template-columns:1.45fr 1fr;gap:clamp(24px,4vw,56px);padding-top:clamp(28px,4vw,48px);padding-bottom:clamp(60px,8vw,100px)}
+.front .ph{aspect-ratio:3/2;border:2px solid var(--ink)}
+.front .cap{margin-top:10px;color:var(--mute)}
+.lead h2{font:400 clamp(40px,4.6vw,68px)/1 var(--disp);margin:14px 0 18px}
+.lead h2 em{font-style:normal;color:var(--co)}
+.lead p{margin:0 0 16px;font-size:17px;max-width:44ch}
+.lead p:first-of-type::first-letter{float:left;font:400 78px/.72 var(--disp);margin:8px 10px 0 0;color:var(--co)}
+.lead .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.aviso{margin-top:24px;padding:14px 16px;border:2px dashed var(--co);color:var(--co2);font:700 15px/1.4 var(--sans)}
+/* cucurucho: el momento */
+.cono{background:var(--co);color:#fff;padding:clamp(80px,10vw,140px) 0;overflow:hidden}
+.cono .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:center}
+.cono h2{font:400 clamp(46px,6.4vw,96px)/.95 var(--disp);margin:16px 0 22px}
+.cono h2 span{color:var(--lem)}
+.cono p{max-width:42ch;font-size:17px;opacity:.92;margin:0 0 14px}
+.paso{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:baseline;padding:18px 0;border-top:1px solid rgba(255,255,255,.3)}
+.paso:last-child{border-bottom:1px solid rgba(255,255,255,.3)}
+.paso b{font:400 40px/1 var(--disp);color:var(--lem)}
+.paso strong{display:block;font:800 15px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.paso span{font-size:15px;opacity:.85}
+.cono .ph{aspect-ratio:4/5;border:2px solid #fff;box-shadow:14px 14px 0 var(--lem)}
+/* la pizarra semanal: lista de lonja */
+.sec{padding:clamp(80px,10vw,140px) 0}
+.h2{font:400 clamp(44px,6vw,88px)/.95 var(--disp);margin:14px 0 0}
+.h2 span{color:var(--co)}
+.lonja{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(30px,5vw,70px);margin-top:clamp(36px,5vw,60px);align-items:start}
+.tabla{background:#fbf9f3;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--co)}
+.tabla header{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 20px;border-bottom:2px solid var(--ink);background:var(--lem)}
+.tabla header b{font:400 26px/1 var(--disp)}
+.fila{display:grid;grid-template-columns:1fr auto;gap:6px 16px;padding:16px 20px;border-bottom:1px dashed rgba(20,20,20,.3)}
+.fila:last-of-type{border-bottom:0}
+.fila b{font:700 18px/1.3 var(--sans)}
+.fila .p{font:700 15px/1.3 var(--type);color:var(--co);white-space:nowrap}
+.fila small{grid-column:1/-1;color:var(--mute);font:400 13px/1.4 var(--type)}
+.tabla footer{padding:14px 20px;border-top:2px solid var(--ink);font:400 13px/1.5 var(--type);color:var(--mute)}
+.side .ph{aspect-ratio:4/5;border:2px solid var(--ink)}
+.side p{margin:14px 0 0;color:var(--mute);font-size:15px}
+/* opiniones */
+.voz{text-align:center}.voz>div{border-top:4px double var(--ink);border-bottom:4px double var(--ink);padding:clamp(40px,6vw,70px) 0}
+.voz blockquote{font:400 clamp(28px,3.6vw,48px)/1.15 var(--disp);margin:16px auto;max-width:22ch}
+.voz p{color:var(--mute);margin:0}
+/* llegar */
+.llegar{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--ink);margin-top:50px}
+.llegar>div{padding:clamp(24px,3.4vw,44px)}
+.llegar>div+div{border-left:2px solid var(--ink)}
+.llegar .big{font:400 clamp(28px,3vw,40px)/1.1 var(--disp);margin:12px 0 14px}
+.lk{font-weight:800;color:var(--co);text-underline-offset:4px}
+.end{background:var(--ink);color:var(--np);padding:clamp(90px,12vw,150px) 0 40px;text-align:center}
+.end .k{display:block;color:var(--lem);margin-bottom:20px}
+.end h2{font:400 clamp(54px,9vw,132px)/.95 var(--disp);margin:0 0 40px;padding-top:.05em}.end h2 span{color:var(--lem)}
+.end .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.end .btn--o{color:var(--np);border-color:var(--np)}.end .btn--o:hover{background:var(--np);color:var(--ink)}
+.end .btn--c{box-shadow:4px 4px 0 var(--lem)}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:90px;font-size:13px;opacity:.65}
+.mbar{background:var(--ink)}.mbar a{color:var(--np)}.mbar a:first-child{background:var(--co);color:#fff}
+@media (max-width:900px){
+  .nav ul{display:none}.front,.cono .grid,.lonja,.llegar{grid-template-columns:1fr}
+  .llegar>div+div{border-left:0;border-top:2px solid var(--ink)}
+  .cono .ph{max-width:420px}
+}
+@media (max-width:520px){.nav .btn{display:none}.mast .top .ty:last-child{display:none}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Saltar al contenido</a>
 <span class="proposal">Propuesta de Marejada Estudio</span>
+<header class="nav" data-nav><div class="wrap">
+  <a class="brand" href="#top">Esquina de Miguel</a>
+  <ul><li><a href="#oficio">El oficio</a></li><li><a href="#lonja">La lonja</a></li><li><a href="#llegar">Horario</a></li></ul>
+  <a class="btn btn--c" href="tel:+34952404634" data-reservar>Reservar</a>
+</div></header>
 
-<nav class="nav" data-nav aria-label="Principal">
-  <a class="nav__logo" href="#top">Esquina <em>de Miguel</em></a>
-  <div class="nav__links"><a href="#casa">La casa</a><a href="#pizarra">La pizarra</a><a href="#visita">Horario</a></div>
-  <a class="btn btn--red" href="tel:+34952404634">Reservar</a>
-</nav>
+<main id="top">
+<section class="mast"><div class="wrap">
+  <div class="top"><span class="ty">Calle Ronda, 12 · Rincón de la Victoria</span><span class="k">Taberna · pescaíto frito</span><span class="ty">Edición del día</span></div>
+  <h1>Esquina <span>de Miguel</span></h1>
+  <div class="bot"><span class="k status" data-status>Horario</span><span class="ty">Local pequeño: mejor reservar</span><span class="k"><a class="lk" href="tel:+34952404634">952 40 46 34</a></span></div>
+</div></section>
 
-<main id="main">
-<header class="hero" id="top">
+<section class="wrap front">
+  <div data-reveal>
+    <figure class="ph"><img src="img/fritura.jpg" alt="Fritura de boquerones y calamares sobre papel en una barra de mármol (imagen de ejemplo)" width="1264" height="848" fetchpriority="high" data-par=".04"><span class="ej">Imagen de ejemplo</span></figure>
+    <p class="cap ty">La fritura, recién salida de la sartén.</p>
+  </div>
+  <div class="lead" data-reveal data-delay="120">
+    <span class="k" style="color:var(--co)">En portada</span>
+    <h2>El pescaíto, como se fríe <em>en Málaga.</em></h2>
+    <p>En Esquina de Miguel el pescado manda. Llega de lonja, se enharina al momento y sale de la sartén crujiente por fuera y jugoso por dentro.</p>
+    <p>Es una taberna pequeña, de barra y pocas mesas, para compartir unos platos con calma.</p>
+    <div class="ctas"><a class="btn btn--c" href="tel:+34952404634" data-reservar>Llamar y reservar</a><a class="btn btn--o" href="#lonja">Ver la pizarra</a></div>
+    <p class="aviso">Los días buenos se llena: llama antes de venir.</p>
+  </div>
+</section>
+
+<div class="az" aria-hidden="true"></div>
+<section class="cono" id="oficio"><div class="wrap grid">
   <div>
-    <div class="corner">
-      <h1 class="corner__h" data-hero-h aria-label="Taberna Esquina de Miguel">Esquina</h1>
-      <span class="corner__v" aria-hidden="true" data-hero-v>de Miguel</span>
-      <span class="corner__rule" aria-hidden="true" data-rule></span>
-      <span class="corner__rule-v" aria-hidden="true" data-rule-v></span>
-    </div>
-    <p class="hero__lead" data-hero-in>El pescaíto, como se fríe en Málaga. En una esquina de Calle Ronda.</p>
-    <div class="hero__ctas" data-hero-in>
-      <a class="btn btn--red" href="tel:+34952404634">Llamar y reservar</a>
-      <a class="btn btn--line" href="#pizarra">Ver la pizarra</a>
-    </div>
-    <p class="hero__note" data-hero-in>Local pequeño: mejor reservar. <span class="status" data-status style="margin:0 0 0 6px">Horario</span></p>
-    <div class="plate" data-hero-in aria-label="Calle Ronda, 12"><b>12</b>Calle Ronda · Rincón de la Victoria</div>
+    <span class="k" style="color:var(--lem)" data-reveal>El oficio</span>
+    <h2 data-reveal>Freír bien <span>es un oficio.</span></h2>
+    <div class="paso" data-reveal><b>1</b><div><strong>Lonja</strong><span>El pescado llega fresco y la carta cambia según el mar.</span></div></div>
+    <div class="paso" data-reveal data-delay="80"><b>2</b><div><strong>Harina</strong><span>Se enharina al momento, justo antes de freír.</span></div></div>
+    <div class="paso" data-reveal data-delay="160"><b>3</b><div><strong>Sartén</strong><span>Aceite caliente: crujiente por fuera, jugoso por dentro.</span></div></div>
+    <div class="paso" data-reveal data-delay="240"><b>4</b><div><strong>A la mesa</strong><span>Con limón y para compartir.</span></div></div>
   </div>
-  <div class="hero__media" data-hero-media>
-    <!-- FOTO REAL: fritura recién salida, en la barra (sustituir .ph por <img>) -->
-    <div class="ph"><span>[Foto: fritura recién salida, en la barra]</span></div>
-  </div>
-</header>
+  <figure class="ph" data-reveal="clip"><img src="img/lonja.jpg" alt="Boquerones frescos sobre hielo en una caja de lonja (imagen de ejemplo)" width="928" height="1152" loading="lazy" data-par=".05"><span class="ej">Imagen de ejemplo</span></figure>
+</div></section>
+<div class="az" aria-hidden="true"></div>
 
-<div class="strip" aria-label="Pescaíto frito, género de lonja, local pequeño, Calle Ronda 12">
-  <div class="strip__t" aria-hidden="true">
-    <span>Pescaíto frito</span><span>Género de lonja</span><span>Local pequeño, mejor reservar</span><span>Calle Ronda, 12</span>
-    <span>Pescaíto frito</span><span>Género de lonja</span><span>Local pequeño, mejor reservar</span><span>Calle Ronda, 12</span>
+<section class="sec" id="lonja"><div class="wrap">
+  <span class="k" style="color:var(--co)" data-reveal>La pizarra</span>
+  <h2 class="h2" data-reveal>Lo que trae <span>la lonja.</span></h2>
+  <div class="lonja">
+    <div class="tabla" data-reveal>
+      <header><b>Esta semana</b><span class="ty">[fecha]</span></header>
+      <div class="fila"><b>[Plato de fritura 1]</b><span class="p">[€]</span><small>Pendiente de confirmar con la casa</small></div>
+      <div class="fila"><b>[Plato de fritura 2]</b><span class="p">[€]</span><small>Pendiente de confirmar con la casa</small></div>
+      <div class="fila"><b>[Pescado del día]</b><span class="p">[€]</span><small>Según lonja</small></div>
+      <div class="fila"><b>[Tapa de la casa]</b><span class="p">[€]</span><small>Pendiente de confirmar con la casa</small></div>
+      <footer>La carta cambia según el mar. Pregunta en barra por lo que haya fuera de pizarra.</footer>
+    </div>
+    <div class="side" data-reveal data-delay="120">
+      <figure class="ph"><img src="img/barra.jpg" alt="Rincón de taberna andaluza con azulejos azules y una caña en la barra (imagen de ejemplo)" width="928" height="1152" loading="lazy" data-par=".05"><span class="ej">Imagen de ejemplo</span></figure>
+      <p>Barra y pocas mesas. Por eso conviene llamar antes.</p>
+    </div>
   </div>
-</div>
+</div></section>
 
-<section class="casa" id="casa" aria-labelledby="t-casa">
-  <div class="wrap casa__grid">
-    <div><p class="kicker">La casa</p><h2 id="t-casa" data-split style="margin-top:20px">Freír bien es <em>un oficio.</em></h2></div>
-    <div>
-      <div class="casa__cols" data-reveal>
-        <p>En Esquina de Miguel el pescado manda. Llega de lonja, se enharina al momento y sale de la sartén crujiente por fuera y jugoso por dentro, como se ha hecho toda la vida en la costa de Málaga.</p>
-        <p>Es una taberna pequeña, de las de barra y pocas mesas, donde se viene a compartir unos platos con calma. Por eso conviene llamar antes: los días buenos se llena.</p>
-      </div>
-      <!-- Sustituir por 1 reseña real copiada literalmente de Google/Tripadvisor, con nombre de pila -->
-      <p class="casa__quote" data-reveal>Lo que más repiten quienes vienen: la fritura del pescado, la calidad del género y el trato.<small>Resumen de opiniones en Tripadvisor · 4,5 sobre 5 (cifra a confirmar)</small></p>
-    </div>
-  </div>
-</section>
+<section class="wrap voz" data-reveal><div>
+  <span class="k" style="color:var(--co)">Lo que repiten quienes vienen</span>
+  <blockquote>La fritura, la calidad del género y el trato.</blockquote>
+  <p class="ty">Resumen de opiniones en Tripadvisor · 4,5 sobre 5 [cifra a confirmar]</p>
+</div></section>
 
-<section class="board" id="pizarra" aria-labelledby="t-board" data-board>
-  <div class="wrap board__grid">
-    <div>
-      <p class="kicker">La pizarra</p>
-      <h2 id="t-board" data-split style="margin-top:20px">Lo que trae <em>la lonja.</em></h2>
-      <p class="board__intro" data-reveal>La carta cambia según el mar. Aquí se apunta cada semana lo que hay, para que sepas a qué vienes antes de llamar.</p>
-    </div>
-    <!-- PIZARRA EDITABLE: Marejada la actualiza cada semana (incluido en la cuota mensual). Platos y precios pendientes de confirmar con Miguel. -->
-    <div class="slate" data-slate>
-      <p class="slate__title chalk"><span>Esta semana</span><small>[fecha]</small></p>
-      <ul>
-        <li class="chalk"><b>[Plato de fritura 1]</b><span>[€]</span><i>Pendiente de confirmar con la casa</i></li>
-        <li class="chalk"><b>[Plato de fritura 2]</b><span>[€]</span><i>Pendiente de confirmar con la casa</i></li>
-        <li class="chalk"><b>[Pescado del día]</b><span>[€]</span><i>Según lonja</i></li>
-        <li class="chalk"><b>[Tapa de la casa]</b><span>[€]</span><i>Pendiente de confirmar con la casa</i></li>
-      </ul>
-      <p class="slate__foot chalk">Pregunta en barra por lo que haya fuera de pizarra.</p>
-    </div>
+<section class="sec" id="llegar"><div class="wrap">
+  <span class="k" style="color:var(--co)" data-reveal>Horario y cómo llegar</span>
+  <h2 class="h2" data-reveal>Calle Ronda, <span>12.</span></h2>
+  <div class="llegar" data-reveal>
+    <div><span class="k">Dirección</span><p class="big">Calle Ronda, 12<br>29730 Rincón de la Victoria</p><a class="lk" href="https://www.google.com/maps/search/?api=1&query=Taberna%20Esquina%20de%20Miguel%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Abrir en Google Maps →</a><p style="margin:28px 0 0"><span class="k">Reservas</span><br><a class="lk" style="font:400 34px/1.4 var(--disp);color:var(--ink);text-decoration:none" href="tel:+34952404634">952 40 46 34</a></p></div>
+    <div><span class="k">Horario</span><div style="margin-top:14px"><ul class="hours" id="hours"><li data-d="1"><span>Lunes</span><span>Cerrado</span></li><li data-d="2"><span>Martes</span><span>12:00–16:30</span></li><li data-d="3"><span>Miércoles</span><span>12:00–16:30</span></li><li data-d="4"><span>Jueves</span><span>12:00–16:30 y 20:00–23:30</span></li><li data-d="5"><span>Viernes</span><span>12:00–16:30 y 20:00–23:30</span></li><li data-d="6"><span>Sábado</span><span>12:00–16:30 y 20:00–23:30</span></li><li data-d="0"><span>Domingo</span><span>Cerrado</span></li></ul></div></div>
   </div>
-</section>
-
-<section class="visit" id="visita" aria-labelledby="t-vis">
-  <div class="wrap">
-    <p class="kicker">Horario y cómo llegar</p>
-    <h2 id="t-vis" data-split style="margin-top:20px">Calle Ronda, <em>12.</em></h2>
-    <div class="visit__grid">
-      <div class="info" data-reveal>
-        <div><h3>Dirección</h3><a class="big" href="https://www.google.com/maps/search/?api=1&query=Taberna+Esquina+de+Miguel+Calle+Ronda+12+Rinc%C3%B3n+de+la+Victoria" target="_blank" rel="noopener">Calle Ronda, 12<br>29730 Rincón de la Victoria</a></div>
-        <div><h3>Reservas</h3><a class="big" href="tel:+34952404634">952 40 46 34</a></div>
-        <div><h3>Horario</h3>
-          <!-- HORARIO: datos de directorios, confirmar con la casa -->
-          <ul class="hours" id="hours">
-            <li data-d="1"><span>Lunes</span><span>Cerrado</span></li>
-            <li data-d="2"><span>Martes</span><span>12:00–16:30</span></li>
-            <li data-d="3"><span>Miércoles</span><span>12:00–16:30</span></li>
-            <li data-d="4"><span>Jueves</span><span>12:00–16:30 · 20:00–23:30</span></li>
-            <li data-d="5"><span>Viernes</span><span>12:00–16:30 · 20:00–23:30</span></li>
-            <li data-d="6"><span>Sábado</span><span>12:00–16:30 · 20:00–23:30</span></li>
-            <li data-d="0"><span>Domingo</span><span>Cerrado</span></li>
-          </ul>
-          <span class="status" data-status>Comprobando…</span>
-        </div>
-      </div>
-      <div class="map" data-reveal>
-        <iframe title="Mapa de Taberna Esquina de Miguel, Calle Ronda 12" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Taberna%20Esquina%20de%20Miguel%2C%20Calle%20Ronda%2012%2C%20Rinc%C3%B3n%20de%20la%20Victoria&output=embed"></iframe>
-      </div>
-    </div>
-  </div>
-</section>
+</div></section>
 </main>
 
-<footer class="end">
-  <div class="wrap">
-    <p class="end__big">¿Una de<br><em>pescaíto?</em></p>
-    <div class="end__row">
-      <p>Llama, pide mesa y vente a la esquina de Calle Ronda. Que el aceite ya está caliente.</p>
-      <div class="hero__ctas" style="margin:0">
-        <a class="btn btn--red" href="tel:+34952404634">952 40 46 34</a>
-        <a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&query=Taberna+Esquina+de+Miguel+Calle+Ronda+12+Rinc%C3%B3n+de+la+Victoria" target="_blank" rel="noopener">Cómo llegar</a>
-      </div>
-    </div>
-    <div class="end__foot">
-      <span>Taberna Esquina de Miguel · Calle Ronda, 12 · 29730 Rincón de la Victoria, Málaga</span>
-      <a href="#">Aviso legal</a><a href="#">Privacidad</a><a href="#">Cookies</a>
-      <span>Web por Marejada Estudio</span>
-    </div>
-  </div>
-</footer>
+<footer class="end"><div class="wrap">
+  <span class="k">Local pequeño</span>
+  <h2 data-reveal>¿Te guardamos <span>sitio?</span></h2>
+  <div class="ctas"><a class="btn btn--c" href="tel:+34952404634" data-reservar>Llamar y reservar</a><a class="btn btn--o" href="https://www.google.com/maps/search/?api=1&query=Taberna%20Esquina%20de%20Miguel%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Cómo llegar</a></div>
+  <div class="foot"><span>Taberna Esquina de Miguel · Calle Ronda, 12 · Rincón de la Victoria</span><span>Web de propuesta · fotos de ejemplo</span></div>
+</div></footer>
 
-<nav class="mbar" aria-label="Acciones rápidas">
-  <a href="tel:+34952404634">Reservar</a>
-  <a href="#pizarra">Pizarra</a>
-  <a href="https://www.google.com/maps/search/?api=1&query=Taberna+Esquina+de+Miguel+Calle+Ronda+12+Rinc%C3%B3n+de+la+Victoria" target="_blank" rel="noopener">Llegar</a>
-</nav>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<nav class="mbar" aria-label="Acciones rápidas"><a href="tel:+34952404634" data-reservar>Reservar</a><a href="#lonja">Pizarra</a><a href="https://www.google.com/maps/search/?api=1&query=Taberna%20Esquina%20de%20Miguel%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Llegar</a></nav>
 <script>
 (() => {
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
-  const $ = (s, c = document) => c.querySelector(s), $$ = (s, c = document) => [...c.querySelectorAll(s)];
-
-  /* Horario (hora de Madrid) */
-  const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' }));
-  const d = now.getDay(), m = now.getHours() * 60 + now.getMinutes();
-  $$('#hours li').forEach(li => li.classList.toggle('today', +li.dataset.d === d));
-  const lunch = [720, 990], dinner = [1200, 1410];
-  const ranges = d === 0 || d === 1 ? [] : d >= 4 ? [lunch, dinner] : [lunch];
-  const open = ranges.some(([a, b]) => m >= a && m < b);
-  let txt;
-  if (open) txt = 'Abierto ahora · cierra a las ' + (m < 990 ? '16:30' : '23:30');
-  else if (ranges.length && m < 720) txt = 'Cerrado · abre hoy a las 12:00';
-  else if (d >= 4 && m >= 990 && m < 1200) txt = 'Cerrado · abre a las 20:00';
-  else if (d === 6 || d === 0) txt = 'Cerrado · abre el martes a las 12:00';
-  else if (d === 1) txt = 'Cerrado · abre mañana a las 12:00';
-  else txt = 'Cerrado · abre mañana a las 12:00';
-  $$('[data-status]').forEach(s => { s.textContent = txt; s.classList.toggle('open', open); });
-
-  /* Nav sólida al bajar */
-  const nav = $('[data-nav]'); let last = 0;
-  addEventListener('scroll', () => { const y = scrollY; nav.classList.toggle('solid', y > 40); nav.classList.toggle('is-hidden', y > last && y > 500); last = y; }, { passive: true });
-
-  if (!window.gsap || reduce) { document.documentElement.classList.remove('js'); return; }
-  gsap.registerPlugin(ScrollTrigger);
-  if (fine && window.Lenis) {
-    const lenis = new Lenis({ lerp: 0.08 }); lenis.on('scroll', ScrollTrigger.update);
-    gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
-    $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const el = $(a.getAttribute('href')); if (el) { e.preventDefault(); lenis.scrollTo(el, { offset: -60 }); } }));
+  const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+  const HOR = {"2": [[720, 990]], "3": [[720, 990]], "4": [[720, 990], [1200, 1410]], "5": [[720, 990], [1200, 1410]], "6": [[720, 990], [1200, 1410]]};
+  const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' })), d = now.getDay(), m = now.getHours() * 60 + now.getMinutes();
+  $$('#hours li[data-d]').forEach(li => li.classList.toggle('today', +li.dataset.d === d));
+  if (HOR) {
+    const prev = HOR[(d + 6) % 7] || [], late = prev.some(([a, b]) => b > 1440 && m < b - 1440);
+    const rs = HOR[d] || [], open = late || rs.some(([a, b]) => m >= a && m < b);
+    const hhmm = x => Math.floor((x % 1440) / 60) + ':' + String(x % 60).padStart(2, '0');
+    let txt = open ? 'Abierto ahora' : 'Cerrado ahora';
+    if (open) { const r = rs.find(([a, b]) => m >= a && m < b) || prev.find(([a, b]) => b > 1440); if (r) txt += ' · cierra a las ' + hhmm(r[1]); }
+    else { const nx = rs.find(([a]) => a > m); if (nx) txt += ' · abre a las ' + hhmm(nx[0]); }
+    $$('[data-status]').forEach(s => { s.textContent = txt; s.classList.toggle('open', open); });
   }
-  const split = el => {
-    el.setAttribute('aria-label', el.textContent.trim().replace(/\s+/g, ' '));
-    const walk = (node, out) => node.childNodes.forEach(c => {
-      if (c.nodeType === 3) c.textContent.split(/(\s+)/).forEach(p => { if (!p) return; if (!p.trim()) return out.append(' ');
-        const mk = document.createElement('span'); mk.className = 'w-mask'; mk.setAttribute('aria-hidden', 'true'); const w = document.createElement('span'); w.className = 'w'; w.textContent = p; mk.append(w); out.append(mk); });
-      else if (c.nodeType === 1) { const cl = c.cloneNode(false); walk(c, cl); out.append(cl); } });
-    const f = document.createDocumentFragment(); walk(el, f); el.textContent = ''; el.append(f);
-  };
-
-  /* HERO: las dos calles se encuentran en la esquina */
-  const tl = gsap.timeline({ defaults: { ease: 'expo.out' } });
-  tl.from('[data-hero-h]', { xPercent: -18, autoAlpha: 0, duration: 1.3 })
-    .from('[data-hero-v]', { yPercent: -40, autoAlpha: 0, duration: 1.3 }, '<.1')
-    .from('[data-rule]', { scaleX: 0, duration: 1.1, ease: 'power3.inOut' }, '<.3')
-    .from('[data-rule-v]', { scaleY: 0, duration: 1.1, ease: 'power3.inOut' }, '<')
-    .from('[data-hero-media]', { clipPath: 'inset(100% 0 0 0)', duration: 1.4, ease: 'power4.inOut' }, '<-.4')
-    .from('[data-hero-in]', { y: 24, autoAlpha: 0, duration: .9, stagger: .08, ease: 'power3.out' }, '-=.8');
-  gsap.to('[data-hero-media] .ph', { yPercent: 8, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-
-  $$('[data-split]').forEach(el => { split(el); gsap.from(el.querySelectorAll('.w'), { yPercent: 115, duration: 1, stagger: .06, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 82%', once: true } }); });
-  ScrollTrigger.batch('[data-reveal]', { start: 'top 85%', once: true, onEnter: b => gsap.to(b, { opacity: 1, y: 0, duration: .9, stagger: .1, ease: 'power3.out' }) });
-
-  /* LA PIZARRA SE ESCRIBE (el wow): cada línea aparece como trazada con tiza */
-  gsap.to('.chalk', { clipPath: 'inset(0 0% 0 0)', duration: .9, ease: 'power2.inOut', stagger: .22,
-    scrollTrigger: { trigger: '[data-slate]', start: 'top 72%', once: true } });
-  gsap.from('[data-slate]', { rotate: -1.5, y: 40, autoAlpha: 0, duration: 1.1, ease: 'power3.out', scrollTrigger: { trigger: '[data-slate]', start: 'top 85%', once: true } });
-
-  addEventListener('load', () => ScrollTrigger.refresh());
-  document.fonts && document.fonts.ready.then(() => ScrollTrigger.refresh());
+  const nav = document.querySelector('[data-nav]');
+  if (nav) { let last = 0; addEventListener('scroll', () => { const y = scrollY; nav.classList.toggle('solid', y > 40); nav.classList.toggle('is-hidden', y > last && y > 600); last = y; }, { passive: true }); }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  $$('[data-reveal]').forEach(el => { el.style.transitionDelay = (+el.dataset.delay || 0) + 'ms'; io.observe(el); });
+  document.documentElement.classList.add('ready');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const par = $$('[data-par]');
+  if (par.length) {
+    let tick = false;
+    const run = () => { par.forEach(el => { const r = el.parentNode.getBoundingClientRect(), k = +el.dataset.par || .08, lim = r.height * .06; const y = Math.max(-lim, Math.min(lim, (r.top + r.height / 2 - innerHeight / 2) * -k)); el.style.transform = `translate3d(0,${y}px,0) scale(1.14)`; }); tick = false; };
+    addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(run); } }, { passive: true }); run();
+  }
 })();
+
 </script>
 <!-- chat:inicio -->
-<script>window.MAREJADA_CHAT={"nombre": "Taberna Esquina de Miguel", "direccion": "Calle Ronda, 12, Rincón de la Victoria", "maps": "https://www.google.com/maps/search/?api=1&query=Taberna%20Esquina%20de%20Miguel%20Rincón%20de%20la%20Victoria", "tel": "952 40 46 34", "corto": "la taberna", "tipo": "restaurante", "color": {"accent": "#a8452c", "ink": "#1d1a16", "paper": "#f2efe7"}};</script>
+<script>window.MAREJADA_CHAT={"nombre": "Taberna Esquina de Miguel", "direccion": "Calle Ronda, 12, Rincón de la Victoria", "maps": "https://www.google.com/maps/search/?api=1&query=Taberna%20Esquina%20de%20Miguel%20Rincón%20de%20la%20Victoria", "tel": "952 40 46 34", "corto": "la taberna", "tipo": "restaurante", "color": {"accent": "#1f3fa0", "ink": "#141414", "paper": "#f3efe4"}};</script>
 <script src="chat.js" defer></script>
 <!-- chat:fin -->
 </body>
