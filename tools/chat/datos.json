@@ -309,5 +309,15 @@
    "ink": "#2a1a24",
    "paper": "#f8f1f2"
   }
+ },
+ "bar-de-lorena": {
+  "corto": "el bar",
+  "tipo": "restaurante",
+  "tel": "",
+  "color": {
+   "accent": "#b4532a",
+   "ink": "#2b211b",
+   "paper": "#f7f2e8"
+  }
  }
 }
