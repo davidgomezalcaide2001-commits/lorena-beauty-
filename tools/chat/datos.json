@@ -276,11 +276,38 @@
  },
  "manju-yoga": {
   "corto": "el centro",
-  "tipo": "yoga",
+  "tipo": "gimnasio",
   "color": {
    "accent": "#2b2f5e",
    "ink": "#22223a",
    "paper": "#f6f0e6"
+  }
+ },
+ "redrum-tattoo": {
+  "corto": "el estudio",
+  "tipo": "estetica",
+  "color": {
+   "accent": "#c81d25",
+   "ink": "#0e0d0c",
+   "paper": "#ece6da"
+  }
+ },
+ "chiringuito-el-cuartel": {
+  "corto": "el chiringuito",
+  "tipo": "restaurante",
+  "color": {
+   "accent": "#0d6e8a",
+   "ink": "#10303a",
+   "paper": "#f6ecd9"
+  }
+ },
+ "elisabet-torrico": {
+  "corto": "la peluquería",
+  "tipo": "peluqueria",
+  "color": {
+   "accent": "#6b2f55",
+   "ink": "#2a1a24",
+   "paper": "#f8f1f2"
   }
  }
 }
