@@ -11,6 +11,10 @@ BEB = ("Bebidas", "Cerveza bien fría y vino de la tierra.", ["Bebida", "Precio"
     ("Café y copas", [("Pintado", "", "1,60 €"), ("Licores", "", "3,50 €"), ("Combinado", "", "5,00 €")])])
 NINOS = ("Para los niños", "Con patatas fritas.", ["Plato", "Precio"], [("", [("Nuggets con patatas", "", "6,50 €"), ("Filete de pollo empanado con patatas", "", "6,50 €"), ("Croquetas de pollo con patatas", "", "6,50 €")])])
 
+IMG = {"Patatas bravas": "b-bravas", "Croquetas de cocido": "b-croquetas", "Croquetas de jamón": "b-croquetas", "Ensaladilla rusa": "f-ensaladilla",
+       "Callos": "sig-callos", "Tarta de queso y pistacho": "f-pistacho", "Tarta de queso y Lotus": "b-lotus", "Tarta de queso": "sig-pistacho",
+       "Secreto a la pizza": "b-filete", "Lotus": "b-lotus"}
+
 def two(rows):  # filas con dos precios
     return [(n, s, a, b) for n, s, a, b in rows]
 
@@ -69,7 +73,8 @@ def sec(sid, title, sub, cols, groups):
         for r in rows:
             n, s = r[0], r[1]
             p = ''.join(f'<b>{E(x)}</b>' for x in r[2:])
-            h += f'<li><span class="n">{E(n)}{f"<small>{E(s)}</small>" if s else ""}</span>{p}</li>'
+            im = IMG.get(n)
+            h += f'<li{f" data-img={chr(34)}{im}{chr(34)}" if im else ""}><span class="n">{E(n)}{f"<small>{E(s)}</small>" if s else ""}</span>{p}</li>'
         h += '</ul>'
     return h + '</div></details>'
 
