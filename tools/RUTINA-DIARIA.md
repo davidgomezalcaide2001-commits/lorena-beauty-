@@ -22,7 +22,7 @@ Escribe `informes/AAAA-MM-DD-<slug>.md` con:
 - **Idea de marca**: una sola idea sacada de su nombre o de lo que repiten sus reseñas (como "la cancela", "el degradado" o "la pizarra").
 - **Dirección de arte**: paleta, tipografías (no repetir la pareja del día anterior) y el único momento wow.
 - **Qué venderle**: plan de 50 €/mes (web + ficha de Google), o el de 99 € si encaja con reservas o carta semanal.
-- **Mensaje para enviar con el vídeo** (WhatsApp/Instagram): profesional, centrado en el tiempo que le ahorra; reglas en el paso 6.
+- **Mensaje para enviar con el vídeo** (WhatsApp/Instagram): que lo vea como algo que su negocio necesita: más clientes, clientes más contentos y menos tiempo perdido; reglas en el paso 6.
 
 ## 3. Construir las webs: cada una distinta (repite los pasos 3–6 para cada negocio)
 **Prohibido usar la plantilla `tools/plantilla/generar.py` tal cual.** Cada web se diseña desde cero para ese negocio; el generador solo sirve como base técnica (estado abierto/cerrado, JSON-LD, barra móvil, reservas).
@@ -89,18 +89,17 @@ Genera `<slug>-movil.mp4` (vertical, para WhatsApp) y `<slug>-escritorio.mp4`. R
 Si no hay móvil: 👉 [Abrir su Instagram/Facebook](<url>) y pega esto:
 > <mensaje>
 ```
-Reglas del mensaje al negocio (pedido de David, 11 dic, reemplaza al anterior: «que se lea profesional y que le vendas algo que necesitan, porque es súper profesional y le vas a ahorrar mucho tiempo; nada de contar tonterías de sus dulces»):
-- **Profesional y directo**: «Hola, buenas. Soy David, hago webs y fichas de Google para negocios de Rincón de la Victoria y La Cala.» Nada de «estoy empezando», «me dio pena», «me haría ilusión» ni halagos sobre sus platos, dulces o trabajos.
-- **La web, en una frase**: «Os he preparado una web profesional para <Nombre>: <enlace>».
-- **El beneficio, que es tiempo**: qué hace el asistente según el sector y qué trabajo le quita:
-  - Cita (peluquería, barbería, uñas, estética, fisio, canina, veterinaria, pilates, gimnasio): contesta horario, servicios y dirección, enseña los días y horas libres y pasa la cita por WhatsApp ya cerrada (servicio, día y hora). «Menos llamadas en mitad de un trabajo y nada de pasar la tarde contestando lo mismo.» Si reserva por Booksy: «les lleva directo a reservar en vuestro Booksy».
-  - Restaurante, bar, taberna: contesta horario, carta y dirección y coge reservas con día, hora y personas. «Os llegan por WhatsApp ya completas, sin coger el teléfono en pleno servicio.»
-  - Cafetería, obrador, comida para llevar: pasa los encargos por WhatsApp ya escritos, «sin coger el teléfono con el mostrador lleno».
-  - Taller: recoge citas o presupuestos con el vehículo y lo que le pasa, «sin parar el trabajo para atender el teléfono».
-- **La ficha de Google**: «Además os llevo la ficha de Google al día para que salgáis bien cuando alguien busca en la zona.»
-- **Cierre**: «Si os encaja, la dejo publicada esta semana con vuestras fotos. ¿Os la enseño en 5 minutos?» Sin precio en el primer mensaje.
-- **Forma**: 3 párrafos cortos, sin emojis. Tú o vosotros según el negocio.
-- **Sin inventar nada**: ni cifras de clientes o llamadas perdidas, ni posiciones en Google, ni precios que no estén confirmados.
+Reglas del mensaje al negocio (pedido de David, 14 dic, reemplaza a los anteriores: «que parezca algo que el cliente necesita y no pueda estar sin ello; véndele que va a tener más clientes y clientes más satisfechos gracias a la respuesta rápida, y que no pierden tiempo ni el cliente ni ellos»; no decir «hago webs y fichas de Google»):
+- **1. La necesidad** (hecho, no amenaza): «Hola, buenas, soy David. Hoy casi todo el mundo pide cita escribiendo.» (restaurante: «reserva mesa escribiendo») + una frase de su sector («En <sector> pasa siempre: escriben a dos o tres sitios y se quedan con el primero que les da hora/mesa.») + «Cada mensaje que llega de noche, en fin de semana o <momento en que están ocupados> y no tiene respuesta al momento es un cliente que se va a otro sitio, sin que os enteréis.»
+- **2. La solución**: «Por eso os he preparado esto para <Nombre>: <enlace>».
+- **3. Qué hace**: «Es vuestra web con un asistente que contesta al instante, a cualquier hora: <qué hace según el sector> y os deja la cita (o reserva) cerrada en WhatsApp. Con eso:» y tres guiones fijos:
+  - «Ganáis los clientes que ahora se pierden por no contestar a tiempo.» (más clientela)
+  - «Vuestros clientes quedan más contentos: les responden en el momento y reservan en un minuto, sin esperar ni llamar.» (clientes satisfechos, tiempo del cliente)
+  - «No perdéis tiempo contestando lo mismo una y otra vez: os llega todo hecho.» (tiempo del negocio)
+- **4. Google**: «Además os llevo la ficha de Google al día, con fotos, horario y reseñas contestadas, que es lo que ve quien os busca antes de decidirse.»
+- **5. Cierre**: «¿Os lo enseño en 5 minutos? Si os encaja, lo dejo funcionando esta semana.» Sin precio en el primer mensaje.
+- **Forma**: sin emojis, guiones simples. Tú o vosotros según el negocio. Nada de halagos, «estoy empezando» ni «hago webs».
+- **Sin inventar nada**: ni cifras de clientes o llamadas perdidas, ni porcentajes, ni posiciones en Google, ni precios que no estén confirmados.
 
 Ejemplo:
 > Hola, buenas. Soy David, hago webs y fichas de Google para negocios de Rincón de la Victoria y La Cala. Os he preparado una web profesional para Nerea y Allende: <enlace>

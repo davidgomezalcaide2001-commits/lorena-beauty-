@@ -25,11 +25,16 @@ Plan de 50 €/mes: web con asistente de reservas 24 h + ficha de Google al día
 https://chiringuito-el-cuartel.vercel.app (fotos de ejemplo marcadas; carta, horario, dirección y reseña quedan [PENDIENTE]).
 
 ## Mensaje
-Hola, buenas, soy David. Cuando alguien quiere comer en la playa, mira dos o tres chiringuitos y escribe para reservar. Se queda con el que le contesta antes. Si escribe a las once de la noche o en plena hora de comidas y nadie responde, reserva en otro sitio.
+Hola, buenas, soy David. Hoy casi todo el mundo reserva mesa escribiendo. En la playa pasa siempre: miran dos o tres chiringuitos y reservan en el primero que les confirma mesa. Cada mensaje que llega de noche, en fin de semana o en plena hora de comidas y no tiene respuesta al momento es un cliente que se va a otro sitio, sin que os enteréis.
 
 Por eso os he preparado esto para El Cuartel: https://chiringuito-el-cuartel.vercel.app
 
-Es vuestra web con un asistente que atiende a vuestros clientes a cualquier hora: les contesta horario y dónde estáis, les pregunta día, turno y cuántos son, y os pasa la reserva por WhatsApp ya cerrada. No tenéis que dejar las mesas para contestar mensajes. Y os llevo la ficha de Google al día, para que quien os busque os encuentre con fotos, horario y reseñas contestadas.
+Es vuestra web con un asistente que contesta al instante, a cualquier hora: les dice horario y dónde estáis, les pregunta día, turno y cuántos son y os deja la reserva cerrada en WhatsApp. Con eso:
+- Ganáis los clientes que ahora se pierden por no contestar a tiempo.
+- Vuestros clientes quedan más contentos: les responden en el momento y reservan en un minuto, sin esperar ni llamar.
+- No perdéis tiempo contestando lo mismo una y otra vez: os llega todo hecho.
+
+Además os llevo la ficha de Google al día, con fotos, horario y reseñas contestadas, que es lo que ve quien os busca antes de decidirse.
 
 ¿Os lo enseño en 5 minutos? Si os encaja, lo dejo funcionando esta semana.
 

@@ -26,11 +26,16 @@ Plan de 50 €/mes: web con asistente de citas 24 h + ficha de Google al día.
 https://elisabet-torrico.vercel.app (fotos de ejemplo marcadas; precios, horario y reseñas quedan [PENDIENTE]).
 
 ## Mensaje
-Hola, buenas, soy David. Cuando alguien busca peluquería o láser en La Cala, escribe a dos o tres sitios. Se queda con el que le contesta antes y le da hora. Si escribe a las once de la noche o mientras estás con una clienta y nadie responde, pide cita en otro sitio.
+Hola, buenas, soy David. Hoy casi todo el mundo pide cita escribiendo. En peluquería pasa siempre: escriben a dos o tres salones y se quedan con el primero que les da hora. Cada mensaje que llega de noche, en fin de semana o mientras estás con una clienta y no tiene respuesta al momento es un cliente que se va a otro sitio, sin que te enteres.
 
 Por eso te he preparado esto para tu peluquería: https://elisabet-torrico.vercel.app
 
-Es tu web con un asistente que atiende a tus clientes a cualquier hora: les contesta horario y dónde estás, les enseña los huecos libres de peluquería, láser o uñas y te pasa la cita por WhatsApp ya cerrada. No tienes que soltar el secador para contestar lo mismo una y otra vez. Y te llevo la ficha de Google al día, para que quien te busque te encuentre con fotos, horario y reseñas contestadas.
+Es tu web con un asistente que contesta al instante, a cualquier hora: les dice horario y dónde estás, les enseña los huecos libres de peluquería, láser o uñas y te deja la cita cerrada en WhatsApp. Con eso:
+- Ganas los clientes que ahora se pierden por no contestar a tiempo.
+- Tus clientes quedan más contentos: les responden en el momento y reservan en un minuto, sin esperar ni llamar.
+- No pierdes tiempo contestando lo mismo una y otra vez: te llega todo hecho.
+
+Además te llevo la ficha de Google al día, con fotos, horario y reseñas contestadas, que es lo que ve quien te busca antes de decidirse.
 
 ¿Te lo enseño en 5 minutos? Si te encaja, lo dejo funcionando esta semana.
 

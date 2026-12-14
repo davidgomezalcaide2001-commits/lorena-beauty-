@@ -25,11 +25,16 @@ Plan de 50 €/mes: web con asistente de citas 24 h + ficha de Google al día.
 https://redrum-tattoo.vercel.app (fotos de ejemplo marcadas; precios, horario, trabajos y reseña quedan [PENDIENTE]).
 
 ## Mensaje
-Hola, buenas, soy David. Cuando alguien quiere tatuarse, escribe a dos o tres estudios preguntando precio y hueco. Se queda con el que le contesta antes y le pide lo que necesita. Si escribe por la noche o mientras estáis tatuando y nadie responde, acaba en otro estudio.
+Hola, buenas, soy David. Hoy casi todo el mundo pide cita escribiendo. En tatuaje pasa siempre: escriben a dos o tres estudios preguntando precio y hueco, y reservan con el primero. Cada mensaje que llega de noche, en fin de semana o mientras estáis tatuando y no tiene respuesta al momento es un cliente que se va a otro sitio, sin que os enteréis.
 
 Por eso os he preparado esto para Redrum: https://redrum-tattoo.vercel.app
 
-Es vuestra web con un asistente que atiende a vuestros clientes a cualquier hora: les pide la idea, la zona y el tamaño, les enseña los huecos libres y os pasa la cita por WhatsApp ya cerrada. No tenéis que soltar la máquina para contestar lo mismo una y otra vez. Y os llevo la ficha de Google al día, para que quien os busque os encuentre con fotos, horario y reseñas contestadas.
+Es vuestra web con un asistente que contesta al instante, a cualquier hora: les pide la idea, la zona y el tamaño, les enseña los huecos libres y os deja la cita cerrada en WhatsApp. Con eso:
+- Ganáis los clientes que ahora se pierden por no contestar a tiempo.
+- Vuestros clientes quedan más contentos: les responden en el momento y reservan en un minuto, sin esperar ni llamar.
+- No perdéis tiempo contestando lo mismo una y otra vez: os llega todo hecho.
+
+Además os llevo la ficha de Google al día, con fotos, horario y reseñas contestadas, que es lo que ve quien os busca antes de decidirse.
 
 ¿Os lo enseño en 5 minutos? Si os encaja, lo dejo funcionando esta semana.
 
