@@ -319,5 +319,50 @@
    "ink": "#2b211b",
    "paper": "#f7f2e8"
   }
+ },
+ "rincon-21-barber-shop": {
+  "corto": "la barbería",
+  "tipo": "barberia",
+  "color": {
+   "accent": "#2346d6",
+   "ink": "#151617",
+   "paper": "#f0ece4"
+  },
+  "servicios": [
+   [
+    "Corte (30 min)",
+    "15,00 €"
+   ],
+   [
+    "Barba",
+    "11,00 €"
+   ],
+   [
+    "Corte y barba (1 h)",
+    "20,00 €"
+   ],
+   [
+    "Depilado facial",
+    "5,00 €"
+   ]
+  ]
+ },
+ "heladeria-densueno": {
+  "corto": "la heladería",
+  "tipo": "cafeteria",
+  "color": {
+   "accent": "#d9436b",
+   "ink": "#3a2418",
+   "paper": "#fff6ea"
+  }
+ },
+ "taberna-el-rinconcito": {
+  "corto": "la taberna",
+  "tipo": "restaurante",
+  "color": {
+   "accent": "#1f5a44",
+   "ink": "#22201b",
+   "paper": "#f6f1e6"
+  }
  }
 }

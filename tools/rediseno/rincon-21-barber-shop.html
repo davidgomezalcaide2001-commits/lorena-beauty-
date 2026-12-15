@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- rediseno -->
+<!-- tema: {"accent": "#2346d6", "ink": "#f0ece4", "paper": "#151617", "muted": "#a3a19b", "card": "#1f2022", "r": "2px", "title": "400 34px/1 'Bebas Neue',sans-serif", "onaccent": "#ffffff"} -->
+{{HEAD}}
+<meta name="theme-color" content="#151617">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Chivo+Mono:wght@400;500;700&family=Chivo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+{{CSS}}
+:root{--ink:#151617;--ink2:#1f2022;--ink3:#2a2b2e;--bone:#f0ece4;--mute:#a3a19b;--blue:#2346d6;--blue2:#4a69ee;--red:#d23a2e;--disp:'Bebas Neue',Impact,sans-serif;--mono:'Chivo Mono',ui-monospace,monospace;--sans:'Chivo',system-ui,sans-serif;--pad:clamp(18px,4.5vw,64px)}
+body{background:var(--ink);color:var(--bone);font:400 17px/1.6 var(--sans)}
+.wrap{max-width:1260px;margin:0 auto;padding:0 var(--pad)}
+.k{display:inline-block;font:500 12px/1 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:2px;font:700 14px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn--b{background:var(--blue);color:#fff}.btn--b:hover{background:var(--blue2)}
+.btn--l{background:transparent;color:var(--bone);box-shadow:inset 0 0 0 1px rgba(240,236,228,.4)}.btn--l:hover{background:rgba(240,236,228,.08)}
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:60;transition:transform .4s,background .3s}
+.nav.solid{background:rgba(21,22,23,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(240,236,228,.08)}
+.nav.is-hidden{transform:translateY(-100%)}
+.nav .in{max-width:1260px;margin:0 auto;padding:0 var(--pad);height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:400 28px/1 var(--disp);letter-spacing:.03em}
+.brand i{width:12px;height:34px;border-radius:6px;background:repeating-linear-gradient(-45deg,var(--red) 0 6px,#fff 6px 12px,var(--blue) 12px 18px,#fff 18px 24px);background-size:100% 34px;animation:pole 2.4s linear infinite}
+@keyframes pole{to{background-position:0 34px}}
+.nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0}.nav ul a{text-decoration:none;font:500 13px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}.nav ul a:hover{color:var(--bone)}
+.nav .btn{min-height:42px;padding:0 18px;font-size:12px}
+@media (max-width:860px){.nav ul,.nav .btn{display:none}}
+/* hero */
+.hero{min-height:100svh;padding:110px 0 50px;display:grid;align-items:center;position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,70px);align-items:center}
+.n21{font:400 clamp(180px,30vw,440px)/.78 var(--disp);letter-spacing:-.01em;margin:0;position:relative;display:flex;align-items:flex-end;gap:.04em}
+.n21 span{display:inline-block;color:transparent;-webkit-text-stroke:2px var(--bone)}
+.n21 b{font-weight:400;color:var(--bone)}
+.n21 .pole{width:.16em;height:.72em;align-self:center;border-radius:.08em;background:repeating-linear-gradient(-45deg,var(--red) 0 .06em,#fff .06em .12em,var(--blue) .12em .18em,#fff .18em .24em);background-size:100% .48em;box-shadow:inset 0 0 0 3px rgba(0,0,0,.18),0 0 0 4px var(--ink3)}
+.hero h1{font:400 clamp(40px,5.2vw,74px)/.95 var(--disp);letter-spacing:.01em;margin:18px 0 16px}
+.hero h1 em{font-style:normal;color:var(--blue2)}
+.hero p.lead{max-width:44ch;color:#cfcbc2;margin:0 0 28px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero .ph{aspect-ratio:4/5;border-radius:2px}
+.hero .ph img{filter:contrast(1.05)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(240,236,228,.14);margin-top:40px;border:1px solid rgba(240,236,228,.14)}
+.facts div{background:var(--ink);padding:16px 18px}
+.facts b{display:block;font:400 34px/1 var(--disp);letter-spacing:.02em}
+.facts span{font:500 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.facts b.status{font:700 14px/1.35 var(--mono);letter-spacing:.02em;min-height:34px;display:flex;align-items:center}.status.open{color:#7fd39a}
+@media (max-width:600px){.bar .t i{font-size:0;padding:0}}
+/* cinta */
+.cinta{background:var(--blue);color:#fff;overflow:hidden;white-space:nowrap;padding:16px 0;font:400 32px/1 var(--disp);letter-spacing:.04em}
+.cinta .tr{display:inline-flex;gap:40px;animation:mq 30s linear infinite;padding-left:40px}
+.cinta i{font-style:normal;color:rgba(255,255,255,.55)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* oficio */
+.oficio{padding:clamp(90px,11vw,150px) 0}
+.oficio .grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,6vw,90px);align-items:center}
+.oficio .ph{aspect-ratio:4/5}
+h2{font:400 clamp(52px,7vw,104px)/.9 var(--disp);letter-spacing:.01em;margin:14px 0 22px}
+h2 em{font-style:normal;color:var(--blue2)}
+.oficio p{color:#cfcbc2;max-width:46ch}
+.pasos{list-style:none;margin:30px 0 0;padding:0;border-top:1px solid rgba(240,236,228,.16)}
+.pasos li{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid rgba(240,236,228,.16)}
+.pasos b{font:500 13px/1.6 var(--mono);color:var(--blue2)}
+/* ticket */
+.precios{background:var(--bone);color:var(--ink);padding:clamp(90px,11vw,140px) 0}
+.precios .k{color:#6b6862}
+.precios .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:start}
+.precios p.sub{color:#55524c;max-width:40ch}
+.ticket{background:#fff;color:var(--ink);font:400 15px/1.5 var(--mono);padding:30px 28px 26px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45);position:relative;transform:rotate(-1.2deg);transition:transform .5s}
+.ticket:hover{transform:rotate(0)}
+.ticket::before,.ticket::after{content:"";position:absolute;left:0;right:0;height:12px;background:radial-gradient(circle at 6px -2px,transparent 7px,#fff 7.5px) 0 0/12px 12px repeat-x}
+.ticket::before{top:-11px;transform:scaleY(-1)}.ticket::after{bottom:-11px}
+.ticket h3{font:400 34px/1 var(--disp);letter-spacing:.04em;text-align:center;margin:0 0 4px}
+.ticket .c{text-align:center;color:#6b6862;font-size:12px;margin:0 0 18px}
+.tl{list-style:none;margin:0;padding:14px 0;border-top:1px dashed #9a968e;border-bottom:1px dashed #9a968e}
+.tl li{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:center;padding:7px 0;cursor:pointer}
+.tl input{width:18px;height:18px;accent-color:var(--blue);margin:0;cursor:pointer}
+.tl small{display:block;color:#7a766e;font-size:12px}
+.tot{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0 6px;font-weight:700}
+.tot b{font:400 44px/1 var(--disp);letter-spacing:.02em}
+.ticket .btn{width:100%;margin-top:16px}
+.ticket .fine{font-size:11px;color:#7a766e;text-align:center;margin:12px 0 0}
+/* nota */
+.nota{padding:clamp(90px,11vw,150px) 0;text-align:center;position:relative;overflow:hidden}
+.nota .big{font:400 clamp(160px,26vw,360px)/.8 var(--disp);letter-spacing:-.01em;margin:10px 0 0;background:linear-gradient(180deg,var(--bone) 55%,rgba(240,236,228,.15));-webkit-background-clip:text;background-clip:text;color:transparent}
+.nota p{max-width:46ch;margin:14px auto 0;color:#cfcbc2}
+.nota q{display:block;max-width:30ch;margin:30px auto 0;font:400 clamp(30px,3.6vw,46px)/1.05 var(--disp);letter-spacing:.01em;quotes:"«" "»"}
+.nota .src{font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-top:14px}
+/* turnos */
+.turnos{padding:clamp(80px,10vw,130px) 0;background:var(--ink2)}
+.bars{margin-top:30px;display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center;font:500 13px/1 var(--mono);letter-spacing:.06em}
+.bar.today span:first-child{color:#9fb1ff}
+.bar .t{position:relative;height:30px;background:rgba(240,236,228,.06);border-radius:2px}
+.bar .t i{position:absolute;top:0;bottom:0;background:var(--blue);border-radius:2px;display:flex;align-items:center;padding:0 8px;font-style:normal;font-size:11px;color:#fff;white-space:nowrap;overflow:hidden}
+.bar.off .t::after{content:"Cerrado";position:absolute;left:10px;top:50%;transform:translateY(-50%);color:var(--mute);font-size:11px}
+.axis{display:grid;grid-template-columns:110px 1fr;gap:16px;font:500 11px/1 var(--mono);color:var(--mute)}
+.axis div{display:flex;justify-content:space-between}
+.turnos .note{font:400 13px/1.5 var(--mono);color:var(--mute);margin-top:20px}
+/* visita */
+.visita{padding:clamp(80px,10vw,130px) 0}
+.visita .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(30px,6vw,90px)}
+.lbl{display:block;font:500 12px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.lk{font:400 clamp(30px,9vw,44px)/1 var(--disp);letter-spacing:.02em;text-decoration:none;overflow-wrap:anywhere}
+.lk:hover{color:var(--blue2)}
+.end{border-top:1px solid rgba(240,236,228,.12);padding:clamp(80px,10vw,130px) 0 30px}
+.end h2{font-size:clamp(70px,12vw,190px);line-height:.85}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:70px;padding-top:22px;border-top:1px solid rgba(240,236,228,.12);font:400 12px/1.5 var(--mono);color:var(--mute)}
+.mbar{background:rgba(31,32,34,.95);box-shadow:0 10px 30px -10px rgba(0,0,0,.6)}
+.mbar a{color:var(--bone);font-family:var(--mono);font-size:13px}.mbar a:first-child{background:var(--blue);color:#fff}
+@media (max-width:900px){.hero .grid,.oficio .grid,.precios .grid,.visita .grid{grid-template-columns:minmax(0,1fr)}.hero{padding-top:96px}.hero .ph{aspect-ratio:16/11}.n21{font-size:clamp(150px,52vw,260px)}.ticket{transform:none}.bar,.axis{grid-template-columns:78px 1fr}}
+@media (prefers-reduced-motion:reduce){.brand i,.cinta .tr{animation:none}}
+</style>
+</head>
+<body>
+<div class="proposal">Propuesta de Marejada Estudio</div>
+<header class="nav" data-nav><div class="in">
+  <a class="brand" href="#"><i aria-hidden="true"></i>Rincón 21</a>
+  <ul><li><a href="#oficio">La barbería</a></li><li><a href="#precios">Precios</a></li><li><a href="#horario">Horario</a></li><li><a href="#visita">Dónde</a></li></ul>
+  <a class="btn btn--b" href="https://booksy.com/es-es/148148_rincon-21-barber-shop_barberia_29417_rincon-de-la-victoria" data-reservar>Pedir cita</a>
+</div></header>
+
+<main>
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <span class="k" data-reveal>Barber shop · Av. del Mediterráneo 24 · Rincón de la Victoria</span>
+      <div class="n21" aria-hidden="true" data-reveal data-delay="60"><span>2</span><i class="pole" data-pole></i><b>1</b></div>
+      <h1 data-reveal data-delay="120">Tu corte, <em>a tu hora.</em></h1>
+      <p class="lead" data-reveal data-delay="180">Corte, barba y degradados en pleno paseo de Rincón. Eliges servicio, ves el precio y reservas tu hueco en un minuto.</p>
+      <div class="ctas" data-reveal data-delay="240"><a class="btn btn--b" href="https://booksy.com/es-es/148148_rincon-21-barber-shop_barberia_29417_rincon-de-la-victoria" data-reservar>Reservar en Booksy</a><a class="btn btn--l" href="#precios">Ver precios</a></div>
+      <div class="facts" data-reveal data-delay="300"><div><b>5,0</b><span>Nota en Booksy</span></div><div><b>15 €</b><span>Corte</span></div><div><b class="status" data-status>Horario</b><span>Ahora mismo</span></div></div>
+    </div>
+    <figure class="ph" data-reveal="clip"><img src="img/sillon.jpg" alt="Sillón de barbero bajo un foco en una barbería oscura" width="1024" height="1280"><span class="ej">Imagen de ejemplo</span></figure>
+  </div>
+</section>
+
+<div class="cinta" aria-hidden="true"><div class="tr"><span>Corte 15 €</span><i>/</i><span>Barba 11 €</span><i>/</i><span>Corte y barba 20 €</span><i>/</i><span>5,0 en Booksy</span><i>/</i><span>Av. del Mediterráneo 24</span><i>/</i><span>Corte 15 €</span><i>/</i><span>Barba 11 €</span><i>/</i><span>Corte y barba 20 €</span><i>/</i><span>5,0 en Booksy</span><i>/</i><span>Av. del Mediterráneo 24</span><i>/</i></div></div>
+
+<section class="oficio" id="oficio"><div class="wrap grid">
+  <figure class="ph" data-reveal="clip"><img src="img/degradado.jpg" alt="Barbero haciendo un degradado a máquina en la nuca" width="1024" height="1280" loading="lazy"><span class="ej">Imagen de ejemplo</span></figure>
+  <div>
+    <span class="k">La barbería</span>
+    <h2 data-reveal>Media hora. <em>Sin esperas.</em></h2>
+    <p data-reveal data-delay="80">El corte va con cita: llegas a tu hora, te sientas y en treinta minutos estás fuera. Si vienes a por corte y barba, reserva la hora entera.</p>
+    <ol class="pasos" data-reveal data-delay="140">
+      <li><b>01</b><span>Eliges servicio y ves el precio antes de ir.</span></li>
+      <li><b>02</b><span>Reservas el hueco libre en Booksy, a cualquier hora.</span></li>
+      <li><b>03</b><span>Llegas a tu hora. Nada de esperar sentado.</span></li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="precios" id="precios"><div class="wrap grid">
+  <div>
+    <span class="k">Precios</span>
+    <h2 data-reveal>Haz tu ticket.</h2>
+    <p class="sub" data-reveal data-delay="80">Marca lo que te vas a hacer y te sale el total. Precios de la barbería en Booksy, IVA incluido.</p>
+  </div>
+  <div class="ticket" data-reveal data-delay="120">
+    <h3>Rincón 21</h3>
+    <p class="c">Barber shop · Rincón de la Victoria</p>
+    <ul class="tl" id="tl">
+      <li><input type="checkbox" id="s1" data-p="15" data-n="corte" checked><label for="s1">Corte<small>30 min</small></label><span>15,00 €</span></li>
+      <li><input type="checkbox" id="s2" data-p="11" data-n="barba"><label for="s2">Barba<small>Arreglo de barba</small></label><span>11,00 €</span></li>
+      <li><input type="checkbox" id="s4" data-p="5" data-n="depilado facial"><label for="s4">Depilado facial<small>Extra</small></label><span>5,00 €</span></li>
+    </ul>
+    <div class="tot"><span>Total</span><b id="tt">15,00 €</b></div>
+    <p class="c" id="tp" style="margin:0">Corte y barba juntos: 20,00 € (1 h)</p>
+    <a class="btn btn--b" href="https://booksy.com/es-es/148148_rincon-21-barber-shop_barberia_29417_rincon-de-la-victoria" data-reservar>Reservar este ticket</a>
+    <p class="fine">Precios publicados en Booksy. La barbería confirma el precio final.</p>
+  </div>
+</div></section>
+
+<section class="nota"><div class="wrap">
+  <span class="k">Opiniones</span>
+  <div class="big" data-reveal>5,0</div>
+  <p data-reveal data-delay="80">Nota media en Booksy, con más de 90 opiniones de clientes.</p>
+  <q data-reveal data-delay="140">[PENDIENTE: una reseña real, copiada tal cual con su nombre]</q>
+  <div class="src">Reseñas de Booksy</div>
+</div></section>
+
+<section class="turnos" id="horario"><div class="wrap">
+  <span class="k">Horario</span>
+  <h2 data-reveal>Mañana y tarde.</h2>
+  <div class="axis" aria-hidden="true"><span></span><div><span>9:00</span><span>13:00</span><span>17:00</span><span>21:00</span></div></div>
+  <div class="bars" id="bars" role="list" aria-label="Horario por días"></div>
+  <p class="note">Horario de un directorio, pendiente de confirmar con la barbería.</p>
+</div></section>
+
+<section class="visita" id="visita"><div class="wrap grid">
+  <div><span class="k">Dónde estamos</span><h2 data-reveal>Av. del Mediterráneo, 24.</h2><p style="color:var(--mute);margin:0 0 24px">Rincón de la Victoria, en el paseo.</p>
+    <a class="btn btn--b" href="https://www.google.com/maps/search/?api=1&query=Rinc%C3%B3n%2021%20Barber%20Shop%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Cómo llegar</a></div>
+  <div data-reveal data-delay="100"><span class="lbl">WhatsApp</span><a class="lk" href="https://wa.me/34613179503">613 17 95 03</a><span class="lbl" style="margin-top:30px">Instagram</span><a class="lk" href="https://www.instagram.com/rincon21barbershop/" target="_blank" rel="noopener">@rincon21barbershop</a><span class="lbl" style="margin-top:30px">Horario</span>{{HOURS}}</div>
+</div></section>
+</main>
+
+<footer class="end"><div class="wrap">
+  <span class="k">Rincón 21 Barber Shop</span>
+  <h2 data-reveal>¿Te pasas <em>mañana?</em></h2>
+  <div class="ctas"><a class="btn btn--b" href="https://booksy.com/es-es/148148_rincon-21-barber-shop_barberia_29417_rincon-de-la-victoria" data-reservar>Pedir cita</a><a class="btn btn--l" href="#precios">Ver precios</a></div>
+  <div class="foot"><span>Rincón 21 Barber Shop · Av. del Mediterráneo, 24 · Rincón de la Victoria</span><span>Web de propuesta · fotos de ejemplo</span></div>
+</div></footer>
+
+<nav class="mbar" aria-label="Acciones rápidas"><a href="https://booksy.com/es-es/148148_rincon-21-barber-shop_barberia_29417_rincon-de-la-victoria" data-reservar>Pedir cita</a><a href="#precios">Precios</a><a href="https://www.google.com/maps/search/?api=1&query=Rinc%C3%B3n%2021%20Barber%20Shop%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Llegar</a></nav>
+<script>
+{{JS}}
+</script>
+<script>
+(() => {
+  const eur = n => n.toFixed(2).replace('.', ',') + ' €';
+  const boxes = [...document.querySelectorAll('#tl input')], tt = document.getElementById('tt'), tp = document.getElementById('tp');
+  const calc = () => {
+    const on = boxes.filter(b => b.checked).map(b => b.dataset.n);
+    let t = boxes.filter(b => b.checked).reduce((s, b) => s + +b.dataset.p, 0);
+    const combo = on.includes('corte') && on.includes('barba');
+    if (combo) t = t - 26 + 20;
+    tt.textContent = eur(t);
+    tp.textContent = combo ? 'Precio de corte y barba juntos: 20,00 € (1 h)' : 'Corte y barba juntos: 20,00 € (1 h)';
+  };
+  boxes.forEach(b => b.addEventListener('change', calc)); calc();
+  // horario en barras (9:00–21:00)
+  const H = {1:[[600,810],[990,1230]],2:[[600,810],[990,1230]],3:[[600,810],[990,1230]],4:[[600,810],[990,1230]],5:[[600,810],[990,1230]],6:[[570,810]],0:[]};
+  const N = ['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'], f = m => Math.floor(m/60) + ':' + String(m%60).padStart(2,'0');
+  const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' })).getDay();
+  document.getElementById('bars').innerHTML = [1,2,3,4,5,6,0].map(d => '<div class="bar' + (H[d].length ? '' : ' off') + (d === now ? ' today' : '') + '" role="listitem"><span>' + N[d] + (d === now ? ' · hoy' : '') + '</span><div class="t">' + H[d].map(([a,b]) => '<i style="left:' + ((a-540)/720*100) + '%;width:' + ((b-a)/720*100) + '%">' + f(a) + '–' + f(b) + '</i>').join('') + '</div></div>').join('');
+  // el poste gira más rápido al hacer scroll
+  const pole = document.querySelector('[data-pole]');
+  if (pole && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let y = 0, last = scrollY, v = 0;
+    const tick = () => { const d = scrollY - last; last = scrollY; v += (Math.abs(d) * .6 + .35 - v) * .12; y += v; pole.style.backgroundPosition = '0 ' + y + 'px'; requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  }
+})();
+</script>
+{{TAIL}}
+</body>
+</html>

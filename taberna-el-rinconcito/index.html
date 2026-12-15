@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- rediseno -->
+<!-- tema: {"accent": "#1f5a44", "ink": "#22201b", "paper": "#f6f1e6", "muted": "#6f6a5e", "card": "#fffdf7", "r": "6px", "title": "400 28px/1 'Alfa Slab One',serif", "onaccent": "#ffffff"} -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Taberna El Rinconcito · Tapas en la plaza de Benagalbón</title>
+<meta name="description" content="Taberna El Rinconcito, Plaza de la Iglesia, Benagalbón. Tapas tradicionales, terraza en la plaza y gin tonics. Reserva por WhatsApp: 627 48 90 21.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BarOrPub", "name": "Taberna El Rinconcito", "telephone": "+34627489021", "address": {"@type": "PostalAddress", "streetAddress": "Plaza de la Iglesia", "addressLocality": "Benagalbón", "addressRegion": "Málaga", "postalCode": "29730", "addressCountry": "ES"}, "servesCuisine": "Tapas", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Thursday", "Friday"], "opens": "08:30", "closes": "01:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "09:00", "closes": "01:00"}], "url": "https://taberna-el-rinconcito.vercel.app"}</script>
+<meta name="theme-color" content="#1f5a44">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* base común de los rediseños (Marejada) */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.ph{position:relative;overflow:hidden;margin:0}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ej{position:absolute;right:10px;bottom:10px;z-index:2;font:600 9px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.42);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:6px 8px;border-radius:99px;pointer-events:none}
+.proposal{position:fixed;left:12px;bottom:12px;z-index:80;font:600 10px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:99px;background:rgba(255,255,255,.86);color:#222;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 12px rgba(0,0,0,.12)}
+.mbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:70;display:none;grid-template-columns:1.4fr 1fr 1fr;gap:6px;padding:6px;border-radius:18px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.mbar a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:13px;text-decoration:none;font-weight:600;font-size:14px}
+@media (max-width:820px){.mbar{display:grid}.proposal{display:none}body{padding-bottom:76px}}
+[data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+[data-reveal].in{opacity:1;transform:none}
+[data-reveal="clip"]{opacity:1;transform:none;clip-path:inset(0 0 100% 0);transition:clip-path 1.3s cubic-bezier(.7,0,.2,1)}
+[data-reveal="clip"].in{clip-path:inset(0 0 0 0)}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,currentColor 14%,transparent)}
+.hours li.today{font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}[data-reveal]{opacity:1;transform:none;clip-path:none}}
+.btn{white-space:nowrap;max-width:100%}
+@media (max-width:400px){.btn{padding-left:20px!important;padding-right:20px!important}}
+h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
+
+:root{--cal:#f6f1e6;--cal2:#ece4d2;--tinta:#22201b;--verde:#1f5a44;--verde2:#2b7559;--albero:#e1a72e;--teja:#b5532f;--mute:#6f6a5e;--disp:'Alfa Slab One',Georgia,serif;--sans:'Lexend',system-ui,sans-serif;--pad:clamp(18px,4.5vw,64px)}
+body{background:var(--cal);color:var(--tinta);font:400 17px/1.65 var(--sans)}
+.wrap{max-width:1220px;margin:0 auto;padding:0 var(--pad)}
+.k{display:inline-block;font:600 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--teja)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:6px;font:600 15px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform .25s,background .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn--v{background:var(--verde);color:#fff}.btn--v:hover{background:var(--verde2)}
+.btn--a{background:var(--albero);color:var(--tinta)}
+.btn--l{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.nav{position:fixed;inset:0 0 auto;z-index:60;transition:transform .4s,background .3s,color .3s;color:#fff;background:rgba(31,90,68,.96)}
+.nav.solid{background:rgba(246,241,230,.94);color:var(--tinta);box-shadow:0 1px 0 rgba(34,32,27,.1);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.nav.is-hidden{transform:translateY(-100%)}
+.nav .in{max-width:1220px;margin:0 auto;padding:0 var(--pad);height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font:400 22px/1 var(--disp);text-decoration:none}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}.nav ul a{text-decoration:none;font-weight:500;font-size:15px}
+.nav .btn{min-height:42px;padding:0 18px;font-size:14px}
+@media (max-width:860px){.nav ul,.nav .btn{display:none}}
+/* hero con toldo */
+.hero{position:relative;min-height:100svh;padding-top:calc(70px + 26vh);display:grid;align-items:end;overflow:hidden;color:#fff}
+.hero .ph{position:absolute;inset:0}.hero .ph img{object-position:50% 60%}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,14,.15) 30%,rgba(20,18,14,.75))}
+.toldo{position:absolute;left:0;right:0;top:70px;height:26vh;z-index:3;transform-origin:50% 0;pointer-events:none}
+.toldo .tela{position:absolute;inset:0 0 22px;background:repeating-linear-gradient(90deg,var(--verde) 0 52px,#f6f1e6 52px 104px);box-shadow:0 16px 30px -12px rgba(0,0,0,.45)}
+.toldo .fleco{position:absolute;left:0;right:0;bottom:0;height:24px;background:radial-gradient(circle at 26px 0,var(--verde) 25px,transparent 26px) 0 0/104px 24px repeat-x,radial-gradient(circle at 78px 0,#f6f1e6 25px,transparent 26px) 0 0/104px 24px repeat-x}
+.hero .wrap{position:relative;z-index:2;padding-bottom:clamp(40px,7vh,80px);width:100%}
+.azulejo{display:inline-flex;align-items:center;gap:14px;background:#fffdf7;color:var(--verde);padding:10px 18px 10px 12px;border-radius:4px;box-shadow:inset 0 0 0 3px var(--verde),inset 0 0 0 6px #fffdf7,inset 0 0 0 7px var(--verde);font:600 12px/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+.azulejo svg{flex:0 0 auto}
+.hero h1{font:400 clamp(50px,7.4vw,118px)/.9 var(--disp);letter-spacing:-.01em;margin:22px 0 18px;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.hero h1 span{color:var(--albero)}
+.hero p{max-width:44ch;font-size:19px;margin:0 0 28px;color:#f3ece0}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn--l{color:#fff}
+.hoy{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;font-size:14px;color:#eee5d6}
+.hoy b{display:block;font:400 26px/1 var(--disp);color:#fff}.hoy b.status{font:600 16px/1.3 var(--sans);padding-top:6px;min-height:26px}
+/* plaza */
+.plaza{padding:clamp(90px,11vw,150px) 0}
+.plaza .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(30px,6vw,90px);align-items:center}
+h2{font:400 clamp(44px,5.8vw,86px)/.95 var(--disp);letter-spacing:-.01em;margin:14px 0 20px}
+h2 span{color:var(--verde)}
+.plaza p{max-width:46ch;color:#47433a}
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:30px}
+.tres div{background:#fffdf7;border-radius:6px;padding:18px;box-shadow:0 0 0 1px rgba(34,32,27,.08)}
+.tres b{display:block;font:400 22px/1.1 var(--disp);color:var(--verde);margin-bottom:6px}
+.tres span{font-size:14px;color:var(--mute)}
+.plaza .ph{aspect-ratio:4/5;border-radius:6px;box-shadow:12px 12px 0 var(--albero)}
+/* tira azulejo */
+.tira{height:46px;background:
+  radial-gradient(circle at 50% 50%,var(--albero) 6px,transparent 7px) 0 0/46px 46px,
+  conic-gradient(from 45deg,var(--verde) 0 25%,#fffdf7 0 50%,var(--verde) 0 75%,#fffdf7 0) 0 0/46px 46px}
+/* horas del día */
+.dia{background:var(--verde);color:#fff;padding:clamp(90px,11vw,140px) 0}
+.dia .k{color:var(--albero)}
+.dia h2 span{color:var(--albero)}
+.dia p.sub{max-width:50ch;color:#d6e6dd}
+.rail{position:relative;margin-top:50px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.rail::before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:rgba(255,255,255,.25)}
+.rail .fill{position:absolute;left:0;top:27px;height:2px;background:var(--albero);width:0;transition:width .2s linear}
+.mom{position:relative;padding-top:64px}
+.mom .dot{position:absolute;top:14px;left:0;width:28px;height:28px;border-radius:50%;background:var(--verde);box-shadow:inset 0 0 0 2px rgba(255,255,255,.5);transition:background .4s,box-shadow .4s,transform .4s}
+.mom.on .dot{background:var(--albero);box-shadow:none;transform:scale(1.15)}
+.mom.now .dot::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:2px solid var(--albero);animation:pulse 1.8s infinite}
+@keyframes pulse{from{opacity:1;transform:scale(.8)}to{opacity:0;transform:scale(1.5)}}
+.mom time{font:600 13px/1 var(--sans);letter-spacing:.12em;color:var(--albero)}
+.mom h3{font:400 26px/1.05 var(--disp);margin:10px 0 8px}
+.mom p{margin:0;font-size:15px;color:#d6e6dd}
+.mom em{font-style:normal;display:inline-block;margin-top:10px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;background:var(--albero);color:var(--tinta);padding:4px 8px;border-radius:3px}
+/* mesa */
+.mesa{padding:clamp(90px,11vw,140px) 0}
+.mesa .card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);background:#fffdf7;border-radius:6px;padding:clamp(26px,4vw,56px);box-shadow:0 0 0 1px rgba(34,32,27,.08),0 30px 60px -40px rgba(34,32,27,.4)}
+.f label{display:block;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin:16px 0 8px}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opts button{all:unset;cursor:pointer;padding:12px 16px;border-radius:6px;box-shadow:inset 0 0 0 1.5px rgba(34,32,27,.25);font-weight:500;font-size:15px;transition:background .2s,box-shadow .2s,color .2s}
+.opts button[aria-pressed="true"]{background:var(--verde);color:#fff;box-shadow:none}
+.opts button:focus-visible{outline:2px solid var(--teja);outline-offset:2px}
+.f .btn{width:100%;margin-top:24px}
+.mesa .ph{aspect-ratio:4/5;border-radius:6px}
+.mesa .fine{font-size:13px;color:var(--mute);margin-top:12px}
+/* nota */
+.nota{background:var(--cal2);padding:clamp(80px,10vw,120px) 0}
+.nota .grid{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:center}
+.nota .big{font:400 clamp(110px,16vw,220px)/.85 var(--disp);color:var(--verde)}
+.nota p{margin:0 0 14px;max-width:52ch;color:#47433a}
+/* visita */
+.visita{padding:clamp(80px,10vw,120px) 0}
+.visita .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(30px,6vw,80px)}
+.lbl{display:block;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.lk{font:400 34px/1.1 var(--disp);text-decoration:none;color:var(--verde)}
+.hours li.today{color:var(--teja)}
+.end{background:var(--tinta);color:var(--cal);padding:clamp(80px,10vw,130px) 0 30px}
+.end h2{font-size:clamp(56px,9vw,140px);color:#fff}.end h2 span{color:var(--albero)}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:70px;padding-top:22px;border-top:1px solid rgba(246,241,230,.15);font-size:13px;color:#a9a294}
+.mbar{background:rgba(255,253,247,.95);box-shadow:0 10px 30px -10px rgba(34,32,27,.4)}
+.mbar a{color:var(--tinta)}.mbar a:first-child{background:var(--verde);color:#fff}
+@media (max-width:900px){.hero{padding-top:calc(70px + 16vh)}.plaza .grid,.mesa .card,.visita .grid,.nota .grid{grid-template-columns:minmax(0,1fr)}.rail{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:26px}.rail::before,.rail .fill{display:none}.tres{grid-template-columns:minmax(0,1fr)}.toldo{height:22vh}.mesa .ph{display:none}}
+@media (prefers-reduced-motion:reduce){.mom.now .dot::after{animation:none}}
+</style>
+</head>
+<body>
+<div class="proposal">Propuesta de Marejada Estudio</div>
+<header class="nav" data-nav><div class="in">
+  <a class="brand" href="#">El Rinconcito</a>
+  <ul><li><a href="#plaza">La plaza</a></li><li><a href="#dia">Horario</a></li><li><a href="#mesa">Reservar</a></li><li><a href="#visita">Dónde</a></li></ul>
+  <a class="btn btn--v" href="https://wa.me/34627489021" data-reservar>Reservar mesa</a>
+</div></header>
+
+<main>
+<section class="hero">
+  <figure class="ph"><img src="img/plaza.jpg" alt="Plaza blanca de pueblo con iglesia y una terraza bajo un toldo al atardecer" width="1280" height="1024"><span class="ej">Imagen de ejemplo</span></figure>
+  <div class="toldo" data-toldo aria-hidden="true"><div class="tela"></div><div class="fleco"></div></div>
+  <div class="wrap">
+    <span class="azulejo" data-reveal><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 4l9 9-9 9-9-9z" fill="currentColor"/></svg>Plaza de la Iglesia · Benagalbón</span>
+    <h1 data-reveal data-delay="80">Tapas en la <span>plaza del pueblo.</span></h1>
+    <p data-reveal data-delay="160">Una taberna pequeña con terraza en la plaza de Benagalbón: tapas de siempre, un buen gin tonic y la tarde sin prisa.</p>
+    <div class="ctas" data-reveal data-delay="220"><a class="btn btn--a" href="#mesa">Reservar terraza</a><a class="btn btn--l" href="#dia">¿Abrís hoy?</a></div>
+    <div class="hoy" data-reveal data-delay="280"><div><b class="status" data-status>Horario</b>Ahora mismo</div><div><b>Terraza</b>en la plaza</div><div><b>8:30</b>abrimos entre semana</div></div>
+  </div>
+</section>
+
+<div class="tira" aria-hidden="true"></div>
+
+<section class="plaza" id="plaza"><div class="wrap grid">
+  <div>
+    <span class="k">La taberna</span>
+    <h2 data-reveal>Un rinconcito <span>con terraza.</span></h2>
+    <p data-reveal data-delay="80">En la plaza de la iglesia de Benagalbón, a un paso de la costa pero con calma de pueblo. Mesas fuera, tapas tradicionales y un dueño que cuida cada copa.</p>
+    <div class="tres" data-reveal data-delay="140"><div><b>La terraza</b><span>En la plaza, al fresco.</span></div><div><b>Las tapas</b><span>Tradicionales, para picar.</span></div><div><b>El gin tonic</b><span>De los que se recuerdan.</span></div></div>
+    <p data-reveal data-delay="200" style="font-size:14px;color:var(--mute);margin-top:22px">Carta y precios: [PENDIENTE de la taberna].</p>
+  </div>
+  <figure class="ph" data-reveal="clip"><img src="img/tapas.jpg" alt="Tapas de aceitunas, ensaladilla y albóndigas con un gin tonic" width="1024" height="1280" loading="lazy"><span class="ej">Imagen de ejemplo</span></figure>
+</div></section>
+
+<section class="dia" id="dia"><div class="wrap">
+  <span class="k">Un día en El Rinconcito</span>
+  <h2 data-reveal>Del café <span>a la última copa.</span></h2>
+  <p class="sub">Abrimos temprano y cerramos tarde. Los miércoles, descanso.</p>
+  <div class="rail" id="rail"><div class="fill" id="fill"></div>
+    <div class="mom" data-a="510" data-b="720"><span class="dot"></span><time>8:30 · mañana</time><h3>Café y desayuno</h3><p>Para empezar el día en la plaza.</p></div>
+    <div class="mom" data-a="720" data-b="1020"><span class="dot"></span><time>Mediodía</time><h3>El aperitivo</h3><p>Una caña y tapas al sol.</p></div>
+    <div class="mom" data-a="1020" data-b="1260"><span class="dot"></span><time>Tarde</time><h3>La terraza</h3><p>Cuando la plaza se llena de vecinos.</p></div>
+    <div class="mom" data-a="1260" data-b="1500"><span class="dot"></span><time>Noche · hasta la 1:00</time><h3>Gin tonic</h3><p>La última, sin prisa.</p></div>
+  </div>
+</div></section>
+
+<section class="mesa" id="mesa"><div class="wrap">
+  <div class="card">
+    <div>
+      <span class="k">Reservar</span>
+      <h2 data-reveal style="font-size:clamp(38px,4.6vw,64px)">Tu mesa en tres toques.</h2>
+      <form class="f" id="fm">
+        <label id="l1">Día</label><div class="opts" role="group" aria-labelledby="l1" data-g="dia"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Mañana</button><button type="button" aria-pressed="false">Este finde</button></div>
+        <label id="l2">Cuándo</label><div class="opts" role="group" aria-labelledby="l2" data-g="hora"><button type="button" aria-pressed="false">Mediodía</button><button type="button" aria-pressed="true">Tarde</button><button type="button" aria-pressed="false">Noche</button></div>
+        <label id="l3">Personas</label><div class="opts" role="group" aria-labelledby="l3" data-g="pax"><button type="button" aria-pressed="false">2</button><button type="button" aria-pressed="true">4</button><button type="button" aria-pressed="false">6</button><button type="button" aria-pressed="false">Más de 6</button></div>
+        <a class="btn btn--v" id="go" href="https://wa.me/34627489021" target="_blank" rel="noopener">Pedir mesa por WhatsApp</a>
+        <p class="fine">Es una solicitud: la taberna te confirma la mesa por WhatsApp.</p>
+      </form>
+    </div>
+    <figure class="ph" data-reveal="clip"><img src="img/plaza.jpg" alt="" width="1280" height="1024" loading="lazy" style="object-position:20% 50%"><span class="ej">Imagen de ejemplo</span></figure>
+  </div>
+</div></section>
+
+<section class="nota"><div class="wrap grid">
+  <div class="big" data-reveal>4,6</div>
+  <div data-reveal data-delay="80"><span class="k">Opiniones</span><p style="margin-top:14px">Nota en Tripadvisor. Quien ha estado destaca la terraza en la plaza, las tapas tradicionales y los gin tonics del dueño.</p><p>Reseñas de Google: [PENDIENTE de copiar 2 o 3 tal cual, con su nombre].</p></div>
+</div></section>
+
+<section class="visita" id="visita"><div class="wrap grid">
+  <div><span class="k">Dónde estamos</span><h2 data-reveal>Plaza de la Iglesia, <span>Benagalbón.</span></h2>
+    <div class="ctas"><a class="btn btn--v" href="https://www.google.com/maps/search/?api=1&query=Taberna%20El%20Rinconcito%20Benagalb%C3%B3n" target="_blank" rel="noopener">Cómo llegar</a><a class="btn btn--l" href="https://wa.me/34627489021" data-reservar>Reservar</a></div></div>
+  <div data-reveal data-delay="100"><span class="lbl">WhatsApp</span><a class="lk" href="https://wa.me/34627489021">627 48 90 21</a><span class="lbl" style="margin-top:28px">Horario (por confirmar)</span><ul class="hours" id="hours"><li data-d="1"><span>Lunes</span><span>8:30–1:00</span></li><li data-d="2"><span>Martes</span><span>8:30–1:00</span></li><li data-d="3"><span>Miércoles</span><span>Cerrado</span></li><li data-d="4"><span>Jueves</span><span>8:30–1:00</span></li><li data-d="5"><span>Viernes</span><span>8:30–1:00</span></li><li data-d="6"><span>Sábado</span><span>9:00–1:00</span></li><li data-d="0"><span>Domingo</span><span>9:00–1:00</span></li></ul></div>
+</div></section>
+</main>
+
+<footer class="end"><div class="wrap">
+  <span class="k" style="color:var(--albero)">Taberna El Rinconcito</span>
+  <h2 data-reveal>¿Nos vemos <span>en la plaza?</span></h2>
+  <div class="ctas"><a class="btn btn--a" href="https://wa.me/34627489021" data-reservar>Reservar mesa</a><a class="btn btn--l" href="#dia">Ver horario</a></div>
+  <div class="foot"><span>Taberna El Rinconcito · Plaza de la Iglesia · Benagalbón</span><span>Web de propuesta · fotos de ejemplo</span></div>
+</div></footer>
+
+<nav class="mbar" aria-label="Acciones rápidas"><a href="https://wa.me/34627489021" data-reservar>Reservar</a><a href="#dia">Horario</a><a href="https://www.google.com/maps/search/?api=1&query=Taberna%20El%20Rinconcito%20Benagalb%C3%B3n" target="_blank" rel="noopener">Llegar</a></nav>
+<script>
+(() => {
+  const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+  const HOR = {"1": [[510, 1500]], "2": [[510, 1500]], "4": [[510, 1500]], "5": [[510, 1500]], "6": [[540, 1500]], "0": [[540, 1500]]};
+  const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' })), d = now.getDay(), m = now.getHours() * 60 + now.getMinutes();
+  $$('#hours li[data-d]').forEach(li => li.classList.toggle('today', +li.dataset.d === d));
+  if (HOR) {
+    const prev = HOR[(d + 6) % 7] || [], late = prev.some(([a, b]) => b > 1440 && m < b - 1440);
+    const rs = HOR[d] || [], open = late || rs.some(([a, b]) => m >= a && m < b);
+    const hhmm = x => Math.floor((x % 1440) / 60) + ':' + String(x % 60).padStart(2, '0');
+    let txt = open ? 'Abierto ahora' : 'Cerrado ahora';
+    if (open) { const r = rs.find(([a, b]) => m >= a && m < b) || prev.find(([a, b]) => b > 1440); if (r) txt += ' · cierra a las ' + hhmm(r[1]); }
+    else { const nx = rs.find(([a]) => a > m); if (nx) txt += ' · abre a las ' + hhmm(nx[0]); }
+    $$('[data-status]').forEach(s => { s.textContent = txt; s.classList.toggle('open', open); });
+  }
+  const nav = document.querySelector('[data-nav]');
+  if (nav) { let last = 0; addEventListener('scroll', () => { const y = scrollY; nav.classList.toggle('solid', y > 40); nav.classList.toggle('is-hidden', y > last && y > 600); last = y; }, { passive: true }); }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  $$('[data-reveal]').forEach(el => { el.style.transitionDelay = (+el.dataset.delay || 0) + 'ms'; io.observe(el); });
+  document.documentElement.classList.add('ready');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const par = $$('[data-par]');
+  if (par.length) {
+    let tick = false;
+    const run = () => { par.forEach(el => { const r = el.parentNode.getBoundingClientRect(), k = +el.dataset.par || .08, lim = r.height * .06; const y = Math.max(-lim, Math.min(lim, (r.top + r.height / 2 - innerHeight / 2) * -k)); el.style.transform = `translate3d(0,${y}px,0) scale(1.14)`; }); tick = false; };
+    addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(run); } }, { passive: true }); run();
+  }
+})();
+
+</script>
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // formulario de mesa
+  const go = document.getElementById('go'), sel = g => document.querySelector('[data-g="' + g + '"] [aria-pressed="true"]').textContent;
+  const upd = () => { go.href = 'https://wa.me/34627489021?text=' + encodeURIComponent('¡Hola! Te escribo desde la web. Quería una mesa para ' + sel('pax') + ' personas, ' + sel('dia').toLowerCase() + ' por la ' + (sel('hora') === 'Mediodía' ? 'mañana, a mediodía' : sel('hora').toLowerCase()) + '. ¿Tenéis sitio en la terraza?'); };
+  document.querySelectorAll('.opts').forEach(g => g.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; g.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); upd(); }));
+  upd();
+  // momento del día según la hora real
+  const t = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' })), m = t.getHours() * 60 + t.getMinutes() + (t.getHours() < 2 ? 1440 : 0);
+  const moms = [...document.querySelectorAll('.mom')], closed = t.getDay() === 3;
+  moms.forEach(x => { if (!closed && m >= +x.dataset.a && m < +x.dataset.b) { x.classList.add('now'); x.querySelector('p').insertAdjacentHTML('afterend', '<em>Ahora</em>'); } });
+  const rail = document.getElementById('rail'), fill = document.getElementById('fill');
+  const runR = () => { const r = rail.getBoundingClientRect(), k = Math.min(1, Math.max(0, (innerHeight * .85 - r.top) / (innerHeight * .5))); fill.style.width = (k * 100) + '%'; moms.forEach((x, i) => x.classList.toggle('on', k >= (i + .4) / moms.length)); };
+  // toldo que se despliega
+  const toldo = document.querySelector('[data-toldo]');
+  const runT = () => { const k = Math.min(1, scrollY / (innerHeight * .55)); toldo.style.transform = 'scaleY(' + (.42 + .58 * k) + ')'; };
+  if (reduce) { moms.forEach(x => x.classList.add('on')); fill.style.width = '100%'; toldo.style.transform = 'none'; return; }
+  const run = () => { runR(); runT(); };
+  addEventListener('scroll', run, { passive: true }); addEventListener('resize', run); run();
+})();
+</script>
+<script>
+window.MAREJADA_RESERVAS = {
+  negocio: "Taberna El Rinconcito", canal: "whatsapp", whatsapp: "34627489021",
+  telefono: "+34627489021", telefonoTxt: "627 48 90 21", horario: {"1":[[510,1500]],"2":[[510,1500]],"4":[[510,1500]],"5":[[510,1500]],"6":[[540,1500]],"0":[[540,1500]]},
+  intervalo: 30, diasVista: 10, cerrados: [3], franjas: ["Mediodía", "Noche"],
+  aviso: "Es una solicitud: la taberna te confirma la mesa por WhatsApp.",
+  servicios: [
+    {id:"terraza", nombre:"Mesa en la terraza", info:"En la plaza", min:90},
+    {id:"dentro", nombre:"Mesa dentro", info:"Comer o cenar de tapas", min:90},
+    {id:"grupo", nombre:"Grupo o celebración", info:"Cuéntanos cuántos sois", min:120}
+  ]
+};
+</script>
+<script src="reservas.js" defer></script>
+<style>:root{--mr-bg:#f6f1e6;--mr-fg:#22201b;--mr-muted:#6f6a5e;--mr-line:#22201b22;--mr-card:#fffdf7;--mr-accent:#1f5a44;--mr-on-accent:#ffffff;--mr-r:6px;--mr-title:400 28px/1 'Alfa Slab One',serif}</style>
+<!-- chat:inicio -->
+<script>window.MAREJADA_CHAT={"nombre": "Taberna El Rinconcito", "direccion": "Plaza de la Iglesia, Benagalbón", "maps": "https://www.google.com/maps/search/?api=1&query=Taberna%20El%20Rinconcito%20Benagalbón", "wa": "34627489021", "tel": "627 48 90 21", "horario": {"1": [[510, 1500]], "2": [[510, 1500]], "4": [[510, 1500]], "5": [[510, 1500]], "6": [[540, 1500]], "0": [[540, 1500]]}, "servicios": [["Mesa en la terraza", ""], ["Mesa dentro", ""], ["Grupo o celebración", ""]], "corto": "la taberna", "tipo": "restaurante", "color": {"accent": "#1f5a44", "ink": "#22201b", "paper": "#f6f1e6"}};</script>
+<script src="chat.js" defer></script>
+<!-- chat:fin -->
+</body>
+</html>
