@@ -91,20 +91,27 @@ Si no hay móvil: 👉 [Abrir su Instagram/Facebook](<url>) y pega esto:
 ```
 Reglas del mensaje al negocio (pedido de David, 15 dic por la tarde, reemplaza a todos los anteriores): «que no diga nada de os vendo una web; que sea como: tengo algo que os puede interesar mucho, sin esto perdéis clientes todos los días y tendréis clientes insatisfechos, por eso os quiero ayudar; y os vais a ahorrar mucho tiempo de no tener que atender todas las llamadas o mensajes». Y «no digas "de nuevo" si nunca he hablado con ellos».
 **Prohibido en el mensaje**: las palabras «web», «página», «os vendo», «os he montado», «hago webs», «de nuevo», «otra vez», precios y halagos vacíos. Lo que se ofrece es **«un asistente que contesta por vosotros»**; el enlace se presenta como «para que lo veáis funcionando».
-Estructura (tú o vosotros según el negocio; sin emojis; guiones simples):
-1. «Hola, buenas. Soy David, de Marejada, aquí en Rincón.»
-2. «Os escribo porque tengo algo que creo que os puede interesar mucho para <Nombre>.»
-3. El problema, con su día a día (sin cifras): «Cada día hay gente que quiere <venir / cortarse / …> y os escribe o os llama para preguntar <lo típico de su sector>. Si en ese momento estáis <sirviendo / cortando / despachando> y no podéis contestar, no espera: se va al <sitio> que le responde antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.»
-4. «Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: <qué contesta> y os deja <la cita / la mesa / el encargo> <en Booksy / por WhatsApp>.»
-5. Tres guiones fijos:
-   - «Dejáis de perder clientes por no poder contestar a tiempo.»
-   - «La gente queda contenta porque tiene respuesta al instante.»
-   - «Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.»
-6. «Lo he preparado ya con el nombre de <Nombre> para que lo veáis funcionando: <enlace>»
-7. «¿Os cuento cómo funciona en 5 minutos?»
-**Sin inventar nada**: ni cifras de clientes perdidos, ni porcentajes, ni posiciones en Google. «Cada día hay gente que os escribe…» sí; «perdéis 10 clientes al día» no.
+**Tono (pedido de David, 15 dic noche)**: nada de texto «demasiado bien escrito» ni de robot. Tiene que sonar a un chaval de la zona escribiendo por WhatsApp a un negocio pequeño: frases cortas, «Buenas!», «una cosilla», «os puede venir genial», «si os mola», «sin compromiso ninguno». Sin listas con guiones, sin «Marejada» al saludar, como mucho 2 emojis. El generador está en `tools/mensajes/msgcasual.py`.
+Plantilla (tú o vosotros según el negocio):
 
-**Seguimiento (si no contesta en 2 días)**, sin «de nuevo» ni «otra vez»: «Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y <os pasa las reservas / les coge la cita>. Lo tenéis aquí con el nombre de <Nombre>: <enlace>. Probad a <pedir una mesa / pedir cita> como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.» Nunca más de un seguimiento.
+> Buenas! Soy David, de aquí de Rincón 👋
+>
+> Os escribo porque he preparado una cosilla para <Nombre> que creo que os puede venir genial.
+>
+> Es un asistente que contesta solo a la gente que os escribe para preguntar <lo típico de su sector>. Cuando estáis <sirviendo / cortando / con una clienta> no da tiempo a mirar el móvil, y si no le contestan, la gente <se va al sitio que le responde antes>.
+>
+> Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+>
+> Lo tenéis aquí ya preparado con vuestro nombre, probad a <pedir una mesa / pedir cita> como si fuerais un cliente 👇
+> <enlace>
+>
+> Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+
+**Sin inventar nada**: ni cifras de clientes perdidos, ni porcentajes, ni posiciones en Google.
+
+**Seguimiento (si no contesta en 2 días)**, sin «de nuevo» ni «otra vez»: «Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: <enlace> Probad a <acción> como si fuerais un cliente y ya me decís qué os parece.» Nunca más de un seguimiento.
+
+**Si responden «¿quién eres?»**: «Jaja perdona, no nos conocemos. Soy David, un chaval de aquí de Rincón…» y explicar en 2 líneas el asistente con el enlace.
 
 **Enlaces de WhatsApp**: usa `https://api.whatsapp.com/send?phone=34XXXXXXXXX&text=<mensaje codificado>` (no `wa.me`). Recuérdale a David que el botón «Abrir WhatsApp de <negocio>» del panel abre siempre el chat del negocio pulsado (en el ordenador, en una sola pestaña de WhatsApp Web que cambia de chat).
 

@@ -1,1078 +1,1036 @@
-# Mensajes pendientes (formato «asistente», 15-dic)
+# Mensajes pendientes (tono cercano, 15-dic noche)
 
-Generados para todos los negocios del panel que aún no se han enviado. Mismo texto que en la pestaña «Para enviar».
+Mismo texto que en la pestaña «Para enviar» del panel.
 
 
 ## asador-la-carreta
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para La Carreta.
+Os escribo porque he preparado una cosilla para La Carreta que creo que os puede venir genial.
 
-Cada día hay gente que quiere venir y os escribe o os llama para preguntar si hay mesa, a qué hora abrís o cómo llegar. Si en ese momento estáis sirviendo y no podéis contestar, no espera: se va al sitio que le responde antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice si estáis abiertos, el horario y cómo llegar, y les ayuda a reservar mesa en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
+https://demo-asador-la-carreta.vercel.app
 
-Lo he preparado ya con el nombre de La Carreta para que lo veáis funcionando: https://demo-asador-la-carreta.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a reservar. Lo tenéis aquí con el nombre de La Carreta: https://demo-asador-la-carreta.vercel.app. Probad a pedir una mesa como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-asador-la-carreta.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## barberia-cancela
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para la Barbería Cancela.
+Os escribo porque he preparado una cosilla para la Barbería Cancela que creo que os puede venir genial.
 
-Cada día hay gente que quiere cortarse y os escribe o os llama para preguntar precios o si hay hueco. Si en ese momento estáis cortando y no podéis contestar, no espera: coge hora en la primera barbería que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco. Cuando estáis cortando no da tiempo a mirar el móvil, y si no le contestan, la gente coge hora en la primera barbería que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice precios, horario y dónde estáis, y les ayuda a coger cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://barberia-cancela.vercel.app
 
-Lo he preparado ya con el nombre de la Barbería Cancela para que lo veáis funcionando: https://barberia-cancela.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a coger cita. Lo tenéis aquí con el nombre de la Barbería Cancela: https://barberia-cancela.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://barberia-cancela.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## barberia-inaki-ramos
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Barbería Iñaki Ramos.
+Os escribo porque he preparado una cosilla para Barbería Iñaki Ramos que creo que os puede venir genial.
 
-Cada día hay gente que quiere cortarse y os escribe o os llama para preguntar precios o si hay hueco. Si en ese momento estáis cortando y no podéis contestar, no espera: coge hora en la primera barbería que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco. Cuando estáis cortando no da tiempo a mirar el móvil, y si no le contestan, la gente coge hora en la primera barbería que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice precios, horario y dónde estáis, y les ayuda a coger cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://demo-barberia-inaki-ramos.vercel.app
 
-Lo he preparado ya con el nombre de Barbería Iñaki Ramos para que lo veáis funcionando: https://demo-barberia-inaki-ramos.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a coger cita. Lo tenéis aquí con el nombre de Barbería Iñaki Ramos: https://demo-barberia-inaki-ramos.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-barberia-inaki-ramos.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## barberia-jaime-jimenez
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Barbería Jaime Jiménez.
+Os escribo porque he preparado una cosilla para Barbería Jaime Jiménez que creo que os puede venir genial.
 
-Cada día hay gente que quiere cortarse y os escribe o os llama para preguntar precios o si hay hueco. Si en ese momento estáis cortando y no podéis contestar, no espera: coge hora en la primera barbería que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco. Cuando estáis cortando no da tiempo a mirar el móvil, y si no le contestan, la gente coge hora en la primera barbería que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice precios, horario y dónde estáis, y les ayuda a coger cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://barberia-jaime-jimenez.vercel.app
 
-Lo he preparado ya con el nombre de Barbería Jaime Jiménez para que lo veáis funcionando: https://barberia-jaime-jimenez.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a coger cita. Lo tenéis aquí con el nombre de Barbería Jaime Jiménez: https://barberia-jaime-jimenez.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://barberia-jaime-jimenez.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## belleza-anoreta
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Belleza Añoreta.
+Os escribo porque he preparado una cosilla para Belleza Añoreta que creo que os puede venir genial.
 
-Cada día hay gente que quiere pedir cita y os escribe o os llama para preguntar precios o si hay hueco esta semana. Si en ese momento estáis con una clienta y no podéis contestar, no espera: pide cita en el primer salón que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco esta semana. Cuando estáis con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice los servicios, el horario y dónde estáis, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://belleza-anoreta.vercel.app
 
-Lo he preparado ya con el nombre de Belleza Añoreta para que lo veáis funcionando: https://belleza-anoreta.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a pedir cita. Lo tenéis aquí con el nombre de Belleza Añoreta: https://belleza-anoreta.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://belleza-anoreta.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## cafe-y-chocolate
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Café y Chocolate.
+Os escribo porque he preparado una cosilla para Café y Chocolate que creo que os puede venir genial.
 
-Cada día hay gente que quiere pasarse y os escribe o os llama para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo. Si en ese momento estáis despachando y no podéis contestar, no espera: se va al sitio que le responde antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo. Cuando estáis despachando no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice si estáis abiertos, el horario y cómo llegar, y les ayuda a hacer su pedido o su encargo en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a preguntar si estáis abiertos como si fuerais un cliente 👇
+https://cafe-y-chocolate.vercel.app
 
-Lo he preparado ya con el nombre de Café y Chocolate para que lo veáis funcionando: https://cafe-y-chocolate.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda con los encargos. Lo tenéis aquí con el nombre de Café y Chocolate: https://cafe-y-chocolate.vercel.app. Probad a preguntar si estáis abiertos como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://cafe-y-chocolate.vercel.app
+Probad a preguntar si estáis abiertos como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## calma-beauty-nails
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Te escribo porque tengo algo que creo que te puede interesar mucho para Calma Beauty Nails.
+Te escribo porque he preparado una cosilla para Calma Beauty Nails que creo que te puede venir genial.
 
-Cada día hay gente que quiere pedir cita y te escribe o te llama para preguntar precios o si tienes hueco esta semana. Si en ese momento estás con una clienta y no puedes contestar, no espera: pide cita en el primer salón que le contesta. Son clientes que se te escapan sin que lo sepas, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que te escribe para preguntar precios o si tienes hueco esta semana. Cuando estás con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
 
-Por eso te quiero ayudar. Tengo un asistente que contesta por ti al momento, a cualquier hora: dice los servicios, el horario y dónde estás, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y tú te quitas un montón de llamadas y mensajes.
 
-- Dejas de perder clientes por no poder contestar a tiempo.
-- Tus clientes quedan contentos porque tienen respuesta al instante.
-- Y te ahorras mucho tiempo: ya no tienes que atender cada llamada ni cada mensaje.
+Lo tienes aquí ya preparado con el nombre de Calma Beauty Nails, prueba a pedir cita como si fueras un cliente 👇
+https://calma-beauty-nails.vercel.app
 
-Lo he preparado ya con el nombre de Calma Beauty Nails para que lo veas funcionando: https://calma-beauty-nails.vercel.app
-
-¿Te cuento cómo funciona en 5 minutos?
+Si te mola me paso un día y te lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no te llegó mi mensaje: tengo un asistente que contesta a tus clientes cuando tú no puedes y les ayuda a pedir cita. Lo tienes aquí con el nombre de Calma Beauty Nails: https://calma-beauty-nails.vercel.app. Prueba a pedir cita como si fueras un cliente. Si te interesa, te lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que te escribió lo del asistente 🙂 No sé si te dio tiempo a verlo, te lo dejo aquí: https://calma-beauty-nails.vercel.app
+Prueba a pedir cita como si fueras un cliente y ya me dices qué te parece.
 
 
 ## chiringuito-el-cuartel
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para El Cuartel.
+Os escribo porque he preparado una cosilla para El Cuartel que creo que os puede venir genial.
 
-Cada día hay gente que quiere venir y os escribe o os llama para preguntar si hay mesa, a qué hora abrís o cómo llegar. Si en ese momento estáis sirviendo y no podéis contestar, no espera: se va al sitio que le responde antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice si estáis abiertos, el horario y cómo llegar, y les ayuda a reservar mesa en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
+https://chiringuito-el-cuartel.vercel.app
 
-Lo he preparado ya con el nombre de El Cuartel para que lo veáis funcionando: https://chiringuito-el-cuartel.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a reservar. Lo tenéis aquí con el nombre de El Cuartel: https://chiringuito-el-cuartel.vercel.app. Probad a pedir una mesa como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://chiringuito-el-cuartel.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## clinica-lopez-cruzado
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para López & Cruzado.
+Os escribo porque he preparado una cosilla para López & Cruzado que creo que os puede venir genial.
 
-Cada día hay gente que necesita una sesión y os escribe o os llama para preguntar si hay hueco, cuánto cuesta o el horario. Si en ese momento estáis con un paciente y no podéis contestar, no espera: pide cita en la primera clínica que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si hay hueco, cuánto cuesta o el horario. Cuando estáis con un paciente no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en la primera clínica que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice los tratamientos, el horario y dónde estáis, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://clinica-lopez-cruzado.vercel.app
 
-Lo he preparado ya con el nombre de López & Cruzado para que lo veáis funcionando: https://clinica-lopez-cruzado.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a pedir cita. Lo tenéis aquí con el nombre de López & Cruzado: https://clinica-lopez-cruzado.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://clinica-lopez-cruzado.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## confiteria-leo
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Confitería Leo.
+Os escribo porque he preparado una cosilla para Confitería Leo que creo que os puede venir genial.
 
-Cada día hay gente que quiere pasarse y os escribe o os llama para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo. Si en ese momento estáis despachando y no podéis contestar, no espera: se va al sitio que le responde antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo. Cuando estáis despachando no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice si estáis abiertos, el horario y cómo llegar, y les ayuda a hacer su pedido o su encargo en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a preguntar si estáis abiertos como si fuerais un cliente 👇
+https://demo-confiteria-leo.vercel.app
 
-Lo he preparado ya con el nombre de Confitería Leo para que lo veáis funcionando: https://demo-confiteria-leo.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda con los encargos. Lo tenéis aquí con el nombre de Confitería Leo: https://demo-confiteria-leo.vercel.app. Probad a preguntar si estáis abiertos como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-confiteria-leo.vercel.app
+Probad a preguntar si estáis abiertos como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## custi-molina
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Custi Molina.
+Os escribo porque he preparado una cosilla para Custi Molina que creo que os puede venir genial.
 
-Cada día hay gente que está interesada en lo que hacéis y os escribe o os llama para preguntar el horario, dónde estáis o lo que ofrecéis. Si en ese momento estáis atendiendo y no podéis contestar, no espera: se va a quien le responde antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar el horario, dónde estáis o lo que ofrecéis. Cuando estáis atendiendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va a quien le responde antes.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice el horario, dónde estáis y lo que ofrecéis, y les ayuda a contactar con vosotros en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a preguntar el horario como si fuerais un cliente 👇
+https://demo-custi-molina.vercel.app
 
-Lo he preparado ya con el nombre de Custi Molina para que lo veáis funcionando: https://demo-custi-molina.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a contactar. Lo tenéis aquí con el nombre de Custi Molina: https://demo-custi-molina.vercel.app. Probad a preguntar el horario como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-custi-molina.vercel.app
+Probad a preguntar el horario como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## desi-munoz
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Te escribo porque tengo algo que creo que te puede interesar mucho para tu peluquería.
+Te escribo porque he preparado una cosilla para tu peluquería que creo que te puede venir genial.
 
-Cada día hay gente que quiere pedir cita y te escribe o te llama para preguntar precios o si tienes hueco esta semana. Si en ese momento estás con una clienta y no puedes contestar, no espera: pide cita en el primer salón que le contesta. Son clientes que se te escapan sin que lo sepas, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que te escribe para preguntar precios o si tienes hueco esta semana. Cuando estás con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
 
-Por eso te quiero ayudar. Tengo un asistente que contesta por ti al momento, a cualquier hora: dice los servicios, el horario y dónde estás, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y tú te quitas un montón de llamadas y mensajes.
 
-- Dejas de perder clientes por no poder contestar a tiempo.
-- Tus clientes quedan contentos porque tienen respuesta al instante.
-- Y te ahorras mucho tiempo: ya no tienes que atender cada llamada ni cada mensaje.
+Lo tienes aquí ya preparado con el nombre de tu peluquería, prueba a pedir cita como si fueras un cliente 👇
+https://desi-munoz.vercel.app
 
-Lo he preparado ya con el nombre de tu peluquería para que lo veas funcionando: https://desi-munoz.vercel.app
-
-¿Te cuento cómo funciona en 5 minutos?
+Si te mola me paso un día y te lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no te llegó mi mensaje: tengo un asistente que contesta a tus clientes cuando tú no puedes y les ayuda a pedir cita. Lo tienes aquí con el nombre de tu peluquería: https://desi-munoz.vercel.app. Prueba a pedir cita como si fueras un cliente. Si te interesa, te lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que te escribió lo del asistente 🙂 No sé si te dio tiempo a verlo, te lo dejo aquí: https://desi-munoz.vercel.app
+Prueba a pedir cita como si fueras un cliente y ya me dices qué te parece.
 
 
 ## elisabet-torrico
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Te escribo porque tengo algo que creo que te puede interesar mucho para tu peluquería.
+Te escribo porque he preparado una cosilla para tu peluquería que creo que te puede venir genial.
 
-Cada día hay gente que quiere pedir cita y te escribe o te llama para preguntar precios o si tienes hueco esta semana. Si en ese momento estás con una clienta y no puedes contestar, no espera: pide cita en el primer salón que le contesta. Son clientes que se te escapan sin que lo sepas, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que te escribe para preguntar precios o si tienes hueco esta semana. Cuando estás con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
 
-Por eso te quiero ayudar. Tengo un asistente que contesta por ti al momento, a cualquier hora: dice los servicios, el horario y dónde estás, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y tú te quitas un montón de llamadas y mensajes.
 
-- Dejas de perder clientes por no poder contestar a tiempo.
-- Tus clientes quedan contentos porque tienen respuesta al instante.
-- Y te ahorras mucho tiempo: ya no tienes que atender cada llamada ni cada mensaje.
+Lo tienes aquí ya preparado con el nombre de tu peluquería, prueba a pedir cita como si fueras un cliente 👇
+https://elisabet-torrico.vercel.app
 
-Lo he preparado ya con el nombre de tu peluquería para que lo veas funcionando: https://elisabet-torrico.vercel.app
-
-¿Te cuento cómo funciona en 5 minutos?
+Si te mola me paso un día y te lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no te llegó mi mensaje: tengo un asistente que contesta a tus clientes cuando tú no puedes y les ayuda a pedir cita. Lo tienes aquí con el nombre de tu peluquería: https://elisabet-torrico.vercel.app. Prueba a pedir cita como si fueras un cliente. Si te interesa, te lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que te escribió lo del asistente 🙂 No sé si te dio tiempo a verlo, te lo dejo aquí: https://elisabet-torrico.vercel.app
+Prueba a pedir cita como si fueras un cliente y ya me dices qué te parece.
 
 
 ## esquina-de-miguel
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Esquina de Miguel.
+Os escribo porque he preparado una cosilla para Esquina de Miguel que creo que os puede venir genial.
 
-Cada día hay gente que quiere venir y os escribe o os llama para preguntar si hay mesa, a qué hora abrís o cómo llegar. Si en ese momento estáis sirviendo y no podéis contestar, no espera: se va al sitio que le responde antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice si estáis abiertos, el horario y cómo llegar, y les ayuda a reservar mesa en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
+https://esquina-de-miguel.vercel.app
 
-Lo he preparado ya con el nombre de Esquina de Miguel para que lo veáis funcionando: https://esquina-de-miguel.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a reservar. Lo tenéis aquí con el nombre de Esquina de Miguel: https://esquina-de-miguel.vercel.app. Probad a pedir una mesa como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://esquina-de-miguel.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## fisiovictoria
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para FisioVictoria.
+Os escribo porque he preparado una cosilla para FisioVictoria que creo que os puede venir genial.
 
-Cada día hay gente que necesita una sesión y os escribe o os llama para preguntar si hay hueco, cuánto cuesta o el horario. Si en ese momento estáis con un paciente y no podéis contestar, no espera: pide cita en la primera clínica que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si hay hueco, cuánto cuesta o el horario. Cuando estáis con un paciente no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en la primera clínica que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice los tratamientos, el horario y dónde estáis, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://fisiovictoria.vercel.app
 
-Lo he preparado ya con el nombre de FisioVictoria para que lo veáis funcionando: https://fisiovictoria.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a pedir cita. Lo tenéis aquí con el nombre de FisioVictoria: https://fisiovictoria.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://fisiovictoria.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## hoyofuera
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Hoyofuera.
+Os escribo porque he preparado una cosilla para Hoyofuera que creo que os puede venir genial.
 
-Cada día hay gente que está interesada en lo que hacéis y os escribe o os llama para preguntar el horario, dónde estáis o lo que ofrecéis. Si en ese momento estáis atendiendo y no podéis contestar, no espera: se va a quien le responde antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar el horario, dónde estáis o lo que ofrecéis. Cuando estáis atendiendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va a quien le responde antes.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice el horario, dónde estáis y lo que ofrecéis, y les ayuda a contactar con vosotros en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a preguntar el horario como si fuerais un cliente 👇
+https://demo-hoyofuera.vercel.app
 
-Lo he preparado ya con el nombre de Hoyofuera para que lo veáis funcionando: https://demo-hoyofuera.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a contactar. Lo tenéis aquí con el nombre de Hoyofuera: https://demo-hoyofuera.vercel.app. Probad a preguntar el horario como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-hoyofuera.vercel.app
+Probad a preguntar el horario como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## juethalma-estilismo-canino
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Juethalma.
+Os escribo porque he preparado una cosilla para Juethalma que creo que os puede venir genial.
 
-Cada día hay gente que quiere arreglar a su perro y os escribe o os llama para preguntar precios o si hay hueco. Si en ese momento estáis con un perro en la mesa y no podéis contestar, no espera: lo lleva a la primera peluquería que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco. Cuando estáis con un perro en la mesa no da tiempo a mirar el móvil, y si no le contestan, la gente lo lleva a la primera peluquería que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice los servicios, el horario y dónde estáis, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://juethalma-estilismo-canino.vercel.app
 
-Lo he preparado ya con el nombre de Juethalma para que lo veáis funcionando: https://juethalma-estilismo-canino.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a pedir cita. Lo tenéis aquí con el nombre de Juethalma: https://juethalma-estilismo-canino.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://juethalma-estilismo-canino.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## la-biznaga
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para La Biznaga.
+Os escribo porque he preparado una cosilla para La Biznaga que creo que os puede venir genial.
 
-Cada día hay gente que quiere venir y os escribe o os llama para preguntar si hay mesa, a qué hora abrís o cómo llegar. Si en ese momento estáis sirviendo y no podéis contestar, no espera: se va al sitio que le responde antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice si estáis abiertos, el horario y cómo llegar, y les ayuda a reservar mesa en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
+https://la-biznaga.vercel.app
 
-Lo he preparado ya con el nombre de La Biznaga para que lo veáis funcionando: https://la-biznaga.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a reservar. Lo tenéis aquí con el nombre de La Biznaga: https://la-biznaga.vercel.app. Probad a pedir una mesa como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://la-biznaga.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## la-cala-veterinaria
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para La Cala Veterinaria.
+Os escribo porque he preparado una cosilla para La Cala Veterinaria que creo que os puede venir genial.
 
-Cada día hay gente que necesita llevar a su mascota y os escribe o os llama para preguntar el horario o si pueden pedir cita. Si en ese momento estáis en consulta y no podéis contestar, no espera: llama a la siguiente clínica. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar el horario o si pueden pedir cita. Cuando estáis en consulta no da tiempo a mirar el móvil, y si no le contestan, la gente llama a la siguiente clínica.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice el horario, los servicios y dónde estáis, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://demo-la-cala-veterinaria.vercel.app
 
-Lo he preparado ya con el nombre de La Cala Veterinaria para que lo veáis funcionando: https://demo-la-cala-veterinaria.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a pedir cita. Lo tenéis aquí con el nombre de La Cala Veterinaria: https://demo-la-cala-veterinaria.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-la-cala-veterinaria.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## leche-y-miel
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Leche y Miel.
+Os escribo porque he preparado una cosilla para Leche y Miel que creo que os puede venir genial.
 
-Cada día hay gente que está interesada en lo que hacéis y os escribe o os llama para preguntar el horario, dónde estáis o lo que ofrecéis. Si en ese momento estáis atendiendo y no podéis contestar, no espera: se va a quien le responde antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar el horario, dónde estáis o lo que ofrecéis. Cuando estáis atendiendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va a quien le responde antes.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice el horario, dónde estáis y lo que ofrecéis, y les ayuda a contactar con vosotros en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a preguntar el horario como si fuerais un cliente 👇
+https://demo-leche-y-miel.vercel.app
 
-Lo he preparado ya con el nombre de Leche y Miel para que lo veáis funcionando: https://demo-leche-y-miel.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a contactar. Lo tenéis aquí con el nombre de Leche y Miel: https://demo-leche-y-miel.vercel.app. Probad a preguntar el horario como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-leche-y-miel.vercel.app
+Probad a preguntar el horario como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## lo-de-vito
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Lo de Vito.
+Os escribo porque he preparado una cosilla para Lo de Vito que creo que os puede venir genial.
 
-Cada día hay gente que quiere venir y os escribe o os llama para preguntar si hay mesa, a qué hora abrís o cómo llegar. Si en ese momento estáis sirviendo y no podéis contestar, no espera: se va al sitio que le responde antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice si estáis abiertos, el horario y cómo llegar, y les ayuda a reservar mesa en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
+https://demo-lo-de-vito.vercel.app
 
-Lo he preparado ya con el nombre de Lo de Vito para que lo veáis funcionando: https://demo-lo-de-vito.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a reservar. Lo tenéis aquí con el nombre de Lo de Vito: https://demo-lo-de-vito.vercel.app. Probad a pedir una mesa como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-lo-de-vito.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## manju-yoga
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Manju Yoga.
+Os escribo porque he preparado una cosilla para Manju Yoga que creo que os puede venir genial.
 
-Cada día hay gente que quiere empezar y os escribe o os llama para preguntar horarios, precios o cómo apuntarse. Si en ese momento estáis dando clase y no podéis contestar, no espera: se apunta en el primer sitio que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar horarios, precios o cómo apuntarse. Cuando estáis dando clase no da tiempo a mirar el móvil, y si no le contestan, la gente se apunta en el primer sitio que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice los horarios, dónde estáis y cómo apuntarse, y les ayuda a reservar su plaza en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a preguntar por las clases como si fuerais un cliente 👇
+https://manju-yoga.vercel.app
 
-Lo he preparado ya con el nombre de Manju Yoga para que lo veáis funcionando: https://manju-yoga.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a apuntarse. Lo tenéis aquí con el nombre de Manju Yoga: https://manju-yoga.vercel.app. Probad a preguntar por las clases como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://manju-yoga.vercel.app
+Probad a preguntar por las clases como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## mar-garrido-estudio
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Te escribo porque tengo algo que creo que te puede interesar mucho para tu estudio.
+Te escribo porque he preparado una cosilla para tu estudio que creo que te puede venir genial.
 
-Cada día hay gente que quiere pedir cita y te escribe o te llama para preguntar precios o si tienes hueco esta semana. Si en ese momento estás con una clienta y no puedes contestar, no espera: pide cita en el primer salón que le contesta. Son clientes que se te escapan sin que lo sepas, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que te escribe para preguntar precios o si tienes hueco esta semana. Cuando estás con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
 
-Por eso te quiero ayudar. Tengo un asistente que contesta por ti al momento, a cualquier hora: dice los servicios, el horario y dónde estás, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y tú te quitas un montón de llamadas y mensajes.
 
-- Dejas de perder clientes por no poder contestar a tiempo.
-- Tus clientes quedan contentos porque tienen respuesta al instante.
-- Y te ahorras mucho tiempo: ya no tienes que atender cada llamada ni cada mensaje.
+Lo tienes aquí ya preparado con el nombre de tu estudio, prueba a pedir cita como si fueras un cliente 👇
+https://demo-mariadelmar-garrido.vercel.app
 
-Lo he preparado ya con el nombre de tu estudio para que lo veas funcionando: https://demo-mariadelmar-garrido.vercel.app
-
-¿Te cuento cómo funciona en 5 minutos?
+Si te mola me paso un día y te lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no te llegó mi mensaje: tengo un asistente que contesta a tus clientes cuando tú no puedes y les ayuda a pedir cita. Lo tienes aquí con el nombre de tu estudio: https://demo-mariadelmar-garrido.vercel.app. Prueba a pedir cita como si fueras un cliente. Si te interesa, te lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que te escribió lo del asistente 🙂 No sé si te dio tiempo a verlo, te lo dejo aquí: https://demo-mariadelmar-garrido.vercel.app
+Prueba a pedir cita como si fueras un cliente y ya me dices qué te parece.
 
 
 ## matias-racing
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Matías Racing.
+Os escribo porque he preparado una cosilla para Matías Racing que creo que os puede venir genial.
 
-Cada día hay gente que tiene un problema con la moto y os escribe o os llama para preguntar si podéis mirarle la moto, cuándo puede llevarla o el horario. Si en ese momento estáis con las manos en un motor y no podéis contestar, no espera: la lleva al primer taller que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si podéis mirarle la moto, cuándo puede llevarla o el horario. Cuando estáis con las manos en un motor no da tiempo a mirar el móvil, y si no le contestan, la gente la lleva al primer taller que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice el horario y dónde estáis, y les ayuda a pedir cita o presupuesto contando lo que le pasa al vehículo.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://matias-racing.vercel.app
 
-Lo he preparado ya con el nombre de Matías Racing para que lo veáis funcionando: https://matias-racing.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a pedir cita o presupuesto. Lo tenéis aquí con el nombre de Matías Racing: https://matias-racing.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://matias-racing.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## melvins-cafe-bar
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Melvin's Café Bar.
+Os escribo porque he preparado una cosilla para Melvin's Café Bar que creo que os puede venir genial.
 
-Cada día hay gente que quiere pasarse y os escribe o os llama para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo. Si en ese momento estáis despachando y no podéis contestar, no espera: se va al sitio que le responde antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo. Cuando estáis despachando no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice si estáis abiertos, el horario y cómo llegar, y les ayuda a hacer su pedido o su encargo en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a preguntar si estáis abiertos como si fuerais un cliente 👇
+https://demo-melvins-cafe-bar.vercel.app
 
-Lo he preparado ya con el nombre de Melvin's Café Bar para que lo veáis funcionando: https://demo-melvins-cafe-bar.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda con los encargos. Lo tenéis aquí con el nombre de Melvin's Café Bar: https://demo-melvins-cafe-bar.vercel.app. Probad a preguntar si estáis abiertos como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-melvins-cafe-bar.vercel.app
+Probad a preguntar si estáis abiertos como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## microbeauty-rincon
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Te escribo porque tengo algo que creo que te puede interesar mucho para Microbeauty.
+Te escribo porque he preparado una cosilla para Microbeauty que creo que te puede venir genial.
 
-Cada día hay gente que quiere pedir cita y te escribe o te llama para preguntar precios o si tienes hueco esta semana. Si en ese momento estás con una clienta y no puedes contestar, no espera: pide cita en el primer salón que le contesta. Son clientes que se te escapan sin que lo sepas, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que te escribe para preguntar precios o si tienes hueco esta semana. Cuando estás con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
 
-Por eso te quiero ayudar. Tengo un asistente que contesta por ti al momento, a cualquier hora: dice los servicios, el horario y dónde estás, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y tú te quitas un montón de llamadas y mensajes.
 
-- Dejas de perder clientes por no poder contestar a tiempo.
-- Tus clientes quedan contentos porque tienen respuesta al instante.
-- Y te ahorras mucho tiempo: ya no tienes que atender cada llamada ni cada mensaje.
+Lo tienes aquí ya preparado con el nombre de Microbeauty, prueba a pedir cita como si fueras un cliente 👇
+https://microbeauty-rincon.vercel.app
 
-Lo he preparado ya con el nombre de Microbeauty para que lo veas funcionando: https://microbeauty-rincon.vercel.app
-
-¿Te cuento cómo funciona en 5 minutos?
+Si te mola me paso un día y te lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no te llegó mi mensaje: tengo un asistente que contesta a tus clientes cuando tú no puedes y les ayuda a pedir cita. Lo tienes aquí con el nombre de Microbeauty: https://microbeauty-rincon.vercel.app. Prueba a pedir cita como si fueras un cliente. Si te interesa, te lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que te escribió lo del asistente 🙂 No sé si te dio tiempo a verlo, te lo dejo aquí: https://microbeauty-rincon.vercel.app
+Prueba a pedir cita como si fueras un cliente y ya me dices qué te parece.
 
 
 ## mimadogs
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Mimadogs.
+Os escribo porque he preparado una cosilla para Mimadogs que creo que os puede venir genial.
 
-Cada día hay gente que quiere arreglar a su perro y os escribe o os llama para preguntar precios o si hay hueco. Si en ese momento estáis con un perro en la mesa y no podéis contestar, no espera: lo lleva a la primera peluquería que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco. Cuando estáis con un perro en la mesa no da tiempo a mirar el móvil, y si no le contestan, la gente lo lleva a la primera peluquería que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice los servicios, el horario y dónde estáis, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://demo-mimadogs.vercel.app
 
-Lo he preparado ya con el nombre de Mimadogs para que lo veáis funcionando: https://demo-mimadogs.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a pedir cita. Lo tenéis aquí con el nombre de Mimadogs: https://demo-mimadogs.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-mimadogs.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## mlc-estetica-avanzada
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para MLC Estética Avanzada.
+Os escribo porque he preparado una cosilla para MLC Estética Avanzada que creo que os puede venir genial.
 
-Cada día hay gente que quiere pedir cita y os escribe o os llama para preguntar precios o si hay hueco esta semana. Si en ese momento estáis con una clienta y no podéis contestar, no espera: pide cita en el primer salón que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco esta semana. Cuando estáis con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice los servicios, el horario y dónde estáis, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://demo-mlc-estetica-avanzada.vercel.app
 
-Lo he preparado ya con el nombre de MLC Estética Avanzada para que lo veáis funcionando: https://demo-mlc-estetica-avanzada.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a pedir cita. Lo tenéis aquí con el nombre de MLC Estética Avanzada: https://demo-mlc-estetica-avanzada.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-mlc-estetica-avanzada.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## nerea-y-allende
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Nerea y Allende.
+Os escribo porque he preparado una cosilla para Nerea y Allende que creo que os puede venir genial.
 
-Cada día hay gente que quiere pedir cita y os escribe o os llama para preguntar precios o si hay hueco esta semana. Si en ese momento estáis con una clienta y no podéis contestar, no espera: pide cita en el primer salón que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco esta semana. Cuando estáis con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice los servicios, el horario y dónde estáis, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://nerea-y-allende.vercel.app
 
-Lo he preparado ya con el nombre de Nerea y Allende para que lo veáis funcionando: https://nerea-y-allende.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a pedir cita. Lo tenéis aquí con el nombre de Nerea y Allende: https://nerea-y-allende.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://nerea-y-allende.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## nora-arifi-estilistas
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Nora Arifi.
+Os escribo porque he preparado una cosilla para Nora Arifi que creo que os puede venir genial.
 
-Cada día hay gente que quiere pedir cita y os escribe o os llama para preguntar precios o si hay hueco esta semana. Si en ese momento estáis con una clienta y no podéis contestar, no espera: pide cita en el primer salón que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco esta semana. Cuando estáis con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice los servicios, el horario y dónde estáis, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://nora-arifi-estilistas.vercel.app
 
-Lo he preparado ya con el nombre de Nora Arifi para que lo veáis funcionando: https://nora-arifi-estilistas.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a pedir cita. Lo tenéis aquí con el nombre de Nora Arifi: https://nora-arifi-estilistas.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://nora-arifi-estilistas.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## nuevo-shoarma-la-cala
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Nuevo Shoarma La Cala.
+Os escribo porque he preparado una cosilla para Nuevo Shoarma La Cala que creo que os puede venir genial.
 
-Cada día hay gente que quiere venir y os escribe o os llama para preguntar si hay mesa, a qué hora abrís o cómo llegar. Si en ese momento estáis sirviendo y no podéis contestar, no espera: se va al sitio que le responde antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice si estáis abiertos, el horario y cómo llegar, y les ayuda a reservar mesa en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
+https://demo-nuevo-shoarma-la-cala.vercel.app
 
-Lo he preparado ya con el nombre de Nuevo Shoarma La Cala para que lo veáis funcionando: https://demo-nuevo-shoarma-la-cala.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a reservar. Lo tenéis aquí con el nombre de Nuevo Shoarma La Cala: https://demo-nuevo-shoarma-la-cala.vercel.app. Probad a pedir una mesa como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-nuevo-shoarma-la-cala.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## olimpo-ngr-gym
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Olimpo NGR Gym.
+Os escribo porque he preparado una cosilla para Olimpo NGR Gym que creo que os puede venir genial.
 
-Cada día hay gente que quiere empezar y os escribe o os llama para preguntar horarios, precios o cómo apuntarse. Si en ese momento estáis dando clase y no podéis contestar, no espera: se apunta en el primer sitio que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar horarios, precios o cómo apuntarse. Cuando estáis dando clase no da tiempo a mirar el móvil, y si no le contestan, la gente se apunta en el primer sitio que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice los horarios, dónde estáis y cómo apuntarse, y les ayuda a reservar su plaza en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a preguntar por las clases como si fuerais un cliente 👇
+https://demo-olimpo-ngr-gym.vercel.app
 
-Lo he preparado ya con el nombre de Olimpo NGR Gym para que lo veáis funcionando: https://demo-olimpo-ngr-gym.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a apuntarse. Lo tenéis aquí con el nombre de Olimpo NGR Gym: https://demo-olimpo-ngr-gym.vercel.app. Probad a preguntar por las clases como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-olimpo-ngr-gym.vercel.app
+Probad a preguntar por las clases como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## palace-motor-sport
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Palace Motor Sport.
+Os escribo porque he preparado una cosilla para Palace Motor Sport que creo que os puede venir genial.
 
-Cada día hay gente que tiene un problema con el coche y os escribe o os llama para preguntar si podéis mirarle el coche, cuándo puede llevarlo o el horario. Si en ese momento estáis con las manos en un motor y no podéis contestar, no espera: lo lleva al primer taller que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si podéis mirarle el coche, cuándo puede llevarlo o el horario. Cuando estáis con las manos en un motor no da tiempo a mirar el móvil, y si no le contestan, la gente lo lleva al primer taller que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice el horario y dónde estáis, y les ayuda a pedir cita o presupuesto contando lo que le pasa al vehículo.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://demo-palace-motor-sport.vercel.app
 
-Lo he preparado ya con el nombre de Palace Motor Sport para que lo veáis funcionando: https://demo-palace-motor-sport.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a pedir cita o presupuesto. Lo tenéis aquí con el nombre de Palace Motor Sport: https://demo-palace-motor-sport.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-palace-motor-sport.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## pilates-rincon
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Te escribo porque tengo algo que creo que te puede interesar mucho para Pilates Rincón.
+Te escribo porque he preparado una cosilla para Pilates Rincón que creo que te puede venir genial.
 
-Cada día hay gente que quiere empezar y te escribe o te llama para preguntar horarios, precios o cómo apuntarse. Si en ese momento estás dando clase y no puedes contestar, no espera: se apunta en el primer sitio que le contesta. Son clientes que se te escapan sin que lo sepas, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que te escribe para preguntar horarios, precios o cómo apuntarse. Cuando estás dando clase no da tiempo a mirar el móvil, y si no le contestan, la gente se apunta en el primer sitio que le contesta.
 
-Por eso te quiero ayudar. Tengo un asistente que contesta por ti al momento, a cualquier hora: dice los horarios, dónde estás y cómo apuntarse, y les ayuda a reservar su plaza en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y tú te quitas un montón de llamadas y mensajes.
 
-- Dejas de perder clientes por no poder contestar a tiempo.
-- Tus clientes quedan contentos porque tienen respuesta al instante.
-- Y te ahorras mucho tiempo: ya no tienes que atender cada llamada ni cada mensaje.
+Te paso un vídeo cortito para que veas cómo funciona.
 
-Lo he preparado ya con el nombre de Pilates Rincón. Te mando un vídeo corto para que lo veas funcionando.
-
-¿Te cuento cómo funciona en 5 minutos?
+Si te mola me paso un día y te lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no te llegó mi mensaje: tengo un asistente que contesta a tus clientes cuando tú no puedes y les ayuda a apuntarse. Si te interesa, te lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que te escribió lo del asistente 🙂 No sé si te dio tiempo a verlo. Si quieres te mando el vídeo y ya me dices qué te parece.
 
 
 ## plaza-narbona
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Plaza & Narbona.
+Os escribo porque he preparado una cosilla para Plaza & Narbona que creo que os puede venir genial.
 
-Cada día hay gente que necesita una sesión y os escribe o os llama para preguntar si hay hueco, cuánto cuesta o el horario. Si en ese momento estáis con un paciente y no podéis contestar, no espera: pide cita en la primera clínica que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si hay hueco, cuánto cuesta o el horario. Cuando estáis con un paciente no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en la primera clínica que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice los tratamientos, el horario y dónde estáis, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://plaza-narbona.vercel.app
 
-Lo he preparado ya con el nombre de Plaza & Narbona para que lo veáis funcionando: https://plaza-narbona.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a pedir cita. Lo tenéis aquí con el nombre de Plaza & Narbona: https://plaza-narbona.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://plaza-narbona.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## puerto-niza
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Puerto Niza.
+Os escribo porque he preparado una cosilla para Puerto Niza que creo que os puede venir genial.
 
-Cada día hay gente que quiere venir y os escribe o os llama para preguntar si hay mesa, a qué hora abrís o cómo llegar. Si en ese momento estáis sirviendo y no podéis contestar, no espera: se va al sitio que le responde antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice si estáis abiertos, el horario y cómo llegar, y les ayuda a reservar mesa en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
+https://puerto-niza.vercel.app
 
-Lo he preparado ya con el nombre de Puerto Niza para que lo veáis funcionando: https://puerto-niza.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a reservar. Lo tenéis aquí con el nombre de Puerto Niza: https://puerto-niza.vercel.app. Probad a pedir una mesa como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://puerto-niza.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## quevedos-hair-studio
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Quevedos Hair Studio.
+Os escribo porque he preparado una cosilla para Quevedos Hair Studio que creo que os puede venir genial.
 
-Cada día hay gente que quiere pedir cita y os escribe o os llama para preguntar precios o si hay hueco esta semana. Si en ese momento estáis con una clienta y no podéis contestar, no espera: pide cita en el primer salón que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco esta semana. Cuando estáis con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice los servicios, el horario y dónde estáis, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://demo-quevedos-hair-studio.vercel.app
 
-Lo he preparado ya con el nombre de Quevedos Hair Studio para que lo veáis funcionando: https://demo-quevedos-hair-studio.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a pedir cita. Lo tenéis aquí con el nombre de Quevedos Hair Studio: https://demo-quevedos-hair-studio.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-quevedos-hair-studio.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## redrum-tattoo
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Redrum Tattoo & Piercing.
+Os escribo porque he preparado una cosilla para Redrum Tattoo & Piercing que creo que os puede venir genial.
 
-Cada día hay gente que quiere tatuarse y os escribe o os llama para preguntar precios, si hay hueco o cómo pedir cita. Si en ese momento estáis tatuando y no podéis contestar, no espera: se va al estudio que le contesta antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar precios, si hay hueco o cómo pedir cita. Cuando estáis tatuando no da tiempo a mirar el móvil, y si no le contestan, la gente se va al estudio que le contesta antes.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice el horario, cómo trabajáis y dónde estáis, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://redrum-tattoo.vercel.app
 
-Lo he preparado ya con el nombre de Redrum Tattoo & Piercing para que lo veáis funcionando: https://redrum-tattoo.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a pedir cita. Lo tenéis aquí con el nombre de Redrum Tattoo & Piercing: https://redrum-tattoo.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://redrum-tattoo.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+
+
+## rincon-21-barber-shop
+
+### Mensaje
+
+Buenas! Soy David, de aquí de Rincón 👋
+
+Te escribo porque he preparado una cosilla para Rincón 21 Barber Shop que creo que te puede venir genial.
+
+Es un asistente que contesta solo a la gente que te escribe para preguntar precios o si tienes hueco. Cuando estás cortando no da tiempo a mirar el móvil, y si no le contestan, la gente coge hora en la primera barbería que le contesta.
+
+Con esto nadie se queda sin respuesta, la gente se va contenta y tú te quitas un montón de llamadas y mensajes.
+
+Lo tienes aquí ya preparado con el nombre de Rincón 21 Barber Shop, prueba a pedir cita como si fueras un cliente 👇
+https://rincon-21-barber-shop.vercel.app
+
+Si te mola me paso un día y te lo enseño en 5 minutos, sin compromiso ninguno.
+
+### Seguimiento
+
+Buenas! Soy David, el de Rincón que te escribió lo del asistente 🙂 No sé si te dio tiempo a verlo, te lo dejo aquí: https://rincon-21-barber-shop.vercel.app
+Prueba a pedir cita como si fueras un cliente y ya me dices qué te parece.
 
 
 ## rocio-perez-beauty
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Te escribo porque tengo algo que creo que te puede interesar mucho para tu salón.
+Te escribo porque he preparado una cosilla para tu salón que creo que te puede venir genial.
 
-Cada día hay gente que quiere pedir cita y te escribe o te llama para preguntar precios o si tienes hueco esta semana. Si en ese momento estás con una clienta y no puedes contestar, no espera: pide cita en el primer salón que le contesta. Son clientes que se te escapan sin que lo sepas, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que te escribe para preguntar precios o si tienes hueco esta semana. Cuando estás con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
 
-Por eso te quiero ayudar. Tengo un asistente que contesta por ti al momento, a cualquier hora: dice los servicios, el horario y dónde estás, y les ayuda a pedir cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y tú te quitas un montón de llamadas y mensajes.
 
-- Dejas de perder clientes por no poder contestar a tiempo.
-- Tus clientes quedan contentos porque tienen respuesta al instante.
-- Y te ahorras mucho tiempo: ya no tienes que atender cada llamada ni cada mensaje.
+Lo tienes aquí ya preparado con el nombre de tu salón, prueba a pedir cita como si fueras un cliente 👇
+https://rocio-perez-beauty.vercel.app
 
-Lo he preparado ya con el nombre de tu salón para que lo veas funcionando: https://rocio-perez-beauty.vercel.app
-
-¿Te cuento cómo funciona en 5 minutos?
+Si te mola me paso un día y te lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no te llegó mi mensaje: tengo un asistente que contesta a tus clientes cuando tú no puedes y les ayuda a pedir cita. Lo tienes aquí con el nombre de tu salón: https://rocio-perez-beauty.vercel.app. Prueba a pedir cita como si fueras un cliente. Si te interesa, te lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que te escribió lo del asistente 🙂 No sé si te dio tiempo a verlo, te lo dejo aquí: https://rocio-perez-beauty.vercel.app
+Prueba a pedir cita como si fueras un cliente y ya me dices qué te parece.
+
+
+## taberna-el-rinconcito
+
+### Mensaje
+
+Buenas! Soy David, de aquí de Rincón 👋
+
+Os escribo porque he preparado una cosilla para Taberna El Rinconcito que creo que os puede venir genial.
+
+Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
+
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
+https://taberna-el-rinconcito.vercel.app
+
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+
+### Seguimiento
+
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://taberna-el-rinconcito.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## talleres-automotive
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Talleres Automotive.
+Os escribo porque he preparado una cosilla para Talleres Automotive que creo que os puede venir genial.
 
-Cada día hay gente que tiene un problema con el coche y os escribe o os llama para preguntar si podéis mirarle el coche, cuándo puede llevarlo o el horario. Si en ese momento estáis con las manos en un motor y no podéis contestar, no espera: lo lleva al primer taller que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si podéis mirarle el coche, cuándo puede llevarlo o el horario. Cuando estáis con las manos en un motor no da tiempo a mirar el móvil, y si no le contestan, la gente lo lleva al primer taller que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice el horario y dónde estáis, y les ayuda a pedir cita o presupuesto contando lo que le pasa al vehículo.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://demo-talleres-automotive.vercel.app
 
-Lo he preparado ya con el nombre de Talleres Automotive para que lo veáis funcionando: https://demo-talleres-automotive.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a pedir cita o presupuesto. Lo tenéis aquí con el nombre de Talleres Automotive: https://demo-talleres-automotive.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-talleres-automotive.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## taperia-bulevar
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Tapería Bulevar.
+Os escribo porque he preparado una cosilla para Tapería Bulevar que creo que os puede venir genial.
 
-Cada día hay gente que quiere venir y os escribe o os llama para preguntar si hay mesa, a qué hora abrís o cómo llegar. Si en ese momento estáis sirviendo y no podéis contestar, no espera: se va al sitio que le responde antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice si estáis abiertos, el horario y cómo llegar, y les ayuda a reservar mesa en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
+https://taperia-bulevar.vercel.app
 
-Lo he preparado ya con el nombre de Tapería Bulevar para que lo veáis funcionando: https://taperia-bulevar.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a reservar. Lo tenéis aquí con el nombre de Tapería Bulevar: https://taperia-bulevar.vercel.app. Probad a pedir una mesa como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://taperia-bulevar.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## the-cut-shop-622
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para The Cut Shop 622.
+Os escribo porque he preparado una cosilla para The Cut Shop 622 que creo que os puede venir genial.
 
-Cada día hay gente que quiere cortarse y os escribe o os llama para preguntar precios o si hay hueco. Si en ese momento estáis cortando y no podéis contestar, no espera: coge hora en la primera barbería que le contesta. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco. Cuando estáis cortando no da tiempo a mirar el móvil, y si no le contestan, la gente coge hora en la primera barbería que le contesta.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice precios, horario y dónde estáis, y les ayuda a coger cita en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
+https://the-cut-shop-622.vercel.app
 
-Lo he preparado ya con el nombre de The Cut Shop 622 para que lo veáis funcionando: https://the-cut-shop-622.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a coger cita. Lo tenéis aquí con el nombre de The Cut Shop 622: https://the-cut-shop-622.vercel.app. Probad a pedir cita como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://the-cut-shop-622.vercel.app
+Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
 
 
 ## txoko
 
 ### Mensaje
 
-Hola, buenas. Soy David, de Marejada, aquí en Rincón.
+Buenas! Soy David, de aquí de Rincón 👋
 
-Os escribo porque tengo algo que creo que os puede interesar mucho para Txoko.
+Os escribo porque he preparado una cosilla para Txoko que creo que os puede venir genial.
 
-Cada día hay gente que quiere venir y os escribe o os llama para preguntar si hay mesa, a qué hora abrís o cómo llegar. Si en ese momento estáis sirviendo y no podéis contestar, no espera: se va al sitio que le responde antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.
+Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
 
-Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: dice si estáis abiertos, el horario y cómo llegar, y les ayuda a reservar mesa en un momento.
+Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
 
-- Dejáis de perder clientes por no poder contestar a tiempo.
-- Vuestros clientes quedan contentos porque tienen respuesta al instante.
-- Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.
+Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
+https://demo-txoko.vercel.app
 
-Lo he preparado ya con el nombre de Txoko para que lo veáis funcionando: https://demo-txoko.vercel.app
-
-¿Os cuento cómo funciona en 5 minutos?
+Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
 
 ### Seguimiento
 
-Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y les ayuda a reservar. Lo tenéis aquí con el nombre de Txoko: https://demo-txoko.vercel.app. Probad a pedir una mesa como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.
+Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-txoko.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
