@@ -1,1036 +1,1082 @@
-# Mensajes pendientes (tono cercano, 15-dic noche)
+# Mensajes pendientes (método en 2 pasos, 16-dic)
 
-Mismo texto que en la pestaña «Para enviar» del panel.
+Primero solo la pregunta. El enlace, cuando contesten.
 
 
 ## asador-la-carreta
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Asador La Carreta? 😊
 
-Os escribo porque he preparado una cosilla para La Carreta que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
-https://demo-asador-la-carreta.vercel.app
+Os lo he dejado preparado con el nombre de Asador La Carreta para que lo probéis, sin compromiso: https://demo-asador-la-carreta.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-asador-la-carreta.vercel.app
-Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## barberia-cancela
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Barbería Cancela? 😊
 
-Os escribo porque he preparado una cosilla para la Barbería Cancela que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco. Cuando estáis cortando no da tiempo a mirar el móvil, y si no le contestan, la gente coge hora en la primera barbería que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://barberia-cancela.vercel.app
+Os lo he dejado preparado con el nombre de Barbería Cancela para que lo probéis, sin compromiso: https://barberia-cancela.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://barberia-cancela.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## barberia-inaki-ramos
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Barbería Iñaki Ramos? 😊
 
-Os escribo porque he preparado una cosilla para Barbería Iñaki Ramos que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco. Cuando estáis cortando no da tiempo a mirar el móvil, y si no le contestan, la gente coge hora en la primera barbería que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://demo-barberia-inaki-ramos.vercel.app
+Os lo he dejado preparado con el nombre de Barbería Iñaki Ramos para que lo probéis, sin compromiso: https://demo-barberia-inaki-ramos.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-barberia-inaki-ramos.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## barberia-jaime-jimenez
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Barbería Jaime Jiménez? 😊
 
-Os escribo porque he preparado una cosilla para Barbería Jaime Jiménez que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco. Cuando estáis cortando no da tiempo a mirar el móvil, y si no le contestan, la gente coge hora en la primera barbería que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://barberia-jaime-jimenez.vercel.app
+Os lo he dejado preparado con el nombre de Barbería Jaime Jiménez para que lo probéis, sin compromiso: https://barberia-jaime-jimenez.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://barberia-jaime-jimenez.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## belleza-anoreta
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Belleza Añoreta by Karina Casco? 😊
 
-Os escribo porque he preparado una cosilla para Belleza Añoreta que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco esta semana?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco esta semana. Cuando estáis con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://belleza-anoreta.vercel.app
+Os lo he dejado preparado con el nombre de Belleza Añoreta by Karina Casco para que lo probéis, sin compromiso: https://belleza-anoreta.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://belleza-anoreta.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## cafe-y-chocolate
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Café y Chocolate? 😊
 
-Os escribo porque he preparado una cosilla para Café y Chocolate que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo. Cuando estáis despachando no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a preguntar si estáis abiertos como si fuerais un cliente 👇
-https://cafe-y-chocolate.vercel.app
+Os lo he dejado preparado con el nombre de Café y Chocolate para que lo probéis, sin compromiso: https://cafe-y-chocolate.vercel.app
+Probad a preguntar si estáis abiertos como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://cafe-y-chocolate.vercel.app
-Probad a preguntar si estáis abiertos como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## calma-beauty-nails
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Calma Beauty Nails? 😊
 
-Te escribo porque he preparado una cosilla para Calma Beauty Nails que creo que te puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
 
-Es un asistente que contesta solo a la gente que te escribe para preguntar precios o si tienes hueco esta semana. Cuando estás con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y tú te quitas un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estás a tope y no puedes coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tienes aquí ya preparado con el nombre de Calma Beauty Nails, prueba a pedir cita como si fueras un cliente 👇
-https://calma-beauty-nails.vercel.app
+Te lo he dejado preparado con el nombre de Calma Beauty Nails para que lo pruebes tú, sin compromiso: https://calma-beauty-nails.vercel.app
+Prueba a pedir cita como si fueras un cliente y me dices qué te parece 🙂
 
-Si te mola me paso un día y te lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no te dé guerra 😄 Gracias por contestar. Si algún día te ves con muchos mensajes, aquí me tienes.
 
-Buenas! Soy David, el de Rincón que te escribió lo del asistente 🙂 No sé si te dio tiempo a verlo, te lo dejo aquí: https://calma-beauty-nails.vercel.app
-Prueba a pedir cita como si fueras un cliente y ya me dices qué te parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Te llegó mi mensaje? Es una pregunta rápida, no te quito tiempo 😊
 
 
 ## chiringuito-el-cuartel
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Chiringuito El Cuartel? 😊
 
-Os escribo porque he preparado una cosilla para El Cuartel que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
-https://chiringuito-el-cuartel.vercel.app
+Os lo he dejado preparado con el nombre de Chiringuito El Cuartel para que lo probéis, sin compromiso: https://chiringuito-el-cuartel.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://chiringuito-el-cuartel.vercel.app
-Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## clinica-lopez-cruzado
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Clínica López & Cruzado? 😊
 
-Os escribo porque he preparado una cosilla para López & Cruzado que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay hueco, cuánto cuesta o el horario?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si hay hueco, cuánto cuesta o el horario. Cuando estáis con un paciente no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en la primera clínica que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://clinica-lopez-cruzado.vercel.app
+Os lo he dejado preparado con el nombre de Clínica López & Cruzado para que lo probéis, sin compromiso: https://clinica-lopez-cruzado.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://clinica-lopez-cruzado.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## confiteria-leo
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Confitería Leo? 😊
 
-Os escribo porque he preparado una cosilla para Confitería Leo que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo. Cuando estáis despachando no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a preguntar si estáis abiertos como si fuerais un cliente 👇
-https://demo-confiteria-leo.vercel.app
+Os lo he dejado preparado con el nombre de Confitería Leo para que lo probéis, sin compromiso: https://demo-confiteria-leo.vercel.app
+Probad a preguntar si estáis abiertos como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-confiteria-leo.vercel.app
-Probad a preguntar si estáis abiertos como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## custi-molina
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Custi Molina? 😊
 
-Os escribo porque he preparado una cosilla para Custi Molina que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar el horario, dónde estáis o lo que ofrecéis?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar el horario, dónde estáis o lo que ofrecéis. Cuando estáis atendiendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va a quien le responde antes.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a preguntar el horario como si fuerais un cliente 👇
-https://demo-custi-molina.vercel.app
+Os lo he dejado preparado con el nombre de Custi Molina para que lo probéis, sin compromiso: https://demo-custi-molina.vercel.app
+Probad a preguntar el horario como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-custi-molina.vercel.app
-Probad a preguntar el horario como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## desi-munoz
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Hair Stylist by Desi Muñoz? 😊
 
-Te escribo porque he preparado una cosilla para tu peluquería que creo que te puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
 
-Es un asistente que contesta solo a la gente que te escribe para preguntar precios o si tienes hueco esta semana. Cuando estás con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y tú te quitas un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estás a tope y no puedes coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tienes aquí ya preparado con el nombre de tu peluquería, prueba a pedir cita como si fueras un cliente 👇
-https://desi-munoz.vercel.app
+Te lo he dejado preparado con el nombre de Hair Stylist by Desi Muñoz para que lo pruebes tú, sin compromiso: https://desi-munoz.vercel.app
+Prueba a pedir cita como si fueras un cliente y me dices qué te parece 🙂
 
-Si te mola me paso un día y te lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no te dé guerra 😄 Gracias por contestar. Si algún día te ves con muchos mensajes, aquí me tienes.
 
-Buenas! Soy David, el de Rincón que te escribió lo del asistente 🙂 No sé si te dio tiempo a verlo, te lo dejo aquí: https://desi-munoz.vercel.app
-Prueba a pedir cita como si fueras un cliente y ya me dices qué te parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Te llegó mi mensaje? Es una pregunta rápida, no te quito tiempo 😊
 
 
 ## elisabet-torrico
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Elisabet Torrico Peluquería? 😊
 
-Te escribo porque he preparado una cosilla para tu peluquería que creo que te puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
 
-Es un asistente que contesta solo a la gente que te escribe para preguntar precios o si tienes hueco esta semana. Cuando estás con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y tú te quitas un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estás a tope y no puedes coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tienes aquí ya preparado con el nombre de tu peluquería, prueba a pedir cita como si fueras un cliente 👇
-https://elisabet-torrico.vercel.app
+Te lo he dejado preparado con el nombre de Elisabet Torrico Peluquería para que lo pruebes tú, sin compromiso: https://elisabet-torrico.vercel.app
+Prueba a pedir cita como si fueras un cliente y me dices qué te parece 🙂
 
-Si te mola me paso un día y te lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no te dé guerra 😄 Gracias por contestar. Si algún día te ves con muchos mensajes, aquí me tienes.
 
-Buenas! Soy David, el de Rincón que te escribió lo del asistente 🙂 No sé si te dio tiempo a verlo, te lo dejo aquí: https://elisabet-torrico.vercel.app
-Prueba a pedir cita como si fueras un cliente y ya me dices qué te parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Te llegó mi mensaje? Es una pregunta rápida, no te quito tiempo 😊
 
 
 ## esquina-de-miguel
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Taberna Esquina de Miguel? 😊
 
-Os escribo porque he preparado una cosilla para Esquina de Miguel que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
-https://esquina-de-miguel.vercel.app
+Os lo he dejado preparado con el nombre de Taberna Esquina de Miguel para que lo probéis, sin compromiso: https://esquina-de-miguel.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://esquina-de-miguel.vercel.app
-Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## fisiovictoria
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de FisioVictoria? 😊
 
-Os escribo porque he preparado una cosilla para FisioVictoria que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay hueco, cuánto cuesta o el horario?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si hay hueco, cuánto cuesta o el horario. Cuando estáis con un paciente no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en la primera clínica que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://fisiovictoria.vercel.app
+Os lo he dejado preparado con el nombre de FisioVictoria para que lo probéis, sin compromiso: https://fisiovictoria.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://fisiovictoria.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## hoyofuera
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Hoyofuera? 😊
 
-Os escribo porque he preparado una cosilla para Hoyofuera que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar el horario, dónde estáis o lo que ofrecéis?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar el horario, dónde estáis o lo que ofrecéis. Cuando estáis atendiendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va a quien le responde antes.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a preguntar el horario como si fuerais un cliente 👇
-https://demo-hoyofuera.vercel.app
+Os lo he dejado preparado con el nombre de Hoyofuera para que lo probéis, sin compromiso: https://demo-hoyofuera.vercel.app
+Probad a preguntar el horario como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-hoyofuera.vercel.app
-Probad a preguntar el horario como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## juethalma-estilismo-canino
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Juethalma Estilismo Canino? 😊
 
-Os escribo porque he preparado una cosilla para Juethalma que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco. Cuando estáis con un perro en la mesa no da tiempo a mirar el móvil, y si no le contestan, la gente lo lleva a la primera peluquería que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://juethalma-estilismo-canino.vercel.app
+Os lo he dejado preparado con el nombre de Juethalma Estilismo Canino para que lo probéis, sin compromiso: https://juethalma-estilismo-canino.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://juethalma-estilismo-canino.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## la-biznaga
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Restaurante La Biznaga? 😊
 
-Os escribo porque he preparado una cosilla para La Biznaga que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
-https://la-biznaga.vercel.app
+Os lo he dejado preparado con el nombre de Restaurante La Biznaga para que lo probéis, sin compromiso: https://la-biznaga.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://la-biznaga.vercel.app
-Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## la-cala-veterinaria
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de La Cala Veterinaria? 😊
 
-Os escribo porque he preparado una cosilla para La Cala Veterinaria que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar el horario o si pueden pedir cita?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar el horario o si pueden pedir cita. Cuando estáis en consulta no da tiempo a mirar el móvil, y si no le contestan, la gente llama a la siguiente clínica.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://demo-la-cala-veterinaria.vercel.app
+Os lo he dejado preparado con el nombre de La Cala Veterinaria para que lo probéis, sin compromiso: https://demo-la-cala-veterinaria.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-la-cala-veterinaria.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## leche-y-miel
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Leche y Miel? 😊
 
-Os escribo porque he preparado una cosilla para Leche y Miel que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar el horario, dónde estáis o lo que ofrecéis?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar el horario, dónde estáis o lo que ofrecéis. Cuando estáis atendiendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va a quien le responde antes.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a preguntar el horario como si fuerais un cliente 👇
-https://demo-leche-y-miel.vercel.app
+Os lo he dejado preparado con el nombre de Leche y Miel para que lo probéis, sin compromiso: https://demo-leche-y-miel.vercel.app
+Probad a preguntar el horario como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-leche-y-miel.vercel.app
-Probad a preguntar el horario como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## lo-de-vito
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Lo de Vito? 😊
 
-Os escribo porque he preparado una cosilla para Lo de Vito que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
-https://demo-lo-de-vito.vercel.app
+Os lo he dejado preparado con el nombre de Lo de Vito para que lo probéis, sin compromiso: https://demo-lo-de-vito.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-lo-de-vito.vercel.app
-Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## manju-yoga
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Manju Yoga? 😊
 
-Os escribo porque he preparado una cosilla para Manju Yoga que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar horarios, precios o cómo apuntarse?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar horarios, precios o cómo apuntarse. Cuando estáis dando clase no da tiempo a mirar el móvil, y si no le contestan, la gente se apunta en el primer sitio que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a preguntar por las clases como si fuerais un cliente 👇
-https://manju-yoga.vercel.app
+Os lo he dejado preparado con el nombre de Manju Yoga para que lo probéis, sin compromiso: https://manju-yoga.vercel.app
+Probad a preguntar por las clases como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://manju-yoga.vercel.app
-Probad a preguntar por las clases como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## mar-garrido-estudio
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Estudio de Belleza María del Mar Garrido? 😊
 
-Te escribo porque he preparado una cosilla para tu estudio que creo que te puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
 
-Es un asistente que contesta solo a la gente que te escribe para preguntar precios o si tienes hueco esta semana. Cuando estás con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y tú te quitas un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estás a tope y no puedes coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tienes aquí ya preparado con el nombre de tu estudio, prueba a pedir cita como si fueras un cliente 👇
-https://demo-mariadelmar-garrido.vercel.app
+Te lo he dejado preparado con el nombre de Estudio de Belleza María del Mar Garrido para que lo pruebes tú, sin compromiso: https://demo-mariadelmar-garrido.vercel.app
+Prueba a pedir cita como si fueras un cliente y me dices qué te parece 🙂
 
-Si te mola me paso un día y te lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no te dé guerra 😄 Gracias por contestar. Si algún día te ves con muchos mensajes, aquí me tienes.
 
-Buenas! Soy David, el de Rincón que te escribió lo del asistente 🙂 No sé si te dio tiempo a verlo, te lo dejo aquí: https://demo-mariadelmar-garrido.vercel.app
-Prueba a pedir cita como si fueras un cliente y ya me dices qué te parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Te llegó mi mensaje? Es una pregunta rápida, no te quito tiempo 😊
 
 
 ## matias-racing
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Matías Racing? 😊
 
-Os escribo porque he preparado una cosilla para Matías Racing que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si podéis mirarle la moto, cuándo puede llevarla o el horario?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si podéis mirarle la moto, cuándo puede llevarla o el horario. Cuando estáis con las manos en un motor no da tiempo a mirar el móvil, y si no le contestan, la gente la lleva al primer taller que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://matias-racing.vercel.app
+Os lo he dejado preparado con el nombre de Matías Racing para que lo probéis, sin compromiso: https://matias-racing.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://matias-racing.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## melvins-cafe-bar
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Melvin's Café Bar? 😊
 
-Os escribo porque he preparado una cosilla para Melvin's Café Bar que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo. Cuando estáis despachando no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a preguntar si estáis abiertos como si fuerais un cliente 👇
-https://demo-melvins-cafe-bar.vercel.app
+Os lo he dejado preparado con el nombre de Melvin's Café Bar para que lo probéis, sin compromiso: https://demo-melvins-cafe-bar.vercel.app
+Probad a preguntar si estáis abiertos como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-melvins-cafe-bar.vercel.app
-Probad a preguntar si estáis abiertos como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## microbeauty-rincon
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de MicrobeautyRincon? 😊
 
-Te escribo porque he preparado una cosilla para Microbeauty que creo que te puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
 
-Es un asistente que contesta solo a la gente que te escribe para preguntar precios o si tienes hueco esta semana. Cuando estás con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y tú te quitas un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estás a tope y no puedes coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tienes aquí ya preparado con el nombre de Microbeauty, prueba a pedir cita como si fueras un cliente 👇
-https://microbeauty-rincon.vercel.app
+Te lo he dejado preparado con el nombre de MicrobeautyRincon para que lo pruebes tú, sin compromiso: https://microbeauty-rincon.vercel.app
+Prueba a pedir cita como si fueras un cliente y me dices qué te parece 🙂
 
-Si te mola me paso un día y te lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no te dé guerra 😄 Gracias por contestar. Si algún día te ves con muchos mensajes, aquí me tienes.
 
-Buenas! Soy David, el de Rincón que te escribió lo del asistente 🙂 No sé si te dio tiempo a verlo, te lo dejo aquí: https://microbeauty-rincon.vercel.app
-Prueba a pedir cita como si fueras un cliente y ya me dices qué te parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Te llegó mi mensaje? Es una pregunta rápida, no te quito tiempo 😊
 
 
 ## mimadogs
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Mimadogs? 😊
 
-Os escribo porque he preparado una cosilla para Mimadogs que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco. Cuando estáis con un perro en la mesa no da tiempo a mirar el móvil, y si no le contestan, la gente lo lleva a la primera peluquería que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://demo-mimadogs.vercel.app
+Os lo he dejado preparado con el nombre de Mimadogs para que lo probéis, sin compromiso: https://demo-mimadogs.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-mimadogs.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## mlc-estetica-avanzada
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de MLC Estética Avanzada? 😊
 
-Os escribo porque he preparado una cosilla para MLC Estética Avanzada que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco esta semana?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco esta semana. Cuando estáis con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://demo-mlc-estetica-avanzada.vercel.app
+Os lo he dejado preparado con el nombre de MLC Estética Avanzada para que lo probéis, sin compromiso: https://demo-mlc-estetica-avanzada.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-mlc-estetica-avanzada.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## nerea-y-allende
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Salón de belleza unisex Nerea y Allende? 😊
 
-Os escribo porque he preparado una cosilla para Nerea y Allende que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco esta semana?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco esta semana. Cuando estáis con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://nerea-y-allende.vercel.app
+Os lo he dejado preparado con el nombre de Salón de belleza unisex Nerea y Allende para que lo probéis, sin compromiso: https://nerea-y-allende.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://nerea-y-allende.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## nora-arifi-estilistas
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Nora Arifi estilistas? 😊
 
-Os escribo porque he preparado una cosilla para Nora Arifi que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco esta semana?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco esta semana. Cuando estáis con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://nora-arifi-estilistas.vercel.app
+Os lo he dejado preparado con el nombre de Nora Arifi estilistas para que lo probéis, sin compromiso: https://nora-arifi-estilistas.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://nora-arifi-estilistas.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## nuevo-shoarma-la-cala
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Nuevo Shoarma La Cala? 😊
 
-Os escribo porque he preparado una cosilla para Nuevo Shoarma La Cala que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
-https://demo-nuevo-shoarma-la-cala.vercel.app
+Os lo he dejado preparado con el nombre de Nuevo Shoarma La Cala para que lo probéis, sin compromiso: https://demo-nuevo-shoarma-la-cala.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-nuevo-shoarma-la-cala.vercel.app
-Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## olimpo-ngr-gym
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Olimpo NGR Gym? 😊
 
-Os escribo porque he preparado una cosilla para Olimpo NGR Gym que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar horarios, precios o cómo apuntarse?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar horarios, precios o cómo apuntarse. Cuando estáis dando clase no da tiempo a mirar el móvil, y si no le contestan, la gente se apunta en el primer sitio que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a preguntar por las clases como si fuerais un cliente 👇
-https://demo-olimpo-ngr-gym.vercel.app
+Os lo he dejado preparado con el nombre de Olimpo NGR Gym para que lo probéis, sin compromiso: https://demo-olimpo-ngr-gym.vercel.app
+Probad a preguntar por las clases como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-olimpo-ngr-gym.vercel.app
-Probad a preguntar por las clases como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## palace-motor-sport
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Palace Motor Sport? 😊
 
-Os escribo porque he preparado una cosilla para Palace Motor Sport que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si podéis mirarle el coche, cuándo puede llevarlo o el horario?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si podéis mirarle el coche, cuándo puede llevarlo o el horario. Cuando estáis con las manos en un motor no da tiempo a mirar el móvil, y si no le contestan, la gente lo lleva al primer taller que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://demo-palace-motor-sport.vercel.app
+Os lo he dejado preparado con el nombre de Palace Motor Sport para que lo probéis, sin compromiso: https://demo-palace-motor-sport.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-palace-motor-sport.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## pilates-rincon
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Pilates Rincón? 😊
 
-Te escribo porque he preparado una cosilla para Pilates Rincón que creo que te puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar horarios, precios o cómo apuntarse?
 
-Es un asistente que contesta solo a la gente que te escribe para preguntar horarios, precios o cómo apuntarse. Cuando estás dando clase no da tiempo a mirar el móvil, y si no le contestan, la gente se apunta en el primer sitio que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y tú te quitas un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estás a tope y no puedes coger el móvil, para que nadie se vaya a otro sitio.
 
-Te paso un vídeo cortito para que veas cómo funciona.
+Tengo un vídeo cortito de cómo funciona, ¿te lo paso?
 
-Si te mola me paso un día y te lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no te dé guerra 😄 Gracias por contestar. Si algún día te ves con muchos mensajes, aquí me tienes.
 
-Buenas! Soy David, el de Rincón que te escribió lo del asistente 🙂 No sé si te dio tiempo a verlo. Si quieres te mando el vídeo y ya me dices qué te parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Te llegó mi mensaje? Es una pregunta rápida, no te quito tiempo 😊
 
 
 ## plaza-narbona
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Clínica Plaza & Narbona? 😊
 
-Os escribo porque he preparado una cosilla para Plaza & Narbona que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay hueco, cuánto cuesta o el horario?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si hay hueco, cuánto cuesta o el horario. Cuando estáis con un paciente no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en la primera clínica que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://plaza-narbona.vercel.app
+Os lo he dejado preparado con el nombre de Clínica Plaza & Narbona para que lo probéis, sin compromiso: https://plaza-narbona.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://plaza-narbona.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## puerto-niza
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Puerto Niza Brasería? 😊
 
-Os escribo porque he preparado una cosilla para Puerto Niza que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
-https://puerto-niza.vercel.app
+Os lo he dejado preparado con el nombre de Puerto Niza Brasería para que lo probéis, sin compromiso: https://puerto-niza.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://puerto-niza.vercel.app
-Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## quevedos-hair-studio
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Quevedos Hair Studio? 😊
 
-Os escribo porque he preparado una cosilla para Quevedos Hair Studio que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco esta semana?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco esta semana. Cuando estáis con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://demo-quevedos-hair-studio.vercel.app
+Os lo he dejado preparado con el nombre de Quevedos Hair Studio para que lo probéis, sin compromiso: https://demo-quevedos-hair-studio.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-quevedos-hair-studio.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## redrum-tattoo
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Redrum Tattoo & Piercing? 😊
 
-Os escribo porque he preparado una cosilla para Redrum Tattoo & Piercing que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios, si hay hueco o cómo pedir cita?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar precios, si hay hueco o cómo pedir cita. Cuando estáis tatuando no da tiempo a mirar el móvil, y si no le contestan, la gente se va al estudio que le contesta antes.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://redrum-tattoo.vercel.app
+Os lo he dejado preparado con el nombre de Redrum Tattoo & Piercing para que lo probéis, sin compromiso: https://redrum-tattoo.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://redrum-tattoo.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## rincon-21-barber-shop
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Rincón 21 Barber Shop? 😊
 
-Te escribo porque he preparado una cosilla para Rincón 21 Barber Shop que creo que te puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco?
 
-Es un asistente que contesta solo a la gente que te escribe para preguntar precios o si tienes hueco. Cuando estás cortando no da tiempo a mirar el móvil, y si no le contestan, la gente coge hora en la primera barbería que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y tú te quitas un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estás a tope y no puedes coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tienes aquí ya preparado con el nombre de Rincón 21 Barber Shop, prueba a pedir cita como si fueras un cliente 👇
-https://rincon-21-barber-shop.vercel.app
+Te lo he dejado preparado con el nombre de Rincón 21 Barber Shop para que lo pruebes tú, sin compromiso: https://rincon-21-barber-shop.vercel.app
+Prueba a pedir cita como si fueras un cliente y me dices qué te parece 🙂
 
-Si te mola me paso un día y te lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no te dé guerra 😄 Gracias por contestar. Si algún día te ves con muchos mensajes, aquí me tienes.
 
-Buenas! Soy David, el de Rincón que te escribió lo del asistente 🙂 No sé si te dio tiempo a verlo, te lo dejo aquí: https://rincon-21-barber-shop.vercel.app
-Prueba a pedir cita como si fueras un cliente y ya me dices qué te parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Te llegó mi mensaje? Es una pregunta rápida, no te quito tiempo 😊
 
 
 ## rocio-perez-beauty
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Rocío Pérez Beauty Salón? 😊
 
-Te escribo porque he preparado una cosilla para tu salón que creo que te puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
 
-Es un asistente que contesta solo a la gente que te escribe para preguntar precios o si tienes hueco esta semana. Cuando estás con una clienta no da tiempo a mirar el móvil, y si no le contestan, la gente pide cita en el primer salón que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y tú te quitas un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estás a tope y no puedes coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tienes aquí ya preparado con el nombre de tu salón, prueba a pedir cita como si fueras un cliente 👇
-https://rocio-perez-beauty.vercel.app
+Te lo he dejado preparado con el nombre de Rocío Pérez Beauty Salón para que lo pruebes tú, sin compromiso: https://rocio-perez-beauty.vercel.app
+Prueba a pedir cita como si fueras un cliente y me dices qué te parece 🙂
 
-Si te mola me paso un día y te lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no te dé guerra 😄 Gracias por contestar. Si algún día te ves con muchos mensajes, aquí me tienes.
 
-Buenas! Soy David, el de Rincón que te escribió lo del asistente 🙂 No sé si te dio tiempo a verlo, te lo dejo aquí: https://rocio-perez-beauty.vercel.app
-Prueba a pedir cita como si fueras un cliente y ya me dices qué te parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Te llegó mi mensaje? Es una pregunta rápida, no te quito tiempo 😊
 
 
 ## taberna-el-rinconcito
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Taberna El Rinconcito? 😊
 
-Os escribo porque he preparado una cosilla para Taberna El Rinconcito que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
-https://taberna-el-rinconcito.vercel.app
+Os lo he dejado preparado con el nombre de Taberna El Rinconcito para que lo probéis, sin compromiso: https://taberna-el-rinconcito.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://taberna-el-rinconcito.vercel.app
-Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## talleres-automotive
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Talleres Automotive? 😊
 
-Os escribo porque he preparado una cosilla para Talleres Automotive que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si podéis mirarle el coche, cuándo puede llevarlo o el horario?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si podéis mirarle el coche, cuándo puede llevarlo o el horario. Cuando estáis con las manos en un motor no da tiempo a mirar el móvil, y si no le contestan, la gente lo lleva al primer taller que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://demo-talleres-automotive.vercel.app
+Os lo he dejado preparado con el nombre de Talleres Automotive para que lo probéis, sin compromiso: https://demo-talleres-automotive.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-talleres-automotive.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## taperia-bulevar
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Tapería Bulevar? 😊
 
-Os escribo porque he preparado una cosilla para Tapería Bulevar que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
-https://taperia-bulevar.vercel.app
+Os lo he dejado preparado con el nombre de Tapería Bulevar para que lo probéis, sin compromiso: https://taperia-bulevar.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://taperia-bulevar.vercel.app
-Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## the-cut-shop-622
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de The Cut Shop 622? 😊
 
-Os escribo porque he preparado una cosilla para The Cut Shop 622 que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar precios o si hay hueco. Cuando estáis cortando no da tiempo a mirar el móvil, y si no le contestan, la gente coge hora en la primera barbería que le contesta.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir cita como si fuerais un cliente 👇
-https://the-cut-shop-622.vercel.app
+Os lo he dejado preparado con el nombre de The Cut Shop 622 para que lo probéis, sin compromiso: https://the-cut-shop-622.vercel.app
+Probad a pedir cita como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://the-cut-shop-622.vercel.app
-Probad a pedir cita como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 
 ## txoko
 
-### Mensaje
+**1. Primer mensaje**
 
-Buenas! Soy David, de aquí de Rincón 👋
+Hola! ¿Es el WhatsApp de Txoko? 😊
 
-Os escribo porque he preparado una cosilla para Txoko que creo que os puede venir genial.
+Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
-Es un asistente que contesta solo a la gente que os escribe para preguntar si hay mesa, a qué hora abrís o cómo llegar. Cuando estáis sirviendo no da tiempo a mirar el móvil, y si no le contestan, la gente se va al sitio que le responde antes.
+**2. Si contesta que sí**
 
-Con esto nadie se queda sin respuesta, la gente se va contenta y vosotros os quitáis un montón de llamadas y mensajes.
+Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
 
-Lo tenéis aquí ya preparado con vuestro nombre, probad a pedir una mesa como si fuerais un cliente 👇
-https://demo-txoko.vercel.app
+Os lo he dejado preparado con el nombre de Txoko para que lo probéis, sin compromiso: https://demo-txoko.vercel.app
+Probad a pedir una mesa como si fuerais un cliente y me decís qué os parece 🙂
 
-Si os mola me paso un día y os lo enseño en 5 minutos, sin compromiso ninguno.
+**Si dice que no**
 
-### Seguimiento
+Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.
 
-Buenas! Soy David, el de Rincón que os escribió lo del asistente 🙂 No sé si os dio tiempo a verlo, os lo dejo aquí: https://demo-txoko.vercel.app
-Probad a pedir una mesa como si fuerais un cliente y ya me decís qué os parece.
+**Si no contesta en 2 días**
+
+Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
