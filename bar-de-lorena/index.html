@@ -273,17 +273,76 @@ html:not(.js) .pre{display:none}
 .mbar{background:rgba(243,237,225,.96);box-shadow:0 10px 30px -10px rgba(33,26,21,.4)}
 .mbar a{color:var(--tinta)}.mbar a:first-child{background:var(--lad);color:#fff}
 @media (prefers-reduced-motion:reduce){.mq .t,.scrollcue::after{animation:none}}
+
+/* ===== capa wow 2 ===== */
+:root{--ease:cubic-bezier(.32,.72,0,1)}
+.progress{position:fixed;left:0;top:0;right:0;height:2px;z-index:80;background:var(--sol);transform:scaleX(0);transform-origin:left;pointer-events:none}
+/* preloader con fotos */
+.pre .frame{position:relative;width:min(210px,46vw);aspect-ratio:4/5;margin:0 auto 26px;border-radius:3px;overflow:hidden;background:var(--tinta2)}
+.pre .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.pre .frame img:first-child{opacity:1}
+.pre .cnt{position:absolute;right:var(--pad);bottom:clamp(20px,4vh,40px);font:400 clamp(60px,9vw,130px)/.8 var(--disp);letter-spacing:-.04em;color:var(--sol);font-variant-numeric:tabular-nums}
+/* nav isla */
+@media (min-width:901px){
+  .nav.is-hidden{transform:translateY(calc(-100% - 40px))}
+  .nav.solid{background:transparent;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+  .nav .in{transition:height .6s var(--ease),margin .6s var(--ease),background .5s,box-shadow .5s,border-radius .6s var(--ease),max-width .6s var(--ease)}
+  .nav.solid .in{height:64px;margin-top:12px;max-width:min(1060px,calc(100% - 32px));padding:0 10px 0 28px;border-radius:99px;background:rgba(243,237,225,.82);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 0 0 1px rgba(33,26,21,.08),0 18px 40px -22px rgba(33,26,21,.45),inset 0 1px 0 rgba(255,255,255,.6)}
+}
+/* botón: texto que rueda + flecha en su círculo */
+.roll{display:inline-block;overflow:hidden;height:1.15em;line-height:1.15;vertical-align:middle}
+.roll>span{display:block;transition:transform .6s var(--ease)}
+.roll>span::after{content:attr(data-t);display:block}
+.btn:hover .roll>span{transform:translateY(-50%)}
+.btn:active{transform:scale(.98)}
+.btn .ar{display:inline-grid;place-items:center;width:32px;height:32px;margin-right:-16px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .6s var(--ease)}
+.btn .ar svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2}
+.btn:hover .ar{transform:translate(3px,-3px) scale(1.08)}
+.btn--cal .ar{background:rgba(168,69,42,.12)}
+/* cursor */
+.cur{position:fixed;left:0;top:0;z-index:95;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--sol);pointer-events:none;display:grid;place-items:center;mix-blend-mode:normal;opacity:0}
+.cur b{font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--tinta);opacity:0;transform:scale(.6)}
+@media (hover:none),(pointer:coarse){.cur{display:none}}
+/* menú móvil */
+.burger{all:unset;display:none;cursor:pointer;width:46px;height:46px;border-radius:50%;position:relative;z-index:2}
+.burger i{position:absolute;left:13px;right:13px;height:1.5px;background:currentColor;transition:transform .6s var(--ease),top .6s var(--ease)}
+.burger i:first-child{top:18px}.burger i:last-child{top:27px}
+.burger[aria-expanded=true] i:first-child{top:22px;transform:rotate(45deg)}
+.burger[aria-expanded=true] i:last-child{top:22px;transform:rotate(-45deg)}
+.burger:focus-visible{outline:2px solid var(--sol);outline-offset:2px}
+.menu{position:fixed;inset:0;z-index:59;background:var(--tinta);color:var(--cal);display:flex;flex-direction:column;justify-content:flex-end;padding:100px var(--pad) 120px;clip-path:inset(0 0 100% 0);transition:clip-path .8s var(--ease);visibility:hidden}
+.menu.open{clip-path:inset(0 0 0% 0);visibility:visible}
+.menu a{display:block;overflow:hidden;text-decoration:none;font:400 clamp(44px,13vw,72px)/1.05 var(--disp);letter-spacing:-.02em}
+.menu a span{display:block;transform:translateY(105%);transition:transform .8s var(--ease)}
+.menu.open a span{transform:none}
+.menu.open a:nth-child(2) span{transition-delay:.1s}.menu.open a:nth-child(3) span{transition-delay:.15s}.menu.open a:nth-child(4) span{transition-delay:.2s}.menu.open a:nth-child(5) span{transition-delay:.25s}
+.menu small{display:block;margin-top:34px;color:var(--sol);font:600 12px/1.6 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.nav.menu-on{color:var(--cal)!important;background:transparent!important;box-shadow:none!important;transform:none!important}
+@media (max-width:900px){.burger{display:block}}
+/* fotos de platos: perspectiva para el tilt */
+.plato .ph{transform-style:preserve-3d}
+/* pie: Lorena gigante */
+.giant{position:relative;margin:clamp(40px,6vw,80px) 0 0;font:400 clamp(90px,24vw,400px)/.78 var(--disp);letter-spacing:-.05em;white-space:nowrap;user-select:none}
+.giant .o{color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.4)}
+.giant .f{position:absolute;inset:0;color:#f8d6b0;clip-path:inset(0 100% 0 0)}
+html:not(.js) .giant .f{clip-path:none}
+@media (prefers-reduced-motion:reduce){.giant .f{clip-path:none}.menu,.menu a span{transition:none}}
 </style>
 </head>
 <body>
-<div class="pre" data-preloader aria-hidden="true"><div><b>El bar de Lorena</b><small>Totalán · Málaga</small><i data-preloader-bar></i></div></div>
+<div class="progress" aria-hidden="true"></div>
+<div class="pre" data-preloader aria-hidden="true"><div><div class="frame"><img src="img/hero-pueblo.webp" alt=""><img src="img/f-meriendas.webp" alt=""><img src="img/sig-callos.webp" alt=""><img src="img/b-croquetas.webp" alt=""><img src="img/f-terraza.webp" alt=""></div><b>El bar de Lorena</b><small>Totalán · Málaga</small><i data-preloader-bar></i></div><span class="cnt" data-cnt>0</span></div>
 
 <header class="nav" data-nav><div class="in">
   <a class="brand" href="#inicio">El bar de Lorena<small>Totalán · Málaga</small></a>
   <ul><li><a href="#bar">El bar</a></li><li><a href="#dia">Un día aquí</a></li><li><a href="#carta">La carta</a></li><li><a href="#visita">Horario</a></li></ul>
   <a class="btn btn--lad" href="https://wa.me/34657516930" data-reservar data-magnetic>Reservar mesa</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><i></i><i></i></button>
 </div></header>
+<div class="menu" id="menu" aria-hidden="true"><a href="#bar"><span>El bar</span></a><a href="#dia"><span>Un día aquí</span></a><a href="#carta"><span>La carta</span></a><a href="#opiniones"><span>Opiniones</span></a><a href="#visita"><span>Horario</span></a><small>Plaza Antonio Molina, 5 · Totalán<br>Reservas por WhatsApp</small></div>
+<div class="cur" aria-hidden="true"><b></b></div>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="onda"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="0" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
 <main>
 <section class="hero" id="inicio">
   <figure class="bg grain"><img src="img/f-terraza.webp" alt="Café y tarta en la terraza del bar, con los montes de la Axarquía detrás" width="1600" height="2000" fetchpriority="high" data-hero-img></figure>
@@ -292,7 +351,7 @@ html:not(.js) .pre{display:none}
     <div class="row">
       <div data-hero-fade>
         <p>Desayunos, platos de cuchara de los de siempre, cenas con pizzas y camperos, y una terraza al sol de la Axarquía.</p>
-        <div class="ctas"><a class="btn btn--lad" href="https://wa.me/34657516930" data-reservar data-magnetic><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.7-1.1-4.5-3.9-4.6-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1.9 2 1.2 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2Z"/></svg>Reservar por WhatsApp</a><a class="btn btn--ghost" href="#carta">Ver la carta</a></div>
+        <div class="ctas"><a class="btn btn--lad" href="https://wa.me/34657516930" data-reservar data-magnetic><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.7-1.1-4.5-3.9-4.6-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1.9 2 1.2 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2Z"/></svg>Reservar por WhatsApp</a><a class="btn btn--ghost" href="#carta" data-arrow>Ver la carta</a></div>
       </div>
       <div class="facts" data-hero-fade><div><b>4,3 ★</b>138 reseñas en Google</div><div><b>Mar–Dom</b><span class="status" data-status>Horario abajo</span></div></div>
     </div>
@@ -306,7 +365,7 @@ html:not(.js) .pre{display:none}
   <span class="eyebrow">El bar</span>
   <p class="big" data-scrub-words>Un bar de pueblo, de los de siempre. Lorena atiende la barra y en la cocina se hace todo a diario: la cuchara, las migas, la ensaladilla y las tartas de la vitrina.</p>
   <div class="grid">
-    <figure class="ph p1" data-clip><img class="pi" src="img/hero-pueblo.webp" alt="Calles blancas y torre de Totalán bajo el cielo azul" width="1600" height="740" loading="lazy" data-par></figure>
+    <figure class="ph p1" data-clip data-cursor="Totalán"><img class="pi" src="img/hero-pueblo.webp" alt="Calles blancas y torre de Totalán bajo el cielo azul" width="1600" height="740" loading="lazy" data-par></figure>
     <figure class="ph p2" data-clip><img class="pi" src="img/nos-salon.webp" alt="Salón del bar con mesa redonda" width="1100" height="1375" loading="lazy" data-par></figure>
     <figure class="ph p3" data-clip><img class="pi" src="img/nos-fuente.webp" alt="Fuente de azulejos de Totalán" width="1100" height="1467" loading="lazy" data-par></figure>
     <div class="txt" data-fade><p>Está en la plaza Antonio Molina, en pleno Totalán. Dentro hay salón con mesas redondas para comer en grupo.</p><p>Fuera, la terraza, que con el sol de Totalán es lo que más gusta a quien viene.</p></div>
@@ -359,15 +418,15 @@ html:not(.js) .pre{display:none}
 <section class="platos" id="platos"><div class="wrap">
   <div class="hd"><h2 class="h-l" data-split>Tres platos que la gente <em>repite.</em></h2><p data-fade>El resto de la cocina cambia según el día, así que pregunta en barra qué hay.</p></div>
   <div class="stack">
-    <article class="plato" data-stack-card>
+    <article class="plato" data-stack-card data-cursor="Rico">
       <figure class="ph"><img class="pi" src="img/b-croquetas.webp" alt="Croquetas caseras con patatas fritas y alioli" width="1100" height="1375"></figure>
       <div class="tx"><div><span class="n">01 · Para compartir</span><h3>Croquetas caseras</h3><p>De cocido o de jamón, hechas en casa. Las que más se piden para compartir.</p></div><div class="pr">Ración desde 7,00 €<small>Croquetas de cocido 7,00 € · de jamón 7,50 €</small></div></div>
     </article>
-    <article class="plato" data-stack-card>
+    <article class="plato" data-stack-card data-cursor="Rico">
       <figure class="ph"><img class="pi" src="img/sig-callos.webp" alt="Callos con garbanzos en su caldo de pimentón" width="1100" height="1375"></figure>
       <div class="tx"><div><span class="n">02 · De cuchara</span><h3>Callos</h3><p>Caseros, con su caldo de pimentón, hechos a fuego lento.</p></div><div class="pr">Tapa 3,00 € · ración 8,50 €<small>También en la carta del fin de semana</small></div></div>
     </article>
-    <article class="plato" data-stack-card>
+    <article class="plato" data-stack-card data-cursor="Rico">
       <figure class="ph"><img class="pi" src="img/sig-pistacho.webp" alt="Tarta de queso y pistacho en la vitrina" width="1100" height="1375"></figure>
       <div class="tx"><div><span class="n">03 · De la vitrina</span><h3>Tarta de queso</h3><p>Casera y de vitrina. Según el día hay de pistacho o de galleta Lotus: pregunta cuál toca.</p></div><div><div class="pr">5,50 €<small>Entera, por encargo con 24 h</small></div><blockquote>«La tarta de queso de pistacho muy buena.»<cite>Laura P., en Google</cite></blockquote></div></div>
     </article>
@@ -387,7 +446,7 @@ html:not(.js) .pre{display:none}
 
 <section class="gal" id="cocina">
   <div class="wrap hd"><span class="eyebrow">La cocina</span><h2 class="h-l" data-split style="margin-top:18px">Lo que sale de la cocina.</h2></div>
-  <div class="scroller"><div class="track" data-hscroll>
+  <div class="scroller" data-cursor="Baja"><div class="track" data-hscroll>
     <figure><div class="ph"><img class="pi" src="img/f-ensaladilla.webp" alt="Ensaladilla rusa con atún" width="1100" height="1375" loading="lazy"></div><figcaption>Ensaladilla rusa <small>con atún</small></figcaption></figure>
     <figure><div class="ph"><img class="pi" src="img/f-salmorejo.webp" alt="Salmorejo con atún y huevo" width="1100" height="1375" loading="lazy"></div><figcaption>Salmorejo <small>con atún y huevo</small></figcaption></figure>
     <div class="q"><p>«Excelente lugar para disfrutar de comida casera en un lugar tranquilo y con buenas vistas.»</p><cite>Daniela G. A., en Google</cite></div>
@@ -428,6 +487,7 @@ html:not(.js) .pre{display:none}
 <footer class="end" data-end><div class="in">
   <h2 data-split>¿Te guardamos mesa en la <em>terraza?</em></h2>
   <div class="ctas"><a class="btn btn--cal" href="https://wa.me/34657516930" data-reservar data-magnetic>Reservar por WhatsApp</a><a class="btn btn--ghost" href="#carta">Ver la carta</a></div>
+  <div class="giant" aria-hidden="true"><span class="o">Lorena</span><span class="f">Lorena</span></div>
   <div class="foot"><span>© 2026 El bar de Lorena · Plaza Antonio Molina, 5 · Totalán</span><span>Web de Marejada Estudio</span></div>
 </div></footer>
 
