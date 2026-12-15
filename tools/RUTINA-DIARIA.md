@@ -89,38 +89,22 @@ Genera `<slug>-movil.mp4` (vertical, para WhatsApp) y `<slug>-escritorio.mp4`. R
 Si no hay móvil: 👉 [Abrir su Instagram/Facebook](<url>) y pega esto:
 > <mensaje>
 ```
-Reglas del mensaje al negocio (pedido de David, 15 dic, reemplaza a los anteriores: «un mensaje más bonito, que se vea que necesitan algo sin lo que no pueden seguir en su negocio; no "mira, os vendo una web", porque te dicen no gracias»). **La palabra «web» no aparece en el primer mensaje**: se habla de su negocio y de sus clientes, y lo que se ofrece es «alguien que atiende las 24 horas».
-- **1. Saludo cercano**: «Hola, buenas. Soy David, de Marejada, aquí en Rincón.»
-- **2. Algo real y suyo** (una frase): su nota, sus reseñas o lo que las reseñas repiten («Con un 5 en Booksy está claro que el corte lo bordas»). Solo datos reales.
-- **3. La escena que les duele** (hecho, no amenaza): «Pero piensa/pensad en esto:» + una situación concreta de su sector en la que un cliente quiere algo cuando ellos no pueden contestar (de noche, sirviendo, cortando) y acaba en otro sitio. Termina con «Y no os enteráis.» / «ese cliente no avisa de que se ha ido: simplemente no llega».
-- **4. Ya está hecho**: «Para que eso no os pase, os he dejado montado esto con el nombre de <Nombre>: <enlace>».
-- **5. Qué hace, en su idioma**: «Es como tener a alguien en el mostrador/la barra las 24 horas.» + qué contesta y cómo les deja la cita/mesa/encargo. Después, tres guiones con imagen de su oficio:
-  - más clientes: «No se os escapa ningún cliente (ninguna mesa) por no contestar a tiempo.»
-  - clientes contentos: «El cliente llega contento: ya sabe que tiene sitio / reserva en un minuto, sin esperar.»
-  - su tiempo: «Y vosotros no dejáis la bandeja / no soltáis la máquina para coger el teléfono.»
-- **6. Google**: «Además os llevo la ficha de Google al día, que es lo primero que mira quien busca <sector> por la zona.»
-- **7. Cierre suave**: «Abridlo en el móvil, son diez segundos. ¿Qué os parece?» Sin precio en el primer mensaje.
-- **Forma**: sin emojis, guiones simples, tú o vosotros según el negocio. Nada de «hago webs», «estoy empezando» ni halagos vacíos (el elogio siempre apoyado en un dato real).
-- **Sin inventar nada**: ni cifras de clientes o llamadas perdidas, ni porcentajes, ni posiciones en Google, ni precios que no estén confirmados.
+Reglas del mensaje al negocio (pedido de David, 15 dic por la tarde, reemplaza a todos los anteriores): «que no diga nada de os vendo una web; que sea como: tengo algo que os puede interesar mucho, sin esto perdéis clientes todos los días y tendréis clientes insatisfechos, por eso os quiero ayudar; y os vais a ahorrar mucho tiempo de no tener que atender todas las llamadas o mensajes». Y «no digas "de nuevo" si nunca he hablado con ellos».
+**Prohibido en el mensaje**: las palabras «web», «página», «os vendo», «os he montado», «hago webs», «de nuevo», «otra vez», precios y halagos vacíos. Lo que se ofrece es **«un asistente que contesta por vosotros»**; el enlace se presenta como «para que lo veáis funcionando».
+Estructura (tú o vosotros según el negocio; sin emojis; guiones simples):
+1. «Hola, buenas. Soy David, de Marejada, aquí en Rincón.»
+2. «Os escribo porque tengo algo que creo que os puede interesar mucho para <Nombre>.»
+3. El problema, con su día a día (sin cifras): «Cada día hay gente que quiere <venir / cortarse / …> y os escribe o os llama para preguntar <lo típico de su sector>. Si en ese momento estáis <sirviendo / cortando / despachando> y no podéis contestar, no espera: se va al <sitio> que le responde antes. Son clientes que se os escapan sin que lo sepáis, y otros que se quedan esperando y se llevan una mala impresión.»
+4. «Por eso os quiero ayudar. Tengo un asistente que contesta por vosotros al momento, a cualquier hora: <qué contesta> y os deja <la cita / la mesa / el encargo> <en Booksy / por WhatsApp>.»
+5. Tres guiones fijos:
+   - «Dejáis de perder clientes por no poder contestar a tiempo.»
+   - «La gente queda contenta porque tiene respuesta al instante.»
+   - «Y os ahorráis mucho tiempo: ya no tenéis que atender cada llamada ni cada mensaje.»
+6. «Lo he preparado ya con el nombre de <Nombre> para que lo veáis funcionando: <enlace>»
+7. «¿Os cuento cómo funciona en 5 minutos?»
+**Sin inventar nada**: ni cifras de clientes perdidos, ni porcentajes, ni posiciones en Google. «Cada día hay gente que os escribe…» sí; «perdéis 10 clientes al día» no.
 
-Ejemplo (Rincón 21, 15 dic):
-> Hola, buenas. Soy David, de Marejada, aquí en Rincón.
->
-> Con un 5 en Booksy está claro que el corte lo bordas. Pero piensa en esto: son las once de la noche, alguien quiere cortarse mañana y te escribe. Tú estás descansando, como toca. Cuando lo ves por la mañana, ya ha cogido hora en otra barbería. Y ese cliente no avisa de que se ha ido: simplemente no llega.
->
-> Para que eso no te pase, te he dejado montado esto con el nombre de Rincón 21: <enlace>
->
-> Es como tener a alguien en el mostrador las 24 horas. Contesta al momento precios y horario, deja elegir corte, barba o los dos, y le coge la cita en tu Booksy. Tú solo te encuentras las citas hechas.
->
-> - No se te escapa ningún cliente por no contestar a tiempo.
-> - El cliente se queda contento: pregunta y reserva en un minuto, sin esperar.
-> - Y tú no sueltas la máquina para coger el móvil entre corte y corte.
->
-> Además me encargo de que tu ficha de Google esté siempre al día, que es lo primero que mira quien busca barbería por la zona.
->
-> Ábrelo en el móvil, son diez segundos. ¿Qué te parece?
-
-**Seguimiento (si no contesta en 2 días)**: «Hola de nuevo, soy David. Os dejo otra vez lo de <Nombre> por si no os dio tiempo a verlo: <enlace>. Probad a <pedir cita / pedir mesa / preguntar si estáis abiertos> como si fuerais un cliente y veréis lo que os llega. Si os gusta, esta semana lo dejo funcionando con vuestras fotos.» Nunca más de un seguimiento.
+**Seguimiento (si no contesta en 2 días)**, sin «de nuevo» ni «otra vez»: «Hola, buenas, soy David, de Marejada. Por si no os llegó mi mensaje: tengo un asistente que contesta a vuestros clientes cuando vosotros no podéis y <os pasa las reservas / les coge la cita>. Lo tenéis aquí con el nombre de <Nombre>: <enlace>. Probad a <pedir una mesa / pedir cita> como si fuerais un cliente. Si os interesa, os lo dejo funcionando esta semana.» Nunca más de un seguimiento.
 
 **Enlaces de WhatsApp**: usa `https://api.whatsapp.com/send?phone=34XXXXXXXXX&text=<mensaje codificado>` (no `wa.me`). Recuérdale a David que el botón «Abrir WhatsApp de <negocio>» del panel abre siempre el chat del negocio pulsado (en el ordenador, en una sola pestaña de WhatsApp Web que cambia de chat).
 

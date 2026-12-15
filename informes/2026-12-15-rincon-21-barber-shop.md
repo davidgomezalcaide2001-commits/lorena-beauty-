@@ -31,22 +31,22 @@ https://rincon-21-barber-shop.vercel.app (fotos de ejemplo marcadas; reseña y n
 ## Mensaje
 Hola, buenas. Soy David, de Marejada, aquí en Rincón.
 
-Con un 5 en Booksy está claro que el corte lo bordas. Pero piensa en esto: son las once de la noche, alguien quiere cortarse mañana y te escribe. Tú estás descansando, como toca. Cuando lo ves por la mañana, ya ha cogido hora en otra barbería. Y ese cliente no avisa de que se ha ido: simplemente no llega.
+Te escribo porque tengo algo que creo que te puede interesar mucho para Rincón 21.
 
-Para que eso no te pase, te he dejado montado esto con el nombre de Rincón 21: https://rincon-21-barber-shop.vercel.app
+Cada día hay gente que quiere cortarse y te escribe o te llama para preguntar precio o si tienes hueco. Si en ese momento estás cortando o ya has cerrado, esa persona no espera: coge hora en la primera barbería que le contesta. Son clientes que se te escapan sin que lo sepas, y otros que se quedan esperando respuesta y se llevan una mala impresión.
 
-Es como tener a alguien en el mostrador las 24 horas. Contesta al momento precios y horario, deja elegir corte, barba o los dos, y le coge la cita en tu Booksy. Tú solo te encuentras las citas hechas.
+Por eso te quiero ayudar. Tengo un asistente que contesta por ti al momento, a cualquier hora: dice precios y horario, deja elegir corte, barba o los dos, y le coge la cita en tu Booksy.
 
-- No se te escapa ningún cliente por no contestar a tiempo.
-- El cliente se queda contento: pregunta y reserva en un minuto, sin esperar.
-- Y tú no sueltas la máquina para coger el móvil entre corte y corte.
+- Dejas de perder clientes por no poder contestar a tiempo.
+- Tus clientes quedan contentos porque tienen respuesta al instante.
+- Y te ahorras mucho tiempo: ya no tienes que soltar la máquina para atender cada llamada o cada mensaje.
 
-Además me encargo de que tu ficha de Google esté siempre al día, que es lo primero que mira quien busca barbería por la zona.
+Lo he preparado ya con el nombre de Rincón 21 para que lo veas funcionando: https://rincon-21-barber-shop.vercel.app
 
-Ábrelo en el móvil, son diez segundos. ¿Qué te parece?
+¿Te cuento cómo funciona en 5 minutos?
 
 ## Seguimiento
-Hola de nuevo, soy David. Te dejo otra vez lo de Rincón 21 por si no te dio tiempo a verlo: https://rincon-21-barber-shop.vercel.app. Prueba a pedir cita como si fueras un cliente y verás lo rápido que es. Si te gusta, esta semana lo dejo funcionando con tus fotos.
+Hola, buenas, soy David, de Marejada. Por si no te llegó mi mensaje: tengo un asistente que contesta a tus clientes cuando tú no puedes y les coge la cita en tu Booksy. Lo tienes aquí con el nombre de Rincón 21: https://rincon-21-barber-shop.vercel.app. Prueba a pedir cita como si fueras un cliente. Si te interesa, te lo dejo funcionando esta semana.
 
 ## En persona
 Enséñale primero el «21» con el poste y el ticket de precios sumando delante de él. Objeción probable: «ya tengo Booksy» → Booksy no sale cuando te buscan en Google; la web sí, y manda las citas a tu Booksy.
