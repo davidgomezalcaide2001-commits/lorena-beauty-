@@ -103,6 +103,18 @@ html:not(.js) .pre{display:none}
 .scrollcue::after{content:"";width:1px;height:70px;background:linear-gradient(#efe6d8,transparent);animation:cue 2.2s ease-in-out infinite}
 @keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 @media (max-width:900px){.scrollcue{display:none}}
+.hero .frame{display:none}
+@media (min-width:901px){
+  .hero .bg img{filter:blur(26px) saturate(1.15) brightness(.78);transform:scale(1.12)}
+  .hero .bg::before{background:linear-gradient(90deg,rgba(20,14,10,.82) 0%,rgba(20,14,10,.55) 55%,rgba(20,14,10,.35) 100%)}
+  .hero .frame{display:block;position:absolute;z-index:2;right:max(var(--pad),calc((100% - var(--max)) / 2 + var(--pad)));bottom:clamp(34px,6vh,70px);height:min(76svh,720px);aspect-ratio:4/5;margin:0;border-radius:4px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.08)}
+  .hero .frame img{width:100%;height:100%;object-fit:cover;display:block}
+  .hero .frame figcaption{position:absolute;left:14px;bottom:14px;font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#fff;background:rgba(20,14,10,.42);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:9px 12px;border-radius:99px}
+  .hero .in{padding-right:calc(var(--pad) + min(76svh,720px) * .8 + 48px)}
+  .hero h1{font-size:clamp(54px,7vw,118px)}
+  .hero .row{flex-direction:column;align-items:flex-start}
+  .scrollcue{display:none}
+}
 
 /* marquee */
 .mq{background:var(--lad);color:#fff;overflow:hidden;padding:18px 0;white-space:nowrap}
@@ -345,7 +357,8 @@ html:not(.js) .giant .f{clip-path:none}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="onda"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="0" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
 <main>
 <section class="hero" id="inicio">
-  <figure class="bg grain"><img src="img/f-terraza.webp" alt="Café y tarta en la terraza del bar, con los montes de la Axarquía detrás" width="1600" height="2000" fetchpriority="high" data-hero-img></figure>
+  <figure class="bg grain"><img src="img/f-terraza.webp" alt="Café y tarta en la terraza del bar, con los montes de la Axarquía detrás" width="1920" height="2400" fetchpriority="high" data-hero-img></figure>
+  <figure class="frame" aria-hidden="true"><img src="img/f-terraza.webp" alt="" width="1920" height="2400" data-hero-frame><figcaption>La terraza, mirando a la Axarquía</figcaption></figure>
   <div class="in">
     <h1 data-hero-title>Comida casera en la plaza de <em>Totalán.</em></h1>
     <div class="row">

@@ -98,6 +98,8 @@
     tl.fromTo('[data-hero-img]', { scale: 1.16 }, { scale: 1, duration: 2.4, ease: 'power3.out' }, 0)
       .fromTo(words, { yPercent: 112, filter: 'blur(8px)' }, { yPercent: 0, filter: 'blur(0px)', duration: 1.05, ease: 'power4.out', stagger: 0.06 }, 0.15)
       .fromTo('[data-hero-fade]', { autoAlpha: 0, y: 26 }, { autoAlpha: 1, y: 0, duration: 0.9, ease: 'power3.out', stagger: 0.12 }, 0.55)
+      .fromTo('.hero .frame', { clipPath: 'inset(100% 0% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.4, ease: 'power4.inOut' }, 0.1)
+      .fromTo('[data-hero-frame]', { scale: 1.3 }, { scale: 1, duration: 2, ease: 'power3.out' }, 0.1)
       .fromTo('.nav .in', { autoAlpha: 0, y: -14 }, { autoAlpha: 1, y: 0, duration: 0.8, ease: 'power3.out' }, 0.5);
   };
   const pre = $('[data-preloader]');
@@ -123,6 +125,7 @@
   if (reduce) return;
 
   /* Parallax del hero al salir */
+  gsap.to('.hero .frame', { yPercent: -8, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
   gsap.to('.hero .bg', { yPercent: 12, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
   gsap.to('.hero .in', { yPercent: -14, autoAlpha: 0.2, ease: 'none', scrollTrigger: { trigger: '.hero', start: '40% top', end: 'bottom top', scrub: true } });
 
