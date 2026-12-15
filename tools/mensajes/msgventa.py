@@ -59,7 +59,7 @@ def build(s, d, tu):
     if tu:
         preg = pt or pv
         m = (f"Hola! ¿Es el WhatsApp de {real}? 😊\n\n"
-             f"Soy David, de aquí de Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar {preg}?")
+             f"Soy David, de aquí del Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar {preg}?")
         r = ("Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estás a tope y no puedes coger el móvil, para que nadie se vaya a otro sitio.\n\n"
              + (f"Te lo he dejado preparado con el nombre de {real} para que lo pruebes tú, sin compromiso: {url}\nPrueba a {prueba} como si fueras un cliente y me dices qué te parece 🙂" if ok_url else
                 "Tengo un vídeo cortito de cómo funciona, ¿te lo paso?"))
@@ -67,7 +67,7 @@ def build(s, d, tu):
         f = "Buenas! ¿Te llegó mi mensaje? Es una pregunta rápida, no te quito tiempo 😊"
     else:
         m = (f"Hola! ¿Es el WhatsApp de {real}? 😊\n\n"
-             f"Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar {pv}?")
+             f"Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar {pv}?")
         r = ("Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.\n\n"
              + (f"Os lo he dejado preparado con el nombre de {real} para que lo probéis, sin compromiso: {url}\nProbad a {prueba} como si fuerais un cliente y me decís qué os parece 🙂" if ok_url else
                 "Tengo un vídeo cortito de cómo funciona, ¿os lo paso?"))

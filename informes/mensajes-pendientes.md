@@ -9,7 +9,7 @@ Primero solo la pregunta. El enlace, cuando contesten.
 
 Hola! ¿Es el WhatsApp de Asador La Carreta? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
 **2. Si contesta que sí**
 
@@ -33,7 +33,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Barbería Cancela? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
 
 **2. Si contesta que sí**
 
@@ -57,7 +57,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Barbería Iñaki Ramos? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
 
 **2. Si contesta que sí**
 
@@ -81,7 +81,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Barbería Jaime Jiménez? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
 
 **2. Si contesta que sí**
 
@@ -105,7 +105,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Belleza Añoreta by Karina Casco? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco esta semana?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco esta semana?
 
 **2. Si contesta que sí**
 
@@ -129,7 +129,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Café y Chocolate? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo?
 
 **2. Si contesta que sí**
 
@@ -153,7 +153,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Calma Beauty Nails? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
 
 **2. Si contesta que sí**
 
@@ -177,7 +177,7 @@ Buenas! ¿Te llegó mi mensaje? Es una pregunta rápida, no te quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Chiringuito El Cuartel? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
 **2. Si contesta que sí**
 
@@ -201,7 +201,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Clínica López & Cruzado? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay hueco, cuánto cuesta o el horario?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay hueco, cuánto cuesta o el horario?
 
 **2. Si contesta que sí**
 
@@ -225,7 +225,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Confitería Leo? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo?
 
 **2. Si contesta que sí**
 
@@ -249,7 +249,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Custi Molina? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar el horario, dónde estáis o lo que ofrecéis?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar el horario, dónde estáis o lo que ofrecéis?
 
 **2. Si contesta que sí**
 
@@ -273,7 +273,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Hair Stylist by Desi Muñoz? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
 
 **2. Si contesta que sí**
 
@@ -297,7 +297,7 @@ Buenas! ¿Te llegó mi mensaje? Es una pregunta rápida, no te quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Elisabet Torrico Peluquería? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
 
 **2. Si contesta que sí**
 
@@ -321,7 +321,7 @@ Buenas! ¿Te llegó mi mensaje? Es una pregunta rápida, no te quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Taberna Esquina de Miguel? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
 **2. Si contesta que sí**
 
@@ -345,7 +345,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de FisioVictoria? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay hueco, cuánto cuesta o el horario?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay hueco, cuánto cuesta o el horario?
 
 **2. Si contesta que sí**
 
@@ -369,7 +369,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Hoyofuera? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar el horario, dónde estáis o lo que ofrecéis?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar el horario, dónde estáis o lo que ofrecéis?
 
 **2. Si contesta que sí**
 
@@ -393,7 +393,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Juethalma Estilismo Canino? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
 
 **2. Si contesta que sí**
 
@@ -417,7 +417,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Restaurante La Biznaga? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
 **2. Si contesta que sí**
 
@@ -441,7 +441,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de La Cala Veterinaria? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar el horario o si pueden pedir cita?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar el horario o si pueden pedir cita?
 
 **2. Si contesta que sí**
 
@@ -465,7 +465,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Leche y Miel? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar el horario, dónde estáis o lo que ofrecéis?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar el horario, dónde estáis o lo que ofrecéis?
 
 **2. Si contesta que sí**
 
@@ -489,7 +489,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Lo de Vito? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
 **2. Si contesta que sí**
 
@@ -513,7 +513,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Manju Yoga? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar horarios, precios o cómo apuntarse?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar horarios, precios o cómo apuntarse?
 
 **2. Si contesta que sí**
 
@@ -537,7 +537,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Estudio de Belleza María del Mar Garrido? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
 
 **2. Si contesta que sí**
 
@@ -561,7 +561,7 @@ Buenas! ¿Te llegó mi mensaje? Es una pregunta rápida, no te quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Matías Racing? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si podéis mirarle la moto, cuándo puede llevarla o el horario?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si podéis mirarle la moto, cuándo puede llevarla o el horario?
 
 **2. Si contesta que sí**
 
@@ -585,7 +585,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Melvin's Café Bar? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si estáis abiertos, qué tenéis o si pueden hacer un encargo?
 
 **2. Si contesta que sí**
 
@@ -609,7 +609,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de MicrobeautyRincon? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
 
 **2. Si contesta que sí**
 
@@ -633,7 +633,7 @@ Buenas! ¿Te llegó mi mensaje? Es una pregunta rápida, no te quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Mimadogs? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
 
 **2. Si contesta que sí**
 
@@ -657,7 +657,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de MLC Estética Avanzada? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco esta semana?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco esta semana?
 
 **2. Si contesta que sí**
 
@@ -681,7 +681,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Salón de belleza unisex Nerea y Allende? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco esta semana?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco esta semana?
 
 **2. Si contesta que sí**
 
@@ -705,7 +705,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Nora Arifi estilistas? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco esta semana?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco esta semana?
 
 **2. Si contesta que sí**
 
@@ -729,7 +729,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Nuevo Shoarma La Cala? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
 **2. Si contesta que sí**
 
@@ -753,7 +753,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Olimpo NGR Gym? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar horarios, precios o cómo apuntarse?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar horarios, precios o cómo apuntarse?
 
 **2. Si contesta que sí**
 
@@ -777,7 +777,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Palace Motor Sport? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si podéis mirarle el coche, cuándo puede llevarlo o el horario?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si podéis mirarle el coche, cuándo puede llevarlo o el horario?
 
 **2. Si contesta que sí**
 
@@ -801,7 +801,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Pilates Rincón? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar horarios, precios o cómo apuntarse?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar horarios, precios o cómo apuntarse?
 
 **2. Si contesta que sí**
 
@@ -824,7 +824,7 @@ Buenas! ¿Te llegó mi mensaje? Es una pregunta rápida, no te quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Clínica Plaza & Narbona? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay hueco, cuánto cuesta o el horario?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay hueco, cuánto cuesta o el horario?
 
 **2. Si contesta que sí**
 
@@ -848,7 +848,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Puerto Niza Brasería? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
 **2. Si contesta que sí**
 
@@ -872,7 +872,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Quevedos Hair Studio? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco esta semana?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco esta semana?
 
 **2. Si contesta que sí**
 
@@ -896,7 +896,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Redrum Tattoo & Piercing? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios, si hay hueco o cómo pedir cita?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios, si hay hueco o cómo pedir cita?
 
 **2. Si contesta que sí**
 
@@ -920,7 +920,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Rincón 21 Barber Shop? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco?
 
 **2. Si contesta que sí**
 
@@ -944,7 +944,7 @@ Buenas! ¿Te llegó mi mensaje? Es una pregunta rápida, no te quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Rocío Pérez Beauty Salón? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿te escribe mucha gente por aquí para preguntar precios o si tienes hueco esta semana?
 
 **2. Si contesta que sí**
 
@@ -968,7 +968,7 @@ Buenas! ¿Te llegó mi mensaje? Es una pregunta rápida, no te quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Taberna El Rinconcito? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
 **2. Si contesta que sí**
 
@@ -992,7 +992,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Talleres Automotive? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si podéis mirarle el coche, cuándo puede llevarlo o el horario?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si podéis mirarle el coche, cuándo puede llevarlo o el horario?
 
 **2. Si contesta que sí**
 
@@ -1016,7 +1016,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Tapería Bulevar? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
 **2. Si contesta que sí**
 
@@ -1040,7 +1040,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de The Cut Shop 622? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar precios o si hay hueco?
 
 **2. Si contesta que sí**
 
@@ -1064,7 +1064,7 @@ Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊
 
 Hola! ¿Es el WhatsApp de Txoko? 😊
 
-Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
+Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar si hay mesa, a qué hora abrís o cómo llegar?
 
 **2. Si contesta que sí**
 

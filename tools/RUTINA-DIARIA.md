@@ -95,7 +95,7 @@ Reglas del mensaje al negocio (pedido de David, 15 dic por la tarde, reemplaza a
 1. **Primer mensaje: solo una pregunta corta, sin enlace y sin ofrecer nada.** Tono de chaval de la zona.
    > Hola! ¿Es el WhatsApp de <Nombre real>? 😊
    >
-   > Soy David, de aquí de Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar <lo típico de su sector>?
+   > Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar <lo típico de su sector>?
 2. **Cuando contestan que sí** (ya hay conversación, ahora sí el enlace):
    > Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
    >
@@ -103,7 +103,7 @@ Reglas del mensaje al negocio (pedido de David, 15 dic por la tarde, reemplaza a
    > Probad a <pedir una mesa / pedir cita> como si fuerais un cliente y me decís qué os parece 🙂
 3. **Si dicen que no**: «Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.» Y no insistir.
 4. **Si no contestan en 2 días** (una sola vez): «Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊»
-5. **Si preguntan «¿quién eres?»**: «Perdona, no nos conocemos. Soy David, de aquí de Rincón…» y seguir con el paso 2.
+5. **Si preguntan «¿quién eres?»**: «Perdona, no nos conocemos. Soy David, de aquí del Rincón…» y seguir con el paso 2.
 
 Reglas de envío: 8–10 mensajes al día como mucho (muchos a desconocidos desde un número nuevo pueden hacer que WhatsApp lo bloquee), a horas tranquilas (bares 16–18 h, peluquerías y talleres a primera hora, nunca en hora punta). Lo que más vende sigue siendo ir en persona con el móvil: el WhatsApp es para abrir la puerta, no para cerrar.
 El generador está en `tools/mensajes/msgventa.py` y el panel muestra los 4 textos en cada tarjeta. Prohibido igual que antes: «web», «página», precios, «de nuevo», «otra vez», cifras inventadas.
