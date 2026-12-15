@@ -234,18 +234,22 @@
   gsap.to('.progress', { scaleX: 1, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: 0.3 } });
 
   /* Velocidad del scroll: marquee que acelera y se inclina, galería que se tuerce */
-  const mqT = $('.mq .t');
-  let mqTw = null;
-  if (mqT) { mqT.style.animation = 'none'; mqTw = gsap.to(mqT, { xPercent: -50, duration: 42, ease: 'none', repeat: -1 }); }
-  const skewMq = gsap.quickTo('.mq span', 'skewX', { duration: 0.5, ease: 'power3.out' });
+  /* Cinta de platos: fila grande a la izquierda, fila de datos a la derecha; aceleran con el scroll */
+  const rows = $$('.mq-row .t').map((t, i) => { t.style.animation = 'none'; return i === 0 ? gsap.to(t, { xPercent: -50, duration: 60, ease: 'none', repeat: -1 }) : gsap.fromTo(t, { xPercent: -50 }, { xPercent: 0, duration: 48, ease: 'none', repeat: -1 }); });
+  const its = $$('.mq-a .it'), skewIt = its.length ? gsap.quickTo(its, 'skewX', { duration: 0.6, ease: 'power3.out' }) : null;
   const galFigs = $$('.track figure, .track .q');
   const skewGal = galFigs.length ? gsap.quickTo(galFigs, 'skewX', { duration: 0.6, ease: 'power3.out' }) : null;
+  let dir = 1;
   ScrollTrigger.create({ start: 0, end: 'max', onUpdate: self => {
-    const v = self.getVelocity(), k = gsap.utils.clamp(-1, 1, v / 2500);
-    if (mqTw) { gsap.to(mqTw, { timeScale: (self.direction || 1) * (1 + Math.abs(k) * 5), duration: 0.3, overwrite: true }); gsap.to(mqTw, { timeScale: self.direction || 1, duration: 1.2, delay: 0.3, ease: 'power2.out' }); }
-    skewMq(-k * 10); skewGal && innerWidth > 900 && skewGal(k * 6);
+    const v = self.getVelocity(), k = gsap.utils.clamp(-1, 1, v / 2500); dir = self.direction || dir;
+    rows.forEach(r => { gsap.to(r, { timeScale: dir * (1 + Math.abs(k) * 6), duration: 0.25, overwrite: true }); gsap.to(r, { timeScale: dir, duration: 1.4, delay: 0.25, ease: 'power2.out' }); });
+    skewIt && skewIt(-k * 12); skewGal && innerWidth > 900 && skewGal(k * 6);
   } });
-  ScrollTrigger.addEventListener('scrollEnd', () => { skewMq(0); skewGal && skewGal(0); });
+  ScrollTrigger.addEventListener('scrollEnd', () => { skewIt && skewIt(0); skewGal && skewGal(0); });
+  /* Las fotos de la cinta se enderezan y crecen al pasar el ratón; la cinta frena */
+  if (fine) $$('.mq-a .pill').forEach((pl, i) => { const rot = i % 2 ? 3 : -4; gsap.set(pl, { rotate: rot }); pl.addEventListener('mouseenter', () => { gsap.to(pl, { scale: 1.35, rotate: 0, duration: 0.6, ease: 'power3.out' }); rows.forEach(r => gsap.to(r, { timeScale: 0.15, duration: 0.6, overwrite: true })); }); pl.addEventListener('mouseleave', () => { gsap.to(pl, { scale: 1, rotate: rot, duration: 0.6, ease: 'power3.out' }); rows.forEach(r => gsap.to(r, { timeScale: dir, duration: 0.8 })); }); });
+  /* Entrada: la cinta sube palabra a palabra */
+  gsap.fromTo('.mq-a .it, .mq-a .pill', { yPercent: 60, autoAlpha: 0 }, { yPercent: 0, autoAlpha: 1, duration: 1, ease: 'power4.out', stagger: 0.03, scrollTrigger: { trigger: '.mq', start: 'top 92%', once: true } });
 
   /* La carta entra como una lámina que se ensancha */
   gsap.fromTo('.carta', { clipPath: 'inset(0% 4% 0% 4% round 28px)' }, { clipPath: 'inset(0% 0% 0% 0% round 0px)', ease: 'none', scrollTrigger: { trigger: '.carta', start: 'top bottom', end: 'top 25%', scrub: true } });

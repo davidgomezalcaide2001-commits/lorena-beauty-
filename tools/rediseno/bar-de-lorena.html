@@ -86,12 +86,23 @@ html:not(.js) .pre{display:none}
   .scrollcue{display:none}
 }
 
-/* marquee */
-.mq{background:var(--lad);color:#fff;overflow:hidden;padding:18px 0;white-space:nowrap}
-.mq .t{display:inline-flex;gap:0;animation:mq 42s linear infinite}
-.mq span{font:400 clamp(22px,2.4vw,30px)/1 var(--disp);padding:0 22px}
-.mq span::after{content:"✳";font-family:var(--sans);font-size:.6em;margin-left:44px;opacity:.7;vertical-align:.25em}
+/* cinta de platos: dos filas en sentidos opuestos */
+.mq{background:var(--cal);color:var(--tinta);overflow:hidden;white-space:nowrap;position:relative;z-index:1}
+.mq-row{overflow:hidden}
+.mq .t{display:inline-flex;align-items:center;will-change:transform}
+.mq-a{padding:clamp(26px,3.4vw,46px) 0 clamp(20px,2.6vw,34px)}
+.mq-a .t{animation:mq 60s linear infinite}
+.mq-a .it{font:400 clamp(40px,6.2vw,104px)/1 var(--disp);letter-spacing:-.03em;padding:0 .14em;display:inline-block;transform-origin:center bottom}
+.mq-a .it b{font-weight:400}
+.mq-a .it i{font-style:normal;color:transparent;-webkit-text-stroke:1.2px var(--tinta);opacity:.85}
+.mq-a .pill{width:clamp(78px,9vw,150px);height:clamp(48px,5.4vw,90px);object-fit:cover;border-radius:99px;margin:0 clamp(16px,2vw,30px);flex:0 0 auto;box-shadow:0 0 0 1px rgba(33,26,21,.1),0 14px 26px -16px rgba(33,26,21,.55)}
+.mq-a .pill:nth-of-type(odd){transform:rotate(-4deg)}.mq-a .pill:nth-of-type(even){transform:rotate(3deg)}
+.mq-b{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:15px 0;background:var(--cal2)}
+.mq-b .t{animation:mq 48s linear infinite reverse}
+.mq-b span{font:600 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--mute);display:inline-flex;align-items:center}
+.mq-b span::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--lad);margin:0 30px}
 @keyframes mq{to{transform:translateX(-50%)}}
+@media (max-width:900px){.mq-a .it i{-webkit-text-stroke-width:1px}}
 
 /* historia */
 .hist{padding:clamp(90px,12vw,170px) 0 clamp(70px,9vw,120px)}
@@ -254,7 +265,7 @@ html:not(.js) .pre{display:none}
 .foot a{text-decoration:none}
 .mbar{background:rgba(243,237,225,.96);box-shadow:0 10px 30px -10px rgba(33,26,21,.4)}
 .mbar a{color:var(--tinta)}.mbar a:first-child{background:var(--lad);color:#fff}
-@media (prefers-reduced-motion:reduce){.mq .t,.scrollcue::after{animation:none}}
+@media (prefers-reduced-motion:reduce){.mq .t,.scrollcue::after{animation:none!important}}
 
 /* ===== capa wow 2 ===== */
 :root{--ease:cubic-bezier(.32,.72,0,1)}
@@ -342,7 +353,7 @@ html:not(.js) .giant .f{clip-path:none}
   <span class="scrollcue" aria-hidden="true">Baja</span>
 </section>
 
-<div class="mq" aria-label="Lo que más se pide: croquetas caseras, callos, tarta de queso y pistacho, carrillada al vino tinto, migas los fines de semana, terraza al sol"><div class="t" aria-hidden="true"><span>Croquetas caseras</span><span>4,3 en Google</span><span>Callos a fuego lento</span><span>Tarta de queso y pistacho</span><span>Carrillada al vino tinto</span><span>Migas los findes</span><span>Terraza al sol</span><span>Croquetas caseras</span><span>4,3 en Google</span><span>Callos a fuego lento</span><span>Tarta de queso y pistacho</span><span>Carrillada al vino tinto</span><span>Migas los findes</span><span>Terraza al sol</span></div></div>
+<div class="mq" aria-label="Lo que más se pide: croquetas caseras, callos, tarta de queso y pistacho, ensaladilla rusa, patatas bravas y salmorejo. 4,3 en Google con 138 opiniones, de martes a domingo desde las 8:00, en la plaza Antonio Molina de Totalán."><div class="mq-row mq-a" aria-hidden="true"><div class="t"><span class="it"><b>Croquetas</b> <i>caseras</i></span><img class="pill" src="img/b-croquetas.webp" alt="" loading="lazy" width="1100" height="1375"><span class="it"><b>Callos</b> <i>a fuego lento</i></span><img class="pill" src="img/sig-callos.webp" alt="" loading="lazy" width="1100" height="1375"><span class="it"><b>Tarta de queso</b> <i>y pistacho</i></span><img class="pill" src="img/f-pistacho.webp" alt="" loading="lazy" width="1100" height="1375"><span class="it"><b>Ensaladilla</b> <i>rusa</i></span><img class="pill" src="img/f-ensaladilla.webp" alt="" loading="lazy" width="1100" height="1375"><span class="it"><b>Patatas</b> <i>bravas</i></span><img class="pill" src="img/b-bravas.webp" alt="" loading="lazy" width="1100" height="1375"><span class="it"><b>Salmorejo</b> <i>con atún y huevo</i></span><img class="pill" src="img/f-salmorejo.webp" alt="" loading="lazy" width="1100" height="1375"><span class="it"><b>Croquetas</b> <i>caseras</i></span><img class="pill" src="img/b-croquetas.webp" alt="" loading="lazy" width="1100" height="1375"><span class="it"><b>Callos</b> <i>a fuego lento</i></span><img class="pill" src="img/sig-callos.webp" alt="" loading="lazy" width="1100" height="1375"><span class="it"><b>Tarta de queso</b> <i>y pistacho</i></span><img class="pill" src="img/f-pistacho.webp" alt="" loading="lazy" width="1100" height="1375"><span class="it"><b>Ensaladilla</b> <i>rusa</i></span><img class="pill" src="img/f-ensaladilla.webp" alt="" loading="lazy" width="1100" height="1375"><span class="it"><b>Patatas</b> <i>bravas</i></span><img class="pill" src="img/b-bravas.webp" alt="" loading="lazy" width="1100" height="1375"><span class="it"><b>Salmorejo</b> <i>con atún y huevo</i></span><img class="pill" src="img/f-salmorejo.webp" alt="" loading="lazy" width="1100" height="1375"></div></div><div class="mq-row mq-b" aria-hidden="true"><div class="t"><span>4,3 ★ en Google</span><span>138 opiniones</span><span>De martes a domingo</span><span>Desde las 8:00</span><span>Plaza Antonio Molina, Totalán</span><span>Terraza al sol</span><span>Migas los fines de semana</span><span>Carrillada al vino tinto</span><span>4,3 ★ en Google</span><span>138 opiniones</span><span>De martes a domingo</span><span>Desde las 8:00</span><span>Plaza Antonio Molina, Totalán</span><span>Terraza al sol</span><span>Migas los fines de semana</span><span>Carrillada al vino tinto</span></div></div></div>
 
 <section class="hist" id="bar"><div class="wrap">
   <span class="eyebrow">El bar</span>
