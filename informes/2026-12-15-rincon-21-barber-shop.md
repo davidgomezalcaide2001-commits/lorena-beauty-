@@ -29,21 +29,24 @@ Plan de 50 €/mes: web con asistente 24 h que manda a Booksy con el servicio el
 https://rincon-21-barber-shop.vercel.app (fotos de ejemplo marcadas; reseña y nota de Google quedan [PENDIENTE]).
 
 ## Mensaje
-Hola, buenas, soy David. Hoy casi todo el mundo pide cita escribiendo. En barbería pasa siempre: escriben a dos o tres sitios y se quedan con el primero que les da hora. Cada mensaje que llega de noche, en fin de semana o mientras estás cortando y no tiene respuesta al momento es un cliente que se va a otra barbería, sin que te enteres.
+Hola, buenas. Soy David, de Marejada, aquí en Rincón.
 
-Por eso te he preparado esto para Rincón 21: https://rincon-21-barber-shop.vercel.app
+Con un 5 en Booksy está claro que el corte lo bordas. Pero piensa en esto: son las once de la noche, alguien quiere cortarse mañana y te escribe. Tú estás descansando, como toca. Cuando lo ves por la mañana, ya ha cogido hora en otra barbería. Y ese cliente no avisa de que se ha ido: simplemente no llega.
 
-Es tu web con un asistente que contesta al instante, a cualquier hora: dice precios y horario, deja elegir corte, barba o los dos, y manda al cliente directo a tu Booksy a cerrar la cita. Con eso:
-- Ganas los clientes que ahora se pierden por no contestar a tiempo.
-- Tus clientes quedan más contentos: les responden en el momento y reservan en un minuto, sin esperar ni llamar.
-- No pierdes tiempo contestando lo mismo una y otra vez: te llega todo hecho.
+Para que eso no te pase, te he dejado montado esto con el nombre de Rincón 21: https://rincon-21-barber-shop.vercel.app
 
-Además te llevo la ficha de Google al día, con fotos, horario y reseñas contestadas, que es lo que ve quien te busca antes de decidirse.
+Es como tener a alguien en el mostrador las 24 horas. Contesta al momento precios y horario, deja elegir corte, barba o los dos, y le coge la cita en tu Booksy. Tú solo te encuentras las citas hechas.
 
-¿Te lo enseño en 5 minutos? Si te encaja, lo dejo funcionando esta semana.
+- No se te escapa ningún cliente por no contestar a tiempo.
+- El cliente se queda contento: pregunta y reserva en un minuto, sin esperar.
+- Y tú no sueltas la máquina para coger el móvil entre corte y corte.
+
+Además me encargo de que tu ficha de Google esté siempre al día, que es lo primero que mira quien busca barbería por la zona.
+
+Ábrelo en el móvil, son diez segundos. ¿Qué te parece?
 
 ## Seguimiento
-Hola, soy David, el de la web de Rincón 21. Te la dejo otra vez por si no te dio tiempo a verla: https://rincon-21-barber-shop.vercel.app. Lo que más tiempo os ahorra es el asistente: contesta a los clientes y os pasa las citas ya cerradas, a cualquier hora. Si te encaja, esta semana la dejo publicada con vuestras fotos.
+Hola de nuevo, soy David. Te dejo otra vez lo de Rincón 21 por si no te dio tiempo a verlo: https://rincon-21-barber-shop.vercel.app. Prueba a pedir cita como si fueras un cliente y verás lo rápido que es. Si te gusta, esta semana lo dejo funcionando con tus fotos.
 
 ## En persona
 Enséñale primero el «21» con el poste y el ticket de precios sumando delante de él. Objeción probable: «ya tengo Booksy» → Booksy no sale cuando te buscan en Google; la web sí, y manda las citas a tu Booksy.

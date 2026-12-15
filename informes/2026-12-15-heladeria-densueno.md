@@ -29,21 +29,24 @@ Plan de 50 €/mes: web con asistente 24 h (horario, si abre hoy, encargos y mes
 https://heladeria-densueno.vercel.app (fotos de ejemplo marcadas; sabores, precios y reseña quedan [PENDIENTE]).
 
 ## Mensaje
-Hola, buenas, soy David. Hoy casi todo el mundo pregunta escribiendo antes de salir de casa. Con las heladerías pasa siempre: miran si está abierto y qué hay, y si no encuentran respuesta se van a la que sí la da. Cada mensaje que llega de noche, en pleno servicio o fuera de temporada y no tiene respuesta al momento es un cliente que se va a otro sitio, sin que os enteréis.
+Hola, buenas. Soy David, de Marejada, aquí al lado, en Rincón.
 
-Por eso os he preparado esto para D'ensueño: https://heladeria-densueno.vercel.app
+Más de 380 opiniones en Google y helados de fresa y mora con fruta que cogéis vosotros: eso no lo tiene cualquiera. Pero pensad en esto: es sábado por la tarde, una familia quiere salir a por un helado y antes mira el móvil. ¿Estará abierto? ¿Hay sitio en la terraza para un cumpleaños? Si no encuentran la respuesta en ese momento, se van a la heladería que sí se la da. Y vosotros ni os enteráis.
 
-Es vuestra web con un asistente que contesta al instante, a cualquier hora: dice si estáis abiertos, el horario y dónde estáis, y os deja los encargos y las mesas para grupos o cumpleaños cerrados en WhatsApp. Con eso:
-- Ganáis los clientes que ahora se pierden por no contestar a tiempo.
-- Vuestros clientes quedan más contentos: les responden en el momento y reservan en un minuto, sin esperar ni llamar.
-- No perdéis tiempo contestando lo mismo una y otra vez: os llega todo hecho.
+Para que eso no os pase, os he dejado montado esto con el nombre de D'ensueño: https://heladeria-densueno.vercel.app
 
-Además os llevo la ficha de Google al día, con fotos, horario y reseñas contestadas, que es lo que ve quien os busca antes de decidirse.
+Es como tener a alguien atendiendo las 24 horas. Dice al momento si estáis abiertos, el horario y cómo llegar, y os pasa los encargos y las mesas para grupos o cumpleaños por WhatsApp, con todo ya escrito.
 
-¿Os lo enseño en 5 minutos? Si os encaja, lo dejo funcionando esta semana.
+- No se os escapa ningún cliente por no contestar a tiempo.
+- La gente llega contenta: sabe que estáis abiertos y tiene su mesa.
+- Y vosotros no soltáis la cuchara para contestar lo mismo una y otra vez.
+
+Además os llevo la ficha de Google al día, con el horario de cada temporada, que es lo primero que mira quien busca heladería por la zona.
+
+Abridlo en el móvil, son diez segundos. ¿Qué os parece?
 
 ## Seguimiento
-Hola, soy David, el de la web de D'ensueño. Te la dejo otra vez por si no te dio tiempo a verla: https://heladeria-densueno.vercel.app. Lo que más tiempo os ahorra es el asistente: contesta a los clientes y os pasa los encargos ya cerrados, a cualquier hora. Si te encaja, esta semana la dejo publicada con vuestras fotos.
+Hola de nuevo, soy David. Os dejo otra vez lo de D'ensueño por si no os dio tiempo a verlo: https://heladeria-densueno.vercel.app. Probad a preguntar si estáis abiertos como si fuerais un cliente y veréis lo que contesta. Si os gusta, esta semana lo dejo funcionando con vuestras fotos.
 
 ## En persona
 Enséñale el cucurucho llenándose al bajar y el aviso «abierto / cerrado ahora». Objeción probable: «en invierno casi no abrimos» → justo por eso: la web y Google dicen el horario de temporada y nadie va en balde.

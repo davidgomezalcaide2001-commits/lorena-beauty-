@@ -28,21 +28,24 @@ Plan de 50 €/mes: web con asistente 24 h y reservas de terraza por WhatsApp + 
 https://taberna-el-rinconcito.vercel.app (fotos de ejemplo marcadas; carta, precios y reseñas de Google quedan [PENDIENTE]).
 
 ## Mensaje
-Hola, buenas, soy David. Hoy casi todo el mundo reserva mesa escribiendo. Con las terrazas pasa siempre: escriben a dos o tres bares y se quedan con el primero que les confirma sitio. Cada mensaje que llega de noche, en fin de semana o en plena hora de tapas y no tiene respuesta al momento es un cliente que se va a otro sitio, sin que os enteréis.
+Hola, buenas. Soy David, de Marejada, aquí en Rincón.
 
-Por eso os he preparado esto para El Rinconcito: https://taberna-el-rinconcito.vercel.app
+Una terraza en plena plaza de la Iglesia de Benagalbón es un sitio que da gusto. Pero pensad en esto: es viernes, un grupo que viene por la costa quiere tapear el domingo y busca dónde. Escriben a dos o tres bares y se quedan con el primero que les confirma mesa. Si en ese momento estáis sirviendo y no podéis contestar, esa mesa se la lleva otro. Y no os enteráis.
 
-Es vuestra web con un asistente que contesta al instante, a cualquier hora: dice si estáis abiertos, el horario y dónde estáis, y os deja la mesa de la terraza pedida en WhatsApp con día, hora y personas. Con eso:
-- Ganáis los clientes que ahora se pierden por no contestar a tiempo.
-- Vuestros clientes quedan más contentos: les responden en el momento y reservan en un minuto, sin esperar ni llamar.
-- No perdéis tiempo contestando lo mismo una y otra vez: os llega todo hecho.
+Para que eso no os pase, os he dejado montado esto con el nombre de El Rinconcito: https://taberna-el-rinconcito.vercel.app
 
-Además os llevo la ficha de Google al día, con fotos, horario y reseñas contestadas, que es lo que ve quien os busca antes de decidirse.
+Es como tener a alguien en la barra las 24 horas. Dice al momento si estáis abiertos, el horario y cómo llegar a la plaza, y os pasa la mesa de la terraza pedida por WhatsApp con día, hora y personas.
 
-¿Os lo enseño en 5 minutos? Si os encaja, lo dejo funcionando esta semana.
+- No se os escapa ninguna mesa por no contestar a tiempo.
+- El cliente llega contento: ya sabe que tiene sitio.
+- Y vosotros no dejáis la bandeja para coger el teléfono.
+
+Además os llevo la ficha de Google al día, que es lo primero que mira quien busca dónde tapear por la zona.
+
+Abridlo en el móvil, son diez segundos. ¿Qué os parece?
 
 ## Seguimiento
-Hola, soy David, el de la web de El Rinconcito. Te la dejo otra vez por si no te dio tiempo a verla: https://taberna-el-rinconcito.vercel.app. Lo que más tiempo os ahorra es el asistente: contesta a los clientes y os pasa las reservas ya cerradas, a cualquier hora. Si te encaja, esta semana la dejo publicada con vuestras fotos.
+Hola de nuevo, soy David. Os dejo otra vez lo de El Rinconcito por si no os dio tiempo a verlo: https://taberna-el-rinconcito.vercel.app. Probad a pedir una mesa como si fuerais un cliente y veréis lo que os llega. Si os gusta, esta semana lo dejo funcionando con vuestras fotos.
 
 ## En persona
 Enséñale el toldo desplegándose y pide una mesa con los tres toques delante de él. Objeción probable: «aquí viene la gente del pueblo» → los de fuera que pasan por la costa buscan en Google; con la ficha al día también llegan ellos.
