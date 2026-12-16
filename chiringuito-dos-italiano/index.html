@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- rediseno -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>DOS cocina italiana · Pizzas y pasta frente al mar en Torre de Benagalbón</title>
+<meta name="description" content="DOS, cocina italiana en el paseo marítimo Virgen del Carmen 5, Torre de Benagalbón: pizzas al horno, pasta carbonara, provola y cannoli frente al mar. Reserva por WhatsApp.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "DOS cocina italiana", "servesCuisine": ["Italiana", "Pizza", "Pasta"], "telephone": "+34722445433", "address": {"@type": "PostalAddress", "streetAddress": "Paseo Marítimo Virgen del Carmen, 5", "addressLocality": "Torre de Benagalbón", "addressRegion": "Málaga", "postalCode": "29738", "addressCountry": "ES"}, "acceptsReservations": true, "sameAs": ["https://www.instagram.com/dos.italiano/"], "url": "https://chiringuito-dos-italiano.vercel.app"}</script>
+<meta name="theme-color" content="#0f2f4f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2f4f'/%3E%3Ccircle cx='32' cy='32' r='18' fill='%23f6efe2'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23d8432c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* base común de los rediseños (Marejada) */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.ph{position:relative;overflow:hidden;margin:0}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ej{position:absolute;right:10px;bottom:10px;z-index:2;font:600 9px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.42);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:6px 8px;border-radius:99px;pointer-events:none}
+.proposal{position:fixed;left:12px;bottom:12px;z-index:80;font:600 10px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:99px;background:rgba(255,255,255,.86);color:#222;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 12px rgba(0,0,0,.12)}
+.mbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:70;display:none;grid-template-columns:1.4fr 1fr 1fr;gap:6px;padding:6px;border-radius:18px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.mbar a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:13px;text-decoration:none;font-weight:600;font-size:14px}
+@media (max-width:820px){.mbar{display:grid}.proposal{display:none}body{padding-bottom:76px}}
+[data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+[data-reveal].in{opacity:1;transform:none}
+[data-reveal="clip"]{opacity:1;transform:none;clip-path:inset(0 0 100% 0);transition:clip-path 1.3s cubic-bezier(.7,0,.2,1)}
+[data-reveal="clip"].in{clip-path:inset(0 0 0 0)}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,currentColor 14%,transparent)}
+.hours li.today{font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}[data-reveal]{opacity:1;transform:none;clip-path:none}}
+.btn{white-space:nowrap;max-width:100%}
+@media (max-width:400px){.btn{padding-left:20px!important;padding-right:20px!important}}
+h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
+
+:root{--sea:#0f2f4f;--flour:#f6efe2;--tom:#d8432c;--bas:#3f7a3a;--emb:#f29b38;--ink:#16202b;--mut:#6b6a63;--line:rgba(22,32,43,.16);--disp:'Rozha One',Georgia,serif;--sans:'Space Grotesk',system-ui,sans-serif;--pad:clamp(18px,4.5vw,64px);--ease:cubic-bezier(.32,.72,0,1)}
+body{background:var(--flour);color:var(--ink);font:400 17px/1.6 var(--sans)}
+.wrap{max-width:1260px;margin:0 auto;padding:0 var(--pad)}
+.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:24px;padding:8px 8px 8px 22px;border-radius:99px;background:rgba(246,239,226,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px var(--line),0 14px 30px -20px rgba(15,47,79,.5);transition:transform .6s var(--ease);white-space:nowrap}
+.nav.is-hidden{transform:translate(-50%,-140%)}
+.nav b{font:400 24px/1 var(--disp);color:var(--tom)}
+.nav nav{display:flex;gap:20px;font-size:14px;font-weight:500}
+.nav nav a{text-decoration:none;color:var(--mut)}
+.nav nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 18px 15px 26px;border-radius:99px;font:600 15px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform .5s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-style:normal;transition:transform .5s var(--ease)}
+.btn:hover i{transform:translate(2px,-2px) scale(1.06)}
+.btn--t{background:var(--tom);color:#fff}.btn--t i{background:rgba(255,255,255,.2)}
+.btn--s{background:var(--sea);color:var(--flour)}.btn--s i{background:var(--tom);color:#fff}
+.btn--l{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px currentColor;padding:15px 26px}
+.nav .btn{padding:11px 12px 11px 18px;font-size:14px}.nav .btn i{width:24px;height:24px}
+@media (max-width:820px){.nav nav{display:none}.nav{gap:14px}}
+/* hero */
+.hero{min-height:100svh;display:grid;align-content:center;padding:130px var(--pad) 70px;max-width:1340px;margin:0 auto;position:relative}
+.kick{font:600 12px/1.4 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--bas);margin:0 0 20px}
+.hero h1{font:400 clamp(64px,12.5vw,210px)/.86 var(--disp);letter-spacing:-.02em;margin:0;color:var(--sea)}
+.hero h1 .o{color:var(--emb)}.hero h1 .m{color:var(--tom)}
+.hrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:end;margin-top:34px}
+.lead{font-size:clamp(17px,1.45vw,20px);max-width:32em;color:#3d4650;margin:0 0 26px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.sun{width:clamp(120px,15vw,210px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffd08a,var(--emb) 55%,var(--tom));box-shadow:0 30px 60px -30px var(--tom);display:grid;place-items:center;text-align:center;color:#fff;font:600 12px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:20px}
+@media (max-width:820px){.hrow{grid-template-columns:1fr}.sun{display:none}}
+/* escena */
+.trip{height:300vh;position:relative;background:linear-gradient(90deg,#2a1610 0,#3a1d12 50%,var(--sea) 50%)}
+.trip .stick{position:sticky;top:0;height:100svh;overflow:hidden;display:grid}
+.trip svg.sc{position:absolute;inset:0;width:100%;height:100%}
+.trip .cap{position:absolute;left:0;right:0;top:12%;text-align:center;color:var(--flour);padding:0 var(--pad)}
+.trip .cap p{margin:0;font:400 clamp(34px,5.4vw,82px)/1 var(--disp);transition:opacity .5s,transform .6s var(--ease)}
+.trip .cap small{display:block;margin-top:14px;font:600 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;opacity:.75}
+.pizza{position:absolute;top:58%;left:0;width:clamp(150px,22vw,280px);aspect-ratio:1;will-change:transform}
+.trip .lbl{position:absolute;bottom:7%;font:600 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:rgba(246,239,226,.7)}
+.trip .lbl.l{left:var(--pad)}.trip .lbl.r{right:var(--pad)}
+/* carta */
+section{padding:clamp(90px,12vw,150px) 0}
+.h2{font:400 clamp(44px,6.4vw,100px)/.92 var(--disp);margin:0 0 18px;color:var(--sea);letter-spacing:-.015em}
+.h2 em{font-style:normal;color:var(--tom)}
+.intro{color:#3d4650;max-width:36em;margin:0 0 50px}
+.carta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 70px}
+.carta h3{font:600 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--bas);margin:0 0 10px;padding-top:30px}
+.carta ul{list-style:none;margin:0 0 20px;padding:0;border-top:2px solid var(--sea)}
+.carta li{display:flex;align-items:baseline;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);font-size:19px;font-weight:500}
+.carta li i{flex:1;border-bottom:1px dotted rgba(22,32,43,.3);transform:translateY(-5px)}
+.carta li small{display:block;font-size:14px;color:var(--mut);font-weight:400}
+.carta li b{font:500 13px/1 var(--sans);color:var(--mut);white-space:nowrap}
+.carta li.star span::after{content:" · de la casa";color:var(--tom);font-size:13px;font-weight:600}
+.note{font-size:13px;color:var(--mut);margin-top:20px}
+@media (max-width:820px){.carta{grid-template-columns:1fr}}
+/* reseñas */
+.rev{background:var(--tom);color:#fff}
+.rev .h2{color:#fff}.rev .h2 em{color:var(--sea)}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.quotes figure{margin:0;background:rgba(0,0,0,.08);border-radius:26px;padding:7px}
+.quotes blockquote{margin:0;height:100%;background:rgba(255,255,255,.1);border-radius:20px;padding:30px;font:400 clamp(22px,2vw,28px)/1.2 var(--disp);box-shadow:inset 0 1px 1px rgba(255,255,255,.2)}
+.quotes figcaption{font:500 13px/1.4 var(--sans);opacity:.85;margin-top:16px}
+@media (max-width:900px){.quotes{grid-template-columns:1fr}}
+/* reserva */
+.book{background:var(--sea);color:var(--flour)}
+.book .h2{color:var(--flour)}
+.sent{font:400 clamp(28px,3.8vw,54px)/1.5 var(--disp);max-width:20em}
+.sent select,.sent input{font:inherit;color:var(--emb);background:transparent;border:0;border-bottom:2px dashed rgba(242,155,56,.7);padding:0 4px;border-radius:0;-webkit-appearance:none;appearance:none;cursor:pointer;max-width:100%}
+.sent select{field-sizing:content}.sent input{width:7.5em}
+.sent input::placeholder{color:rgba(242,155,56,.55)}
+.sent select option{color:var(--ink)}
+.book .ctas{margin-top:36px}
+.book small{display:block;margin-top:18px;opacity:.7;font-size:14px}
+/* visita */
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;border-top:2px solid var(--sea);padding-top:30px}
+.vgrid h3{font:600 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--bas);margin:0 0 14px}
+.vgrid p{margin:0 0 6px;font-size:19px}
+.vgrid a{text-decoration:none;border-bottom:1px solid var(--line)}
+@media (max-width:820px){.vgrid{grid-template-columns:1fr}}
+.end{padding:clamp(100px,14vw,180px) 0;text-align:center;background:var(--emb)}
+.end .h2{margin-bottom:34px}
+footer{background:var(--sea);color:rgba(246,239,226,.7);padding:30px 0;font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.mbar{background:rgba(15,47,79,.9)}
+.mbar a{color:var(--flour)}.mbar a:first-child{background:var(--tom);color:#fff}
+
+</style>
+</head>
+<body>
+<div class="proposal">Propuesta de Marejada Estudio</div>
+<header class="nav" data-nav>
+  <b>DOS</b>
+  <nav aria-label="Secciones"><a href="#carta">Carta</a><a href="#reservar">Reservar</a><a href="#visita">Dónde estamos</a></nav>
+  <a class="btn btn--t" href="#reservar">Reservar <i aria-hidden="true">↗</i></a>
+</header>
+
+<main>
+<div class="hero">
+  <p class="kick" data-reveal>DOS · cocina italiana · Torre de Benagalbón</p>
+  <h1 data-reveal data-delay="80"><span class="o">El horno</span><br>y <span class="m">el mar.</span></h1>
+  <div class="hrow">
+    <div>
+      <p class="lead" data-reveal data-delay="160">Pizzas, pasta carbonara, provola al horno y cannoli, en el paseo marítimo Virgen del Carmen. Dos cosas que hacemos bien: la cocina italiana y la mesa frente a la playa.</p>
+      <div class="ctas" data-reveal data-delay="240">
+        <a class="btn btn--t" href="#reservar">Reservar mesa <i aria-hidden="true">↗</i></a>
+        <a class="btn btn--l" href="#carta">Ver la carta</a>
+      </div>
+    </div>
+    <div class="sun" data-reveal data-delay="300" aria-hidden="true">Frente a la playa</div>
+  </div>
+</div>
+
+<div class="trip" id="trip" aria-label="Una pizza sale del horno y llega a la mesa frente al mar">
+  <div class="stick">
+    <svg class="sc" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path d="M90 600V330a160 160 0 0 1 320 0v270z" fill="#1b0d08"/>
+      <path d="M130 600V340a120 120 0 0 1 240 0v260z" fill="#f29b38" opacity=".25" id="glow"/>
+      <path d="M150 600V350a100 100 0 0 1 200 0v250z" fill="#120804"/>
+      <g fill="#f29b38"><circle cx="210" cy="560" r="14" opacity=".8"/><circle cx="250" cy="566" r="10" opacity=".7"/><circle cx="290" cy="558" r="13" opacity=".8"/></g>
+      <circle cx="830" cy="170" r="54" fill="#f29b38" opacity=".9"/>
+      <path d="M500 430q40-14 80 0t80 0 80 0 80 0 80 0 80 0v170H500z" fill="#174a73"/>
+      <path d="M500 480q40-14 80 0t80 0 80 0 80 0 80 0 80 0v120H500z" fill="#1e5d8c"/>
+      <path d="M500 530q40-14 80 0t80 0 80 0 80 0 80 0 80 0v70H500z" fill="#f6efe2" opacity=".14"/>
+    </svg>
+    <div class="cap" aria-live="polite"><p data-cap>Sale del horno</p><small data-sub>Paso 1 de 3</small></div>
+    <svg class="pizza" id="pizza" viewBox="0 0 200 200" aria-hidden="true">
+      <circle cx="100" cy="100" r="96" fill="#e8b86a"/><circle cx="100" cy="100" r="82" fill="#d8432c"/>
+      <g fill="#f6efe2"><circle cx="70" cy="72" r="15"/><circle cx="128" cy="80" r="13"/><circle cx="96" cy="128" r="16"/><circle cx="140" cy="132" r="11"/><circle cx="60" cy="122" r="10"/></g>
+      <g fill="#3f7a3a"><ellipse cx="88" cy="96" rx="9" ry="5" transform="rotate(-30 88 96)"/><ellipse cx="118" cy="108" rx="9" ry="5" transform="rotate(40 118 108)"/><ellipse cx="76" cy="146" rx="8" ry="4.5" transform="rotate(10 76 146)"/></g>
+      <g stroke="#b5321f" stroke-width="2" opacity=".5"><path d="M100 18v164M18 100h164M42 42l116 116M158 42L42 158"/></g>
+    </svg>
+    <span class="lbl l">El horno</span><span class="lbl r">El mar</span>
+  </div>
+</div>
+
+<section id="carta">
+  <div class="wrap">
+    <h2 class="h2" data-reveal>La <em>carta</em></h2>
+    <p class="intro" data-reveal>Lo que más sale, según sus clientes y su carta para llevar. Los precios de sala los ponemos cuando nos pases la carta.</p>
+    <div class="carta">
+      <div data-reveal>
+        <h3>Pizzas</h3>
+        <ul>
+          <li class="star"><span>Reina<small>La que más nombran en las opiniones</small></span><i></i><b>[PENDIENTE]</b></li>
+          <li><span>Carbonara</span><i></i><b>[PENDIENTE]</b></li>
+          <li><span>Siciliana</span><i></i><b>[PENDIENTE]</b></li>
+          <li><span>Capricciosa</span><i></i><b>[PENDIENTE]</b></li>
+          <li><span>Cuatro quesos</span><i></i><b>[PENDIENTE]</b></li>
+          <li><span>Atún y cebolla</span><i></i><b>[PENDIENTE]</b></li>
+          <li><span>Sole Mío</span><i></i><b>[PENDIENTE]</b></li>
+          <li><span>Calzone napolitano</span><i></i><b>[PENDIENTE]</b></li>
+        </ul>
+      </div>
+      <div data-reveal data-delay="100">
+        <h3>Para empezar</h3>
+        <ul>
+          <li><span>Provola al horno</span><i></i><b>[PENDIENTE]</b></li>
+          <li><span>Pan de ajo con queso</span><i></i><b>[PENDIENTE]</b></li>
+        </ul>
+        <h3>Pasta</h3>
+        <ul>
+          <li class="star"><span>Pasta carbonara<small>«Preparada de la manera original»</small></span><i></i><b>[PENDIENTE]</b></li>
+          <li><span>Pasta pil-pil</span><i></i><b>[PENDIENTE]</b></li>
+        </ul>
+        <h3>Dulces</h3>
+        <ul>
+          <li><span>Cannoli sicilianos</span><i></i><b>[PENDIENTE]</b></li>
+          <li><span>Tiramisú</span><i></i><b>[PENDIENTE]</b></li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">[PENDIENTE: carta completa de sala con precios, alérgenos y bebidas.]</p>
+  </div>
+</section>
+
+<section class="rev">
+  <div class="wrap">
+    <h2 class="h2" data-reveal>Lo que <em>dicen</em></h2>
+    <div class="quotes">
+      <figure data-reveal><blockquote>«Pizzas fantásticas»</blockquote><figcaption>Opinión en Tripadvisor</figcaption></figure>
+      <figure data-reveal data-delay="90"><blockquote>«Recomendamos la pasta carbonara. Está preparado de la manera original.»</blockquote><figcaption>Opinión en Tripadvisor</figcaption></figure>
+      <figure data-reveal data-delay="180"><blockquote>«Great pizzas especially the Reina, fully loaded, perfectly cooked.»</blockquote><figcaption>Opinión en Tripadvisor (en inglés)</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="reservar">
+  <div class="wrap">
+    <h2 class="h2" data-reveal>Reserva <em style="color:var(--emb)">en una frase</em></h2>
+    <p class="sent" data-reveal>
+      Somos <select id="r-pax" aria-label="Personas"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8 o más</option></select> personas,
+      venimos <select id="r-dia" aria-label="Día"></select>
+      a las <select id="r-hora" aria-label="Hora"><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option><option>20:30</option><option>21:00</option><option selected>21:30</option><option>22:00</option></select>
+      y la mesa va a nombre de <input id="r-nom" type="text" placeholder="tu nombre" aria-label="Nombre" autocomplete="given-name">.
+    </p>
+    <div class="ctas">
+      <a class="btn btn--t" id="r-go" href="https://wa.me/34722445433" target="_blank" rel="noopener">Enviar por WhatsApp <i aria-hidden="true">↗</i></a>
+      <a class="btn btn--l" href="tel:+34722445433">Llamar al 722 44 54 33</a>
+    </div>
+    <small>Es una solicitud: el restaurante te confirma la mesa por WhatsApp. [PENDIENTE: confirmar horas de servicio.]</small>
+  </div>
+</section>
+
+<section id="visita">
+  <div class="wrap">
+    <h2 class="h2" data-reveal>En el <em>paseo</em></h2>
+    <div class="vgrid">
+      <div data-reveal><h3>Dónde</h3><p>Paseo Marítimo Virgen del Carmen, 5</p><p>29738 Torre de Benagalbón</p></div>
+      <div data-reveal data-delay="80"><h3>Cuándo</h3><p>Comidas y cenas</p><p>[PENDIENTE: horario y días de cierre]</p></div>
+      <div data-reveal data-delay="160"><h3>Contacto</h3><p><a href="https://wa.me/34722445433">WhatsApp 722 44 54 33</a></p><p><a href="https://www.instagram.com/dos.italiano/" target="_blank" rel="noopener">@dos.italiano</a></p></div>
+    </div>
+    <div class="ctas" style="margin-top:40px">
+      <a class="btn btn--s" href="#reservar">Reservar mesa <i aria-hidden="true">↗</i></a>
+      <a class="btn btn--l" href="https://www.google.com/maps/search/?api=1&query=Paseo%20Mar%C3%ADtimo%20Virgen%20del%20Carmen%205%20Torre%20de%20Benagalb%C3%B3n" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+  </div>
+</section>
+
+<div class="end">
+  <div class="wrap">
+    <h2 class="h2" data-reveal>¿Una Reina <em>frente al mar?</em></h2>
+    <a class="btn btn--s" href="#reservar">Reservar mesa <i aria-hidden="true">↗</i></a>
+  </div>
+</div>
+</main>
+<footer><div class="wrap"><span>DOS cocina italiana · Torre de Benagalbón</span><span>Propuesta de Marejada Estudio</span></div></footer>
+<nav class="mbar" aria-label="Acciones rápidas"><a href="#reservar">Reservar</a><a href="tel:+34722445433">Llamar</a><a href="https://www.google.com/maps/search/?api=1&query=Paseo%20Mar%C3%ADtimo%20Virgen%20del%20Carmen%205%20Torre%20de%20Benagalb%C3%B3n" target="_blank" rel="noopener">Llegar</a></nav>
+
+<script>
+(() => {
+  const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+  const HOR = null;
+  const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' })), d = now.getDay(), m = now.getHours() * 60 + now.getMinutes();
+  $$('#hours li[data-d]').forEach(li => li.classList.toggle('today', +li.dataset.d === d));
+  if (HOR) {
+    const prev = HOR[(d + 6) % 7] || [], late = prev.some(([a, b]) => b > 1440 && m < b - 1440);
+    const rs = HOR[d] || [], open = late || rs.some(([a, b]) => m >= a && m < b);
+    const hhmm = x => Math.floor((x % 1440) / 60) + ':' + String(x % 60).padStart(2, '0');
+    let txt = open ? 'Abierto ahora' : 'Cerrado ahora';
+    if (open) { const r = rs.find(([a, b]) => m >= a && m < b) || prev.find(([a, b]) => b > 1440); if (r) txt += ' · cierra a las ' + hhmm(r[1]); }
+    else { const nx = rs.find(([a]) => a > m); if (nx) txt += ' · abre a las ' + hhmm(nx[0]); }
+    $$('[data-status]').forEach(s => { s.textContent = txt; s.classList.toggle('open', open); });
+  }
+  const nav = document.querySelector('[data-nav]');
+  if (nav) { let last = 0; addEventListener('scroll', () => { const y = scrollY; nav.classList.toggle('solid', y > 40); nav.classList.toggle('is-hidden', y > last && y > 600); last = y; }, { passive: true }); }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  $$('[data-reveal]').forEach(el => { el.style.transitionDelay = (+el.dataset.delay || 0) + 'ms'; io.observe(el); });
+  document.documentElement.classList.add('ready');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const par = $$('[data-par]');
+  if (par.length) {
+    let tick = false;
+    const run = () => { par.forEach(el => { const r = el.parentNode.getBoundingClientRect(), k = +el.dataset.par || .08, lim = r.height * .06; const y = Math.max(-lim, Math.min(lim, (r.top + r.height / 2 - innerHeight / 2) * -k)); el.style.transform = `translate3d(0,${y}px,0) scale(1.14)`; }); tick = false; };
+    addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(run); } }, { passive: true }); run();
+  }
+})();
+
+
+</script>
+<script>
+(() => {
+  // Reserva en una frase → WhatsApp
+  const D = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'], dia = document.getElementById('r-dia');
+  if (dia) {
+    const t = new Date();
+    for (let i = 0; i < 8; i++) { const d = new Date(t); d.setDate(t.getDate() + i); const o = document.createElement('option'); o.textContent = i === 0 ? 'hoy' : i === 1 ? 'mañana' : 'el ' + D[d.getDay()] + ' ' + d.getDate(); dia.appendChild(o); }
+    const go = document.getElementById('r-go');
+    const upd = () => {
+      const n = document.getElementById('r-nom').value.trim();
+      const txt = `Hola! Quería reservar mesa en DOS: somos ${document.getElementById('r-pax').value} personas, venimos ${dia.value} a las ${document.getElementById('r-hora').value}` + (n ? `, a nombre de ${n}` : '') + '. ¿Tenéis sitio? Gracias!';
+      go.href = 'https://wa.me/34722445433?text=' + encodeURIComponent(txt);
+    };
+    document.querySelectorAll('#reservar select,#reservar input').forEach(el => el.addEventListener('input', upd)); upd();
+  }
+  // Escena: la pizza viaja del horno al mar con el scroll
+  const trip = document.getElementById('trip'), pz = document.getElementById('pizza'), cap = document.querySelector('[data-cap]'), sub = document.querySelector('[data-sub]');
+  if (!trip || !pz) return;
+  const steps = [['Sale del horno', 'Paso 1 de 3'], ['Cruza el paseo', 'Paso 2 de 3'], ['Y llega a tu mesa, frente al mar', 'Paso 3 de 3']];
+  let cur = -1, tick = false;
+  const run = () => {
+    tick = false;
+    const r = trip.getBoundingClientRect(), p = Math.max(0, Math.min(1, -r.top / (r.height - innerHeight)));
+    const w = pz.getBoundingClientRect().width, x = (innerWidth * .2 - w / 2) + p * innerWidth * .6;
+    const lift = Math.sin(p * Math.PI) * -60;
+    pz.style.transform = `translate3d(${x}px,${lift - w / 2}px,0) rotate(${p * 540}deg)`;
+    const k = p < .34 ? 0 : p < .67 ? 1 : 2;
+    if (k !== cur) { cur = k; cap.textContent = steps[k][0]; sub.textContent = steps[k][1]; }
+  };
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { trip.style.height = '100svh'; }
+  addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(run); } }, { passive: true });
+  addEventListener('resize', run); run();
+})();
+
+</script>
+<!-- chat:inicio -->
+<script>window.MAREJADA_CHAT={"nombre": "DOS cocina italiana", "direccion": "Paseo Marítimo Virgen del Carmen, 5, Torre de Benagalbón", "maps": "https://www.google.com/maps/search/?api=1&query=DOS%20cocina%20italiana%20Torre%20de%20Benagalbón", "wa": "34722445433", "tel": "722 44 54 33", "ig": "https://www.instagram.com/dos.italiano/", "corto": "DOS", "tipo": "restaurante", "color": {"accent": "#d8432c", "ink": "#0f2f4f", "paper": "#f6efe2"}, "servicios": [["Pizza Reina", ""], ["Pasta carbonara", ""], ["Provola al horno", ""], ["Cannoli sicilianos", ""]]};</script>
+<script src="chat.js" defer></script>
+<!-- chat:fin -->
+</body>
+</html>

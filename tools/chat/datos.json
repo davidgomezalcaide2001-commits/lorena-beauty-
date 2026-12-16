@@ -364,5 +364,50 @@
    "ink": "#22201b",
    "paper": "#f6f1e6"
   }
+ },
+ "maribel-ruiz-micro": {
+  "corto": "Maribel",
+  "tipo": "estetica",
+  "color": {
+   "accent": "#a8564f",
+   "ink": "#2a1c16",
+   "paper": "#f4eee7"
+  }
+ },
+ "salon-glamour-rincon": {
+  "corto": "el salón",
+  "tipo": "peluqueria",
+  "color": {
+   "accent": "#b3243a",
+   "ink": "#121011",
+   "paper": "#efe6d5"
+  }
+ },
+ "chiringuito-dos-italiano": {
+  "corto": "DOS",
+  "tipo": "restaurante",
+  "color": {
+   "accent": "#d8432c",
+   "ink": "#0f2f4f",
+   "paper": "#f6efe2"
+  },
+  "servicios": [
+   [
+    "Pizza Reina",
+    ""
+   ],
+   [
+    "Pasta carbonara",
+    ""
+   ],
+   [
+    "Provola al horno",
+    ""
+   ],
+   [
+    "Cannoli sicilianos",
+    ""
+   ]
+  ]
  }
 }

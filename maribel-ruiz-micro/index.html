@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- rediseno -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Maribel Ruiz · Micropigmentación y estética en Rincón de la Victoria</title>
+<meta name="description" content="Maribel Ruiz, micropigmentación de cejas y labios, HIFU y estética en Av. del Mediterráneo 206, Rincón de la Victoria. 5,0 en Booksy. Cita informativa gratis de 30 min.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BeautySalon", "name": "Maribel Ruiz Micropigmentación y Estética", "telephone": "+34692792250", "address": {"@type": "PostalAddress", "streetAddress": "Av. del Mediterráneo, 206", "addressLocality": "Rincón de la Victoria", "addressRegion": "Málaga", "postalCode": "29730", "addressCountry": "ES"}, "priceRange": "40–350 €", "sameAs": ["https://www.instagram.com/maribelruizmicro/", "https://www.facebook.com/maribelruizmicro/"], "url": "https://maribel-ruiz-micro.vercel.app"}</script>
+<meta name="theme-color" content="#f4eee7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a1c16'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='34' fill='%23f4eee7' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Red+Hat+Text:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* base común de los rediseños (Marejada) */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.ph{position:relative;overflow:hidden;margin:0}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ej{position:absolute;right:10px;bottom:10px;z-index:2;font:600 9px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.42);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:6px 8px;border-radius:99px;pointer-events:none}
+.proposal{position:fixed;left:12px;bottom:12px;z-index:80;font:600 10px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:99px;background:rgba(255,255,255,.86);color:#222;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 12px rgba(0,0,0,.12)}
+.mbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:70;display:none;grid-template-columns:1.4fr 1fr 1fr;gap:6px;padding:6px;border-radius:18px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.mbar a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:13px;text-decoration:none;font-weight:600;font-size:14px}
+@media (max-width:820px){.mbar{display:grid}.proposal{display:none}body{padding-bottom:76px}}
+[data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+[data-reveal].in{opacity:1;transform:none}
+[data-reveal="clip"]{opacity:1;transform:none;clip-path:inset(0 0 100% 0);transition:clip-path 1.3s cubic-bezier(.7,0,.2,1)}
+[data-reveal="clip"].in{clip-path:inset(0 0 0 0)}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,currentColor 14%,transparent)}
+.hours li.today{font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}[data-reveal]{opacity:1;transform:none;clip-path:none}}
+.btn{white-space:nowrap;max-width:100%}
+@media (max-width:400px){.btn{padding-left:20px!important;padding-right:20px!important}}
+h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
+
+:root{--bg:#f4eee7;--ink:#2a1c16;--mut:#7a685d;--line:rgba(42,28,22,.16);--lip:#a8564f;--gold:#b08d57;--card:#fbf7f2;--serif:'Gilda Display',Georgia,serif;--sans:'Red Hat Text',system-ui,sans-serif;--pad:clamp(18px,4.5vw,64px)}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:22px;padding:8px 8px 8px 20px;border-radius:99px;background:rgba(251,247,242,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line),0 10px 30px -18px rgba(42,28,22,.35);transition:transform .6s cubic-bezier(.32,.72,0,1);white-space:nowrap}
+.nav.is-hidden{transform:translate(-50%,-140%)}
+.nav b{font:400 18px/1 var(--serif);letter-spacing:.01em}
+.nav nav{display:flex;gap:18px;font-size:14px}
+.nav nav a{text-decoration:none;color:var(--mut)}
+.nav nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 18px 15px 26px;border-radius:99px;font:500 15px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform .5s cubic-bezier(.32,.72,0,1),background .3s}
+.btn:active{transform:scale(.98)}
+.btn i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-style:normal;transition:transform .5s cubic-bezier(.32,.72,0,1)}
+.btn:hover i{transform:translate(2px,-2px) scale(1.06)}
+.btn--d{background:var(--ink);color:var(--bg)}.btn--d i{background:var(--lip);color:#fff}
+.btn--l{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);padding:15px 26px}
+.nav .btn{padding:11px 12px 11px 18px;font-size:14px}.nav .btn i{width:24px;height:24px}
+@media (max-width:820px){.nav nav{display:none}.nav{gap:12px}}
+@media (max-width:420px){.nav b{font-size:15px}.nav .btn{font-size:13px}}
+/* hero */
+.hero{min-height:100svh;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:clamp(24px,5vw,80px);padding:120px var(--pad) 70px;max-width:1340px;margin:0 auto}
+.kick{font:500 12px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin:0 0 22px}
+.hero h1{font:400 clamp(58px,9.2vw,148px)/.9 var(--serif);letter-spacing:-.03em;margin:0}
+.hero h1 em{font-style:italic;color:var(--lip)}
+.lead{font-size:clamp(17px,1.5vw,20px);max-width:30em;color:#4a3a31;margin:28px 0 30px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.status{display:inline-flex;align-items:center;gap:8px;margin-top:26px;font-size:14px;color:var(--mut)}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.brow{position:relative;aspect-ratio:4/5;border-radius:999px 999px 28px 28px;background:linear-gradient(180deg,#efe4d8,#e6d6c6);overflow:hidden;box-shadow:inset 0 0 0 1px rgba(176,141,87,.45),0 40px 80px -50px rgba(42,28,22,.6)}
+.brow::after{content:"";position:absolute;inset:14px;border-radius:inherit;border:1px solid rgba(176,141,87,.5);pointer-events:none}
+.brow svg{position:absolute;inset:0;width:100%;height:100%}
+.brow .hair{fill:none;stroke:#3b2a22;stroke-linecap:round;stroke-width:1.5;stroke-dasharray:60;stroke-dashoffset:60;transition:stroke-dashoffset .5s cubic-bezier(.3,.7,.2,1)}
+.brow.drawn .hair{stroke-dashoffset:0}
+.brow figcaption{position:absolute;left:0;right:0;bottom:30px;text-align:center;font:400 13px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.brow .count{position:absolute;top:22%;left:0;right:0;text-align:center;font:400 15px/1 var(--serif);color:var(--gold);letter-spacing:.08em}
+@media (max-width:900px){.hero{grid-template-columns:1fr;padding-top:110px}.brow{max-width:420px;width:100%;margin:0 auto;aspect-ratio:1/1;border-radius:999px}}
+/* cinta */
+.free{border-block:1px solid var(--line);padding:22px 0}
+.free .wrap{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:center}
+.free p{margin:0;font:400 clamp(20px,2.4vw,30px)/1.2 var(--serif)}
+.free p em{color:var(--lip)}
+.free small{color:var(--mut);font-size:14px}
+/* secciones */
+section{padding:clamp(90px,12vw,150px) 0}
+.h2{font:400 clamp(40px,5.6vw,84px)/.95 var(--serif);letter-spacing:-.025em;margin:0 0 18px}
+.h2 em{font-style:italic;color:var(--lip)}
+.intro{color:#4a3a31;max-width:34em;margin:0 0 54px}
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.grp{background:rgba(42,28,22,.04);border-radius:30px;padding:7px}
+.grp>div{background:var(--card);border-radius:24px;padding:28px clamp(20px,3vw,34px);box-shadow:inset 0 1px 1px rgba(255,255,255,.7);height:100%}
+.grp h3{font:400 30px/1 var(--serif);margin:0 0 6px}
+.grp p.s{margin:0 0 18px;color:var(--mut);font-size:14px}
+.grp ul{list-style:none;margin:0;padding:0}
+.grp li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:13px 0;border-top:1px solid var(--line)}
+.grp li span{font-weight:500}
+.grp li small{grid-column:1;color:var(--mut);font-size:13px}
+.grp li b{grid-row:1 / span 2;grid-column:2;align-self:center;font:400 22px/1 var(--serif);font-variant-numeric:tabular-nums}
+.grp li.free-li b{color:var(--lip)}
+.note{margin-top:22px;font-size:13px;color:var(--mut)}
+@media (max-width:820px){.menu{grid-template-columns:1fr}}
+/* proceso */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--ink)}
+.steps li{list-style:none;padding:28px 26px 10px 0;border-right:1px solid var(--line)}
+.steps li:last-child{border-right:0}
+.steps li+li{padding-left:26px}
+.steps em{font:400 64px/1 var(--serif);color:var(--gold);font-style:normal}
+.steps h3{font:400 26px/1.1 var(--serif);margin:14px 0 8px}
+.steps p{margin:0;color:#4a3a31;font-size:16px}
+.steps ol{margin:0;padding:0}
+@media (max-width:820px){.steps{grid-template-columns:1fr}.steps li{border-right:0;border-bottom:1px solid var(--line);padding:24px 0!important}}
+/* maribel */
+.me{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,6vw,90px);align-items:center}
+.slot{position:relative;border-radius:26px;background:repeating-linear-gradient(135deg,#eadfd3 0 12px,#e4d7c9 12px 24px);display:grid;place-items:center;text-align:center;padding:24px;color:var(--mut);font-size:14px;overflow:hidden}
+.slot::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");mix-blend-mode:multiply;pointer-events:none}
+.slot b{display:block;font:400 20px/1.2 var(--serif);color:var(--ink);margin-bottom:6px}
+.me .slot{aspect-ratio:4/5}
+.facts{list-style:none;margin:30px 0 0;padding:0}
+.facts li{padding:14px 0;border-top:1px solid var(--line);display:flex;gap:16px}
+.facts li::before{content:"—";color:var(--gold)}
+@media (max-width:820px){.me{grid-template-columns:1fr}}
+/* galería */
+.gal{display:grid;grid-template-columns:1.2fr .8fr 1fr;gap:14px}
+.gal .slot{aspect-ratio:4/5}
+.gal .slot:nth-child(2){margin-top:60px}
+@media (max-width:820px){.gal{grid-template-columns:1fr 1fr}.gal .slot:nth-child(2){margin-top:0}.gal .slot:nth-child(3){grid-column:1/-1;aspect-ratio:16/10}}
+/* reseñas */
+.rate{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:end;border-top:1px solid var(--ink);padding-top:34px}
+.rate .big{font:400 clamp(110px,16vw,220px)/.8 var(--serif);letter-spacing:-.04em}
+.rate p{margin:0;color:#4a3a31;max-width:30em}
+.stars{color:var(--gold);letter-spacing:.2em;font-size:20px;margin-bottom:10px}
+@media (max-width:620px){.rate{grid-template-columns:1fr}}
+/* visita */
+.visit{background:var(--ink);color:var(--bg);border-radius:clamp(26px,4vw,44px);margin:0 clamp(10px,2vw,24px);padding:clamp(60px,8vw,110px) 0}
+.visit .h2 em{color:#e2a59d}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:40px}
+.vgrid h3{font:500 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#c9b6a6;margin:0 0 14px}
+.vgrid p{margin:0 0 6px;font-size:18px}
+.vgrid a{color:#fff}
+.visit .btn--d{background:var(--bg);color:var(--ink)}
+.visit .btn--l{color:var(--bg);box-shadow:inset 0 0 0 1px rgba(244,238,231,.3)}
+@media (max-width:820px){.vgrid{grid-template-columns:1fr}}
+.end{text-align:center;padding:clamp(90px,12vw,150px) 0 60px}
+.end .h2{max-width:12em;margin:0 auto 30px}
+footer{padding:30px 0 40px;font-size:13px;color:var(--mut)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.mbar{background:rgba(42,28,22,.9)}
+.mbar a{color:var(--bg)}
+.mbar a:first-child{background:var(--lip);color:#fff}
+
+</style>
+</head>
+<body>
+<div class="proposal">Propuesta de Marejada Estudio</div>
+<header class="nav" data-nav>
+  <b>Maribel Ruiz</b>
+  <nav aria-label="Secciones"><a href="#tratamientos">Tratamientos</a><a href="#proceso">Cómo trabajo</a><a href="#visita">Dónde estoy</a></nav>
+  <a class="btn btn--d" href="https://wa.me/34692792250" data-reservar data-servicio="info">Pedir cita <i aria-hidden="true">↗</i></a>
+</header>
+
+<main>
+<div class="hero">
+  <div>
+    <p class="kick" data-reveal>Micropigmentación y estética · Rincón de la Victoria</p>
+    <h1 data-reveal data-delay="80">Trazo<br>a <em>trazo.</em></h1>
+    <p class="lead" data-reveal data-delay="160">Cejas, labios y piel con la mano de Maribel Ruiz, acreditada en micropigmentación y microblading. Antes de nada, una cita informativa gratis para ver qué te queda bien.</p>
+    <div class="ctas" data-reveal data-delay="240">
+      <a class="btn btn--d" href="https://wa.me/34692792250" data-reservar data-servicio="info">Cita informativa gratis <i aria-hidden="true">↗</i></a>
+      <a class="btn btn--l" href="#tratamientos">Ver tratamientos</a>
+    </div>
+    <p class="status" data-reveal data-delay="300">5,0 en Booksy · Av. del Mediterráneo, 206</p>
+  </div>
+  <figure class="brow" id="brow" aria-label="Una ceja que se dibuja pelo a pelo">
+    <p class="count" aria-hidden="true"><span data-n>0</span> trazos</p>
+    <svg viewBox="0 0 400 500" aria-hidden="true"><g id="hairs"></g></svg>
+    <figcaption>Pelo a pelo, como se hace de verdad</figcaption>
+  </figure>
+</div>
+
+<div class="free">
+  <div class="wrap">
+    <p>Primera visita: <em>cita informativa gratis</em>, 30 minutos.</p>
+    <small>Te explico el tratamiento, vemos tu caso y decides sin compromiso.</small>
+  </div>
+</div>
+
+<section id="tratamientos">
+  <div class="wrap">
+    <h2 class="h2" data-reveal>Lo que <em>hago</em></h2>
+    <p class="intro" data-reveal>Precios publicados en su ficha de Booksy. Si dudas entre dos, la cita informativa es para eso.</p>
+    <div class="menu">
+      <div class="grp" data-reveal><div>
+        <h3>Cejas</h3><p class="s">Micropigmentación facial, su especialidad</p>
+        <ul>
+          <li class="free-li"><span>Cita informativa</span><small>30 min</small><b>Gratis</b></li>
+          <li><span>Micropigmentación de cejas · retoque</span><small>30 min · retoque extra o a los 6 meses</small><b>80 €</b></li>
+          <li><span>Cejas alopécicas o masculinas</span><small>2 h 30 min</small><b>350 €</b></li>
+          <li><span>Primera sesión de cejas</span><small>[PENDIENTE: precio y duración]</small><b>—</b></li>
+        </ul>
+      </div></div>
+      <div class="grp" data-reveal data-delay="80"><div>
+        <h3>Labios</h3><p class="s">Color y contorno</p>
+        <ul>
+          <li><span>Micropigmentación de labios</span><small>2 h</small><b>320 €</b></li>
+          <li><span>Labios acuarela</span><small>2 h 30 min</small><b>150 €</b></li>
+        </ul>
+        <h3 style="margin-top:30px">Pestañas</h3>
+        <ul><li><span>Extensiones de pestañas con Maribel</span><small>1 h 30 min</small><b>70 €</b></li></ul>
+      </div></div>
+      <div class="grp" data-reveal><div>
+        <h3>Piel y cuerpo</h3><p class="s">HIFU y radiofrecuencia</p>
+        <ul>
+          <li><span>HIFU 7D facial + cuello</span><small>1 h</small><b>199 €</b></li>
+          <li><span>HIFU 22D facial + cuello</span><small>1 h</small><b>220 €</b></li>
+          <li><span>HIFU 7D corporal</span><small>1 h</small><b>150 €</b></li>
+          <li><span>Radiofrecuencia corporal</span><small>50 min</small><b>50 €</b></li>
+        </ul>
+      </div></div>
+      <div class="grp" data-reveal data-delay="80"><div>
+        <h3>Eliminar un tatuaje</h3><p class="s">Para empezar de cero</p>
+        <ul>
+          <li><span>Tatuaje pequeño</span><small>por sesión</small><b>40 €</b></li>
+          <li><span>Tatuaje mediano</span><small>por sesión</small><b>60 €</b></li>
+        </ul>
+      </div></div>
+    </div>
+    <p class="note">Precios de Booksy a diciembre de 2026; Maribel te confirma el tuyo en la cita informativa.</p>
+  </div>
+</section>
+
+<section id="proceso" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h2" data-reveal>Cómo <em>trabajo</em></h2>
+    <p class="intro" data-reveal>Sin prisas y sin sorpresas: primero hablamos, luego se hace.</p>
+    <ol class="steps">
+      <li data-reveal><em>01</em><h3>Cita informativa</h3><p>Gratis y de 30 minutos. Vemos tu caso, la forma y el color, y te digo qué tratamiento te conviene.</p></li>
+      <li data-reveal data-delay="100"><em>02</em><h3>La sesión</h3><p>Diseño y trabajo pelo a pelo en el centro de la Av. del Mediterráneo. Tú das el visto bueno antes de empezar.</p></li>
+      <li data-reveal data-delay="200"><em>03</em><h3>El retoque</h3><p>En cejas, el retoque está en la carta: 80 €, como retoque extra o a los 6 meses.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap me">
+    <div class="slot" data-reveal="clip"><div><b>[Foto de Maribel en su cabina]</b>Pendiente: la pasa ella</div></div>
+    <div>
+      <h2 class="h2" data-reveal>Maribel <em>Ruiz</em></h2>
+      <p class="intro" data-reveal style="margin-bottom:0">Trabaja sobre todo la micropigmentación facial y algo de capilar en su centro de Rincón de la Victoria, y colabora con centros de Málaga capital.</p>
+      <ul class="facts">
+        <li data-reveal>Acreditada en micropigmentación y microblading.</li>
+        <li data-reveal>Ha sido formadora en cursos de acreditación de la Junta de Andalucía.</li>
+        <li data-reveal>Nota de 5,0 en Booksy, con más de 80 opiniones.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0" aria-label="Trabajos">
+  <div class="wrap">
+    <h2 class="h2" data-reveal>Antes y <em>después</em></h2>
+    <p class="intro" data-reveal>Aquí irán sus trabajos reales, con permiso de cada clienta.</p>
+    <div class="gal">
+      <div class="slot" data-reveal><div><b>[Cejas pelo a pelo]</b>Foto pendiente</div></div>
+      <div class="slot" data-reveal data-delay="90"><div><b>[Labios acuarela]</b>Foto pendiente</div></div>
+      <div class="slot" data-reveal data-delay="180"><div><b>[Cejas alopécicas]</b>Foto pendiente</div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="rate">
+      <div class="big" data-reveal>5,0</div>
+      <div data-reveal data-delay="100">
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <p>Su nota en Booksy, con más de 80 opiniones de clientas. [PENDIENTE: 3 reseñas cortas con nombre, copiadas de Booksy o Google con su permiso.]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="visit" id="visita">
+  <div class="wrap">
+    <h2 class="h2" data-reveal>Pásate por <em>la cabina</em></h2>
+    <div class="vgrid">
+      <div data-reveal><h3>Dónde</h3><p>Av. del Mediterráneo, 206</p><p>29730 Rincón de la Victoria</p></div>
+      <div data-reveal data-delay="80"><h3>Cuándo</h3><p>De lunes a viernes</p><p>[PENDIENTE: horas]</p></div>
+      <div data-reveal data-delay="160"><h3>Contacto</h3><p><a href="https://wa.me/34692792250">WhatsApp 692 79 22 50</a></p><p><a href="https://www.instagram.com/maribelruizmicro/" target="_blank" rel="noopener">@maribelruizmicro</a></p></div>
+    </div>
+    <div class="ctas" style="margin-top:40px">
+      <a class="btn btn--d" href="https://wa.me/34692792250" data-reservar data-servicio="info">Pedir cita <i aria-hidden="true">↗</i></a>
+      <a class="btn btn--l" href="https://www.google.com/maps/search/?api=1&query=Av.%20del%20Mediterr%C3%A1neo%20206%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+  </div>
+</div>
+
+<div class="end">
+  <div class="wrap">
+    <h2 class="h2" data-reveal>¿Y si empiezas por <em>preguntar?</em></h2>
+    <a class="btn btn--d" href="https://wa.me/34692792250" data-reservar data-servicio="info">Cita informativa gratis <i aria-hidden="true">↗</i></a>
+  </div>
+</div>
+</main>
+<footer><div class="wrap"><span>Maribel Ruiz Micropigmentación y Estética · Rincón de la Victoria</span><span>Propuesta de Marejada Estudio</span></div></footer>
+<nav class="mbar" aria-label="Acciones rápidas"><a href="https://wa.me/34692792250" data-reservar data-servicio="info">Pedir cita</a><a href="#tratamientos">Precios</a><a href="https://www.google.com/maps/search/?api=1&query=Av.%20del%20Mediterr%C3%A1neo%20206%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Llegar</a></nav>
+
+<script>
+(() => {
+  const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+  const HOR = null;
+  const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' })), d = now.getDay(), m = now.getHours() * 60 + now.getMinutes();
+  $$('#hours li[data-d]').forEach(li => li.classList.toggle('today', +li.dataset.d === d));
+  if (HOR) {
+    const prev = HOR[(d + 6) % 7] || [], late = prev.some(([a, b]) => b > 1440 && m < b - 1440);
+    const rs = HOR[d] || [], open = late || rs.some(([a, b]) => m >= a && m < b);
+    const hhmm = x => Math.floor((x % 1440) / 60) + ':' + String(x % 60).padStart(2, '0');
+    let txt = open ? 'Abierto ahora' : 'Cerrado ahora';
+    if (open) { const r = rs.find(([a, b]) => m >= a && m < b) || prev.find(([a, b]) => b > 1440); if (r) txt += ' · cierra a las ' + hhmm(r[1]); }
+    else { const nx = rs.find(([a]) => a > m); if (nx) txt += ' · abre a las ' + hhmm(nx[0]); }
+    $$('[data-status]').forEach(s => { s.textContent = txt; s.classList.toggle('open', open); });
+  }
+  const nav = document.querySelector('[data-nav]');
+  if (nav) { let last = 0; addEventListener('scroll', () => { const y = scrollY; nav.classList.toggle('solid', y > 40); nav.classList.toggle('is-hidden', y > last && y > 600); last = y; }, { passive: true }); }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  $$('[data-reveal]').forEach(el => { el.style.transitionDelay = (+el.dataset.delay || 0) + 'ms'; io.observe(el); });
+  document.documentElement.classList.add('ready');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const par = $$('[data-par]');
+  if (par.length) {
+    let tick = false;
+    const run = () => { par.forEach(el => { const r = el.parentNode.getBoundingClientRect(), k = +el.dataset.par || .08, lim = r.height * .06; const y = Math.max(-lim, Math.min(lim, (r.top + r.height / 2 - innerHeight / 2) * -k)); el.style.transform = `translate3d(0,${y}px,0) scale(1.14)`; }); tick = false; };
+    addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(run); } }, { passive: true }); run();
+  }
+})();
+
+
+</script>
+<script>
+(() => {
+  // La ceja se dibuja pelo a pelo: 46 trazos con curvatura natural (arranque más vertical, cola tumbada)
+  const g = document.getElementById('hairs'), fig = document.getElementById('brow'), n = document.querySelector('[data-n]');
+  if (!g) return;
+  let seed = 7; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+  const N = 46, paths = [];
+  for (let i = 0; i < N; i++) {
+    const t = i / (N - 1);
+    // línea base del arco de la ceja
+    const x = 80 + t * 250, yb = 270 - Math.sin(Math.min(1, t * 1.35) * Math.PI * .62) * 58 + (t > .74 ? (t - .74) * 120 : 0);
+    const ang = (-80 + t * 62 + (rnd() - .5) * 14) * Math.PI / 180;   // de casi vertical a tumbado
+    const len = 26 + (1 - Math.abs(t - .45)) * 16 + rnd() * 8;
+    const ox = x + (rnd() - .5) * 8, oy = yb + 10 + rnd() * 14;
+    const ex = ox + Math.cos(ang) * len, ey = oy + Math.sin(ang) * len;
+    const cx = (ox + ex) / 2 + Math.sin(ang) * 6, cy = (oy + ey) / 2 - Math.cos(ang) * 6 * -1;
+    const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    p.setAttribute('d', `M${ox.toFixed(1)} ${oy.toFixed(1)} Q${cx.toFixed(1)} ${cy.toFixed(1)} ${ex.toFixed(1)} ${ey.toFixed(1)}`);
+    p.setAttribute('class', 'hair');
+    p.style.opacity = (.55 + rnd() * .45).toFixed(2);
+    p.style.strokeWidth = (1.1 + rnd() * 1.1).toFixed(2);
+    g.appendChild(p); paths.push(p);
+  }
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) { fig.classList.add('drawn'); n.textContent = N; return; }
+  let k = 0;
+  const step = () => {
+    if (k >= N) return;
+    paths[k].style.strokeDashoffset = 0; k++; n.textContent = k;
+    setTimeout(step, 55 + Math.random() * 40);
+  };
+  setTimeout(step, 600);
+  // al bajar, la ceja se inclina un poco, como cuando la miras de lado
+  addEventListener('scroll', () => { const y = Math.min(scrollY, 600); g.style.transform = `translateY(${y * .05}px) rotate(${y * -.006}deg)`; g.style.transformOrigin = '200px 250px'; }, { passive: true });
+})();
+
+</script>
+<script>
+window.MAREJADA_RESERVAS = {"negocio": "Maribel Ruiz Micropigmentación y Estética", "canal": "whatsapp", "whatsapp": "34692792250", "telefono": "+34692792250", "telefonoTxt": "692 79 22 50", "intervalo": 30, "diasVista": 10, "cerrados": [0, 6], "aviso": "Es una solicitud: Maribel te confirma la hora por WhatsApp.", "servicios": [{"id": "info", "nombre": "Cita informativa", "info": "Gratis · 30 min", "min": 30}, {"id": "cejas-retoque", "nombre": "Micropigmentación de cejas (retoque extra o a los 6 meses)", "info": "80,00 € · 30 min", "min": 30}, {"id": "cejas-alopecia", "nombre": "Cejas alopécicas / masculinas", "info": "350,00 € · 2 h 30 min", "min": 150}, {"id": "labios", "nombre": "Micropigmentación de labios", "info": "320,00 € · 2 h", "min": 120}, {"id": "labios-acuarela", "nombre": "Labios acuarela", "info": "150,00 € · 2 h 30 min", "min": 150}, {"id": "hifu7", "nombre": "HIFU 7D facial + cuello", "info": "199,00 € · 1 h", "min": 60}, {"id": "hifu22", "nombre": "HIFU 22D facial + cuello", "info": "220,00 € · 1 h", "min": 60}, {"id": "hifu-corp", "nombre": "HIFU 7D corporal", "info": "150,00 € · 1 h", "min": 60}, {"id": "rf", "nombre": "Radiofrecuencia corporal", "info": "50,00 € · 50 min", "min": 50}, {"id": "pestanas", "nombre": "Extensiones de pestañas", "info": "70,00 € · 1 h 30 min", "min": 90}, {"id": "tattoo-s", "nombre": "Eliminación de tatuaje pequeño", "info": "40,00 €", "min": 30}, {"id": "tattoo-m", "nombre": "Eliminación de tatuaje mediano", "info": "60,00 €", "min": 30}]};
+</script>
+<script src="reservas.js" defer></script>
+<!-- chat:inicio -->
+<script>window.MAREJADA_CHAT={"nombre": "Maribel Ruiz Micropigmentación y Estética", "direccion": "Av. del Mediterráneo, 206, Rincón de la Victoria", "maps": "https://www.google.com/maps/search/?api=1&query=Maribel%20Ruiz%20Micropigmentación%20y%20Estética%20Rincón%20de%20la%20Victoria", "wa": "34692792250", "tel": "692 79 22 50", "ig": "https://www.instagram.com/maribelruizmicro/", "servicios": [["Cita informativa", ""], ["Micropigmentación de cejas (retoque extra o a los 6 meses)", "80,00 € · 30 min"], ["Cejas alopécicas / masculinas", "350,00 € · 2 h 30 min"], ["Micropigmentación de labios", "320,00 € · 2 h"], ["Labios acuarela", "150,00 € · 2 h 30 min"], ["HIFU 7D facial + cuello", "199,00 € · 1 h"], ["HIFU 22D facial + cuello", "220,00 € · 1 h"], ["HIFU 7D corporal", "150,00 € · 1 h"], ["Radiofrecuencia corporal", "50,00 € · 50 min"], ["Extensiones de pestañas", "70,00 € · 1 h 30 min"], ["Eliminación de tatuaje pequeño", "40,00 €"], ["Eliminación de tatuaje mediano", "60,00 €"]], "corto": "Maribel", "tipo": "estetica", "color": {"accent": "#a8564f", "ink": "#2a1c16", "paper": "#f4eee7"}};</script>
+<script src="chat.js" defer></script>
+<!-- chat:fin -->
+</body>
+</html>
