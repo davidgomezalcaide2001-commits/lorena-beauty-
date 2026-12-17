@@ -91,19 +91,22 @@ Si no hay móvil: 👉 [Abrir su Instagram/Facebook](<url>) y pega esto:
 ```
 Reglas del mensaje al negocio (pedido de David, 15 dic por la tarde, reemplaza a todos los anteriores): «que no diga nada de os vendo una web; que sea como: tengo algo que os puede interesar mucho, sin esto perdéis clientes todos los días y tendréis clientes insatisfechos, por eso os quiero ayudar; y os vais a ahorrar mucho tiempo de no tener que atender todas las llamadas o mensajes». Y «no digas "de nuevo" si nunca he hablado con ellos».
 **Prohibido en el mensaje**: las palabras «web», «página», «os vendo», «os he montado», «hago webs», «de nuevo», «otra vez», precios y halagos vacíos. Lo que se ofrece es **«un asistente que contesta por vosotros»**; el enlace se presenta como «para que lo veáis funcionando».
-**Método en 2 pasos (16 dic, porque nadie contestaba a los mensajes largos con enlace)**. Un mensaje largo de un desconocido con un enlace se lee como publicidad y no se abre. Por eso:
-1. **Primer mensaje: solo una pregunta corta, sin enlace y sin ofrecer nada.** Tono de chaval de la zona.
+**Mensaje único (17 dic, pedido de David: «que el mensaje añada ya la respuesta diciendo si es así, mira os he preparado esto que os va a ayudar mucho a atraer más clientes, os va a ahorrar tiempo, y no vais a perder clientes porque el asistente les contestará»).** Reemplaza al método en 2 pasos. Pregunta y propuesta van en el mismo mensaje:
+1. **Primer mensaje** (tono de chaval de la zona; versión «tú» si es una persona sola):
    > Hola! ¿Es el WhatsApp de <Nombre real>? 😊
    >
    > Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar <lo típico de su sector>?
-2. **Cuando contestan que sí** (ya hay conversación, ahora sí el enlace):
-   > Lo pregunto porque estoy ayudando a negocios de la zona justo con eso: un asistente que contesta esos mensajes solo cuando estáis a tope y no podéis coger el móvil, para que nadie se vaya a otro sitio.
    >
-   > Os lo he dejado preparado con el nombre de <Nombre> para que lo probéis, sin compromiso: <enlace>
-   > Probad a <pedir una mesa / pedir cita> como si fuerais un cliente y me decís qué os parece 🙂
-3. **Si dicen que no**: «Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.» Y no insistir.
-4. **Si no contestan en 2 días** (una sola vez): «Buenas! ¿Os llegó mi mensaje? Es una pregunta rápida, no os quito tiempo 😊»
-5. **Si preguntan «¿quién eres?»**: «Perdona, no nos conocemos. Soy David, de aquí del Rincón…» y seguir con el paso 2.
+   > Si es así, mira: os he preparado esto con el nombre de <Nombre> 👉 <enlace>
+   >
+   > Es un asistente que contesta esos mensajes por vosotros cuando estáis a tope y no podéis coger el móvil. Os ayuda a atraer más clientes, os ahorra mucho tiempo y no se os escapa ninguno, porque el asistente siempre les contesta.
+   >
+   > Probad a <pedir una mesa / pedir cita> como si fuerais <un cliente / una clienta> y me decís qué os parece, sin compromiso 🙂
+   Si no hay enlace, la última parte es: «Tengo un vídeo cortito de cómo funciona, ¿os lo paso? 🙂».
+2. **Si contestan con interés** (campo `siContesta`): «Genial! 😊 Cualquier duda me decís. Y si os gusta, lo dejamos funcionando con vuestros datos para que empiece a contestar por vosotros.»
+3. **Si dicen que no** (`siNo`): «Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.» Y no insistir.
+4. **Si no contestan en 2 días** (una sola vez, `seguimiento`): «Buenas! ¿Pudisteis echarle un ojo? Es un momento, no os quito tiempo 😊»
+5. **Si preguntan «¿quién eres?»**: «Perdona, no nos conocemos. Soy David, de aquí del Rincón…» y explicar el asistente.
 
 Reglas de envío: 8–10 mensajes al día como mucho (muchos a desconocidos desde un número nuevo pueden hacer que WhatsApp lo bloquee), a horas tranquilas (bares 16–18 h, peluquerías y talleres a primera hora, nunca en hora punta). Lo que más vende sigue siendo ir en persona con el móvil: el WhatsApp es para abrir la puerta, no para cerrar.
 El generador está en `tools/mensajes/msgventa.py` y el panel muestra los 4 textos en cada tarjeta. Prohibido igual que antes: «web», «página», precios, «de nuevo», «otra vez», cifras inventadas.
