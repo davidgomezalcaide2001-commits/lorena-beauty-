@@ -409,5 +409,52 @@
     ""
    ]
   ]
+ },
+ "venta-la-chalaura": {
+  "corto": "La Chalaúra",
+  "tipo": "restaurante",
+  "color": {
+   "accent": "#a2432a",
+   "ink": "#3b2a1e",
+   "paper": "#f4ede0"
+  },
+  "servicios": [
+   [
+    "Chuletillas",
+    ""
+   ],
+   [
+    "Mollejas de chivo lechal",
+    ""
+   ]
+  ]
+ },
+ "avante-claro-la-cala": {
+  "corto": "Avante Claro",
+  "tipo": "restaurante",
+  "color": {
+   "accent": "#e3684a",
+   "ink": "#0e2a3b",
+   "paper": "#f3ece1"
+  },
+  "servicios": [
+   [
+    "Marisco",
+    ""
+   ],
+   [
+    "Pescaíto frito",
+    ""
+   ]
+  ]
+ },
+ "globerbiker-rincon": {
+  "corto": "GloberBiker",
+  "tipo": "taller",
+  "color": {
+   "accent": "#f2c230",
+   "ink": "#17181a",
+   "paper": "#f1efe9"
+  }
  }
 }
