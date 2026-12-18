@@ -456,5 +456,78 @@
    "ink": "#17181a",
    "paper": "#f1efe9"
   }
+ },
+ "casa-kiko-espetos": {
+  "corto": "Casa Kiko",
+  "tipo": "restaurante",
+  "color": {
+   "accent": "#e8622c",
+   "ink": "#1d3f6e",
+   "paper": "#efe3cc"
+  },
+  "servicios": [
+   [
+    "Espetos de sardinas",
+    ""
+   ],
+   [
+    "Pescaíto frito",
+    ""
+   ],
+   [
+    "Marisco",
+    ""
+   ]
+  ]
+ },
+ "casa-antonio-tapas": {
+  "corto": "Casa Antonio",
+  "tipo": "restaurante",
+  "color": {
+   "accent": "#b5532f",
+   "ink": "#2a1d16",
+   "paper": "#f4ead7"
+  },
+  "servicios": [
+   [
+    "Ensaladilla rusa",
+    ""
+   ],
+   [
+    "Brochetas de rape con langostinos",
+    ""
+   ],
+   [
+    "Gazpachuelo",
+    ""
+   ]
+  ]
+ },
+ "acrotera-idiomas": {
+  "corto": "Acrotera",
+  "tipo": "gimnasio",
+  "color": {
+   "accent": "#d94f3d",
+   "ink": "#1b2a6b",
+   "paper": "#f5f1e8"
+  },
+  "servicios": [
+   [
+    "Inglés",
+    ""
+   ],
+   [
+    "Francés",
+    ""
+   ],
+   [
+    "Alemán",
+    ""
+   ],
+   [
+    "Español para extranjeros",
+    ""
+   ]
+  ]
  }
 }
