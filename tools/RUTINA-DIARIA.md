@@ -99,9 +99,12 @@ Reglas del mensaje al negocio (pedido de David, 15 dic por la tarde, reemplaza a
    >
    > Si es así, mira: os he preparado esto con el nombre de <Nombre> 👉 <enlace>
    >
+   > Y si vais con prisa, aquí tenéis un vídeo cortito de cómo funciona 👉 <enlace>/video.mp4
+   >
    > Es un asistente que contesta esos mensajes por vosotros cuando estáis a tope y no podéis coger el móvil. Os ayuda a atraer más clientes, os ahorra mucho tiempo y no se os escapa ninguno, porque el asistente siempre les contesta.
    >
    > Probad a <pedir una mesa / pedir cita> como si fuerais <un cliente / una clienta> y me decís qué os parece, sin compromiso 🙂
+   **Vídeo en el mensaje (18 dic, pedido de David):** copia el vídeo vertical `<slug>-movil.mp4` a `<slug>/video.mp4` antes del commit para que se publique con la web, y mete la línea del vídeo. Un enlace de WhatsApp no puede adjuntar archivos, así que el vídeo va como enlace (en el móvil se abre y se reproduce al tocarlo).
    Si no hay enlace, la última parte es: «Tengo un vídeo cortito de cómo funciona, ¿os lo paso? 🙂».
 2. **Si contestan con interés** (campo `siContesta`): «Genial! 😊 Cualquier duda me decís. Y si os gusta, lo dejamos funcionando con vuestros datos para que empiece a contestar por vosotros.»
 3. **Si dicen que no** (`siNo`): «Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.» Y no insistir.

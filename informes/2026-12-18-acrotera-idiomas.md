@@ -34,6 +34,8 @@ Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente 
 
 Si es así, mira: os he preparado esto con el nombre de Acrotera Idiomas 👉 https://acrotera-idiomas.vercel.app
 
+Y si vais con prisa, aquí tenéis un vídeo cortito de cómo funciona 👉 https://acrotera-idiomas.vercel.app/video.mp4
+
 Es un asistente que contesta esos mensajes por vosotros cuando estáis a tope y no podéis coger el móvil. Os ayuda a atraer más clientes, os ahorra mucho tiempo y no se os escapa ninguno, porque el asistente siempre les contesta.
 
 Probad a pedir información de un curso como si fuerais un alumno y me decís qué os parece, sin compromiso 🙂
