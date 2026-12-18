@@ -65,6 +65,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .sent select,.sent input{font:inherit;color:var(--acc);background:transparent;border:0;border-bottom:2px solid var(--acc);padding:0 4px;border-radius:0;field-sizing:content;min-width:2ch;max-width:100%}
 .sent input{width:7em}
 
+/* capa cinematográfica */
+.pre{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:var(--pre-bg,#111);color:var(--pre-fg,#fff);transition:transform 1s cubic-bezier(.76,0,.24,1)}
+.pre b{font:inherit;font-family:var(--disp);font-size:clamp(34px,6vw,72px);letter-spacing:-.01em;overflow:hidden;display:block}
+.pre b span{display:inline-block;transform:translateY(105%);animation:preUp .8s cubic-bezier(.32,.72,0,1) .1s forwards}
+.pre i{position:absolute;left:50%;bottom:22%;width:min(220px,40vw);height:2px;transform:translateX(-50%);background:rgba(255,255,255,.18);overflow:hidden}
+.pre i::after{content:"";position:absolute;inset:0;background:var(--pre-acc,#fff);transform-origin:left;transform:scaleX(0);animation:preBar 1s cubic-bezier(.32,.72,0,1) .2s forwards}
+.pre.out{transform:translateY(-101%)}
+@keyframes preUp{to{transform:none}}@keyframes preBar{to{transform:scaleX(1)}}
+.grain{position:fixed;inset:-50%;z-index:150;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr 1.2s steps(4) infinite}
+@keyframes gr{25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-1%,3%)}}
+.wm{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em;margin-bottom:-.06em}
+.wm>span{display:inline-block;transform:translateY(108%);filter:blur(6px);opacity:0;transition:transform 1s cubic-bezier(.32,.72,0,1),filter 1s,opacity .6s}
+.split-in .wm>span{transform:none;filter:none;opacity:1}
+@media (prefers-reduced-motion:reduce){.pre{display:none}.grain{animation:none}.wm>span{transform:none;filter:none;opacity:1;transition:none}}
+
 :root{--papel:#f5f1e8;--azul:#1b2a6b;--amar:#f4c542;--rojo:#d94f3d;--tinta:#141a33;--acc:#d94f3d;--line:rgba(20,26,51,.16);--navbg:rgba(245,241,232,.88);--navfg:#141a33;--disp:'Syne',system-ui,sans-serif;--sans:'Literata',Georgia,serif;--pad:clamp(18px,4.5vw,64px);--ease:cubic-bezier(.32,.72,0,1)}
 body{background:var(--papel);color:var(--tinta);font:400 18px/1.6 var(--sans)}
 .nav b{font:800 18px/1 var(--disp);color:var(--azul);letter-spacing:-.02em}
@@ -119,10 +134,24 @@ body{background:var(--papel);color:var(--tinta);font:400 18px/1.6 var(--sans)}
 footer{background:var(--tinta);color:var(--papel)}
 .mbar{background:rgba(20,26,51,.92)}.mbar a{color:var(--papel);font-family:var(--disp)}.mbar a:first-child{background:var(--rojo)}
 @media (max-width:600px){.h2{font-size:clamp(30px,9.4vw,44px)}}
+:root{--pre-bg:#1b2a6b;--pre-fg:#f5f1e8;--pre-acc:#f4c542}
+
+.quiz{max-width:760px;background:#fff;border-radius:30px;padding:clamp(24px,4vw,44px);box-shadow:inset 0 0 0 1px var(--line),0 30px 60px -40px rgba(27,42,107,.35)}
+.qbar{height:6px;border-radius:9px;background:#ece6d6;overflow:hidden;margin-bottom:22px}.qbar i{display:block;height:100%;width:0;background:var(--rojo);transition:width .7s cubic-bezier(.32,.72,0,1)}
+.qn{font:700 12px/1 var(--disp);letter-spacing:.22em;text-transform:uppercase;color:var(--rojo);margin:0 0 14px}
+.qq{font:700 clamp(22px,2.6vw,34px)/1.2 var(--disp);letter-spacing:-.02em;color:var(--azul);margin:0 0 24px}
+.qq u{text-decoration:none;border-bottom:3px solid var(--amar)}
+.qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.qa button{font:500 17px/1.2 var(--sans);text-align:left;padding:18px 20px;border-radius:16px;border:0;background:var(--papel);color:var(--tinta);cursor:pointer;box-shadow:inset 0 0 0 1px var(--line);transition:transform .4s cubic-bezier(.32,.72,0,1),background .3s}
+.qa button:hover{background:#efe8d6;transform:translateY(-2px)}
+.qres b{display:block;font:800 clamp(60px,9vw,120px)/.9 var(--disp);color:var(--azul);letter-spacing:-.05em}
+.qres p{margin:12px 0 24px}
+@media (max-width:600px){.qa{grid-template-columns:1fr}}
 
 </style>
 </head>
 <body>
+<div class="pre" aria-hidden="true"><b><span>Acrotera</span></b><i></i></div><div class="grain" aria-hidden="true"></div>
 <div class="proposal">Propuesta de Marejada Estudio</div>
 <header class="nav" data-nav>
   <b>Acrotera</b>
@@ -133,13 +162,13 @@ footer{background:var(--tinta);color:var(--papel)}
 <main>
 <div class="hero">
   <p class="kick" style="font:700 13px/1 var(--disp);letter-spacing:.3em;text-transform:uppercase;color:var(--rojo);margin:0 0 22px" data-reveal>Academia de idiomas · Torre de Benagalbón</p>
-  <h1 data-reveal data-delay="80">Aprende idiomas<br><em>a la vuelta</em> de casa.</h1>
+  <h1 data-split>Aprende idiomas<br><em>a la vuelta</em> de casa.</h1>
   <div class="hrow">
     <div>
       <p class="lead" data-reveal data-delay="160">Inglés, francés, alemán y español en grupos de hasta 10 alumnos, en la urbanización Pueblo Lago. Preparación de exámenes, cursos de empresa, intensivos de verano y clases online.</p>
       <div class="ctas" data-reveal data-delay="220">
         <a class="btn btn--r" href="#info">Pedir información <i aria-hidden="true">↗</i></a>
-        <a class="btn btn--l" href="#cursos">Ver cursos</a>
+        <a class="btn btn--l" href="#test">Test de nivel en 1 minuto</a>
       </div>
     </div>
     <div class="stamp" data-reveal data-delay="300">Centro examinador LanguageCert</div>
@@ -157,7 +186,7 @@ footer{background:var(--tinta);color:var(--papel)}
 
 <section id="cursos">
   <div class="wrap">
-    <h2 class="h2" data-reveal>Cursos a <em>tu medida</em></h2>
+    <h2 class="h2" data-split>Cursos a <em>tu medida</em></h2>
     <div class="bento">
       <div class="card c1" data-reveal><small style="color:var(--amar)">Lo principal</small><div><h3>Inglés, francés, alemán y español</h3><p>Cursos generales por niveles para niños, jóvenes y adultos. [PENDIENTE: confirmar edades y niveles]</p></div></div>
       <div class="card c2" data-reveal data-delay="80"><b>10</b><p>alumnos como máximo por grupo</p></div>
@@ -170,7 +199,7 @@ footer{background:var(--tinta);color:var(--papel)}
 
 <section class="who">
   <div class="wrap">
-    <h2 class="h2" data-reveal>¿Para <em>quién</em>?</h2>
+    <h2 class="h2" data-split>¿Para <em>quién</em>?</h2>
     <ol>
       <li data-reveal>Para quien necesita un título<small>Preparación de exámenes y examen LanguageCert en el mismo centro.</small></li>
       <li data-reveal>Para quien lo usa en el trabajo<small>Inglés de negocios, en grupo pequeño o en empresa.</small></li>
@@ -180,9 +209,22 @@ footer{background:var(--tinta);color:var(--papel)}
   </div>
 </section>
 
+<section class="test" id="test">
+  <div class="wrap">
+    <h2 class="h2" data-split>¿Qué nivel <em>tienes</em>?</h2>
+    <p class="intro" data-reveal>Seis preguntas de inglés, un minuto. Es orientativo: el nivel de verdad lo hacéis en la academia.</p>
+    <div class="quiz" id="quiz" data-reveal>
+      <div class="qbar"><i id="qbar"></i></div>
+      <p class="qn" id="qn">Pregunta 1 de 6</p>
+      <p class="qq" id="qq"></p>
+      <div class="qa" id="qa"></div>
+    </div>
+  </div>
+</section>
+
 <section class="info" id="info" data-tel="34645737781">
   <div class="wrap">
-    <h2 class="h2" data-reveal>Pide información <em>en una frase</em></h2>
+    <h2 class="h2" data-split>Pide información <em>en una frase</em></h2>
     <p class="sent" data-reveal>
       Quiero información de <select id="i-idi" aria-label="Idioma"><option>inglés</option><option>francés</option><option>alemán</option><option>español</option></select>
       para <select id="i-para" aria-label="Para quién"><option>mí</option><option>mi hijo</option><option>mi hija</option><option>mi empresa</option></select>,
@@ -198,7 +240,7 @@ footer{background:var(--tinta);color:var(--papel)}
 
 <section id="visita">
   <div class="wrap">
-    <h2 class="h2" data-reveal>En <em>Pueblo Lago</em></h2>
+    <h2 class="h2" data-split>En <em>Pueblo Lago</em></h2>
     <div class="vgrid">
       <div data-reveal><h3>Dónde</h3><p>Calle Albatros s/n</p><p>Urb. Pueblo Lago, Torre de Benagalbón</p></div>
       <div data-reveal data-delay="80"><h3>Horario</h3><p>[PENDIENTE]</p></div>
@@ -213,7 +255,7 @@ footer{background:var(--tinta);color:var(--papel)}
 
 <div class="end">
   <div class="wrap">
-    <h2 class="h2" data-reveal>Hello, Bonjour, Hallo.<br><em>¿Empezamos?</em></h2>
+    <h2 class="h2" data-split>Hello, Bonjour, Hallo.<br><em>¿Empezamos?</em></h2>
     <div class="ctas"><a class="btn btn--r" href="#info">Pedir información <i aria-hidden="true">↗</i></a></div>
   </div>
 </div>
@@ -283,6 +325,49 @@ footer{background:var(--tinta);color:var(--papel)}
   const go = document.getElementById('i-go'), v = id => document.getElementById(id).value;
   const upd = () => { go.href = `https://wa.me/${s.dataset.tel}?text=` + encodeURIComponent(`Hola! Quería información de ${v('i-idi')} para ${v('i-para')}, sobre todo ${v('i-obj')}. ¿Me contáis horarios y precios?`); };
   s.querySelectorAll('select').forEach(e => e.addEventListener('input', upd)); upd();
+})();
+
+(() => {
+  const Q = [['I ___ from Málaga.', ['am', 'is', 'are', 'be'], 0], ['She ___ to school every day.', ['go', 'goes', 'going', 'gone'], 1],
+    ['We ___ to London last summer.', ['go', 'have gone', 'went', 'were go'], 2], ['If it rains, we ___ at home.', ['stay', 'will stay', 'stayed', 'would stayed'], 1],
+    ['I have lived here ___ 2019.', ['for', 'since', 'from', 'during'], 1], ['If I ___ more time, I would travel more.', ['have', 'had', 'will have', 'would have'], 1]];
+  const L = ['A1', 'A1', 'A2', 'A2', 'B1', 'B1', 'B2'];
+  const $ = id => document.getElementById(id); if (!$('quiz')) return;
+  let i = 0, ok = 0;
+  const show = () => {
+    $('qbar').style.width = (i / Q.length * 100) + '%';
+    if (i === Q.length) {
+      const lv = L[ok], msg = `Hola! He hecho el test de inglés de vuestra web y me sale ${lv} (${ok} de 6). ¿Qué grupo me recomendáis y qué horarios tenéis?`;
+      $('quiz').innerHTML = `<div class="qres"><p class="qn">Tu nivel orientativo</p><b>${lv}</b><p>${ok} de 6 bien. Pásaselo a la academia y te dicen qué grupo te encaja.</p><a class="btn btn--r" href="https://wa.me/34645737781?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Enviar mi resultado <i aria-hidden="true">↗</i></a></div>`;
+      return;
+    }
+    const [q, a] = Q[i]; $('qn').textContent = `Pregunta ${i + 1} de ${Q.length}`;
+    $('qq').innerHTML = q.replace('___', '<u>&nbsp;&nbsp;?&nbsp;&nbsp;</u>');
+    $('qa').innerHTML = ''; a.forEach((t, k) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.onclick = () => { if (k === Q[i][2]) ok++; i++; show(); }; $('qa').append(b); });
+  };
+  show();
+})();
+
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
+  const pre = document.querySelector('.pre');
+  const out = () => { if (pre && !pre.classList.contains('out')) { pre.classList.add('out'); setTimeout(() => pre.remove(), 1100); } };
+  if (pre) { if (reduce) pre.remove(); else { setTimeout(out, 1500); addEventListener('load', () => setTimeout(out, 900)); } }
+  if (!reduce) document.querySelectorAll('[data-split]').forEach(el => {
+    const walk = n => { [...n.childNodes].forEach(c => {
+      if (c.nodeType === 3) { const f = document.createDocumentFragment(); c.textContent.split(/(\s+)/).forEach(p => { if (!p) return; if (!p.trim()) { f.append(p); return; } const m = document.createElement('span'); m.className = 'wm'; const w = document.createElement('span'); w.textContent = p; m.append(w); f.append(m); }); c.replaceWith(f); }
+      else if (c.nodeType === 1 && c.tagName !== 'BR' && !c.classList.contains('wm')) walk(c);
+    }); };
+    el.setAttribute('aria-label', el.textContent.replace(/\s+/g, ' ').trim()); walk(el);
+    el.querySelectorAll('.wm>span').forEach((s, i) => s.style.transitionDelay = (i * 55) + 'ms');
+    const go = () => el.classList.add('split-in');
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { setTimeout(go, el.closest('.hero') ? 1300 : 0); io.disconnect(); } }), { rootMargin: '0px 0px -12% 0px' });
+    io.observe(el);
+  });
+  if (fine && !reduce) document.querySelectorAll('.btn:not(.nav .btn)').forEach(b => {
+    b.addEventListener('mousemove', e => { const r = b.getBoundingClientRect(); b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .18}px,${(e.clientY - r.top - r.height / 2) * .28}px)`; });
+    b.addEventListener('mouseleave', () => b.style.transform = '');
+  });
 })();
 
 </script>
