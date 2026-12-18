@@ -91,25 +91,20 @@ Si no hay móvil: 👉 [Abrir su Instagram/Facebook](<url>) y pega esto:
 ```
 Reglas del mensaje al negocio (pedido de David, 15 dic por la tarde, reemplaza a todos los anteriores): «que no diga nada de os vendo una web; que sea como: tengo algo que os puede interesar mucho, sin esto perdéis clientes todos los días y tendréis clientes insatisfechos, por eso os quiero ayudar; y os vais a ahorrar mucho tiempo de no tener que atender todas las llamadas o mensajes». Y «no digas "de nuevo" si nunca he hablado con ellos».
 **Prohibido en el mensaje**: las palabras «web», «página», «os vendo», «os he montado», «hago webs», «de nuevo», «otra vez», precios y halagos vacíos. Lo que se ofrece es **«un asistente que contesta por vosotros»**; el enlace se presenta como «para que lo veáis funcionando».
-**Mensaje único (17 dic, pedido de David: «que el mensaje añada ya la respuesta diciendo si es así, mira os he preparado esto que os va a ayudar mucho a atraer más clientes, os va a ahorrar tiempo, y no vais a perder clientes porque el asistente les contestará»).** Reemplaza al método en 2 pasos. Pregunta y propuesta van en el mismo mensaje:
-1. **Primer mensaje** (tono de chaval de la zona; versión «tú» si es una persona sola):
-   > Hola! ¿Es el WhatsApp de <Nombre real>? 😊
+**Método «como si entraras al bar» (18 dic, pedido de David: «nadie contesta, mucho mensaje y con miedo; entrarle como si entráramos al bar preguntando por el dueño»).** Sustituye al mensaje único. Se va paso a paso y el enlace solo se manda cuando la persona dice que sí. Generador: `tools/mensajes/mensaje-dueno.py`.
+1. **Primer mensaje** (`mensaje`; corto, sin enlace, sin vender):
+   > Buenas! 😊 Soy David, de aquí del Rincón. ¿Hablo con quien lleva <Nombre>?
+2. **Si contesta** (`siContesta`, en «tú»; ya hablas con una persona):
+   > Encantado! 😊 Te cuento rápido: estoy ayudando a negocios de la zona con los WhatsApp que entran cuando estáis a tope y no podéis contestar, para que no se escape ningún cliente.
    >
-   > Soy David, de aquí del Rincón. Una pregunta rápida: ¿os escribe mucha gente por aquí para preguntar <lo típico de su sector>?
-   >
-   > Si es así, mira: os he preparado esto con el nombre de <Nombre> 👉 <enlace>
-   >
-   > Y si vais con prisa, aquí tenéis un vídeo cortito de cómo funciona 👉 <enlace>/video.mp4
-   >
-   > Es un asistente que contesta esos mensajes por vosotros cuando estáis a tope y no podéis coger el móvil. Os ayuda a atraer más clientes, os ahorra mucho tiempo y no se os escapa ninguno, porque el asistente siempre les contesta.
-   >
-   > Probad a <pedir una mesa / pedir cita> como si fuerais <un cliente / una clienta> y me decís qué os parece, sin compromiso 🙂
-   **Vídeo en el mensaje (18 dic, pedido de David):** copia el vídeo vertical `<slug>-movil.mp4` a `<slug>/video.mp4` antes del commit para que se publique con la web, y mete la línea del vídeo. Un enlace de WhatsApp no puede adjuntar archivos, así que el vídeo va como enlace (en el móvil se abre y se reproduce al tocarlo).
-   Si no hay enlace, la última parte es: «Tengo un vídeo cortito de cómo funciona, ¿os lo paso? 🙂».
-2. **Si contestan con interés** (campo `siContesta`): «Genial! 😊 Cualquier duda me decís. Y si os gusta, lo dejamos funcionando con vuestros datos para que empiece a contestar por vosotros.»
-3. **Si dicen que no** (`siNo`): «Vale, pues genial que no os dé guerra 😄 Gracias por contestar. Si algún día os veis con muchos mensajes, aquí me tenéis.» Y no insistir.
-4. **Si no contestan en 2 días** (una sola vez, `seguimiento`): «Buenas! ¿Pudisteis echarle un ojo? Es un momento, no os quito tiempo 😊»
-5. **Si preguntan «¿quién eres?»**: «Perdona, no nos conocemos. Soy David, de aquí del Rincón…» y explicar el asistente.
+   > He preparado una cosa con el nombre de <Nombre> para que la veas. ¿Te la paso y le echas un ojo cuando tengas un rato? Sin ningún compromiso 🙂
+   - Si dice que sí: «Mira, aquí lo tienes 👉 <enlace>» + «Y en vídeo, que se ve en un minuto 👉 <enlace>/video.mp4» (si existe) + «Prueba a <acción> como si fueras <un cliente/una clienta> y ya me dices qué te parece 🙂».
+   - Si no es quien lo lleva: «Vale, gracias! 😊 ¿Le puedes decir que le ha escrito David, del Rincón, por un tema de los WhatsApp del negocio? Cuando pueda, que me diga.»
+3. **Si dice que no** (`siNo`): «Vale, sin problema 😊 Gracias por contestar. Si algún día te ves con muchos mensajes, aquí me tienes.» Y no insistir.
+4. **Si no contesta en 2–3 días** (una sola vez, `seguimiento`): «Buenas! 😊 Perdona, ¿me podrías decir quién lleva <Nombre>? Es solo un momentito.»
+5. **Si preguntan «¿quién eres?»**: «Perdona, no nos conocemos 😊 Soy David, vivo aquí en el Rincón…» y el paso 2.
+
+Por qué: un primer mensaje largo con enlace de un número desconocido parece spam o estafa y da miedo abrirlo. Uno corto que pregunta por el dueño es lo mismo que entrar al bar y preguntar por él.
 
 Reglas de envío: 8–10 mensajes al día como mucho (muchos a desconocidos desde un número nuevo pueden hacer que WhatsApp lo bloquee), a horas tranquilas (bares 16–18 h, peluquerías y talleres a primera hora, nunca en hora punta). Lo que más vende sigue siendo ir en persona con el móvil: el WhatsApp es para abrir la puerta, no para cerrar.
 El generador está en `tools/mensajes/msgventa.py` y el panel muestra los 4 textos en cada tarjeta. Prohibido igual que antes: «web», «página», precios, «de nuevo», «otra vez», cifras inventadas.
