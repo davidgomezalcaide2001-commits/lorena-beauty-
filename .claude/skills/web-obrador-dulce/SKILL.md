@@ -24,3 +24,7 @@ Poilâne (sobriedad y pan como objeto), Tartine (foto cenital y producto del dí
 
 ## No hacer
 Fotos de stock de pan o helado, «el mejor pan de Málaga», precios o alérgenos inventados, tiendas online que el negocio no tiene.
+
+## Fotos reales del negocio (obligatorio)
+- PRIMERO buscar las fotos propias del negocio en su web oficial (y redes que enlace). Si el host no está permitido, pedir que se añada a la red del entorno. Descargarlas, quitar fondo al producto con rembg (`pip install rembg[cpu]`) y usarlas como protagonistas: producto recortado sobre círculo de color, bolas/piezas reales que caen, foto a sangre en el hero y escenas con fotos reales que se funden al hacer scroll. Siempre con el crédito «Fotos: <negocio>» en el pie, solo en la propuesta de ese mismo negocio, y sin copiar sus textos (redactar de nuevo con los datos).
+- Comprobar lo que muestra cada foto antes de usarla (los nombres de archivo de su web engañan) y no poner nombre de plato a una foto si no se sabe cuál es.

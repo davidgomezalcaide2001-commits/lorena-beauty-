@@ -85,7 +85,7 @@ body{background:var(--arena);color:var(--noche);font:400 17px/1.6 var(--sans)}
 .nav b{font:400 20px/1 var(--disp);color:var(--noche)}
 .btn--b{background:var(--coral);color:#fff}.btn--b i{background:rgba(255,255,255,.22)}
 .btn--m{background:var(--noche);color:var(--arena)}.btn--m i{background:var(--sol);color:#fff}
-.hero{position:relative;min-height:100svh;display:grid;align-content:center;padding:140px var(--pad) 200px;overflow:hidden;background:linear-gradient(180deg,#f7d9b6 0%,#f3e6d3 60%)}
+.hero{position:relative;min-height:100svh;display:grid;align-content:center;padding:140px var(--pad) 200px;overflow:hidden;background:#24324a;color:#fff}
 .hero .sky{position:absolute;inset:0}
 .hero .sun{position:absolute;right:3vw;bottom:120px;width:min(26vw,340px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 50%,#f6a564,#f08a4b 60%,#e0733e)}
 .hero .sea{position:absolute;left:0;right:0;bottom:0;width:100%;height:200px}
@@ -132,6 +132,35 @@ body{background:var(--arena);color:var(--noche);font:400 17px/1.6 var(--sans)}
 footer{background:#3a2f4a;color:var(--arena)}
 .mbar{background:rgba(36,50,74,.92)}.mbar a{color:var(--arena)}.mbar a:first-child{background:var(--coral)}
 
+.hero .hbg{position:absolute;inset:0;margin:0}.hero .hbg img{width:100%;height:100%;object-fit:cover;animation:kb 2.4s var(--ease) both}
+.hero .hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,28,44,.78) 0%,rgba(20,28,44,.45) 55%,rgba(20,28,44,.1) 100%),linear-gradient(0deg,rgba(20,28,44,.55),transparent 40%)}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero .kick{color:#ffc39a}.hero h1 em{color:#ffb07a}.hero .btn--l{color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)}
+.day .dph{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1s var(--ease)}.day .dph.on{opacity:1}
+.day .dph img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 6s linear}.day .dph.on img{transform:scale(1)}
+.day .dph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,28,44,.55),rgba(20,28,44,.05) 45%,rgba(20,28,44,.4))}
+.day .cap{z-index:3}.day .dots{position:absolute;z-index:3;left:50%;bottom:40px;transform:translateX(-50%);display:flex;gap:10px;list-style:none;margin:0;padding:0}
+.day .dots li{width:34px;height:3px;background:rgba(255,255,255,.4);border-radius:2px}.day .dots li.on{background:#fff}
+.ph{margin:0;border-radius:6px;overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.rice{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(28px,5vw,80px);align-items:center;margin-top:30px}
+.rice .ph{aspect-ratio:4/3}.rice h3{font:400 clamp(30px,3.2vw,46px)/1.05 var(--disp);margin:0 0 16px}
+.tags{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px}.tags li{padding:8px 14px;border-radius:99px;background:#fbf3e7;box-shadow:inset 0 0 0 1px var(--line);font-size:15px}
+.dish{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:70px}
+.dish figure{margin:0}.dish img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;display:block}
+.dish figcaption{font:400 22px/1.2 var(--disp);margin-top:14px}
+.hamaca{background:#e9dcc6}.hgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}.hgrid .ph{aspect-ratio:1}
+.hgrid small{display:block;font-size:13px;opacity:.65;margin-top:10px}
+.gal{padding:clamp(60px,8vw,110px) var(--pad);background:var(--arena)}
+.ggrid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:280px 280px;gap:10px}
+.ggrid figure{margin:0;overflow:hidden;border-radius:6px}.ggrid img{width:100%;height:100%;object-fit:cover;display:block}
+.g1{grid-column:1/3}.g2{grid-column:3}.g3{grid-column:4;grid-row:1/3}.g4{grid-column:1;grid-row:2}
+.gcard{grid-column:2/4;grid-row:2;background:var(--noche);color:var(--arena);border-radius:6px;padding:30px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.gcard .h2{font-size:clamp(32px,3.2vw,48px);margin-bottom:10px}.gcard .h2 em{color:var(--sol)}.gcard p{margin:0 0 18px;opacity:.85}.gcard .btn--m{background:var(--coral);color:#fff}
+@media (max-width:820px){.rice,.hgrid{grid-template-columns:1fr}.dish{grid-template-columns:1fr 1fr}.dish figure:last-child{grid-column:1/3}.dish figure:last-child img{aspect-ratio:16/10}
+.ggrid{grid-template-columns:1fr 1fr;grid-template-rows:auto}.ggrid figure{aspect-ratio:1}.g1,.g2,.g3,.g4,.gcard{grid-column:auto;grid-row:auto}.g1,.gcard{grid-column:1/3}.g1{aspect-ratio:16/10}
+.hero .hbg::after{background:linear-gradient(0deg,rgba(20,28,44,.85) 0%,rgba(20,28,44,.5) 60%,rgba(20,28,44,.3))}.hero{align-content:end;padding-bottom:140px}}
+@media (prefers-reduced-motion:reduce){.hero .hbg img{animation:none}.day .dph img{transition:none;transform:none}}
+
 </style>
 </head>
 <body>
@@ -145,11 +174,11 @@ footer{background:#3a2f4a;color:var(--arena)}
 
 <main>
 <div class="hero">
-  <div class="sky" aria-hidden="true"><i class="sun"></i><svg class="sea" viewBox="0 0 1440 220" preserveAspectRatio="none"><path d="M0 60c120-20 240-20 360 0s240 20 360 0 240-20 360 0 240 20 360 0v160H0z" fill="#24324a"/><path d="M0 110c120-16 240-16 360 0s240 16 360 0 240-16 360 0 240 16 360 0v110H0z" fill="#1b263a"/></svg></div>
+  <figure class="hbg" aria-hidden="true"><img src="img/terraza.webp" alt="" width="1800" height="1198" fetchpriority="high"></figure>
   <div class="hin">
     <p class="kick" data-reveal>Torre de Benagalbón · Solete Guía Repsol</p>
     <h1 data-split>Arroz con <em>los pies</em> en la arena.</h1>
-    <p class="lead" data-reveal data-delay="160">Restaurante de playa abierto en 2020 en la Avenida de la Torre. Cocina sin interrupción, arroces, ceviches y frituras, y de la terraza a la arena en unos pasos.</p>
+    <p class="lead" data-reveal data-delay="160">Restaurante de playa en la Avenida de la Torre desde 2020. Arroces secos al mediodía, cocina de temporada, hamaca junto a la mesa y, en verano, cenas con música hasta tarde.</p>
     <div class="ctas" data-reveal data-delay="240">
       <a class="btn btn--b" href="#reservar">Reservar mesa <i aria-hidden="true">↗</i></a>
       <a class="btn btn--l" href="#carta">Ver la carta</a>
@@ -159,36 +188,69 @@ footer{background:#3a2f4a;color:var(--arena)}
 
 <div class="day" id="dia" aria-label="Un día en Alma Playa">
   <div class="stick">
-    <div class="dsky" id="dsky"></div>
-    <i class="dsun" id="dsun" aria-hidden="true"></i>
-    <svg class="dsea" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70c120-24 240-24 360 0s240 24 360 0 240-24 360 0 240 24 360 0v190H0z" fill="#24324a"/><path d="M0 140c120-18 240-18 360 0s240 18 360 0 240-18 360 0 240 18 360 0v120H0z" fill="#1b263a"/></svg>
-    <div class="cap" aria-live="polite"><small data-sub>Por la mañana</small><p data-cap>Desayuno frente al mar</p></div>
+    <figure class="dph on"><img src="img/paddle.webp" alt="Paddle surf en el mar frente a Alma Playa" width="1800" height="1000" loading="lazy"></figure>
+    <figure class="dph"><img src="img/arroz2.webp" alt="Paella de arroz seco de Alma Playa" width="800" height="1422" loading="lazy"></figure>
+    <figure class="dph"><img src="img/noche.webp" alt="Cena con vino en Alma Playa por la noche" width="800" height="800" loading="lazy"></figure>
+    <div class="cap" aria-live="polite"><small data-sub>Antes de comer</small><p data-cap>Al agua: tablas de paddle surf</p></div>
+    <ol class="dots" aria-hidden="true"><li class="on"></li><li></li><li></li></ol>
   </div>
 </div>
 
 <section id="carta">
   <div class="wrap">
-    <h2 class="h2" data-split>Lo que <em>se pide</em></h2>
-    <p class="intro" data-reveal>Platos que citan las guías y las opiniones. Los precios, cuando nos paséis la carta.</p>
-    <div class="arr">
-      <article data-reveal><small>Arroz</small><h3>De alcachofas y dorada</h3><p>Citado en guía</p></article>
-      <article data-reveal data-delay="80"><small>Arroz</small><h3>De vieiras y jamón</h3><p>«Lo mejor», según una opinión</p></article>
-      <article data-reveal data-delay="160"><small>Para picar</small><h3>Brioche de chicharrones con payoyo</h3><p>Citado en guía</p></article>
+    <h2 class="h2" data-split>Lo que <em>sale de cocina</em></h2>
+    <div class="rice">
+      <figure class="ph" data-reveal><img src="img/arroz.webp" alt="Arroz seco en paellera recién hecho en Alma Playa" width="900" height="675" loading="lazy"></figure>
+      <div data-reveal data-delay="80">
+        <p class="kick">Los arroces</p>
+        <h3>Ocho arroces secos, con grano de Molino Roca.</h3>
+        <p>Se piden por encargo, solo al mediodía y para dos personas como mínimo. Entre ellos:</p>
+        <ul class="tags"><li>Corvina y langostinos</li><li>Negro de calamar</li><li>Pulpo y papada</li><li>Solomillo y foie</li></ul>
+      </div>
+    </div>
+    <div class="dish">
+      <figure data-reveal><img src="img/pulpo.webp" alt="Pulpo sobre hummus de Alma Playa" width="900" height="675" loading="lazy"><figcaption>Pulpo sobre hummus de mantequilla negra</figcaption></figure>
+      <figure data-reveal data-delay="80"><img src="img/salmonete.webp" alt="Salmonetes fritos de Alma Playa" width="751" height="800" loading="lazy"><figcaption>Salmonete, en sashimi y frito</figcaption></figure>
+      <figure data-reveal data-delay="160"><img src="img/tartar.webp" alt="Torrija con helado de Alma Playa" width="900" height="675" loading="lazy"><figcaption>Torrija con helado de miel y romero</figcaption></figure>
     </div>
     <div class="carta">
-      <div data-reveal><h3>Para empezar</h3><ul>
-        <li><span>Ensaladilla rusa</span><i></i><b>[PENDIENTE]</b></li>
-        <li><span>Ceviche</span><i></i><b>[PENDIENTE]</b></li>
-        <li><span>Tartar de pescado</span><i></i><b>[PENDIENTE]</b></li>
-        <li><span>Atún en tataki</span><i></i><b>[PENDIENTE]</b></li>
+      <div data-reveal><h3>Gastrotapas</h3><ul>
+        <li><span>Gilda</span><i></i><b>[PENDIENTE]</b></li>
+        <li><span>Ostras</span><i></i><b>[PENDIENTE]</b></li>
+        <li><span>Boquerones en vinagre</span><i></i><b>[PENDIENTE]</b></li>
+        <li><span>Tabla de quesos andaluces</span><i></i><b>[PENDIENTE]</b></li>
       </ul></div>
-      <div data-reveal data-delay="100"><h3>Del mar</h3><ul>
-        <li><span>Mejillones</span><i></i><b>[PENDIENTE]</b></li>
-        <li><span>Frituras</span><i></i><b>[PENDIENTE]</b></li>
-        <li><span>[PENDIENTE: pescado del día]</span><i></i><b>—</b></li>
+      <div data-reveal data-delay="100"><h3>De temporada</h3><ul>
+        <li><span>Brioche de lomo en manteca colorá, mayo de trufa y payoyo</span><i></i><b>[PENDIENTE]</b></li>
+        <li><span>Tartar de atún rojo</span><i></i><b>[PENDIENTE]</b></li>
+        <li><span>Calamar a la carbonara</span><i></i><b>[PENDIENTE]</b></li>
+        <li><span>Mejillones bouchot</span><i></i><b>[PENDIENTE]</b></li>
+        <li><span>Carrilleras ibéricas</span><i></i><b>[PENDIENTE]</b></li>
       </ul></div>
     </div>
-    <p class="note">Precio medio orientativo: unos 35 € por persona sin bebidas (Macarfi). [PENDIENTE: carta completa, precios y alérgenos.]</p>
+    <p class="note">La carta cambia con la temporada. [PENDIENTE: precios y alérgenos actualizados.]</p>
+  </div>
+</section>
+
+<section class="hamaca">
+  <div class="wrap hgrid">
+    <figure class="ph" data-reveal><img src="img/sombrilla.webp" alt="Sombrillas de palma y hamacas en la playa de Alma" width="1200" height="1049" loading="lazy"></figure>
+    <div>
+      <h2 class="h2" data-split>Mesa y <em>hamaca</em></h2>
+      <p data-reveal>Al reservar la mesa puedes dejar también la hamaca: 6 €, y de lunes a viernes con mojito incluido. Después del arroz, a la sombra de las palmas.</p>
+      <p data-reveal data-delay="80">Y si apetece mar, hay tablas de paddle surf para alquilar.</p>
+      <small data-reveal>Condiciones según su web: confirmar al reservar.</small>
+    </div>
+  </div>
+</section>
+
+<section class="gal" aria-label="Fotos de Alma Playa">
+  <div class="ggrid">
+    <figure class="g1" data-reveal><img src="img/jardin.webp" alt="Jardín de Alma Playa con mesas preparadas" width="1600" height="1065" loading="lazy"></figure>
+    <figure class="g2" data-reveal data-delay="60"><img src="img/brindis.webp" alt="Brindis en la terraza" width="1100" height="675" loading="lazy"></figure>
+    <figure class="g3" data-reveal data-delay="120"><img src="img/fuego.webp" alt="Arroz al fuego en la cocina de Alma Playa" width="800" height="1000" loading="lazy"></figure>
+    <figure class="g4" data-reveal data-delay="60"><img src="img/playa.webp" alt="La playa de Torre de Benagalbón desde Alma" width="1800" height="1350" loading="lazy"></figure>
+    <div class="gcard" data-reveal data-delay="120"><h2 class="h2">Jardín <em>y eventos</em></h2><p>Celebraciones con el mar delante. [PENDIENTE: capacidad y menús de grupo.]</p><a class="btn btn--m" href="#reservar">Preguntar <i aria-hidden="true">↗</i></a></div>
   </div>
 </section>
 
@@ -196,7 +258,7 @@ footer{background:#3a2f4a;color:var(--arena)}
   <div class="wrap fgrid">
     <div data-reveal><b>2020</b><p>Año en que abrió, en la playa de Torre de Benagalbón.</p></div>
     <div data-reveal data-delay="80"><b>Solete</b><p>Recomendado en los Soletes de la Guía Repsol.</p></div>
-    <div data-reveal data-delay="160"><b>Sin parar</b><p>Cocina sin interrupción: no hay que correr para comer.</p></div>
+    <div data-reveal data-delay="160"><b>12:00</b><p>Abre a mediodía. En verano, cenas con música en directo hasta las 2:00.</p></div>
   </div>
 </section>
 
@@ -206,7 +268,7 @@ footer{background:#3a2f4a;color:var(--arena)}
     <p class="sent" data-reveal>
       Somos <select id="r-pax" aria-label="Personas"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8 o más</option></select>,
       venimos <select id="r-dia" aria-label="Día"></select>
-      a las <select id="r-hora" aria-label="Hora"><option>10:00</option><option>13:30</option><option selected>14:00</option><option>14:30</option><option>15:00</option><option>16:00</option><option>18:30</option><option>20:00</option><option>21:00</option><option>21:30</option></select>
+      a las <select id="r-hora" aria-label="Hora"><option>12:30</option><option>13:30</option><option selected>14:00</option><option>14:30</option><option>15:00</option><option>16:00</option><option>18:30</option><option>20:00</option><option>21:00</option><option>21:30</option></select>
       y la mesa va a nombre de <input id="r-nom" type="text" placeholder="tu nombre" aria-label="Nombre" autocomplete="given-name">.
     </p>
     <div class="ctas">
@@ -222,7 +284,7 @@ footer{background:#3a2f4a;color:var(--arena)}
     <h2 class="h2" data-split>Primera línea <em>de Torre</em></h2>
     <div class="vgrid">
       <div data-reveal><h3>Dónde</h3><p>Av. de la Torre, 18</p><p>29730 Torre de Benagalbón</p><p>Rincón de la Victoria</p></div>
-      <div data-reveal data-delay="80"><h3>Cuándo</h3><p>Cocina sin interrupción</p><p style="font-size:14px;opacity:.7">[PENDIENTE: horario y días de cierre]</p></div>
+      <div data-reveal data-delay="80"><h3>Cuándo</h3><p>Desde las 12:00</p><p>Verano: cenas hasta las 2:00</p><p style="font-size:14px;opacity:.7">[PENDIENTE: días de cierre en invierno]</p></div>
       <div data-reveal data-delay="160"><h3>Contacto</h3><p><a href="https://wa.me/34657665166">WhatsApp 657 66 51 66</a></p></div>
     </div>
     <div class="ctas" style="margin-top:40px">
@@ -239,7 +301,7 @@ footer{background:#3a2f4a;color:var(--arena)}
   </div>
 </div>
 </main>
-<footer><div class="wrap"><span>Alma Playa · Torre de Benagalbón</span><span>Propuesta de Marejada Estudio</span></div></footer>
+<footer><div class="wrap"><span>Alma Playa · Torre de Benagalbón · Fotos: Alma Playa</span><span>Propuesta de Marejada Estudio</span></div></footer>
 <nav class="mbar" aria-label="Acciones rápidas"><a href="#reservar">Reservar</a><a href="tel:+34657665166">Llamar</a><a href="https://www.google.com/maps/search/?api=1&query=Alma%20Playa%20Torre%20de%20Benagalb%C3%B3n" target="_blank" rel="noopener">Llegar</a></nav>
 
 <script>
@@ -276,24 +338,15 @@ footer{background:#3a2f4a;color:var(--arena)}
 <script>
 (() => {
   const s = document.getElementById('dia'); if (!s) return;
-  const sky = document.getElementById('dsky'), sun = document.getElementById('dsun');
+  const ph = [...s.querySelectorAll('.dph')], dots = [...s.querySelectorAll('.dots li')];
   const cap = s.querySelector('[data-cap]'), sub = s.querySelector('[data-sub]');
-  const steps = [['Desayuno frente al mar', 'Por la mañana'], ['Arroz a mediodía', 'Cocina sin interrupción'], ['El atardecer en la terraza', 'Al caer la tarde']];
-  const K = [[156, 199, 223], [120, 180, 220], [240, 140, 90], [58, 47, 74]];
-  const mix = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * t));
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let st = -1;
+  const steps = [['Al agua: tablas de paddle surf', 'Antes de comer'], ['Arroz seco, al mediodía', 'Por encargo'], ['Cenas con música en directo', 'Las noches de verano']];
+  let st = 0;
   const run = () => {
     const r = s.getBoundingClientRect();
-    const p = reduce ? .5 : Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));
-    const seg = Math.min(2, Math.floor(p * 3)), t = p * 3 - seg;
-    const c = mix(K[seg], K[seg + 1], Math.min(1, t));
-    sky.style.background = `linear-gradient(180deg,rgb(${c}) 0%,rgb(${mix(c, [255, 220, 170], .45)}) 100%)`;
-    const y = 60 - Math.sin(Math.min(1, p) * Math.PI) * 42 + p * 30;
-    sun.style.top = y + 'vh';
-    sun.style.background = p > .6 ? '#f08a4b' : '#ffd36e';
+    const p = Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));
     const n = p < .34 ? 0 : p < .68 ? 1 : 2;
-    if (n !== st) { st = n; cap.textContent = steps[n][0]; sub.textContent = steps[n][1]; }
+    if (n !== st) { st = n; cap.textContent = steps[n][0]; sub.textContent = steps[n][1]; ph.forEach((e, i) => e.classList.toggle('on', i === n)); dots.forEach((e, i) => e.classList.toggle('on', i === n)); }
   };
   let tk = false; addEventListener('scroll', () => { if (!tk) { tk = true; requestAnimationFrame(() => { run(); tk = false; }); } }, { passive: true });
   run();

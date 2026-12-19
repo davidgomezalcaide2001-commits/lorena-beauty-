@@ -49,3 +49,8 @@ Buenas! 😊 Perdona, ¿me podrías decir quién lleva Panadería Salvador? Es s
 
 ## En persona
 Ir a primera hora de la tarde, no por la mañana (hora punta).
+
+
+## Fotos reales y datos de su web (actualizado 19 dic)
+Hero a sangre con sus croissants; escena de scroll con sus fotos (obrador → reparto → mostrador); bollería real; historia desde 1905 (la abuela Mariana, horno de leña, obrador en Benajarafe) con fotos antiguas suyas; foto del equipo. Tienda del Rincón: Av. del Mediterráneo 5, Edif. Las Conchas local 5, tel. 952 40 19 79; venta todos los días 07:00–21:30; encargos 952 51 30 78 (08:00–18:00). OJO: es una cadena de 12 tiendas y más de 100 empleados; el móvil 647 79 92 21 sale de un directorio y no está confirmado.
+Fotos: de su web oficial, con crédito en el pie de la propuesta.

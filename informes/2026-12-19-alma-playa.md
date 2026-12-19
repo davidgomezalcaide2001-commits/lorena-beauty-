@@ -50,3 +50,8 @@ Buenas! 😊 Perdona, ¿me podrías decir quién lleva Alma Playa? Es solo un mo
 
 ## En persona
 Ir a media mañana entre semana. Mencionar el Solete.
+
+
+## Fotos reales y datos de su web (actualizado 19 dic)
+Hero a sangre con la terraza; escena de scroll con sus fotos (paddle surf → arroz → noche); arroces con foto: 8 arroces secos de Molino Roca, por encargo, solo mediodía, mínimo 2 personas; platos con foto (pulpo sobre hummus de mantequilla negra, salmonete, torrija con helado de miel y romero); gastrotapas y carta de temporada; mesa + hamaca (6 €, mojito L–V, según su web); galería con jardín y eventos. Abre a las 12:00; en verano cenas con música hasta las 2:00. Reservan por CoverManager en su web: [PENDIENTE] enlazarlo si lo prefieren al WhatsApp.
+Fotos: de su web oficial, con crédito en el pie de la propuesta.

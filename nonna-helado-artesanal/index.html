@@ -151,6 +151,48 @@ footer{background:var(--cacao);color:var(--crema)}
 .ribbon text{font:400 34px var(--disp);fill:var(--cacao);letter-spacing:.04em}
 @media (max-width:700px){.ribbon text{font-size:46px}}
 @media (max-width:700px){.topbar{font-size:10px;letter-spacing:.12em}}
+/* producto real en portada */
+.hero{grid-template-columns:minmax(0,1fr)}
+.prod{position:absolute;right:4vw;top:50%;transform:translateY(-44%);width:min(44vw,600px);aspect-ratio:1;z-index:1}
+.prod .disc{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#f8d9df,#efb9c4 70%)}
+.prod .orbit{position:absolute;inset:-2%;border-radius:50%;border:1px solid rgba(59,36,24,.14)}
+.prod .p-ta{position:absolute;left:14%;bottom:12%;width:36%;height:auto;filter:drop-shadow(0 30px 30px rgba(59,36,24,.28));animation:bob 6s ease-in-out infinite}
+.prod .p-gr{position:absolute;right:12%;bottom:10%;width:40%;height:auto;filter:drop-shadow(0 30px 30px rgba(59,36,24,.22));animation:bob 7s ease-in-out -2s infinite}
+.rain{position:absolute;inset:-30% -10% 0;overflow:hidden;pointer-events:none;-webkit-mask-image:linear-gradient(#000 60%,transparent 92%);mask-image:linear-gradient(#000 60%,transparent 92%)}
+.rain img{position:absolute;top:-22%;width:20%;height:auto;filter:drop-shadow(0 14px 16px rgba(59,36,24,.3));animation:fall 7s cubic-bezier(.45,0,.55,1) infinite}
+.rain img:nth-child(1){left:6%;animation-delay:-1s}.rain img:nth-child(2){left:30%;width:15%;animation-delay:-3.4s;animation-duration:8s}
+.rain img:nth-child(3){left:56%;width:17%;animation-delay:-5.2s}.rain img:nth-child(4){left:78%;width:14%;animation-delay:-2.2s;animation-duration:9s}
+.rain img:nth-child(5){left:44%;width:12%;animation-delay:-6.6s;animation-duration:10s}
+@keyframes fall{0%{transform:translateY(0) rotate(-20deg);opacity:0}10%{opacity:1}80%{opacity:1}100%{transform:translateY(130%) translateY(40vh) rotate(25deg);opacity:0}}
+@keyframes bob{50%{transform:translateY(-12px)}}
+@media (prefers-reduced-motion:reduce){.rain img,.prod img{animation:none}.rain img{top:10%}}
+@media (max-width:820px){.prod{position:relative;right:auto;top:auto;transform:none;width:92vw;margin:10px auto 0}.hero{padding-bottom:40px}}
+/* escena cucurucho con fotos */
+.scoop .stick{place-items:end center}
+.scoop .cc{--h:min(72svh,640px);position:relative;width:calc(var(--h)*.42);height:var(--h);margin:0 0 3svh}
+.scoop .cono{position:absolute;left:50%;bottom:0;height:62%;width:auto;transform:translateX(-50%);z-index:1;filter:drop-shadow(0 20px 24px rgba(0,0,0,.35))}
+.scoop img.b{position:absolute;left:50%;width:calc(var(--h)*.25);height:auto;transform:translateX(-50%);filter:drop-shadow(0 12px 16px rgba(0,0,0,.35));transition:transform .9s var(--ease),opacity .6s;z-index:2}
+.scoop .b1{bottom:53%}.scoop .b2{bottom:63%;z-index:3}.scoop .b3{bottom:73%;z-index:4}
+.scoop img.b.off{transform:translate(-50%,-110vh);opacity:0}
+/* sabores tipográficos */
+.fl .ring{display:block;width:100%;aspect-ratio:1;border-radius:50%;background:var(--c);transform:scale(.72);transition:transform .8s var(--ease)}
+.fl.on .ring{transform:scale(1)}
+.fl::before{display:none}
+.fl h3{margin-top:-58%;margin-bottom:46%;padding:0 18%;font:400 clamp(20px,2vw,26px)/1.05 var(--disp);letter-spacing:0;text-transform:none;opacity:.8}
+.fl p{margin-top:-30%}
+/* historia */
+.story .sgrid{align-items:center}
+.ph{margin:0;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(59,36,24,.5)}
+.ph img{display:block;width:100%;height:auto}
+.story .kick{color:var(--cacao)}
+/* mosaico */
+.mosaic{padding:clamp(60px,8vw,110px) var(--pad);background:var(--crema)}
+.mgrid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr 1fr 1fr;grid-template-rows:260px 260px;gap:10px;position:relative}
+.mgrid figure{margin:0;overflow:hidden;border-radius:6px}.mgrid img{width:100%;height:100%;object-fit:cover;display:block}
+.m1{grid-row:1/3}.m2{grid-column:2/4}.m3{grid-column:4}.m4{grid-column:4;grid-row:2}
+.mcard{grid-column:2/4;grid-row:2;background:#fff;padding:30px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;border-radius:6px}
+.mcard .h2{font-size:clamp(34px,3.4vw,52px);margin-bottom:18px}
+@media (max-width:820px){.mgrid{grid-template-columns:1fr 1fr;grid-template-rows:auto}.mgrid figure{aspect-ratio:1}.m1,.m2,.m3,.m4,.mcard{grid-column:auto;grid-row:auto}.mcard{grid-column:1/3}}
 
 </style>
 </head>
@@ -170,28 +212,30 @@ footer{background:var(--cacao);color:var(--crema)}
   <div class="hin">
     <p class="kick" data-reveal>Rincón de la Victoria · desde 2013</p>
     <h1 data-split>Helado de <em>la nonna.</em></h1>
-    <p class="lead" data-reveal data-delay="160">Nació en 2013 en un pequeño obrador del Rincón y sigue haciéndose allí. Sabores que cambian, muchos veganos, y alguno que solo encuentras aquí: vino de Málaga virgen o torta de algarrobo.</p>
+    <p class="lead" data-reveal data-delay="160">Helado artesano con leche fresca de Antequera, hecho cada día por Enrique en su obrador del Rincón. Sabores que cambian, muchos veganos, y alguno que solo encuentras aquí: vino de Málaga virgen o torta de algarrobo.</p>
     <div class="ctas" data-reveal data-delay="240">
       <a class="btn btn--b" href="#sabores">Ver los sabores <i aria-hidden="true">↗</i></a>
       <a class="btn btn--l" href="#encargo">Encargar para llevar</a>
     </div>
     <dl class="stats" data-reveal data-delay="320"><div><dt>2013</dt><dd>Desde</dd></div><div><dt>3</dt><dd>Heladerías</dd></div><div><dt>Solete</dt><dd>Guía Repsol</dd></div></dl>
   </div>
-  <svg class="cone" viewBox="0 0 300 460" aria-hidden="true">
-    <circle cx="150" cy="120" r="78" fill="#9db56b"/><circle cx="110" cy="190" r="70" fill="#d9435e"/><circle cx="192" cy="192" r="70" fill="#6b4a2f"/>
-    <path d="M70 230h160L150 450z" fill="#d9a35b"/><path d="M90 250l100 120M130 240l70 90M80 280l80 100M210 250l-100 140M170 240l-70 110" stroke="#b07a3a" stroke-width="5"/>
-  </svg>
+  <div class="prod" aria-hidden="true">
+    <i class="disc"></i><i class="orbit"></i>
+    <div class="rain"><img src="img/bola0.webp" alt=""><img src="img/bola2.webp" alt=""><img src="img/bola1.webp" alt=""><img src="img/bola3.webp" alt=""><img src="img/bola4.webp" alt=""></div>
+    <img class="p-gr" src="img/granizado.webp" alt="" width="307" height="585">
+    <img class="p-ta" src="img/tarrina.webp" alt="" width="247" height="401">
+  </div>
 </div>
 
-<div class="scoop" id="cucurucho" aria-label="Se monta un cucurucho de tres sabores">
+<div class="scoop" id="cucurucho" aria-label="Un cucurucho de Nonna se llena bola a bola">
   <div class="stick">
-    <div class="cap" aria-live="polite"><p data-cap>Vino de Málaga virgen</p><small data-sub>Bola 1 de 3</small></div>
-    <svg class="cc" viewBox="0 0 300 520" aria-hidden="true">
-      <g class="b" id="b3"><circle cx="150" cy="110" r="74" fill="#efe1c2"/><circle cx="125" cy="90" r="9" fill="#c9a36a"/><circle cx="175" cy="120" r="7" fill="#c9a36a"/></g>
-      <g class="b" id="b2"><circle cx="150" cy="190" r="80" fill="#6b4a2f"/></g>
-      <g class="b" id="b1"><circle cx="150" cy="270" r="84" fill="#7d2440"/></g>
-      <path d="M62 300h176L150 510z" fill="#d9a35b"/><path d="M84 320l110 130M128 310l80 100M74 352l90 112M216 320l-110 150M176 310l-80 120" stroke="#b07a3a" stroke-width="5"/>
-    </svg>
+    <div class="cap" aria-live="polite"><p data-cap>Leche fresca de Antequera</p><small data-sub>1 de 3</small></div>
+    <div class="cc" aria-hidden="true">
+      <img class="b b3" id="b3" src="img/bola2.webp" alt="">
+      <img class="b b2" id="b2" src="img/bola1.webp" alt="">
+      <img class="b b1" id="b1" src="img/bola0.webp" alt="">
+      <img class="cono" src="img/cono.webp" alt="">
+    </div>
   </div>
 </div>
 
@@ -199,13 +243,13 @@ footer{background:var(--cacao);color:var(--crema)}
   <div class="wrap">
     <div class="sabh"><h2 class="h2" data-split>Descubre <em>los sabores</em></h2><div class="arrows"><button type="button" class="ar" data-d="-1" aria-label="Anterior">‹</button><button type="button" class="ar" data-d="1" aria-label="Siguiente">›</button></div></div>
     <ul class="flc" id="flc">
-      <li class="fl on" style="--c:#f3d6dc"><button type="button" aria-label="Vino de Málaga virgen"><svg viewBox="30 18 140 145" aria-hidden="true"><ellipse cx="100" cy="150" rx="56" ry="8" fill="rgba(0,0,0,.12)"/><path d="M42 110c0-40 26-66 58-66s58 26 58 66c-10 8-18-6-28 2s-18-6-30 2-18-6-30 2-18-8-28-6z" fill="#7d2440"/><path d="M60 80c8-14 22-20 36-20" stroke="rgba(255,255,255,.45)" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="150" cy="40" r="9" fill="#c98a3a"/><circle cx="176" cy="58" r="6" fill="#5a1a2e"/><circle cx="132" cy="30" r="5" fill="#c98a3a"/><circle cx="168" cy="30" r="4" fill="#5a1a2e"/></svg></button><h3>Vino de Málaga virgen</h3><p>Recomendado en guía</p></li>
-      <li class="fl" style="--c:#ead7c3"><button type="button" aria-label="Torta de algarrobo"><svg viewBox="30 18 140 145" aria-hidden="true"><ellipse cx="100" cy="150" rx="56" ry="8" fill="rgba(0,0,0,.12)"/><path d="M42 110c0-40 26-66 58-66s58 26 58 66c-10 8-18-6-28 2s-18-6-30 2-18-6-30 2-18-8-28-6z" fill="#6b4a2f"/><path d="M60 80c8-14 22-20 36-20" stroke="rgba(255,255,255,.45)" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="150" cy="40" r="9" fill="#3b2418"/><circle cx="176" cy="58" r="6" fill="#b9874f"/><circle cx="132" cy="30" r="5" fill="#3b2418"/><circle cx="168" cy="30" r="4" fill="#b9874f"/></svg></button><h3>Torta de algarrobo</h3><p>Recomendado en guía</p></li>
-      <li class="fl" style="--c:#f6ead2"><button type="button" aria-label="Tarta de la nonna"><svg viewBox="30 18 140 145" aria-hidden="true"><ellipse cx="100" cy="150" rx="56" ry="8" fill="rgba(0,0,0,.12)"/><path d="M42 110c0-40 26-66 58-66s58 26 58 66c-10 8-18-6-28 2s-18-6-30 2-18-6-30 2-18-8-28-6z" fill="#efe1c2"/><path d="M60 80c8-14 22-20 36-20" stroke="rgba(255,255,255,.45)" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="150" cy="40" r="9" fill="#c9a36a"/><circle cx="176" cy="58" r="6" fill="#8a5a2b"/><circle cx="132" cy="30" r="5" fill="#c9a36a"/><circle cx="168" cy="30" r="4" fill="#8a5a2b"/></svg></button><h3>Tarta de la nonna</h3><p>Recomendado en guía</p></li>
-      <li class="fl" style="--c:#f1dfc4"><button type="button" aria-label="Cacahuete con sal"><svg viewBox="30 18 140 145" aria-hidden="true"><ellipse cx="100" cy="150" rx="56" ry="8" fill="rgba(0,0,0,.12)"/><path d="M42 110c0-40 26-66 58-66s58 26 58 66c-10 8-18-6-28 2s-18-6-30 2-18-6-30 2-18-8-28-6z" fill="#c99a5b"/><path d="M60 80c8-14 22-20 36-20" stroke="rgba(255,255,255,.45)" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="150" cy="40" r="9" fill="#a06a2c"/><circle cx="176" cy="58" r="6" fill="#fff8ec"/><circle cx="132" cy="30" r="5" fill="#a06a2c"/><circle cx="168" cy="30" r="4" fill="#fff8ec"/></svg></button><h3>Cacahuete con sal</h3><p>Lo citan los clientes</p></li>
-      <li class="fl" style="--c:#e5d3c6"><button type="button" aria-label="Chocolate vegano"><svg viewBox="30 18 140 145" aria-hidden="true"><ellipse cx="100" cy="150" rx="56" ry="8" fill="rgba(0,0,0,.12)"/><path d="M42 110c0-40 26-66 58-66s58 26 58 66c-10 8-18-6-28 2s-18-6-30 2-18-6-30 2-18-8-28-6z" fill="#4a2c1e"/><path d="M60 80c8-14 22-20 36-20" stroke="rgba(255,255,255,.45)" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="150" cy="40" r="9" fill="#2a170f"/><circle cx="176" cy="58" r="6" fill="#7a4a30"/><circle cx="132" cy="30" r="5" fill="#2a170f"/><circle cx="168" cy="30" r="4" fill="#7a4a30"/></svg></button><h3>Chocolate vegano</h3><p>Vegano</p></li>
-      <li class="fl" style="--c:#e6eed6"><button type="button" aria-label="Pistacho"><svg viewBox="30 18 140 145" aria-hidden="true"><ellipse cx="100" cy="150" rx="56" ry="8" fill="rgba(0,0,0,.12)"/><path d="M42 110c0-40 26-66 58-66s58 26 58 66c-10 8-18-6-28 2s-18-6-30 2-18-6-30 2-18-8-28-6z" fill="#9db56b"/><path d="M60 80c8-14 22-20 36-20" stroke="rgba(255,255,255,.45)" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="150" cy="40" r="9" fill="#6f8a3c"/><circle cx="176" cy="58" r="6" fill="#c3d69a"/><circle cx="132" cy="30" r="5" fill="#6f8a3c"/><circle cx="168" cy="30" r="4" fill="#c3d69a"/></svg></button><h3>Pistacho</h3><p>Citado en opiniones</p></li>
-      <li class="fl" style="--c:#fbe3cb"><button type="button" aria-label="Mandarina"><svg viewBox="30 18 140 145" aria-hidden="true"><ellipse cx="100" cy="150" rx="56" ry="8" fill="rgba(0,0,0,.12)"/><path d="M42 110c0-40 26-66 58-66s58 26 58 66c-10 8-18-6-28 2s-18-6-30 2-18-6-30 2-18-8-28-6z" fill="#f0923a"/><path d="M60 80c8-14 22-20 36-20" stroke="rgba(255,255,255,.45)" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="150" cy="40" r="9" fill="#e06a1a"/><circle cx="176" cy="58" r="6" fill="#ffd3a0"/><circle cx="132" cy="30" r="5" fill="#e06a1a"/><circle cx="168" cy="30" r="4" fill="#ffd3a0"/></svg></button><h3>Mandarina</h3><p>Citado en opiniones</p></li>
+      <li class="fl on" style="--c:#f3d6dc"><button type="button" aria-label="Vino de Málaga virgen"><span class="ring"></span></button><h3>Vino de Málaga virgen</h3><p>Recomendado en guía</p></li>
+      <li class="fl" style="--c:#ead7c3"><button type="button" aria-label="Torta de algarrobo"><span class="ring"></span></button><h3>Torta de algarrobo</h3><p>Recomendado en guía</p></li>
+      <li class="fl" style="--c:#f6ead2"><button type="button" aria-label="Tarta de la nonna"><span class="ring"></span></button><h3>Tarta de la nonna</h3><p>Recomendado en guía</p></li>
+      <li class="fl" style="--c:#f1dfc4"><button type="button" aria-label="Cacahuete con sal"><span class="ring"></span></button><h3>Cacahuete con sal</h3><p>Lo citan los clientes</p></li>
+      <li class="fl" style="--c:#e5d3c6"><button type="button" aria-label="Chocolate vegano"><span class="ring"></span></button><h3>Chocolate vegano</h3><p>Vegano</p></li>
+      <li class="fl" style="--c:#e6eed6"><button type="button" aria-label="Pistacho"><span class="ring"></span></button><h3>Pistacho</h3><p>Citado en opiniones</p></li>
+      <li class="fl" style="--c:#fbe3cb"><button type="button" aria-label="Mandarina"><span class="ring"></span></button><h3>Mandarina</h3><p>Citado en opiniones</p></li>
     </ul>
     <p class="note">Los sabores rotan y, según una opinión, cerca de la mitad son veganos: pregunta en el mostrador. [PENDIENTE: lista de hoy, alérgenos y precios.]</p>
   </div>
@@ -216,12 +260,24 @@ footer{background:var(--cacao);color:var(--crema)}
 
 <section class="story">
   <div class="wrap sgrid">
-    <h2 class="h2" data-split>Un obrador <em>pequeño</em></h2>
+    <figure class="ph" data-reveal><img src="img/enrique.webp" alt="Enrique, maestro heladero de Nonna, decorando una tarta helada" loading="lazy" width="600" height="400"></figure>
     <div>
-      <p data-reveal>Nonna es una heladería familiar. Empezó en 2013 en un obrador pequeño en Rincón de la Victoria y hoy tiene heladerías en el Rincón, en Málaga y en Torre del Mar.</p>
-      <p data-reveal data-delay="80">Además del mostrador, sirve helado a hoteles y restaurantes.</p>
-      <small data-reveal>Fuente: El Español de Málaga (2026)</small>
+      <p class="kick">El maestro heladero</p>
+      <h2 class="h2" data-split>Las recetas <em>de Enrique</em></h2>
+      <p data-reveal>Después de veintiséis años como directivo de una multinacional, Enrique lo dejó para hacer helado. Se formó con maestros heladeros italianos y hoy hace cada día las recetas, que con los años ha ido haciendo suyas.</p>
+      <p data-reveal data-delay="80">Leche fresca de una vaquería de Antequera e ingredientes de primera. Nonna es una empresa familiar nacida en 2013 en un obrador pequeño del Rincón.</p>
+      <small data-reveal>Fuente: nonnaheladoartesanal.com y El Español de Málaga</small>
     </div>
+  </div>
+</section>
+
+<section class="mosaic" aria-label="Fotos de Nonna">
+  <div class="mgrid">
+    <figure class="m1"><img src="img/tienda.webp" alt="La heladería Nonna por dentro" loading="lazy"></figure>
+    <figure class="m2"><img src="img/conos.webp" alt="Cucuruchos de Nonna" loading="lazy"></figure>
+    <div class="mcard"><p class="kick">Nonna · desde 2013</p><h2 class="h2">Hecho <em>cada día.</em></h2><a class="btn btn--b" href="#encargo">Encargar <i aria-hidden="true">↗</i></a></div>
+    <figure class="m3"><img src="img/mostrador.webp" alt="Sirviendo en el mostrador de Nonna" loading="lazy"></figure>
+    <figure class="m4"><img src="img/bandeja.webp" alt="Helado recién hecho en la cubeta" loading="lazy"></figure>
   </div>
 </section>
 
@@ -247,7 +303,7 @@ footer{background:var(--cacao);color:var(--crema)}
     <h2 class="h2" data-split>En el <em>paseo</em></h2>
     <div class="vgrid">
       <div data-reveal><h3>Dónde</h3><p>Av. del Mediterráneo, 114</p><p>Entrada también por el paseo marítimo</p><p>29730 Rincón de la Victoria</p></div>
-      <div data-reveal data-delay="80"><h3>Cuándo</h3><p>Martes a jueves 14:00–23:00</p><p>Viernes a domingo 14:00–00:00</p><p>Lunes cerrado</p><p style="font-size:14px;opacity:.7">[PENDIENTE: confirmar, dato de una guía]</p></div>
+      <div data-reveal data-delay="80"><h3>Cuándo</h3><p>De 13:00 a 02:00</p><p style="font-size:14px;opacity:.7">Horario de su web; [PENDIENTE: confirmar días de cierre]</p></div>
       <div data-reveal data-delay="160"><h3>Contacto</h3><p><a href="https://wa.me/34639183917">WhatsApp 639 18 39 17</a></p></div>
     </div>
     <div class="ctas" style="margin-top:40px">
@@ -264,7 +320,7 @@ footer{background:var(--cacao);color:var(--crema)}
   </div>
 </div>
 </main>
-<footer><div class="wrap"><span>Nonna Helado Artesanal · Rincón de la Victoria</span><span>Propuesta de Marejada Estudio</span></div></footer>
+<footer><div class="wrap"><span>Nonna Helado Artesanal · Rincón de la Victoria · Fotos: Nonna</span><span>Propuesta de Marejada Estudio</span></div></footer>
 <nav class="mbar" aria-label="Acciones rápidas"><a href="#encargo">Encargar</a><a href="tel:+34639183917">Llamar</a><a href="https://www.google.com/maps/search/?api=1&query=Nonna%20Helado%20Artesanal%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Llegar</a></nav>
 
 <script>
@@ -303,7 +359,7 @@ footer{background:var(--cacao);color:var(--crema)}
   const s = document.getElementById('cucurucho'); if (!s) return;
   const b = ['b1', 'b2', 'b3'].map(i => document.getElementById(i));
   const cap = s.querySelector('[data-cap]'), sub = s.querySelector('[data-sub]');
-  const steps = [['Vino de Málaga virgen', 'Bola 1 de 3', '#3b2418'], ['Torta de algarrobo', 'Bola 2 de 3', '#5a2433'], ['Tarta de la nonna', 'Bola 3 de 3', '#2f3a1f']];
+  const steps = [['Leche fresca de Antequera', '1 de 3', '#3b2418'], ['Las recetas de Enrique', '2 de 3', '#5a2433'], ['Hecho cada día en el Rincón', '3 de 3', '#2f3a1f']];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let st = -1;
   const run = () => {

@@ -24,6 +24,8 @@ Patrones, no copiar: ni textos, ni fotos, ni código de otra web. Va encima de w
 - **Feed de Instagram** antes del pie (enlace al perfil; no incrustar si pesa).
 
 ## Fotos (lo que de verdad marca la diferencia)
+- PRIMERO buscar las fotos propias del negocio en su web oficial (y redes que enlace). Si el host no está permitido, pedir que se añada a la red del entorno. Descargarlas, quitar fondo al producto con rembg (`pip install rembg[cpu]`) y usarlas como protagonistas: producto recortado sobre círculo de color, bolas/piezas reales que caen, foto a sangre en el hero y escenas con fotos reales que se funden al hacer scroll. Siempre con el crédito «Fotos: <negocio>» en el pie, solo en la propuesta de ese mismo negocio, y sin copiar sus textos (redactar de nuevo con los datos).
+- Comprobar lo que muestra cada foto antes de usarla (los nombres de archivo de su web engañan) y no poner nombre de plato a una foto si no se sabe cuál es.
 - Pedir al negocio 6–10 fotos de producto con el móvil, de frente, con luz de ventana y fondo liso. Recortarlas (quitar fondo) y exportar PNG/WebP con transparencia.
 - Mientras no haya fotos: producto dibujado en SVG plano con los colores reales del sabor, nunca stock ni imágenes inventadas con IA presentadas como reales.
 

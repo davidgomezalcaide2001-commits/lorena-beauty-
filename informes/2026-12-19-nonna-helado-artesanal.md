@@ -53,3 +53,8 @@ Buenas, Enrique! 😊 ¿Pudiste leerme? Es solo un momentito.
 
 ## En persona
 Ir una tarde entre semana. Con tacto con lo del incendio: felicitar por la reapertura, sin insistir.
+
+
+## Fotos reales y datos de su web (actualizado 19 dic)
+Hero con su tarrina y su granizado recortados de sus fotos y bolas de helado reales (texturas de sus vitrinas) cayendo; cucurucho real con bolas apiladas en scroll; sección «Las recetas de Enrique» con su foto; mosaico con tienda, conos, mostrador y bandeja. Datos nuevos de su web: leche fresca de una vaquería de Antequera, recetas diarias de Enrique (formado con maestros italianos tras 26 años de directivo), abierto de 13:00 a 02:00 en el Rincón.
+Fotos: de su web oficial, con crédito en el pie de la propuesta.

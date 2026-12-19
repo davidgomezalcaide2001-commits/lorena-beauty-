@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Panadería Salvador · Pan artesano en la Avenida del Mediterráneo, Rincón de la Victoria</title>
 <meta name="description" content="Panadería Salvador, Av. del Mediterráneo 5, Rincón de la Victoria: pan artesano, pastelería y bollería. Encarga tu pan por WhatsApp en el 647 79 92 21.">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Bakery", "name": "Panadería Salvador", "telephone": "+34647799221", "address": {"@type": "PostalAddress", "streetAddress": "Av. del Mediterráneo, 5", "addressLocality": "Rincón de la Victoria", "addressRegion": "Málaga", "postalCode": "29730", "addressCountry": "ES"}, "url": "https://panaderia-salvador.vercel.app"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Bakery", "name": "Panadería Salvador", "telephone": "+34952401979", "address": {"@type": "PostalAddress", "streetAddress": "Av. del Mediterráneo, 5", "addressLocality": "Rincón de la Victoria", "addressRegion": "Málaga", "postalCode": "29730", "addressCountry": "ES"}, "openingHours": "Mo-Su 07:00-21:30", "url": "https://panaderia-salvador.vercel.app"}</script>
 <meta name="theme-color" content="#2a1d15">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a1d15'/%3E%3Cellipse cx='32' cy='36' rx='22' ry='13' fill='%23c0773a'/%3E%3Cpath d='M20 32l6-6M30 32l6-6M40 32l6-6' stroke='%23efe2c8' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -126,6 +126,24 @@ body{background:var(--harina);color:var(--horno);font:400 17px/1.6 var(--sans)}
 footer{background:var(--horno);color:var(--harina)}
 .mbar{background:rgba(42,29,21,.92)}.mbar a{color:var(--harina)}.mbar a:first-child{background:var(--corteza)}
 
+.hero{background:#2a1d15;color:#fff}.hero .hbg{position:absolute;inset:0;margin:0}.hero .hbg img{width:100%;height:100%;object-fit:cover;animation:kb 2.4s var(--ease) both}
+.hero .hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,20,14,.85),rgba(30,20,14,.5) 55%,rgba(30,20,14,.15)),linear-gradient(0deg,rgba(30,20,14,.5),transparent 40%)}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero .kick{color:var(--trigo)}.hero h1 em{color:#e9a56a}.hero .btn--b{background:var(--harina);color:var(--horno)}.hero .btn--l{color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)}
+.oven .dph{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1s var(--ease)}.oven .dph.on{opacity:1}
+.oven .dph img{width:100%;height:100%;object-fit:cover}
+.oven .dph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,20,14,.7),rgba(30,20,14,.1) 50%,rgba(30,20,14,.45))}
+.oven .stick{place-items:stretch}.oven .cap{z-index:3}.oven .dots{position:absolute;z-index:3;left:50%;bottom:40px;transform:translateX(-50%);display:flex;gap:10px;list-style:none;margin:0;padding:0}
+.oven .dots li{width:34px;height:3px;background:rgba(255,255,255,.4);border-radius:2px}.oven .dots li.on{background:#fff}
+.strip{margin:30px 0 0;background:#fff;border-radius:6px;overflow:hidden}.strip img{width:100%;display:block}
+.ph{margin:0;border-radius:6px;overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.hist{background:#e4d3b2}.hgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,80px);align-items:center}
+.hist .old{margin:24px 0 10px;max-width:440px}.hist .old img{width:100%;display:block;mix-blend-mode:multiply}.hist small{font-size:13px;opacity:.6}
+.team{padding:0}.team figure{margin:0;position:relative}.team img{width:100%;height:min(80vh,720px);object-fit:cover;display:block}
+.team figcaption{position:absolute;left:var(--pad);bottom:24px;color:#fff;font-size:14px;background:rgba(30,20,14,.6);padding:8px 14px;border-radius:99px}
+@media (max-width:820px){.hgrid{grid-template-columns:1fr}.hero{align-content:end;padding-bottom:140px}.hero .hbg::after{background:linear-gradient(0deg,rgba(30,20,14,.88),rgba(30,20,14,.45) 65%,rgba(30,20,14,.3))}.team img{height:60vh}.team figcaption{right:var(--pad);border-radius:12px}}
+@media (prefers-reduced-motion:reduce){.hero .hbg img{animation:none}}
+
 </style>
 </head>
 <body>
@@ -133,50 +151,65 @@ footer{background:var(--horno);color:var(--harina)}
 <div class="proposal">Propuesta de Marejada Estudio</div>
 <header class="nav" data-nav>
   <b>Salvador</b>
-  <nav aria-label="Secciones"><a href="#obrador">Obrador</a><a href="#mostrador">Mostrador</a><a href="#visita">Dónde estamos</a></nav>
+  <nav aria-label="Secciones"><a href="#obrador">Obrador</a><a href="#historia">1905</a><a href="#mostrador">Mostrador</a><a href="#visita">Dónde estamos</a></nav>
   <a class="btn btn--b" href="#encargo">Encargar <i aria-hidden="true">↗</i></a>
 </header>
 
 <main>
 <div class="hero">
-  <div class="flour" aria-hidden="true"></div>
+  <figure class="hbg" aria-hidden="true"><img src="img/croissants.webp" alt="" width="1600" height="1067" fetchpriority="high"></figure>
   <div class="hin">
-    <p class="kick" data-reveal>Av. del Mediterráneo · Rincón de la Victoria</p>
+    <p class="kick" data-reveal>Horno de leña · Desde 1905</p>
     <h1 data-split>Pan de <em>verdad,</em> cada mañana.</h1>
-    <p class="lead" data-reveal data-delay="160">Pan artesano, pastelería y bollería en la Avenida del Mediterráneo. Pide que te guarden el pan por WhatsApp y pasa a recogerlo.</p>
+    <p class="lead" data-reveal data-delay="160">Pan, bollería y pastelería de Salvador en la Avenida del Mediterráneo, abierto todos los días de 07:00 a 21:30. Pide que te lo guarden y pasa a recogerlo.</p>
     <div class="ctas" data-reveal data-delay="240">
       <a class="btn btn--b" href="#encargo">Encargar pan <i aria-hidden="true">↗</i></a>
-      <a class="btn btn--l" href="#mostrador">Ver el mostrador</a>
+      <a class="btn btn--l" href="#historia">Desde 1905</a>
     </div>
   </div>
-  <svg class="loaf" viewBox="0 0 520 300" aria-hidden="true"><ellipse cx="260" cy="170" rx="230" ry="110" fill="#c0773a"/><ellipse cx="260" cy="150" rx="200" ry="80" fill="#d08a4a"/><g stroke="#efe2c8" stroke-width="10" stroke-linecap="round" opacity=".9"><path d="M140 170l50-60"/><path d="M220 170l50-60"/><path d="M300 170l50-60"/></g></svg>
 </div>
 
 <div class="oven" id="obrador" aria-label="Del obrador al mostrador">
   <div class="stick">
-    <div class="heat" id="heat"></div>
-    <div class="cap" aria-live="polite"><small data-sub>1 · Amasar</small><p data-cap>Harina, agua, sal y tiempo</p></div>
-    <svg class="bread" viewBox="0 0 520 320" aria-hidden="true">
-      <ellipse cx="260" cy="300" rx="240" ry="14" fill="rgba(0,0,0,.35)"/>
-      <g id="dough"><ellipse id="crust" cx="260" cy="200" rx="220" ry="100" fill="#efe2c8"/>
-      <g id="cuts" stroke="#fff6e4" stroke-width="10" stroke-linecap="round" opacity="0"><path d="M140 200l50-60"/><path d="M220 200l50-60"/><path d="M300 200l50-60"/></g></g>
-    </svg>
+    <figure class="dph on"><img src="img/croissants.webp" alt="Bandejas de croissants recién horneados en el obrador de Salvador" width="1600" height="1067" loading="lazy"></figure>
+    <figure class="dph"><img src="img/dulces.webp" alt="Dependienta de Salvador colocando una bandeja de dulces en el mostrador" width="1024" height="683" loading="lazy"></figure>
+    <figure class="dph"><img src="img/mostrador.webp" alt="Dependienta de Salvador atendiendo junto a los panes" width="1024" height="683" loading="lazy"></figure>
+    <div class="cap" aria-live="polite"><small data-sub>1 · El obrador</small><p data-cap>Se hornea en Benajarafe</p></div>
+    <ol class="dots" aria-hidden="true"><li class="on"></li><li></li><li></li></ol>
   </div>
 </div>
 
 <section id="mostrador">
   <div class="wrap">
     <h2 class="h2" data-split>En el <em>mostrador</em></h2>
+    <figure class="strip" data-reveal><img src="img/bolleria.webp" alt="Bollería y dulces de Salvador: napolitanas, donuts y trenzas" width="1600" height="708" loading="lazy"></figure>
     <div class="cols">
-      <div data-reveal><span class="n">01</span><h3>Pan artesano</h3><p>Lo que da nombre a la casa.</p><p class="p">[PENDIENTE: tipos de pan y hornadas]</p></div>
-      <div data-reveal data-delay="80"><span class="n">02</span><h3>Pastelería</h3><p>Dulces del obrador para el café o para la mesa del domingo.</p><p class="p">[PENDIENTE: piezas de la casa]</p></div>
-      <div data-reveal data-delay="160"><span class="n">03</span><h3>Bollería</h3><p>Para el desayuno, recién hecha.</p><p class="p">[PENDIENTE: bollería del día]</p></div>
+      <div data-reveal><span class="n">01</span><h3>Pan</h3><p>El oficio de la casa, con horno de leña.</p><p class="p">[PENDIENTE: tipos de pan y hornadas]</p></div>
+      <div data-reveal data-delay="80"><span class="n">02</span><h3>Bollería</h3><p>Croissants, napolitanas y trenzas para el desayuno.</p><p class="p">[PENDIENTE: bollería del día]</p></div>
+      <div data-reveal data-delay="160"><span class="n">03</span><h3>Pastelería</h3><p>Dulces del obrador para el café o la mesa del domingo.</p><p class="p">[PENDIENTE: piezas de la casa]</p></div>
     </div>
     <div class="today" data-reveal>
       <small>Hoy del obrador</small>
       <p>[PENDIENTE: el pan o dulce del día, que se cambia en un minuto]</p>
     </div>
   </div>
+</section>
+
+<section class="hist" id="historia">
+  <div class="wrap hgrid">
+    <figure class="ph" data-reveal><img src="img/historia.webp" alt="Foto antigua del reparto de pan de Salvador en moto" width="650" height="711" loading="lazy"></figure>
+    <div>
+      <p class="kick">Desde 1905</p>
+      <h2 class="h2" data-split>Empezó <em>la abuela Mariana</em></h2>
+      <p data-reveal>En 1905 la abuela Mariana encendió el horno de leña. Más de un siglo después, la familia sigue horneando en su obrador de Benajarafe y reparte el pan a sus tiendas de la costa, entre ellas esta del paseo del Rincón.</p>
+      <figure class="old" data-reveal><img src="img/banner.webp" alt="Fotos antiguas de la familia Salvador" width="1600" height="708" loading="lazy"></figure>
+      <small data-reveal>Fuente: panaderiasalvador.com</small>
+    </div>
+  </div>
+</section>
+
+<section class="team">
+  <figure data-reveal><img src="img/equipo.webp" alt="Equipo de dependientas de Panadería Salvador" width="1024" height="683" loading="lazy"><figcaption>El equipo de Salvador. [PENDIENTE: confirmar que son de la tienda del Rincón.]</figcaption></figure>
 </section>
 
 <section class="quote">
@@ -197,9 +230,9 @@ footer{background:var(--horno);color:var(--harina)}
     </p>
     <div class="ctas">
       <a class="btn btn--m" id="e-go" href="https://wa.me/34647799221" target="_blank" rel="noopener">Enviar por WhatsApp <i aria-hidden="true">↗</i></a>
-      <a class="btn btn--l" href="tel:+34647799221">Llamar al 647 79 92 21</a>
+      <a class="btn btn--l" href="tel:+34952401979">Llamar a la tienda</a>
     </div>
-    <small>Es una solicitud: la panadería te confirma el encargo. [PENDIENTE: confirmar que guardan pan por encargo.]</small>
+    <small>Es una solicitud: la panadería te confirma el encargo. [PENDIENTE: confirmar el WhatsApp de la tienda; los encargos también se hacen en el 952 51 30 78.]</small>
   </div>
 </section>
 
@@ -207,9 +240,9 @@ footer{background:var(--horno);color:var(--harina)}
   <div class="wrap">
     <h2 class="h2" data-split>Junto <em>al paseo</em></h2>
     <div class="vgrid">
-      <div data-reveal><h3>Dónde</h3><p>Av. del Mediterráneo, 5</p><p>29730 Rincón de la Victoria</p></div>
-      <div data-reveal data-delay="80"><h3>Cuándo</h3><p>[PENDIENTE: horario de apertura]</p></div>
-      <div data-reveal data-delay="160"><h3>Contacto</h3><p><a href="https://wa.me/34647799221">WhatsApp 647 79 92 21</a></p><p><a href="tel:+34952515005">952 51 50 05</a></p></div>
+      <div data-reveal><h3>Dónde</h3><p>Av. del Mediterráneo, 5</p><p>Edif. Las Conchas, local 5</p><p>29730 Rincón de la Victoria</p></div>
+      <div data-reveal data-delay="80"><h3>Cuándo</h3><p>Todos los días</p><p>De 07:00 a 21:30</p></div>
+      <div data-reveal data-delay="160"><h3>Contacto</h3><p><a href="https://wa.me/34647799221">WhatsApp 647 79 92 21</a></p><p><a href="tel:+34952401979">Tienda: 952 40 19 79</a></p><p style="font-size:14px;opacity:.7"><a href="tel:+34952513078">Encargos: 952 51 30 78</a> (08:00 a 18:00)</p></div>
     </div>
     <div class="ctas" style="margin-top:40px">
       <a class="btn btn--b" href="#encargo">Encargar pan <i aria-hidden="true">↗</i></a>
@@ -225,8 +258,8 @@ footer{background:var(--horno);color:var(--harina)}
   </div>
 </div>
 </main>
-<footer><div class="wrap"><span>Panadería Salvador · Rincón de la Victoria</span><span>Propuesta de Marejada Estudio</span></div></footer>
-<nav class="mbar" aria-label="Acciones rápidas"><a href="#encargo">Encargar</a><a href="tel:+34647799221">Llamar</a><a href="https://www.google.com/maps/search/?api=1&query=Panader%C3%ADa%20Salvador%20Av.%20del%20Mediterr%C3%A1neo%205%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Llegar</a></nav>
+<footer><div class="wrap"><span>Panadería Salvador · Rincón de la Victoria · Fotos: Panadería Salvador</span><span>Propuesta de Marejada Estudio</span></div></footer>
+<nav class="mbar" aria-label="Acciones rápidas"><a href="#encargo">Encargar</a><a href="tel:+34952401979">Llamar</a><a href="https://www.google.com/maps/search/?api=1&query=Panader%C3%ADa%20Salvador%20Av.%20del%20Mediterr%C3%A1neo%205%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Llegar</a></nav>
 
 <script>
 (() => {
@@ -262,24 +295,15 @@ footer{background:var(--horno);color:var(--harina)}
 <script>
 (() => {
   const s = document.getElementById('obrador'); if (!s) return;
-  const dough = document.getElementById('dough'), crust = document.getElementById('crust'), cuts = document.getElementById('cuts'), heat = document.getElementById('heat');
+  const ph = [...s.querySelectorAll('.dph')], dots = [...s.querySelectorAll('.dots li')];
   const cap = s.querySelector('[data-cap]'), sub = s.querySelector('[data-sub]');
-  const steps = [['Harina, agua, sal y tiempo', '1 · Amasar'], ['La masa sube despacio', '2 · Fermentar'], ['Corteza que cruje', '3 · Al horno']];
-  const A = [239, 226, 200], B = [192, 119, 58], C = [150, 80, 32];
-  const mix = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * t));
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let st = -1;
+  const steps = [['Se hornea en Benajarafe', '1 · El obrador'], ['Llega a la tienda cada mañana', '2 · El reparto'], ['Y aquí, de 07:00 a 21:30', '3 · El mostrador']];
+  let st = 0;
   const run = () => {
     const r = s.getBoundingClientRect();
-    const p = reduce ? 1 : Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));
-    const rise = Math.min(1, p / .6);
-    dough.setAttribute('transform', `translate(260 300) scale(${.72 + rise * .28} ${.5 + rise * .5}) translate(-260 -300)`);
-    const bake = Math.max(0, (p - .6) / .4);
-    crust.setAttribute('fill', `rgb(${bake < .5 ? mix(A, B, bake * 2) : mix(B, C, (bake - .5) * 2)})`);
-    cuts.setAttribute('opacity', Math.min(1, Math.max(0, (p - .5) * 5)));
-    heat.style.opacity = bake;
-    const n = p < .3 ? 0 : p < .6 ? 1 : 2;
-    if (n !== st) { st = n; cap.textContent = steps[n][0]; sub.textContent = steps[n][1]; }
+    const p = Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));
+    const n = p < .34 ? 0 : p < .68 ? 1 : 2;
+    if (n !== st) { st = n; cap.textContent = steps[n][0]; sub.textContent = steps[n][1]; ph.forEach((x, i) => x.classList.toggle('on', i === n)); dots.forEach((x, i) => x.classList.toggle('on', i === n)); }
   };
   let t = false; addEventListener('scroll', () => { if (!t) { t = true; requestAnimationFrame(() => { run(); t = false; }); } }, { passive: true });
   run();
@@ -317,7 +341,7 @@ footer{background:var(--horno);color:var(--harina)}
 
 </script>
 <!-- chat:inicio -->
-<script>window.MAREJADA_CHAT={"nombre": "Panadería Salvador", "direccion": "Av. del Mediterráneo, 5, Rincón de la Victoria", "maps": "https://www.google.com/maps/search/?api=1&query=Panadería%20Salvador%20Rincón%20de%20la%20Victoria", "wa": "34647799221", "tel": "647 79 92 21", "corto": "Panadería Salvador", "tipo": "cafeteria", "color": {"accent": "#a85a28", "ink": "#2a1d15", "paper": "#efe2c8"}, "servicios": [["Pan artesano", ""], ["Pastelería", ""], ["Bollería", ""]]};</script>
+<script>window.MAREJADA_CHAT={"nombre": "Panadería Salvador", "direccion": "Av. del Mediterráneo, 5, Rincón de la Victoria", "maps": "https://www.google.com/maps/search/?api=1&query=Panadería%20Salvador%20Rincón%20de%20la%20Victoria", "wa": "34647799221", "tel": "952 40 19 79", "corto": "Panadería Salvador", "tipo": "cafeteria", "color": {"accent": "#a85a28", "ink": "#2a1d15", "paper": "#efe2c8"}, "servicios": [["Pan artesano", ""], ["Pastelería", ""], ["Bollería", ""]]};</script>
 <script src="chat.js" defer></script>
 <!-- chat:fin -->
 </body>
