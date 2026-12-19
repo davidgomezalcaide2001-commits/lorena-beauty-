@@ -21,7 +21,7 @@ Young Serif + Hanken Grotesk; arena #f3e6d3, noche #24324a, sol #f08a4b, coral #
 Plan de 50 €/mes: asistente 24 h por WhatsApp, web y ficha de Google.
 
 ## Web
-https://alma-playa.vercel.app (sin fotos: huecos marcados; datos que faltan en [PENDIENTE]). Vídeo: https://alma-playa.vercel.app/video.mp4
+https://alma-playa-torre.vercel.app (sin fotos: huecos marcados; datos que faltan en [PENDIENTE]). Vídeo: https://alma-playa-torre.vercel.app/video.mp4
 
 ## Mensaje (método «como si entraras al bar»)
 **1. Primer mensaje:**
@@ -33,9 +33,9 @@ Encantado! 😊 Te cuento rápido: estoy ayudando a negocios de la zona con los 
 He preparado una cosa con el nombre de Alma Playa para que la veas. ¿Te la paso y le echas un ojo cuando tengas un rato? Sin ningún compromiso 🙂
 
 — Si te dice que sí, mándale:
-Mira, aquí lo tienes 👉 https://alma-playa.vercel.app
+Mira, aquí lo tienes 👉 https://alma-playa-torre.vercel.app
 
-Y en vídeo, que se ve en un minuto 👉 https://alma-playa.vercel.app/video.mp4
+Y en vídeo, que se ve en un minuto 👉 https://alma-playa-torre.vercel.app/video.mp4
 
 Prueba a pedir una mesa como si fueras un cliente y ya me dices qué te parece 🙂
 
