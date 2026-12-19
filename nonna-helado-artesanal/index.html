@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- rediseno -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Nonna Helado Artesanal · Heladería en el paseo de Rincón de la Victoria desde 2013</title>
+<meta name="description" content="Nonna, helado artesanal nacido en 2013 en un pequeño obrador de Rincón de la Victoria. Av. del Mediterráneo 114. Sabores como vino de Málaga virgen, torta de algarrobo o tarta de la nonna. Encargos por WhatsApp.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "IceCreamShop", "name": "Nonna Helado Artesanal", "telephone": "+34639183917", "foundingDate": "2013", "address": {"@type": "PostalAddress", "streetAddress": "Av. del Mediterráneo, 114", "addressLocality": "Rincón de la Victoria", "addressRegion": "Málaga", "postalCode": "29730", "addressCountry": "ES"}, "url": "https://nonna-helado-artesanal.vercel.app"}</script>
+<meta name="theme-color" content="#3b2418">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b2418'/%3E%3Cpath d='M22 30h20L32 56z' fill='%23d9a35b'/%3E%3Ccircle cx='32' cy='24' r='11' fill='%23f4ead8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* base común de los rediseños (Marejada) */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.ph{position:relative;overflow:hidden;margin:0}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ej{position:absolute;right:10px;bottom:10px;z-index:2;font:600 9px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.42);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:6px 8px;border-radius:99px;pointer-events:none}
+.proposal{position:fixed;left:12px;bottom:12px;z-index:80;font:600 10px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:99px;background:rgba(255,255,255,.86);color:#222;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 12px rgba(0,0,0,.12)}
+.mbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:70;display:none;grid-template-columns:1.4fr 1fr 1fr;gap:6px;padding:6px;border-radius:18px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.mbar a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:13px;text-decoration:none;font-weight:600;font-size:14px}
+@media (max-width:820px){.mbar{display:grid}.proposal{display:none}body{padding-bottom:76px}}
+[data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+[data-reveal].in{opacity:1;transform:none}
+[data-reveal="clip"]{opacity:1;transform:none;clip-path:inset(0 0 100% 0);transition:clip-path 1.3s cubic-bezier(.7,0,.2,1)}
+[data-reveal="clip"].in{clip-path:inset(0 0 0 0)}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,currentColor 14%,transparent)}
+.hours li.today{font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}[data-reveal]{opacity:1;transform:none;clip-path:none}}
+.btn{white-space:nowrap;max-width:100%}
+@media (max-width:400px){.btn{padding-left:20px!important;padding-right:20px!important}}
+h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
+
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:24px;padding:8px 8px 8px 22px;border-radius:99px;background:var(--navbg);color:var(--navfg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px var(--line),0 14px 30px -20px rgba(0,0,0,.45);transition:transform .6s var(--ease);white-space:nowrap}
+.nav.is-hidden{transform:translate(-50%,-140%)}
+.nav nav{display:flex;gap:20px;font-size:14px;font-weight:500}
+.nav nav a{text-decoration:none;opacity:.7}.nav nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 18px 15px 26px;border-radius:99px;font:600 15px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform .5s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-style:normal;transition:transform .5s var(--ease)}
+.btn:hover i{transform:translate(2px,-2px) scale(1.06)}
+.btn--l{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px currentColor;padding:15px 26px}
+.nav .btn{padding:11px 12px 11px 18px;font-size:14px}.nav .btn i{width:24px;height:24px}
+@media (max-width:820px){.nav nav{display:none}.nav{gap:14px}}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+section{padding:clamp(90px,12vw,150px) 0}
+.intro{max-width:36em;opacity:.75;margin:0 0 50px}
+.note{font-size:14px;opacity:.7}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.vgrid h3{font:600 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;margin:0 0 14px;color:var(--acc)}
+.vgrid p{margin:0 0 6px;font-size:18px}
+@media (max-width:820px){.vgrid{grid-template-columns:1fr;gap:28px}}
+footer{font-size:13px;padding:24px 0 30px;opacity:.8}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.sent{font-size:clamp(24px,3vw,42px);line-height:1.5;max-width:20em;margin:0 0 34px}
+.sent select,.sent input{font:inherit;color:var(--acc);background:transparent;border:0;border-bottom:2px solid var(--acc);padding:0 4px;border-radius:0;field-sizing:content;min-width:2ch;max-width:100%}
+.sent input{width:7em}
+
+/* capa cinematográfica */
+.pre{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:var(--pre-bg,#111);color:var(--pre-fg,#fff);transition:transform 1s cubic-bezier(.76,0,.24,1)}
+.pre b{font:inherit;font-family:var(--disp);font-size:clamp(34px,6vw,72px);letter-spacing:-.01em;overflow:hidden;display:block}
+.pre b span{display:inline-block;transform:translateY(105%);animation:preUp .8s cubic-bezier(.32,.72,0,1) .1s forwards}
+.pre i{position:absolute;left:50%;bottom:22%;width:min(220px,40vw);height:2px;transform:translateX(-50%);background:rgba(255,255,255,.18);overflow:hidden}
+.pre i::after{content:"";position:absolute;inset:0;background:var(--pre-acc,#fff);transform-origin:left;transform:scaleX(0);animation:preBar 1s cubic-bezier(.32,.72,0,1) .2s forwards}
+.pre.out{transform:translateY(-101%)}
+@keyframes preUp{to{transform:none}}@keyframes preBar{to{transform:scaleX(1)}}
+.grain{position:fixed;inset:-50%;z-index:150;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr 1.2s steps(4) infinite}
+@keyframes gr{25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-1%,3%)}}
+.wm{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em;margin-bottom:-.06em}
+.wm>span{display:inline-block;transform:translateY(108%);filter:blur(6px);opacity:0;transition:transform 1s cubic-bezier(.32,.72,0,1),filter 1s,opacity .6s}
+.split-in .wm>span{transform:none;filter:none;opacity:1}
+@media (prefers-reduced-motion:reduce){.pre{display:none}.grain{animation:none}.wm>span{transform:none;filter:none;opacity:1;transition:none}}
+
+:root{--crema:#f4ead8;--cacao:#3b2418;--pist:#9db56b;--fresa:#d9435e;--barq:#d9a35b;--acc:#d9435e;--line:rgba(59,36,24,.16);--navbg:rgba(244,234,216,.86);--navfg:#3b2418;--disp:'Bagel Fat One',Georgia,serif;--sans:'Figtree',system-ui,sans-serif;--pad:clamp(18px,4.5vw,64px);--ease:cubic-bezier(.32,.72,0,1);--pre-bg:#3b2418;--pre-fg:#f4ead8;--pre-acc:#d9435e}
+body{background:var(--crema);color:var(--cacao);font:400 17px/1.6 var(--sans)}
+.nav b{font:400 22px/1 var(--disp);color:var(--fresa)}
+.btn--b{background:var(--fresa);color:#fff}.btn--b i{background:rgba(255,255,255,.22)}
+.btn--m{background:var(--cacao);color:var(--crema)}.btn--m i{background:var(--pist);color:var(--cacao)}
+.hero{position:relative;min-height:100svh;display:grid;align-content:center;padding:150px var(--pad) 80px;overflow:hidden}
+.drips{position:absolute;top:0;left:0;right:0;height:120px}.drips svg{width:100%;height:100%;display:block}
+.hin{position:relative;z-index:2;max-width:1240px;width:100%;margin:0 auto}
+.kick{font:700 12px/1.4 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--fresa);margin:0 0 18px}
+.hero h1{font:400 clamp(58px,10.5vw,170px)/.92 var(--disp);margin:0;letter-spacing:-.01em;max-width:9.5em}
+.hero h1 em{font-style:normal;color:var(--fresa)}
+.lead{max-width:30em;font-size:clamp(17px,1.4vw,20px);margin:28px 0}
+.hero .cone{position:absolute;right:6vw;bottom:4vh;width:min(26vw,320px);z-index:1;transform:rotate(8deg)}
+@media (max-width:820px){.hero .cone{width:52vw;right:-12vw;bottom:-4vh;opacity:.28}}
+.scoop{position:relative;height:280vh;background:var(--cacao);color:var(--crema);transition:background .8s}
+.scoop .stick{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
+.scoop .cc{width:min(56vw,300px);margin-top:16vh}
+.scoop .b{transition:transform .9s var(--ease),opacity .6s}
+.scoop .b.off{transform:translateY(-110vh);opacity:0}
+.scoop .cap{position:absolute;top:clamp(90px,13vh,140px);left:0;right:0;text-align:center;padding:0 var(--pad)}
+.scoop .cap p{margin:0;font:400 clamp(34px,5.4vw,78px)/1 var(--disp)}
+.scoop .cap small{display:block;margin-top:14px;font:700 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--barq)}
+.h2{font:400 clamp(42px,6.4vw,96px)/.95 var(--disp);margin:0 0 24px}
+.h2 em{font-style:normal;color:var(--fresa)}
+.flav{list-style:none;margin:40px 0 30px;padding:0}
+.flav li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.flav li span{font:400 clamp(26px,3.6vw,52px)/1.05 var(--disp)}
+.flav li:nth-child(3n+1) span{color:var(--fresa)}.flav li:nth-child(3n+2) span{color:#6f8a3c}
+.flav li small{font-size:13px;opacity:.7;white-space:nowrap}
+.tag{display:inline-block;background:var(--pist);color:var(--cacao);border-radius:99px;padding:5px 12px;font-weight:700;font-size:12px;letter-spacing:.06em}
+@media (max-width:700px){.flav li{flex-direction:column;gap:6px}.flav li small{white-space:normal}}
+.story{background:var(--pist);color:var(--cacao)}
+.story .h2 em{color:var(--crema)}
+.sgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:50px;align-items:end}
+.sgrid p{font-size:clamp(18px,1.6vw,22px);margin:0 0 16px}
+.sgrid small{font-size:12px;opacity:.7}
+@media (max-width:820px){.sgrid{grid-template-columns:1fr;gap:10px}}
+.enc{background:var(--fresa);color:#fff;--acc:#3b2418}
+.enc .h2 em{color:var(--cacao)}
+.enc small{display:block;margin-top:18px;opacity:.9;font-size:14px}
+.end{background:var(--cacao);color:var(--crema);text-align:center;padding:clamp(100px,14vw,180px) 0}
+.end .ctas{justify-content:center}.end .h2 em{color:var(--pist)}
+footer{background:var(--cacao);color:var(--crema)}
+.mbar{background:rgba(59,36,24,.92)}.mbar a{color:var(--crema)}.mbar a:first-child{background:var(--fresa)}
+
+</style>
+</head>
+<body>
+<div class="pre" aria-hidden="true"><b><span>Nonna</span></b><i></i></div><div class="grain" aria-hidden="true"></div>
+<div class="proposal">Propuesta de Marejada Estudio</div>
+<header class="nav" data-nav>
+  <b>Nonna</b>
+  <nav aria-label="Secciones"><a href="#sabores">Sabores</a><a href="#encargo">Encargos</a><a href="#visita">Dónde estamos</a></nav>
+  <a class="btn btn--b" href="#encargo">Encargar <i aria-hidden="true">↗</i></a>
+</header>
+
+<main>
+<div class="hero">
+  <div class="drips" aria-hidden="true"><svg viewBox="0 0 1440 140" preserveAspectRatio="none"><path d="M0 0h1440v60c-40 0-50 70-90 70s-40-50-80-50-30 30-70 30-50-60-100-60-40 80-90 80-40-40-80-40-40 30-80 30-50-50-100-50-40 70-90 70-40-60-80-60-30 20-70 20-60-40-100-40-40 60-80 60-40-30-80-30-50 40-90 40S40 60 0 60z" fill="#3b2418"/></svg></div>
+  <div class="hin">
+    <p class="kick" data-reveal>Rincón de la Victoria · desde 2013</p>
+    <h1 data-split>Helado de <em>la nonna.</em></h1>
+    <p class="lead" data-reveal data-delay="160">Nació en 2013 en un pequeño obrador del Rincón y sigue haciéndose allí. Sabores que cambian, muchos veganos, y alguno que solo encuentras aquí: vino de Málaga virgen o torta de algarrobo.</p>
+    <div class="ctas" data-reveal data-delay="240">
+      <a class="btn btn--b" href="#sabores">Ver los sabores <i aria-hidden="true">↗</i></a>
+      <a class="btn btn--l" href="#encargo">Encargar para llevar</a>
+    </div>
+  </div>
+  <svg class="cone" viewBox="0 0 300 460" aria-hidden="true">
+    <circle cx="150" cy="120" r="78" fill="#9db56b"/><circle cx="110" cy="190" r="70" fill="#d9435e"/><circle cx="192" cy="192" r="70" fill="#6b4a2f"/>
+    <path d="M70 230h160L150 450z" fill="#d9a35b"/><path d="M90 250l100 120M130 240l70 90M80 280l80 100M210 250l-100 140M170 240l-70 110" stroke="#b07a3a" stroke-width="5"/>
+  </svg>
+</div>
+
+<div class="scoop" id="cucurucho" aria-label="Se monta un cucurucho de tres sabores">
+  <div class="stick">
+    <div class="cap" aria-live="polite"><p data-cap>Vino de Málaga virgen</p><small data-sub>Bola 1 de 3</small></div>
+    <svg class="cc" viewBox="0 0 300 520" aria-hidden="true">
+      <g class="b" id="b3"><circle cx="150" cy="110" r="74" fill="#efe1c2"/><circle cx="125" cy="90" r="9" fill="#c9a36a"/><circle cx="175" cy="120" r="7" fill="#c9a36a"/></g>
+      <g class="b" id="b2"><circle cx="150" cy="190" r="80" fill="#6b4a2f"/></g>
+      <g class="b" id="b1"><circle cx="150" cy="270" r="84" fill="#7d2440"/></g>
+      <path d="M62 300h176L150 510z" fill="#d9a35b"/><path d="M84 320l110 130M128 310l80 100M74 352l90 112M216 320l-110 150M176 310l-80 120" stroke="#b07a3a" stroke-width="5"/>
+    </svg>
+  </div>
+</div>
+
+<section id="sabores">
+  <div class="wrap">
+    <h2 class="h2" data-split>Sabores que <em>se nombran</em></h2>
+    <p class="intro" data-reveal>Los que más salen en guías y opiniones. Los sabores rotan: lo que hay hoy, en el mostrador.</p>
+    <ul class="flav">
+      <li data-reveal><span>Vino de Málaga virgen</span><small>Recomendado en guía</small></li>
+      <li data-reveal><span>Torta de algarrobo</span><small>Recomendado en guía</small></li>
+      <li data-reveal><span>Tarta de la nonna</span><small>Recomendado en guía</small></li>
+      <li data-reveal><span>Cacahuete con sal</span><small>Lo citan los clientes</small></li>
+      <li data-reveal><span>Chocolate vegano</span><small><b class="tag">Vegano</b></small></li>
+      <li data-reveal><span>Pistacho · Mascarpone · Stracciatella · Mandarina</span><small>Citados en opiniones</small></li>
+    </ul>
+    <p class="note">Según una opinión, cerca de la mitad de los sabores son veganos: pregunta en el mostrador. [PENDIENTE: lista de hoy, alérgenos y precios por bola y por kilo.]</p>
+  </div>
+</section>
+
+<section class="story">
+  <div class="wrap sgrid">
+    <h2 class="h2" data-split>Un obrador <em>pequeño</em></h2>
+    <div>
+      <p data-reveal>Nonna es una heladería familiar. Empezó en 2013 en un obrador pequeño en Rincón de la Victoria y hoy tiene heladerías en el Rincón, en Málaga y en Torre del Mar.</p>
+      <p data-reveal data-delay="80">Además del mostrador, sirve helado a hoteles y restaurantes.</p>
+      <small data-reveal>Fuente: El Español de Málaga (2026)</small>
+    </div>
+  </div>
+</section>
+
+<section class="enc" id="encargo">
+  <div class="wrap">
+    <h2 class="h2" data-split>Tu encargo, <em>en una frase</em></h2>
+    <p class="sent" data-reveal>
+      Quiero <select id="e-cant" aria-label="Cantidad"><option>½ kilo</option><option selected>1 kilo</option><option>2 kilos</option><option>una tarrina grande</option></select>
+      de <select id="e-sab" aria-label="Sabor"><option>vino de Málaga</option><option>torta de algarrobo</option><option>tarta de la nonna</option><option>cacahuete con sal</option><option>chocolate vegano</option><option>pistacho</option><option>lo que me recomendéis</option></select>
+      para <select id="e-dia" aria-label="Día"></select>,
+      a nombre de <input id="e-nom" type="text" placeholder="tu nombre" aria-label="Nombre" autocomplete="given-name">.
+    </p>
+    <div class="ctas">
+      <a class="btn btn--m" id="e-go" href="https://wa.me/34639183917" target="_blank" rel="noopener">Enviar por WhatsApp <i aria-hidden="true">↗</i></a>
+      <a class="btn btn--l" href="tel:+34639183917">Llamar al 639 18 39 17</a>
+    </div>
+    <small>Es una solicitud: Nonna te confirma si hay ese sabor y cuándo recogerlo. [PENDIENTE: confirmar que hacen encargos.]</small>
+  </div>
+</section>
+
+<section id="visita">
+  <div class="wrap">
+    <h2 class="h2" data-split>En el <em>paseo</em></h2>
+    <div class="vgrid">
+      <div data-reveal><h3>Dónde</h3><p>Av. del Mediterráneo, 114</p><p>Entrada también por el paseo marítimo</p><p>29730 Rincón de la Victoria</p></div>
+      <div data-reveal data-delay="80"><h3>Cuándo</h3><p>Martes a jueves 14:00–23:00</p><p>Viernes a domingo 14:00–00:00</p><p>Lunes cerrado</p><p style="font-size:14px;opacity:.7">[PENDIENTE: confirmar, dato de una guía]</p></div>
+      <div data-reveal data-delay="160"><h3>Contacto</h3><p><a href="https://wa.me/34639183917">WhatsApp 639 18 39 17</a></p></div>
+    </div>
+    <div class="ctas" style="margin-top:40px">
+      <a class="btn btn--b" href="#encargo">Encargar <i aria-hidden="true">↗</i></a>
+      <a class="btn btn--l" href="https://www.google.com/maps/search/?api=1&query=Nonna%20Helado%20Artesanal%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+  </div>
+</section>
+
+<div class="end">
+  <div class="wrap">
+    <h2 class="h2" data-split>¿Una bola<br>de vino de Málaga?</h2>
+    <div class="ctas"><a class="btn btn--b" href="#visita">Ven al paseo <i aria-hidden="true">↗</i></a></div>
+  </div>
+</div>
+</main>
+<footer><div class="wrap"><span>Nonna Helado Artesanal · Rincón de la Victoria</span><span>Propuesta de Marejada Estudio</span></div></footer>
+<nav class="mbar" aria-label="Acciones rápidas"><a href="#encargo">Encargar</a><a href="tel:+34639183917">Llamar</a><a href="https://www.google.com/maps/search/?api=1&query=Nonna%20Helado%20Artesanal%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Llegar</a></nav>
+
+<script>
+(() => {
+  const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+  const HOR = null;
+  const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' })), d = now.getDay(), m = now.getHours() * 60 + now.getMinutes();
+  $$('#hours li[data-d]').forEach(li => li.classList.toggle('today', +li.dataset.d === d));
+  if (HOR) {
+    const prev = HOR[(d + 6) % 7] || [], late = prev.some(([a, b]) => b > 1440 && m < b - 1440);
+    const rs = HOR[d] || [], open = late || rs.some(([a, b]) => m >= a && m < b);
+    const hhmm = x => Math.floor((x % 1440) / 60) + ':' + String(x % 60).padStart(2, '0');
+    let txt = open ? 'Abierto ahora' : 'Cerrado ahora';
+    if (open) { const r = rs.find(([a, b]) => m >= a && m < b) || prev.find(([a, b]) => b > 1440); if (r) txt += ' · cierra a las ' + hhmm(r[1]); }
+    else { const nx = rs.find(([a]) => a > m); if (nx) txt += ' · abre a las ' + hhmm(nx[0]); }
+    $$('[data-status]').forEach(s => { s.textContent = txt; s.classList.toggle('open', open); });
+  }
+  const nav = document.querySelector('[data-nav]');
+  if (nav) { let last = 0; addEventListener('scroll', () => { const y = scrollY; nav.classList.toggle('solid', y > 40); nav.classList.toggle('is-hidden', y > last && y > 600); last = y; }, { passive: true }); }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  $$('[data-reveal]').forEach(el => { el.style.transitionDelay = (+el.dataset.delay || 0) + 'ms'; io.observe(el); });
+  document.documentElement.classList.add('ready');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const par = $$('[data-par]');
+  if (par.length) {
+    let tick = false;
+    const run = () => { par.forEach(el => { const r = el.parentNode.getBoundingClientRect(), k = +el.dataset.par || .08, lim = r.height * .06; const y = Math.max(-lim, Math.min(lim, (r.top + r.height / 2 - innerHeight / 2) * -k)); el.style.transform = `translate3d(0,${y}px,0) scale(1.14)`; }); tick = false; };
+    addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(run); } }, { passive: true }); run();
+  }
+})();
+
+
+</script>
+<script>
+(() => {
+  const s = document.getElementById('cucurucho'); if (!s) return;
+  const b = ['b1', 'b2', 'b3'].map(i => document.getElementById(i));
+  const cap = s.querySelector('[data-cap]'), sub = s.querySelector('[data-sub]');
+  const steps = [['Vino de Málaga virgen', 'Bola 1 de 3', '#3b2418'], ['Torta de algarrobo', 'Bola 2 de 3', '#5a2433'], ['Tarta de la nonna', 'Bola 3 de 3', '#2f3a1f']];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let st = -1;
+  const run = () => {
+    const r = s.getBoundingClientRect();
+    const p = reduce ? 1 : Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));
+    const n = p < .3 ? 0 : p < .62 ? 1 : 2;
+    b.forEach((g, i) => g.classList.toggle('off', i > n));
+    if (n !== st) { st = n; cap.textContent = steps[n][0]; sub.textContent = steps[n][1]; s.style.background = steps[n][2]; }
+  };
+  let t = false; addEventListener('scroll', () => { if (!t) { t = true; requestAnimationFrame(() => { run(); t = false; }); } }, { passive: true });
+  run();
+})();
+(() => {
+  const dia = document.getElementById('e-dia'); if (!dia) return;
+  const D = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+  for (let i = 0; i < 10; i++) { const d = new Date(); d.setDate(d.getDate() + i); const o = document.createElement('option'); o.textContent = i === 0 ? 'hoy' : i === 1 ? 'mañana' : `el ${D[d.getDay()]} ${d.getDate()}`; dia.append(o); }
+  const go = document.getElementById('e-go'), v = id => document.getElementById(id).value;
+  const upd = () => { const n = v('e-nom').trim(); go.href = 'https://wa.me/34639183917?text=' + encodeURIComponent(`Hola! Quería encargar ${v('e-cant')} de helado de ${v('e-sab')} para ${v('e-dia')}${n ? ', a nombre de ' + n : ''}. ¿Se puede?`); };
+  document.querySelectorAll('#encargo select,#encargo input').forEach(e => e.addEventListener('input', upd)); upd();
+})();
+
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
+  const pre = document.querySelector('.pre');
+  const out = () => { if (pre && !pre.classList.contains('out')) { pre.classList.add('out'); setTimeout(() => pre.remove(), 1100); } };
+  if (pre) { if (reduce) pre.remove(); else { setTimeout(out, 1500); addEventListener('load', () => setTimeout(out, 900)); } }
+  if (!reduce) document.querySelectorAll('[data-split]').forEach(el => {
+    const walk = n => { [...n.childNodes].forEach(c => {
+      if (c.nodeType === 3) { const f = document.createDocumentFragment(); c.textContent.split(/(\s+)/).forEach(p => { if (!p) return; if (!p.trim()) { f.append(p); return; } const m = document.createElement('span'); m.className = 'wm'; const w = document.createElement('span'); w.textContent = p; m.append(w); f.append(m); }); c.replaceWith(f); }
+      else if (c.nodeType === 1 && c.tagName !== 'BR' && !c.classList.contains('wm')) walk(c);
+    }); };
+    el.setAttribute('aria-label', el.textContent.replace(/\s+/g, ' ').trim()); walk(el);
+    el.querySelectorAll('.wm>span').forEach((s, i) => s.style.transitionDelay = (i * 55) + 'ms');
+    const go = () => el.classList.add('split-in');
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { setTimeout(go, el.closest('.hero') ? 1300 : 0); io.disconnect(); } }), { rootMargin: '0px 0px -12% 0px' });
+    io.observe(el);
+  });
+  if (fine && !reduce) document.querySelectorAll('.btn:not(.nav .btn)').forEach(b => {
+    b.addEventListener('mousemove', e => { const r = b.getBoundingClientRect(); b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .18}px,${(e.clientY - r.top - r.height / 2) * .28}px)`; });
+    b.addEventListener('mouseleave', () => b.style.transform = '');
+  });
+})();
+
+</script>
+<!-- chat:inicio -->
+<script>window.MAREJADA_CHAT={"nombre": "Nonna Helado Artesanal", "direccion": "Av. del Mediterráneo, 114, Rincón de la Victoria", "maps": "https://www.google.com/maps/search/?api=1&query=Nonna%20Helado%20Artesanal%20Rincón%20de%20la%20Victoria", "wa": "34639183917", "tel": "639 18 39 17", "corto": "Nonna", "tipo": "cafeteria", "color": {"accent": "#d9435e", "ink": "#3b2418", "paper": "#f4ead8"}, "servicios": [["Helado artesano", ""], ["Encargos para llevar", ""], ["Sabores veganos", ""]]};</script>
+<script src="chat.js" defer></script>
+<!-- chat:fin -->
+</body>
+</html>

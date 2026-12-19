@@ -529,5 +529,74 @@
     ""
    ]
   ]
+ },
+ "nonna-helado-artesanal": {
+  "corto": "Nonna",
+  "tipo": "cafeteria",
+  "color": {
+   "accent": "#d9435e",
+   "ink": "#3b2418",
+   "paper": "#f4ead8"
+  },
+  "servicios": [
+   [
+    "Helado artesano",
+    ""
+   ],
+   [
+    "Encargos para llevar",
+    ""
+   ],
+   [
+    "Sabores veganos",
+    ""
+   ]
+  ]
+ },
+ "alma-playa": {
+  "corto": "Alma Playa",
+  "tipo": "restaurante",
+  "color": {
+   "accent": "#d9604a",
+   "ink": "#24324a",
+   "paper": "#f3e6d3"
+  },
+  "servicios": [
+   [
+    "Arroces",
+    ""
+   ],
+   [
+    "Ceviches y tartar",
+    ""
+   ],
+   [
+    "Frituras",
+    ""
+   ]
+  ]
+ },
+ "panaderia-salvador": {
+  "corto": "Panadería Salvador",
+  "tipo": "cafeteria",
+  "color": {
+   "accent": "#a85a28",
+   "ink": "#2a1d15",
+   "paper": "#efe2c8"
+  },
+  "servicios": [
+   [
+    "Pan artesano",
+    ""
+   ],
+   [
+    "Pastelería",
+    ""
+   ],
+   [
+    "Bollería",
+    ""
+   ]
+  ]
  }
 }

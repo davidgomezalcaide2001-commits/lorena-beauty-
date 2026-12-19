@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- rediseno -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Panadería Salvador · Pan artesano en la Avenida del Mediterráneo, Rincón de la Victoria</title>
+<meta name="description" content="Panadería Salvador, Av. del Mediterráneo 5, Rincón de la Victoria: pan artesano, pastelería y bollería. Encarga tu pan por WhatsApp en el 647 79 92 21.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Bakery", "name": "Panadería Salvador", "telephone": "+34647799221", "address": {"@type": "PostalAddress", "streetAddress": "Av. del Mediterráneo, 5", "addressLocality": "Rincón de la Victoria", "addressRegion": "Málaga", "postalCode": "29730", "addressCountry": "ES"}, "url": "https://panaderia-salvador.vercel.app"}</script>
+<meta name="theme-color" content="#2a1d15">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a1d15'/%3E%3Cellipse cx='32' cy='36' rx='22' ry='13' fill='%23c0773a'/%3E%3Cpath d='M20 32l6-6M30 32l6-6M40 32l6-6' stroke='%23efe2c8' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* base común de los rediseños (Marejada) */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.ph{position:relative;overflow:hidden;margin:0}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ej{position:absolute;right:10px;bottom:10px;z-index:2;font:600 9px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.42);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:6px 8px;border-radius:99px;pointer-events:none}
+.proposal{position:fixed;left:12px;bottom:12px;z-index:80;font:600 10px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:99px;background:rgba(255,255,255,.86);color:#222;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 12px rgba(0,0,0,.12)}
+.mbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:70;display:none;grid-template-columns:1.4fr 1fr 1fr;gap:6px;padding:6px;border-radius:18px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.mbar a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:13px;text-decoration:none;font-weight:600;font-size:14px}
+@media (max-width:820px){.mbar{display:grid}.proposal{display:none}body{padding-bottom:76px}}
+[data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+[data-reveal].in{opacity:1;transform:none}
+[data-reveal="clip"]{opacity:1;transform:none;clip-path:inset(0 0 100% 0);transition:clip-path 1.3s cubic-bezier(.7,0,.2,1)}
+[data-reveal="clip"].in{clip-path:inset(0 0 0 0)}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,currentColor 14%,transparent)}
+.hours li.today{font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}[data-reveal]{opacity:1;transform:none;clip-path:none}}
+.btn{white-space:nowrap;max-width:100%}
+@media (max-width:400px){.btn{padding-left:20px!important;padding-right:20px!important}}
+h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
+
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:24px;padding:8px 8px 8px 22px;border-radius:99px;background:var(--navbg);color:var(--navfg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px var(--line),0 14px 30px -20px rgba(0,0,0,.45);transition:transform .6s var(--ease);white-space:nowrap}
+.nav.is-hidden{transform:translate(-50%,-140%)}
+.nav nav{display:flex;gap:20px;font-size:14px;font-weight:500}
+.nav nav a{text-decoration:none;opacity:.7}.nav nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 18px 15px 26px;border-radius:99px;font:600 15px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform .5s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-style:normal;transition:transform .5s var(--ease)}
+.btn:hover i{transform:translate(2px,-2px) scale(1.06)}
+.btn--l{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px currentColor;padding:15px 26px}
+.nav .btn{padding:11px 12px 11px 18px;font-size:14px}.nav .btn i{width:24px;height:24px}
+@media (max-width:820px){.nav nav{display:none}.nav{gap:14px}}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+section{padding:clamp(90px,12vw,150px) 0}
+.intro{max-width:36em;opacity:.75;margin:0 0 50px}
+.note{font-size:14px;opacity:.7}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.vgrid h3{font:600 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;margin:0 0 14px;color:var(--acc)}
+.vgrid p{margin:0 0 6px;font-size:18px}
+@media (max-width:820px){.vgrid{grid-template-columns:1fr;gap:28px}}
+footer{font-size:13px;padding:24px 0 30px;opacity:.8}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.sent{font-size:clamp(24px,3vw,42px);line-height:1.5;max-width:20em;margin:0 0 34px}
+.sent select,.sent input{font:inherit;color:var(--acc);background:transparent;border:0;border-bottom:2px solid var(--acc);padding:0 4px;border-radius:0;field-sizing:content;min-width:2ch;max-width:100%}
+.sent input{width:7em}
+
+/* capa cinematográfica */
+.pre{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:var(--pre-bg,#111);color:var(--pre-fg,#fff);transition:transform 1s cubic-bezier(.76,0,.24,1)}
+.pre b{font:inherit;font-family:var(--disp);font-size:clamp(34px,6vw,72px);letter-spacing:-.01em;overflow:hidden;display:block}
+.pre b span{display:inline-block;transform:translateY(105%);animation:preUp .8s cubic-bezier(.32,.72,0,1) .1s forwards}
+.pre i{position:absolute;left:50%;bottom:22%;width:min(220px,40vw);height:2px;transform:translateX(-50%);background:rgba(255,255,255,.18);overflow:hidden}
+.pre i::after{content:"";position:absolute;inset:0;background:var(--pre-acc,#fff);transform-origin:left;transform:scaleX(0);animation:preBar 1s cubic-bezier(.32,.72,0,1) .2s forwards}
+.pre.out{transform:translateY(-101%)}
+@keyframes preUp{to{transform:none}}@keyframes preBar{to{transform:scaleX(1)}}
+.grain{position:fixed;inset:-50%;z-index:150;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr 1.2s steps(4) infinite}
+@keyframes gr{25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-1%,3%)}}
+.wm{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em;margin-bottom:-.06em}
+.wm>span{display:inline-block;transform:translateY(108%);filter:blur(6px);opacity:0;transition:transform 1s cubic-bezier(.32,.72,0,1),filter 1s,opacity .6s}
+.split-in .wm>span{transform:none;filter:none;opacity:1}
+@media (prefers-reduced-motion:reduce){.pre{display:none}.grain{animation:none}.wm>span{transform:none;filter:none;opacity:1;transition:none}}
+
+:root{--harina:#efe2c8;--horno:#2a1d15;--corteza:#a85a28;--trigo:#d9b26a;--azul:#2f4a5a;--acc:#a85a28;--line:rgba(42,29,21,.18);--navbg:rgba(239,226,200,.88);--navfg:#2a1d15;--disp:'Libre Caslon Display',Georgia,serif;--sans:'Karla',system-ui,sans-serif;--pad:clamp(18px,4.5vw,64px);--ease:cubic-bezier(.32,.72,0,1);--pre-bg:#2a1d15;--pre-fg:#efe2c8;--pre-acc:#d9b26a}
+body{background:var(--harina);color:var(--horno);font:400 17px/1.6 var(--sans)}
+.nav b{font:400 24px/1 var(--disp);color:var(--horno);letter-spacing:.02em}
+.btn--b{background:var(--horno);color:var(--harina)}.btn--b i{background:var(--corteza);color:#fff}
+.btn--m{background:var(--harina);color:var(--horno)}.btn--m i{background:var(--corteza);color:#fff}
+.hero{position:relative;min-height:100svh;display:grid;align-content:center;padding:140px var(--pad) 90px;overflow:hidden}
+.flour{position:absolute;inset:0;background:radial-gradient(rgba(255,255,255,.7) 1px,transparent 1.5px) 0 0/22px 22px,radial-gradient(rgba(168,90,40,.12) 1px,transparent 1.5px) 11px 11px/22px 22px;mask-image:radial-gradient(ellipse at 70% 60%,#000 20%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 70% 60%,#000 20%,transparent 70%)}
+.hin{position:relative;z-index:2;max-width:1240px;width:100%;margin:0 auto}
+.kick{font:700 12px/1.4 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--corteza);margin:0 0 18px}
+.hero h1{font:400 clamp(58px,10vw,168px)/.9 var(--disp);margin:0;letter-spacing:-.03em;max-width:8.5em}
+.hero h1 em{color:var(--corteza)}
+.lead{max-width:28em;font-size:clamp(17px,1.4vw,20px);margin:28px 0}
+.hero .loaf{position:absolute;right:-4vw;bottom:6vh;width:min(46vw,620px);z-index:1;transform:rotate(-8deg)}
+@media (max-width:820px){.hero .loaf{width:100vw;right:-40vw;bottom:-4vh;opacity:.3}}
+.oven{position:relative;height:280vh;background:var(--horno);color:var(--harina)}
+.oven .stick{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
+.heat{position:absolute;left:50%;bottom:-25vh;width:130vw;height:70vh;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(230,120,50,.6),rgba(230,120,50,0));opacity:0}
+.bread{position:relative;width:min(80vw,560px);margin-top:14vh}
+#dough{transform-origin:260px 300px;transform-box:view-box}
+.oven .cap{position:absolute;top:clamp(90px,13vh,140px);left:0;right:0;text-align:center;padding:0 var(--pad)}
+.oven .cap p{margin:0;font:400 clamp(36px,5.6vw,84px)/1 var(--disp);font-style:italic}
+.oven .cap small{display:block;margin-bottom:14px;font:700 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--trigo)}
+.h2{font:400 clamp(44px,6.6vw,100px)/.95 var(--disp);margin:0 0 24px;letter-spacing:-.025em}
+.h2 em{color:var(--corteza)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:50px;border-top:1px solid var(--line)}
+.cols>div{padding:30px 28px 34px 0;border-right:1px solid var(--line)}
+.cols>div+div{padding-left:28px}.cols>div:last-child{border-right:0}
+.cols .n{font:400 16px/1 var(--disp);color:var(--corteza)}
+.cols h3{font:400 clamp(30px,3vw,44px)/1 var(--disp);margin:16px 0 12px}
+.cols p{margin:0 0 8px;opacity:.8}.cols .p{font-size:13px;opacity:.6}
+@media (max-width:820px){.cols{grid-template-columns:1fr}.cols>div,.cols>div+div{padding:26px 0;border-right:0;border-bottom:1px solid var(--line)}}
+.today{margin-top:60px;background:var(--horno);color:var(--harina);border-radius:28px;padding:34px clamp(24px,4vw,50px);box-shadow:inset 0 0 0 6px rgba(239,226,200,.06)}
+.today small{font:700 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--trigo)}
+.today p{margin:14px 0 0;font:400 clamp(24px,3vw,40px)/1.15 var(--disp);font-style:italic}
+.quote{background:var(--trigo);text-align:center}
+.quote blockquote{margin:0 auto 18px;max-width:14em;font:400 clamp(40px,6vw,88px)/1 var(--disp);font-style:italic;letter-spacing:-.02em}
+.quote p{margin:0;font-size:14px;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.enc{background:var(--corteza);color:#fff;--acc:#efe2c8}
+.enc .h2 em{color:var(--horno)}
+.enc small{display:block;margin-top:18px;opacity:.9;font-size:14px}
+.end{background:var(--horno);color:var(--harina);text-align:center;padding:clamp(100px,14vw,180px) 0}
+.end .ctas{justify-content:center}.end .h2 em{color:var(--trigo)}
+.end .btn--b{background:var(--harina);color:var(--horno)}
+footer{background:var(--horno);color:var(--harina)}
+.mbar{background:rgba(42,29,21,.92)}.mbar a{color:var(--harina)}.mbar a:first-child{background:var(--corteza)}
+
+</style>
+</head>
+<body>
+<div class="pre" aria-hidden="true"><b><span>Salvador</span></b><i></i></div><div class="grain" aria-hidden="true"></div>
+<div class="proposal">Propuesta de Marejada Estudio</div>
+<header class="nav" data-nav>
+  <b>Salvador</b>
+  <nav aria-label="Secciones"><a href="#obrador">Obrador</a><a href="#mostrador">Mostrador</a><a href="#visita">Dónde estamos</a></nav>
+  <a class="btn btn--b" href="#encargo">Encargar <i aria-hidden="true">↗</i></a>
+</header>
+
+<main>
+<div class="hero">
+  <div class="flour" aria-hidden="true"></div>
+  <div class="hin">
+    <p class="kick" data-reveal>Av. del Mediterráneo · Rincón de la Victoria</p>
+    <h1 data-split>Pan de <em>verdad,</em> cada mañana.</h1>
+    <p class="lead" data-reveal data-delay="160">Pan artesano, pastelería y bollería en la Avenida del Mediterráneo. Pide que te guarden el pan por WhatsApp y pasa a recogerlo.</p>
+    <div class="ctas" data-reveal data-delay="240">
+      <a class="btn btn--b" href="#encargo">Encargar pan <i aria-hidden="true">↗</i></a>
+      <a class="btn btn--l" href="#mostrador">Ver el mostrador</a>
+    </div>
+  </div>
+  <svg class="loaf" viewBox="0 0 520 300" aria-hidden="true"><ellipse cx="260" cy="170" rx="230" ry="110" fill="#c0773a"/><ellipse cx="260" cy="150" rx="200" ry="80" fill="#d08a4a"/><g stroke="#efe2c8" stroke-width="10" stroke-linecap="round" opacity=".9"><path d="M140 170l50-60"/><path d="M220 170l50-60"/><path d="M300 170l50-60"/></g></svg>
+</div>
+
+<div class="oven" id="obrador" aria-label="Del obrador al mostrador">
+  <div class="stick">
+    <div class="heat" id="heat"></div>
+    <div class="cap" aria-live="polite"><small data-sub>1 · Amasar</small><p data-cap>Harina, agua, sal y tiempo</p></div>
+    <svg class="bread" viewBox="0 0 520 320" aria-hidden="true">
+      <ellipse cx="260" cy="300" rx="240" ry="14" fill="rgba(0,0,0,.35)"/>
+      <g id="dough"><ellipse id="crust" cx="260" cy="200" rx="220" ry="100" fill="#efe2c8"/>
+      <g id="cuts" stroke="#fff6e4" stroke-width="10" stroke-linecap="round" opacity="0"><path d="M140 200l50-60"/><path d="M220 200l50-60"/><path d="M300 200l50-60"/></g></g>
+    </svg>
+  </div>
+</div>
+
+<section id="mostrador">
+  <div class="wrap">
+    <h2 class="h2" data-split>En el <em>mostrador</em></h2>
+    <div class="cols">
+      <div data-reveal><span class="n">01</span><h3>Pan artesano</h3><p>Lo que da nombre a la casa.</p><p class="p">[PENDIENTE: tipos de pan y hornadas]</p></div>
+      <div data-reveal data-delay="80"><span class="n">02</span><h3>Pastelería</h3><p>Dulces del obrador para el café o para la mesa del domingo.</p><p class="p">[PENDIENTE: piezas de la casa]</p></div>
+      <div data-reveal data-delay="160"><span class="n">03</span><h3>Bollería</h3><p>Para el desayuno, recién hecha.</p><p class="p">[PENDIENTE: bollería del día]</p></div>
+    </div>
+    <div class="today" data-reveal>
+      <small>Hoy del obrador</small>
+      <p>[PENDIENTE: el pan o dulce del día, que se cambia en un minuto]</p>
+    </div>
+  </div>
+</section>
+
+<section class="quote">
+  <div class="wrap">
+    <blockquote data-reveal>«Una de las mejores panaderías del pueblo.»</blockquote>
+    <p data-reveal>Así la describen sus opiniones en HappyCow.</p>
+  </div>
+</section>
+
+<section class="enc" id="encargo">
+  <div class="wrap">
+    <h2 class="h2" data-split>Tu pan, <em>guardado</em></h2>
+    <p class="sent" data-reveal>
+      Guárdame <select id="e-cant" aria-label="Cantidad"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>6</option></select>
+      <select id="e-prod" aria-label="Producto"><option>barras de pan</option><option>panes artesanos</option><option>piezas de bollería</option><option>una tarta</option></select>
+      para <select id="e-dia" aria-label="Día"></select>
+      a nombre de <input id="e-nom" type="text" placeholder="tu nombre" aria-label="Nombre" autocomplete="given-name">.
+    </p>
+    <div class="ctas">
+      <a class="btn btn--m" id="e-go" href="https://wa.me/34647799221" target="_blank" rel="noopener">Enviar por WhatsApp <i aria-hidden="true">↗</i></a>
+      <a class="btn btn--l" href="tel:+34647799221">Llamar al 647 79 92 21</a>
+    </div>
+    <small>Es una solicitud: la panadería te confirma el encargo. [PENDIENTE: confirmar que guardan pan por encargo.]</small>
+  </div>
+</section>
+
+<section id="visita">
+  <div class="wrap">
+    <h2 class="h2" data-split>Junto <em>al paseo</em></h2>
+    <div class="vgrid">
+      <div data-reveal><h3>Dónde</h3><p>Av. del Mediterráneo, 5</p><p>29730 Rincón de la Victoria</p></div>
+      <div data-reveal data-delay="80"><h3>Cuándo</h3><p>[PENDIENTE: horario de apertura]</p></div>
+      <div data-reveal data-delay="160"><h3>Contacto</h3><p><a href="https://wa.me/34647799221">WhatsApp 647 79 92 21</a></p><p><a href="tel:+34952515005">952 51 50 05</a></p></div>
+    </div>
+    <div class="ctas" style="margin-top:40px">
+      <a class="btn btn--b" href="#encargo">Encargar pan <i aria-hidden="true">↗</i></a>
+      <a class="btn btn--l" href="https://www.google.com/maps/search/?api=1&query=Panader%C3%ADa%20Salvador%20Av.%20del%20Mediterr%C3%A1neo%205%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+  </div>
+</section>
+
+<div class="end">
+  <div class="wrap">
+    <h2 class="h2" data-split>¿Te guardamos<br>el pan de mañana?</h2>
+    <div class="ctas"><a class="btn btn--b" href="#encargo">Encargar <i aria-hidden="true">↗</i></a></div>
+  </div>
+</div>
+</main>
+<footer><div class="wrap"><span>Panadería Salvador · Rincón de la Victoria</span><span>Propuesta de Marejada Estudio</span></div></footer>
+<nav class="mbar" aria-label="Acciones rápidas"><a href="#encargo">Encargar</a><a href="tel:+34647799221">Llamar</a><a href="https://www.google.com/maps/search/?api=1&query=Panader%C3%ADa%20Salvador%20Av.%20del%20Mediterr%C3%A1neo%205%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Llegar</a></nav>
+
+<script>
+(() => {
+  const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+  const HOR = null;
+  const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' })), d = now.getDay(), m = now.getHours() * 60 + now.getMinutes();
+  $$('#hours li[data-d]').forEach(li => li.classList.toggle('today', +li.dataset.d === d));
+  if (HOR) {
+    const prev = HOR[(d + 6) % 7] || [], late = prev.some(([a, b]) => b > 1440 && m < b - 1440);
+    const rs = HOR[d] || [], open = late || rs.some(([a, b]) => m >= a && m < b);
+    const hhmm = x => Math.floor((x % 1440) / 60) + ':' + String(x % 60).padStart(2, '0');
+    let txt = open ? 'Abierto ahora' : 'Cerrado ahora';
+    if (open) { const r = rs.find(([a, b]) => m >= a && m < b) || prev.find(([a, b]) => b > 1440); if (r) txt += ' · cierra a las ' + hhmm(r[1]); }
+    else { const nx = rs.find(([a]) => a > m); if (nx) txt += ' · abre a las ' + hhmm(nx[0]); }
+    $$('[data-status]').forEach(s => { s.textContent = txt; s.classList.toggle('open', open); });
+  }
+  const nav = document.querySelector('[data-nav]');
+  if (nav) { let last = 0; addEventListener('scroll', () => { const y = scrollY; nav.classList.toggle('solid', y > 40); nav.classList.toggle('is-hidden', y > last && y > 600); last = y; }, { passive: true }); }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  $$('[data-reveal]').forEach(el => { el.style.transitionDelay = (+el.dataset.delay || 0) + 'ms'; io.observe(el); });
+  document.documentElement.classList.add('ready');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const par = $$('[data-par]');
+  if (par.length) {
+    let tick = false;
+    const run = () => { par.forEach(el => { const r = el.parentNode.getBoundingClientRect(), k = +el.dataset.par || .08, lim = r.height * .06; const y = Math.max(-lim, Math.min(lim, (r.top + r.height / 2 - innerHeight / 2) * -k)); el.style.transform = `translate3d(0,${y}px,0) scale(1.14)`; }); tick = false; };
+    addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(run); } }, { passive: true }); run();
+  }
+})();
+
+
+</script>
+<script>
+(() => {
+  const s = document.getElementById('obrador'); if (!s) return;
+  const dough = document.getElementById('dough'), crust = document.getElementById('crust'), cuts = document.getElementById('cuts'), heat = document.getElementById('heat');
+  const cap = s.querySelector('[data-cap]'), sub = s.querySelector('[data-sub]');
+  const steps = [['Harina, agua, sal y tiempo', '1 · Amasar'], ['La masa sube despacio', '2 · Fermentar'], ['Corteza que cruje', '3 · Al horno']];
+  const A = [239, 226, 200], B = [192, 119, 58], C = [150, 80, 32];
+  const mix = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * t));
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let st = -1;
+  const run = () => {
+    const r = s.getBoundingClientRect();
+    const p = reduce ? 1 : Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));
+    const rise = Math.min(1, p / .6);
+    dough.setAttribute('transform', `translate(260 300) scale(${.72 + rise * .28} ${.5 + rise * .5}) translate(-260 -300)`);
+    const bake = Math.max(0, (p - .6) / .4);
+    crust.setAttribute('fill', `rgb(${bake < .5 ? mix(A, B, bake * 2) : mix(B, C, (bake - .5) * 2)})`);
+    cuts.setAttribute('opacity', Math.min(1, Math.max(0, (p - .5) * 5)));
+    heat.style.opacity = bake;
+    const n = p < .3 ? 0 : p < .6 ? 1 : 2;
+    if (n !== st) { st = n; cap.textContent = steps[n][0]; sub.textContent = steps[n][1]; }
+  };
+  let t = false; addEventListener('scroll', () => { if (!t) { t = true; requestAnimationFrame(() => { run(); t = false; }); } }, { passive: true });
+  run();
+})();
+(() => {
+  const dia = document.getElementById('e-dia'); if (!dia) return;
+  const D = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+  for (let i = 1; i < 9; i++) { const d = new Date(); d.setDate(d.getDate() + i); const o = document.createElement('option'); o.textContent = i === 1 ? 'mañana' : `el ${D[d.getDay()]} ${d.getDate()}`; dia.append(o); }
+  const go = document.getElementById('e-go'), v = id => document.getElementById(id).value;
+  const upd = () => { const n = v('e-nom').trim(); go.href = 'https://wa.me/34647799221?text=' + encodeURIComponent(`Hola! ¿Me guardáis ${v('e-cant')} ${v('e-prod')} para ${v('e-dia')}${n ? ', a nombre de ' + n : ''}? Gracias!`); };
+  document.querySelectorAll('#encargo select,#encargo input').forEach(e => e.addEventListener('input', upd)); upd();
+})();
+
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
+  const pre = document.querySelector('.pre');
+  const out = () => { if (pre && !pre.classList.contains('out')) { pre.classList.add('out'); setTimeout(() => pre.remove(), 1100); } };
+  if (pre) { if (reduce) pre.remove(); else { setTimeout(out, 1500); addEventListener('load', () => setTimeout(out, 900)); } }
+  if (!reduce) document.querySelectorAll('[data-split]').forEach(el => {
+    const walk = n => { [...n.childNodes].forEach(c => {
+      if (c.nodeType === 3) { const f = document.createDocumentFragment(); c.textContent.split(/(\s+)/).forEach(p => { if (!p) return; if (!p.trim()) { f.append(p); return; } const m = document.createElement('span'); m.className = 'wm'; const w = document.createElement('span'); w.textContent = p; m.append(w); f.append(m); }); c.replaceWith(f); }
+      else if (c.nodeType === 1 && c.tagName !== 'BR' && !c.classList.contains('wm')) walk(c);
+    }); };
+    el.setAttribute('aria-label', el.textContent.replace(/\s+/g, ' ').trim()); walk(el);
+    el.querySelectorAll('.wm>span').forEach((s, i) => s.style.transitionDelay = (i * 55) + 'ms');
+    const go = () => el.classList.add('split-in');
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { setTimeout(go, el.closest('.hero') ? 1300 : 0); io.disconnect(); } }), { rootMargin: '0px 0px -12% 0px' });
+    io.observe(el);
+  });
+  if (fine && !reduce) document.querySelectorAll('.btn:not(.nav .btn)').forEach(b => {
+    b.addEventListener('mousemove', e => { const r = b.getBoundingClientRect(); b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .18}px,${(e.clientY - r.top - r.height / 2) * .28}px)`; });
+    b.addEventListener('mouseleave', () => b.style.transform = '');
+  });
+})();
+
+</script>
+<!-- chat:inicio -->
+<script>window.MAREJADA_CHAT={"nombre": "Panadería Salvador", "direccion": "Av. del Mediterráneo, 5, Rincón de la Victoria", "maps": "https://www.google.com/maps/search/?api=1&query=Panadería%20Salvador%20Rincón%20de%20la%20Victoria", "wa": "34647799221", "tel": "647 79 92 21", "corto": "Panadería Salvador", "tipo": "cafeteria", "color": {"accent": "#a85a28", "ink": "#2a1d15", "paper": "#efe2c8"}, "servicios": [["Pan artesano", ""], ["Pastelería", ""], ["Bollería", ""]]};</script>
+<script src="chat.js" defer></script>
+<!-- chat:fin -->
+</body>
+</html>
