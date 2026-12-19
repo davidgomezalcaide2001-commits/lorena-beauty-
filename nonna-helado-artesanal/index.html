@@ -124,12 +124,40 @@ body{background:var(--crema);color:var(--cacao);font:400 17px/1.6 var(--sans)}
 .end .ctas{justify-content:center}.end .h2 em{color:var(--pist)}
 footer{background:var(--cacao);color:var(--crema)}
 .mbar{background:rgba(59,36,24,.92)}.mbar a{color:var(--crema)}.mbar a:first-child{background:var(--fresa)}
+.topbar{background:#111;color:#f4ead8;text-align:center;font:600 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:11px 16px;position:relative;z-index:61}
+.nav{top:50px}
+.stats{display:flex;gap:clamp(22px,4vw,48px);margin:46px 0 0}
+.stats div{margin:0}.stats dt{font:400 clamp(34px,3.6vw,52px)/1 var(--disp)}
+.stats dd{margin:6px 0 0;font:700 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;opacity:.6}
+.sab{background:#fff}
+.sabh{display:flex;justify-content:space-between;align-items:end;gap:20px}
+.arrows{display:flex;gap:10px;margin-bottom:30px}
+.ar{width:52px;height:52px;border-radius:50%;border:0;background:#111;color:#fff;font:400 28px/1 var(--sans);cursor:pointer;transition:transform .5s var(--ease)}
+.ar:active{transform:scale(.94)}
+.flc{list-style:none;margin:30px calc(var(--pad)*-1) 30px;padding:20px var(--pad) 30px;display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.flc::-webkit-scrollbar{display:none}
+.fl{flex:0 0 clamp(190px,20vw,250px);scroll-snap-align:center;text-align:center;position:relative;padding:20px 10px 30px}
+.fl::before{content:"";position:absolute;left:50%;top:40%;width:100%;aspect-ratio:1;border-radius:50%;background:var(--c);transform:translate(-50%,-50%) scale(.4);opacity:0;transition:transform .8s var(--ease),opacity .5s}
+.fl.on::before{transform:translate(-50%,-50%) scale(1);opacity:1}
+.fl button{position:relative;background:none;border:0;padding:0;cursor:pointer;width:100%}
+.fl svg{width:100%;transition:transform .8s var(--ease)}
+.fl:not(.on) svg{transform:scale(.72)}
+.fl h3{position:relative;font:700 14px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;margin:6px 0 6px;opacity:.55;transition:opacity .4s}
+.fl.on h3{opacity:1}
+.fl p{position:relative;margin:0;font-size:13px;opacity:0;transition:opacity .4s}
+.fl.on p{opacity:.75}
+.ribbon{background:var(--crema);overflow:hidden;height:clamp(90px,12vw,170px)}
+.ribbon svg{width:100%;height:100%;display:block}
+.ribbon text{font:400 34px var(--disp);fill:var(--cacao);letter-spacing:.04em}
+@media (max-width:700px){.ribbon text{font-size:46px}}
+@media (max-width:700px){.topbar{font-size:10px;letter-spacing:.12em}}
 
 </style>
 </head>
 <body>
 <div class="pre" aria-hidden="true"><b><span>Nonna</span></b><i></i></div><div class="grain" aria-hidden="true"></div>
 <div class="proposal">Propuesta de Marejada Estudio</div>
+<div class="topbar">Obrador propio desde 2013 · Rincón · Málaga · Torre del Mar</div>
 <header class="nav" data-nav>
   <b>Nonna</b>
   <nav aria-label="Secciones"><a href="#sabores">Sabores</a><a href="#encargo">Encargos</a><a href="#visita">Dónde estamos</a></nav>
@@ -147,6 +175,7 @@ footer{background:var(--cacao);color:var(--crema)}
       <a class="btn btn--b" href="#sabores">Ver los sabores <i aria-hidden="true">↗</i></a>
       <a class="btn btn--l" href="#encargo">Encargar para llevar</a>
     </div>
+    <dl class="stats" data-reveal data-delay="320"><div><dt>2013</dt><dd>Desde</dd></div><div><dt>3</dt><dd>Heladerías</dd></div><div><dt>Solete</dt><dd>Guía Repsol</dd></div></dl>
   </div>
   <svg class="cone" viewBox="0 0 300 460" aria-hidden="true">
     <circle cx="150" cy="120" r="78" fill="#9db56b"/><circle cx="110" cy="190" r="70" fill="#d9435e"/><circle cx="192" cy="192" r="70" fill="#6b4a2f"/>
@@ -166,21 +195,24 @@ footer{background:var(--cacao);color:var(--crema)}
   </div>
 </div>
 
-<section id="sabores">
+<section id="sabores" class="sab">
   <div class="wrap">
-    <h2 class="h2" data-split>Sabores que <em>se nombran</em></h2>
-    <p class="intro" data-reveal>Los que más salen en guías y opiniones. Los sabores rotan: lo que hay hoy, en el mostrador.</p>
-    <ul class="flav">
-      <li data-reveal><span>Vino de Málaga virgen</span><small>Recomendado en guía</small></li>
-      <li data-reveal><span>Torta de algarrobo</span><small>Recomendado en guía</small></li>
-      <li data-reveal><span>Tarta de la nonna</span><small>Recomendado en guía</small></li>
-      <li data-reveal><span>Cacahuete con sal</span><small>Lo citan los clientes</small></li>
-      <li data-reveal><span>Chocolate vegano</span><small><b class="tag">Vegano</b></small></li>
-      <li data-reveal><span>Pistacho · Mascarpone · Stracciatella · Mandarina</span><small>Citados en opiniones</small></li>
+    <div class="sabh"><h2 class="h2" data-split>Descubre <em>los sabores</em></h2><div class="arrows"><button type="button" class="ar" data-d="-1" aria-label="Anterior">‹</button><button type="button" class="ar" data-d="1" aria-label="Siguiente">›</button></div></div>
+    <ul class="flc" id="flc">
+      <li class="fl on" style="--c:#f3d6dc"><button type="button" aria-label="Vino de Málaga virgen"><svg viewBox="30 18 140 145" aria-hidden="true"><ellipse cx="100" cy="150" rx="56" ry="8" fill="rgba(0,0,0,.12)"/><path d="M42 110c0-40 26-66 58-66s58 26 58 66c-10 8-18-6-28 2s-18-6-30 2-18-6-30 2-18-8-28-6z" fill="#7d2440"/><path d="M60 80c8-14 22-20 36-20" stroke="rgba(255,255,255,.45)" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="150" cy="40" r="9" fill="#c98a3a"/><circle cx="176" cy="58" r="6" fill="#5a1a2e"/><circle cx="132" cy="30" r="5" fill="#c98a3a"/><circle cx="168" cy="30" r="4" fill="#5a1a2e"/></svg></button><h3>Vino de Málaga virgen</h3><p>Recomendado en guía</p></li>
+      <li class="fl" style="--c:#ead7c3"><button type="button" aria-label="Torta de algarrobo"><svg viewBox="30 18 140 145" aria-hidden="true"><ellipse cx="100" cy="150" rx="56" ry="8" fill="rgba(0,0,0,.12)"/><path d="M42 110c0-40 26-66 58-66s58 26 58 66c-10 8-18-6-28 2s-18-6-30 2-18-6-30 2-18-8-28-6z" fill="#6b4a2f"/><path d="M60 80c8-14 22-20 36-20" stroke="rgba(255,255,255,.45)" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="150" cy="40" r="9" fill="#3b2418"/><circle cx="176" cy="58" r="6" fill="#b9874f"/><circle cx="132" cy="30" r="5" fill="#3b2418"/><circle cx="168" cy="30" r="4" fill="#b9874f"/></svg></button><h3>Torta de algarrobo</h3><p>Recomendado en guía</p></li>
+      <li class="fl" style="--c:#f6ead2"><button type="button" aria-label="Tarta de la nonna"><svg viewBox="30 18 140 145" aria-hidden="true"><ellipse cx="100" cy="150" rx="56" ry="8" fill="rgba(0,0,0,.12)"/><path d="M42 110c0-40 26-66 58-66s58 26 58 66c-10 8-18-6-28 2s-18-6-30 2-18-6-30 2-18-8-28-6z" fill="#efe1c2"/><path d="M60 80c8-14 22-20 36-20" stroke="rgba(255,255,255,.45)" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="150" cy="40" r="9" fill="#c9a36a"/><circle cx="176" cy="58" r="6" fill="#8a5a2b"/><circle cx="132" cy="30" r="5" fill="#c9a36a"/><circle cx="168" cy="30" r="4" fill="#8a5a2b"/></svg></button><h3>Tarta de la nonna</h3><p>Recomendado en guía</p></li>
+      <li class="fl" style="--c:#f1dfc4"><button type="button" aria-label="Cacahuete con sal"><svg viewBox="30 18 140 145" aria-hidden="true"><ellipse cx="100" cy="150" rx="56" ry="8" fill="rgba(0,0,0,.12)"/><path d="M42 110c0-40 26-66 58-66s58 26 58 66c-10 8-18-6-28 2s-18-6-30 2-18-6-30 2-18-8-28-6z" fill="#c99a5b"/><path d="M60 80c8-14 22-20 36-20" stroke="rgba(255,255,255,.45)" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="150" cy="40" r="9" fill="#a06a2c"/><circle cx="176" cy="58" r="6" fill="#fff8ec"/><circle cx="132" cy="30" r="5" fill="#a06a2c"/><circle cx="168" cy="30" r="4" fill="#fff8ec"/></svg></button><h3>Cacahuete con sal</h3><p>Lo citan los clientes</p></li>
+      <li class="fl" style="--c:#e5d3c6"><button type="button" aria-label="Chocolate vegano"><svg viewBox="30 18 140 145" aria-hidden="true"><ellipse cx="100" cy="150" rx="56" ry="8" fill="rgba(0,0,0,.12)"/><path d="M42 110c0-40 26-66 58-66s58 26 58 66c-10 8-18-6-28 2s-18-6-30 2-18-6-30 2-18-8-28-6z" fill="#4a2c1e"/><path d="M60 80c8-14 22-20 36-20" stroke="rgba(255,255,255,.45)" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="150" cy="40" r="9" fill="#2a170f"/><circle cx="176" cy="58" r="6" fill="#7a4a30"/><circle cx="132" cy="30" r="5" fill="#2a170f"/><circle cx="168" cy="30" r="4" fill="#7a4a30"/></svg></button><h3>Chocolate vegano</h3><p>Vegano</p></li>
+      <li class="fl" style="--c:#e6eed6"><button type="button" aria-label="Pistacho"><svg viewBox="30 18 140 145" aria-hidden="true"><ellipse cx="100" cy="150" rx="56" ry="8" fill="rgba(0,0,0,.12)"/><path d="M42 110c0-40 26-66 58-66s58 26 58 66c-10 8-18-6-28 2s-18-6-30 2-18-6-30 2-18-8-28-6z" fill="#9db56b"/><path d="M60 80c8-14 22-20 36-20" stroke="rgba(255,255,255,.45)" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="150" cy="40" r="9" fill="#6f8a3c"/><circle cx="176" cy="58" r="6" fill="#c3d69a"/><circle cx="132" cy="30" r="5" fill="#6f8a3c"/><circle cx="168" cy="30" r="4" fill="#c3d69a"/></svg></button><h3>Pistacho</h3><p>Citado en opiniones</p></li>
+      <li class="fl" style="--c:#fbe3cb"><button type="button" aria-label="Mandarina"><svg viewBox="30 18 140 145" aria-hidden="true"><ellipse cx="100" cy="150" rx="56" ry="8" fill="rgba(0,0,0,.12)"/><path d="M42 110c0-40 26-66 58-66s58 26 58 66c-10 8-18-6-28 2s-18-6-30 2-18-6-30 2-18-8-28-6z" fill="#f0923a"/><path d="M60 80c8-14 22-20 36-20" stroke="rgba(255,255,255,.45)" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="150" cy="40" r="9" fill="#e06a1a"/><circle cx="176" cy="58" r="6" fill="#ffd3a0"/><circle cx="132" cy="30" r="5" fill="#e06a1a"/><circle cx="168" cy="30" r="4" fill="#ffd3a0"/></svg></button><h3>Mandarina</h3><p>Citado en opiniones</p></li>
     </ul>
-    <p class="note">Según una opinión, cerca de la mitad de los sabores son veganos: pregunta en el mostrador. [PENDIENTE: lista de hoy, alérgenos y precios por bola y por kilo.]</p>
+    <p class="note">Los sabores rotan y, según una opinión, cerca de la mitad son veganos: pregunta en el mostrador. [PENDIENTE: lista de hoy, alérgenos y precios.]</p>
   </div>
 </section>
+
+<div class="ribbon" aria-hidden="true"><svg viewBox="0 0 1440 170" preserveAspectRatio="none"><path id="rp" d="M-200 110C100 40 300 150 600 90S1100 30 1640 100" fill="none" stroke="#9db56b" stroke-width="64" stroke-linecap="round" opacity=".55"/><text><textPath href="#rp" startOffset="0" id="rt" dominant-baseline="middle">ARTESANO · DESDE 2013 · DEL RINCÓN · SABORES QUE ROTAN · VEGANOS · ARTESANO · DESDE 2013 · DEL RINCÓN · SABORES QUE ROTAN · VEGANOS ·</textPath></text></svg></div>
+
 
 <section class="story">
   <div class="wrap sgrid">
@@ -291,6 +323,23 @@ footer{background:var(--cacao);color:var(--crema)}
   const go = document.getElementById('e-go'), v = id => document.getElementById(id).value;
   const upd = () => { const n = v('e-nom').trim(); go.href = 'https://wa.me/34639183917?text=' + encodeURIComponent(`Hola! Quería encargar ${v('e-cant')} de helado de ${v('e-sab')} para ${v('e-dia')}${n ? ', a nombre de ' + n : ''}. ¿Se puede?`); };
   document.querySelectorAll('#encargo select,#encargo input').forEach(e => e.addEventListener('input', upd)); upd();
+})();
+(() => {
+  const c = document.getElementById('flc'); if (!c) return;
+  const it = [...c.children];
+  const set = (i, scroll) => { it.forEach((e, k) => e.classList.toggle('on', k === i)); if (scroll) it[i].scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); };
+  let cur = 0;
+  it.forEach((e, i) => e.querySelector('button').addEventListener('click', () => { cur = i; set(i, true); }));
+  document.querySelectorAll('.ar').forEach(b => b.addEventListener('click', () => { cur = (cur + +b.dataset.d + it.length) % it.length; set(cur, true); }));
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && e.intersectionRatio > .9 && matchMedia('(max-width:700px)').matches) { cur = it.indexOf(e.target); set(cur); } }), { root: c, threshold: .9 });
+  it.forEach(e => io.observe(e));
+})();
+(() => {
+  const t = document.getElementById('rt'); if (!t || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let o = 0, vis = false;
+  new IntersectionObserver(e => { vis = e[0].isIntersecting; }).observe(t.closest('.ribbon'));
+  const loop = () => { if (vis) { o -= .04; if (o < -50) o = 0; t.setAttribute('startOffset', o + '%'); } requestAnimationFrame(loop); };
+  loop();
 })();
 
 (() => {
