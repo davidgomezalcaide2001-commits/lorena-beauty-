@@ -281,7 +281,7 @@ footer{background:var(--pz);color:var(--cal)}
 <div class="proposal">Propuesta de Marejada Estudio</div>
 <header class="nav" data-nav>
   <a class="nlogo" href="#top">El bar de <em>Lorena</em></a>
-  <nav aria-label="Secciones"><a href="#pizarra">Hoy</a><a href="#carta">La carta</a><a href="#comanda">Reservar</a><a href="#visita">Dónde</a></nav>
+  <nav aria-label="Secciones"><a href="#pizarra">El finde</a><a href="#carta">La carta</a><a href="#comanda">Reservar</a><a href="#visita">Dónde</a></nav>
   <a class="btn btn--a" href="#comanda">Reservar <i aria-hidden="true">↗</i></a>
 </header>
 
@@ -295,7 +295,7 @@ footer{background:var(--pz);color:var(--cal)}
       <p class="lead">Café y tostada por la mañana, cuchara de la de siempre a mediodía, camperos y pizzas por la noche. Y una terraza mirando a la Axarquía.</p>
       <div class="ctas">
         <a class="btn btn--a" href="#comanda">Reservar mesa <i aria-hidden="true">↗</i></a>
-        <a class="btn btn--l" href="#pizarra">¿Qué hay hoy?</a>
+        <a class="btn btn--l" href="#carta">Ver la carta</a>
       </div>
     </div>
   </div>
@@ -318,12 +318,12 @@ footer{background:var(--pz);color:var(--cal)}
 <section class="pz" id="pizarra">
   <div class="wrap pz-g">
     <div class="pz-t">
-      <h2 class="h2" data-split>Hoy en la <em>pizarra.</em></h2>
-      <p data-reveal>La carta no cambia. Lo de cada día va aquí, y Lorena lo puede cambiar cada mañana desde el móvil.</p>
-      <a class="btn btn--a" href="#comanda" data-reveal>Guárdame un plato <i aria-hidden="true">↗</i></a>
+      <h2 class="h2" data-split>Los findes, <em>de cuchara.</em></h2>
+      <p data-reveal>Los sábados y domingos a mediodía sale la carta del fin de semana: cuchara y cosas de la tierra, de las de siempre.</p>
+      <a class="btn btn--a" href="#comanda" data-reveal>Reservar para el finde <i aria-hidden="true">↗</i></a>
     </div>
     <div class="board" data-board>
-      <p class="b-h"><span data-bday>Hoy</span><span class="stamp">Fuera de carta</span></p>
+      <p class="b-h"><span data-bday>Hoy</span><span class="stamp">Sáb y dom · mediodía</span></p>
       <ul class="b-l" data-blist></ul>
       <p class="b-f" data-bfoot></p>
     </div>
@@ -498,14 +498,12 @@ footer{background:var(--pz);color:var(--cal)}
   // pizarra del día
   const bd = document.querySelector('[data-board]'); if (!bd) return;
   const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' })), d = now.getDay();
-  const D = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
-  const finde = [['Migas', '8,50 €'], ['Gazpachuelo', '8,00 €'], ['Coles', '8,50 €'], ['Caracoles', '8,00 €'], ['Callos', '8,50 €']];
-  const diario = [['Lentejas', '8,50 €'], ['Callos', '8,50 €'], ['Paella, si hay hoy', '8,50 €'], ['Carrillada al vino tinto', '13,90 €'], ['Tarta de queso del día', '5,50 €']];
-  const list = d === 0 || d === 6 ? finde : diario;
-  bd.querySelector('[data-bday]').textContent = d === 1 ? 'Hoy lunes, cerrado' : D[d];
+  const list = [['Migas', '8,50 €'], ['Callos', '8,50 €'], ['Gazpachuelo', '8,00 €'], ['Coles', '8,50 €'], ['Caracoles', '8,00 €']];
+  const D = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+  bd.querySelector('[data-bday]').textContent = d === 0 || d === 6 ? 'Hoy, ' + D[d] : 'Este finde';
   const ul = bd.querySelector('[data-blist]');
   list.forEach(([n, p], i) => { const li = document.createElement('li'); li.style.transitionDelay = (i * 0.22) + 's'; li.innerHTML = '<span></span><b></b>'; li.firstChild.textContent = n; li.lastChild.textContent = p; ul.append(li); });
-  bd.querySelector('[data-bfoot]').textContent = d === 0 || d === 6 ? 'Sábados y domingos a mediodía. Pregunta en barra qué queda.' : 'De la carta de cuchara. [PENDIENTE: Lorena escribe aquí lo de cada día.]';
+  bd.querySelector('[data-bfoot]').textContent = 'De la carta del fin de semana. Solo sábados y domingos a mediodía.';
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { bd.classList.add('on'); io.disconnect(); } }), { threshold: .35 });
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) bd.classList.add('on'); else io.observe(bd);
 })();
