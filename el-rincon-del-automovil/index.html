@@ -108,7 +108,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .foot-rev{position:relative;overflow:hidden}
 @media (prefers-reduced-motion:reduce){.xp{height:auto}.xp-stick{position:relative;height:auto;min-height:80vh}.stk-card{position:relative;top:0}.sw .sw-w{opacity:1}.cur{display:none}}
 
-:root{--asf:#16181b;--nar:#ff6a13;--pap:#eceae4;--azul:#1f3b57;--acc:#ff6a13;--line:rgba(236,234,228,.15);--navbg:rgba(22,24,27,.8);--navfg:#eceae4;--disp:'Big Shoulders Display',Impact,sans-serif;--sans:'Barlow',system-ui,sans-serif;--pad:clamp(18px,4.5vw,64px);--ease:cubic-bezier(.32,.72,0,1);--pre-bg:#16181b;--pre-fg:#eceae4;--pre-acc:#ff6a13}
+:root{--asf:#141619;--nar:#f26b21;--pap:#eeeeec;--azul:#1d2024;--acc:#f26b21;--line:rgba(236,234,228,.15);--navbg:rgba(22,24,27,.8);--navfg:#eceae4;--disp:'Big Shoulders Display',Impact,sans-serif;--sans:'Barlow',system-ui,sans-serif;--pad:clamp(18px,4.5vw,64px);--ease:cubic-bezier(.32,.72,0,1);--pre-bg:#141619;--pre-fg:#eceae4;--pre-acc:#f26b21}
 body{background:var(--asf);color:var(--pap);font:400 17px/1.6 var(--sans)}
 .nav b{font:900 20px/1 var(--disp);text-transform:uppercase;letter-spacing:.02em}.nav b span{color:var(--nar)}
 .btn--b{background:var(--nar);color:#16181b}.btn--b i{background:#16181b;color:var(--nar)}
@@ -154,9 +154,9 @@ body{background:var(--asf);color:var(--pap);font:400 17px/1.6 var(--sans)}
 .sig{font:900 clamp(30px,4vw,48px)/1 var(--disp);text-transform:uppercase;color:var(--nar);margin:22px 0 0;transform:rotate(-4deg) scale(.6);opacity:0;transition:all .6s var(--ease);transform-origin:left}
 .sig.on{opacity:1;transform:rotate(-4deg)}
 .h2{font:900 clamp(48px,7vw,110px)/.9 var(--disp);text-transform:uppercase;margin:0 0 26px}.h2 em{font-style:normal;color:var(--nar)}
-.op{background:var(--pap);color:#16181b}
+.op{background:var(--azul);color:var(--pap)}
 .ogrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
-.ogrid b{display:block;font:900 clamp(56px,7vw,100px)/1 var(--disp);text-transform:uppercase;color:var(--azul)}.ogrid p{margin:8px 0 0;max-width:18em}
+.ogrid b{display:block;font:900 clamp(56px,7vw,100px)/1 var(--disp);text-transform:uppercase;color:var(--pap)}.ogrid p{margin:8px 0 0;max-width:18em;color:#a3a6ab}
 @media (max-width:820px){.ogrid{grid-template-columns:1fr}}
 .pres{background:var(--nar);color:#16181b;--acc:#16181b}.pres .h2 em{color:#fff}
 .sent input{width:8em}
@@ -165,12 +165,13 @@ body{background:var(--asf);color:var(--pap);font:400 17px/1.6 var(--sans)}
 .xp-media::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(22,24,27,.85),rgba(22,24,27,.35))}
 .xp-media .ej{z-index:3}
 .xh{font:900 clamp(64px,11vw,190px)/.86 var(--disp);text-transform:uppercase;margin:0}.xh em{font-style:normal;color:var(--nar)}
-.end{background:var(--pap);color:#16181b;text-align:center;overflow:hidden}
+.end{background:var(--asf);color:var(--pap);text-align:center;overflow:hidden;border-top:1px solid var(--line)}
 .end>.wrap{padding-top:clamp(100px,14vw,180px)}
 .eh{font:900 clamp(64px,11vw,190px)/.86 var(--disp);text-transform:uppercase;margin:0 auto 36px;max-width:8em}
-.giant{margin:70px 0 0;white-space:nowrap;font:900 clamp(100px,18vw,300px)/.8 var(--disp);text-transform:uppercase;color:var(--azul)}.end .ctas{justify-content:center}
+.giant{margin:70px 0 0;white-space:nowrap;font:900 clamp(100px,18vw,300px)/.8 var(--disp);text-transform:uppercase;color:transparent;-webkit-text-stroke:1px rgba(238,238,236,.3)}.end .ctas{justify-content:center}
 footer{background:#0d0e10}
 .mbar{background:rgba(13,14,16,.92)}.mbar a{color:var(--pap)}.mbar a:first-child{background:var(--nar);color:#16181b}
+.pres input::placeholder{color:rgba(20,22,25,.55)}.pres .sent select,.pres .sent input{color:#141619;border-bottom-color:#141619}
 
 </style>
 </head>
@@ -187,7 +188,7 @@ footer{background:#0d0e10}
 <section class="hero">
   <figure class="hero-bg ph"><img data-hero-img src="img/f-taller.webp" alt="Taller mecánico con un coche elevado y un mecánico trabajando debajo, con luz de tarde" width="1536" height="1024" fetchpriority="high"><span class="ej">Imagen de ejemplo</span></figure>
   <div class="hin" data-hero-fade>
-    <p class="st"><i></i><span data-status>Lunes a viernes · 8:00–16:00</span></p>
+    <p class="st"><i></i><span data-status>Lunes a viernes · 8:00-16:00</span></p>
     <h1 data-split>Tu coche, <em>en buenas manos.</em></h1>
     <div class="hrow">
       <p class="lead">Taller mecánico en el Camino Viejo de Vélez, Rincón de la Victoria. Las opiniones repiten dos cosas: precio justo y rapidez.</p>
@@ -195,7 +196,7 @@ footer{background:#0d0e10}
     </div>
   </div>
   <div class="gauge" aria-hidden="true">
-    <svg viewBox="0 0 400 250"><path d="M40 230a160 160 0 0 1 320 0" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="24" stroke-linecap="round"/><path id="garc" d="M40 230a160 160 0 0 1 320 0" fill="none" stroke="#ff6a13" stroke-width="24" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/>
+    <svg viewBox="0 0 400 250"><path d="M40 230a160 160 0 0 1 320 0" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="24" stroke-linecap="round"/><path id="garc" d="M40 230a160 160 0 0 1 320 0" fill="none" stroke="#f26b21" stroke-width="24" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/>
     <line id="gneedle" x1="200" y1="230" x2="200" y2="100" stroke="#eceae4" stroke-width="6" stroke-linecap="round" transform="rotate(-90 200 230)"/><circle cx="200" cy="230" r="13" fill="#eceae4"/></svg>
     <p class="gval"><b>4,9</b><span>52 opiniones en Google</span></p>
   </div>
@@ -241,7 +242,7 @@ footer{background:#0d0e10}
   <div class="wrap ogrid" data-stagger>
     <div><b><span data-count="4.9">4,9</span></b><p>de nota media en Google, con 52 opiniones.</p></div>
     <div><b data-count="52">52</b><p>opiniones de clientes que destacan precio y rapidez.</p></div>
-    <div><b>L–V</b><p>De 8:00 a 16:00, según directorios. [PENDIENTE: confirmar horario]</p></div>
+    <div><b>L-V</b><p>De 8:00 a 16:00, según directorios. [PENDIENTE: confirmar horario]</p></div>
   </div>
 </section>
 
@@ -267,7 +268,7 @@ footer{background:#0d0e10}
     <div class="vgrid">
       <div data-reveal><h3>Dónde</h3><p>Camino Viejo de Vélez, 1B</p><p>Edificio Bellavista, local 3</p><p>29730 Rincón de la Victoria</p></div>
       <div data-reveal data-delay="80"><h3>Cuándo</h3><ul class="hours" id="hours">
-        <li data-d="1"><span>Lunes a viernes</span><span>8:00–16:00</span></li><li data-d="6"><span>Sábado y domingo</span><span>Cerrado</span></li></ul><p style="font-size:13px;opacity:.6;margin-top:8px">[PENDIENTE: confirmar horario]</p></div>
+        <li data-d="1"><span>Lunes a viernes</span><span>8:00-16:00</span></li><li data-d="6"><span>Sábado y domingo</span><span>Cerrado</span></li></ul><p style="font-size:13px;opacity:.6;margin-top:8px">[PENDIENTE: confirmar horario]</p></div>
       <div data-reveal data-delay="160"><h3>Contacto</h3><p><a href="https://wa.me/34675664812">WhatsApp 675 66 48 12</a></p><p><a href="tel:+34952402060">Taller 952 40 20 60</a></p></div>
     </div>
     <div class="ctas" style="margin-top:40px">

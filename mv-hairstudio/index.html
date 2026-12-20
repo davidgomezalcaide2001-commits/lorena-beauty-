@@ -108,7 +108,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .foot-rev{position:relative;overflow:hidden}
 @media (prefers-reduced-motion:reduce){.xp{height:auto}.xp-stick{position:relative;height:auto;min-height:80vh}.stk-card{position:relative;top:0}.sw .sw-w{opacity:1}.cur{display:none}}
 
-:root{--ink:#0a0a0a;--paper:#f2f2ef;--grey:#8a8a86;--acc:#f2f2ef;--line:rgba(242,242,239,.14);--navbg:rgba(10,10,10,.7);--navfg:#f2f2ef;--disp:'Unbounded',system-ui,sans-serif;--sans:'Unbounded',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;--pad:clamp(18px,4.5vw,64px);--ease:cubic-bezier(.32,.72,0,1);--pre-bg:#0a0a0a;--pre-fg:#f2f2ef;--pre-acc:#f2f2ef}
+:root{--ink:#0e0e0f;--paper:#ededeb;--grey:#8b8b8e;--acc:#ededeb;--line:rgba(242,242,239,.14);--navbg:rgba(10,10,10,.7);--navfg:#f2f2ef;--disp:'Unbounded',system-ui,sans-serif;--sans:'Unbounded',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;--pad:clamp(18px,4.5vw,64px);--ease:cubic-bezier(.32,.72,0,1);--pre-bg:#0e0e0f;--pre-fg:#ededeb;--pre-acc:#ededeb}
 body{background:var(--ink);color:var(--paper);font:400 16px/1.65 var(--mono)}
 .nlogo{height:26px;width:auto}
 .btn{font-family:var(--disp);font-weight:500;font-size:14px}
@@ -185,12 +185,12 @@ body{background:var(--ink);color:var(--paper);font:400 16px/1.65 var(--mono)}
 .xp-txt .mono{color:#cfcfca}
 
 .visita .vgrid h3{color:var(--grey);font-family:var(--mono)}
-.end{background:var(--paper);color:var(--ink);text-align:center;overflow:hidden}
+.end{background:#151517;color:var(--paper);text-align:center;overflow:hidden;border-top:1px solid var(--line)}
 .end>.wrap{padding-top:clamp(100px,14vw,180px)}
-.end .mono{color:#6b6b67}
+
 .eh{font:900 clamp(44px,8vw,130px)/.92 var(--disp);letter-spacing:-.05em;margin:0 auto 36px;max-width:10em}
-.end .ctas{justify-content:center}.end .btn--b{background:var(--ink);color:var(--paper)}.end .btn--b i{background:var(--paper);color:var(--ink)}
-.giant{margin:70px 0 0;white-space:nowrap;font:900 clamp(110px,22vw,380px)/.8 var(--disp);letter-spacing:-.06em;color:var(--ink)}
+.end .ctas{justify-content:center}
+.giant{margin:70px 0 0;white-space:nowrap;font:900 clamp(110px,22vw,380px)/.8 var(--disp);letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1px rgba(237,237,235,.35)}
 footer{border-top:1px solid var(--line)}
 .mbar{background:rgba(10,10,10,.9);box-shadow:inset 0 0 0 1px var(--line)}.mbar a{color:var(--paper);font-family:var(--disp);font-size:13px}.mbar a:first-child{background:var(--paper);color:var(--ink)}
 
@@ -216,7 +216,7 @@ footer{border-top:1px solid var(--line)}
   <ul class="hmeta" aria-label="Datos"><li><span>Booksy</span><b>5,0</b></li><li><span>Reseñas</span><b>257</b></li><li><span>Corte</span><b>12 €</b></li></ul>
 </section>
 
-<div class="tape" data-mq data-speed="34"><div class="mq-in"><span>Corte caballero <i>●</i> Degradado <i>●</i> Barba a navaja <i>●</i> 5,0 en Booksy <i>●</i> Av. del Mediterráneo 4 <i>●</i>&nbsp;</span></div></div>
+<div class="tape" data-mq data-speed="34"><div class="mq-in"><span>Corte caballero <i>/</i> Degradado <i>/</i> Barba a navaja <i>/</i> 5,0 en Booksy <i>/</i> Av. del Mediterráneo 4 <i>/</i>&nbsp;</span></div></div>
 
 <section class="manif">
   <div class="wrap">
@@ -285,6 +285,7 @@ footer{border-top:1px solid var(--line)}
 </main>
 <footer><div class="wrap"><span>MV Hairstudio · Rincón de la Victoria · Logo: MV Hairstudio · Fotos marcadas: imágenes de ejemplo</span><span>Propuesta de Marejada Estudio</span></div></footer>
 <nav class="mbar" aria-label="Acciones rápidas"><a href="https://booksy.com/es-es/100965_mv-hairstudio_barberia_29417_rincon-de-la-victoria" target="_blank" rel="noopener">Pedir cita</a><a href="#servicios">Precios</a><a href="https://www.google.com/maps/search/?api=1&query=MV%20Hairstudio%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Llegar</a></nav>
+
 
 <script src="js/gsap.min.js"></script>
 <script src="js/ScrollTrigger.min.js"></script>
