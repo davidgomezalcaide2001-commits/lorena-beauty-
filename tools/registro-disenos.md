@@ -66,3 +66,4 @@ Cada web lleva UNA escena WebGL propia ligada al negocio (shader o partículas, 
 
 
 > Regla desde el 20 dic: si el negocio no tiene fotos propias, nunca web solo tipográfica. Fotos de ejemplo hechas con IA (Figma) marcadas «Imagen de ejemplo» + motor de efectos de agencia (GSAP, ScrollTrigger, Lenis en <slug>/js/): hero a sangre, foto que se abre a pantalla completa, galería horizontal o tarjetas apiladas, foto al cursor, texto que se enciende y cinta con velocidad.
+| 20 dic | lorena-totalan (v3) | «la plaza de Totalán» | DM Serif Display + Figtree | cal, almagra y pizarra | motor de agencia con sus fotos reales: pizarra del día que se escribe sola (fin de semana: migas, gazpachuelo, coles), platos apilados, plaza que se abre a pantalla completa, galería horizontal, carta con foto al pasar el ratón y comanda que arma la reserva por WhatsApp | bares de pueblo con encanto |
