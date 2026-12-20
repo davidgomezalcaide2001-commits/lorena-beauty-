@@ -25,3 +25,6 @@ Logo de Booksy y una foto del salón publicada en una reseña de Booksy. [PENDIE
 
 ## Contacto para el mensaje
 No hay móvil público: escribir por Instagram @mv_hairstudios.
+
+## Versión 2 (20 dic, tarde)
+Rehecha a nivel agencia: GSAP + ScrollTrigger + Lenis servidos desde la propia web, hero con foto a sangre, foto que se abre a pantalla completa, texto que se enciende palabra a palabra, cinta que acelera con el scroll y foto que sigue al cursor en la carta/servicios. Como el negocio no tiene fotos propias publicadas (o casi), lleva fotos de ejemplo generadas con IA y marcadas «Imagen de ejemplo»; sustituir por fotos reales del local en cuanto las pase el dueño. Logos e ilustraciones propias se mantienen y se acreditan.

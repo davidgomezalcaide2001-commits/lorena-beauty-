@@ -23,3 +23,6 @@ Plan de 50 €/mes (web + ficha de Google), con la carta siempre al día y el ch
 
 ## Fotos
 Logo e ilustración de su web, con crédito en el pie. No tienen fotos de producto publicadas: [PENDIENTE] pedir 6–10 fotos de burgers con fondo liso.
+
+## Versión 2 (20 dic, tarde)
+Rehecha a nivel agencia: GSAP + ScrollTrigger + Lenis servidos desde la propia web, hero con foto a sangre, foto que se abre a pantalla completa, texto que se enciende palabra a palabra, cinta que acelera con el scroll y foto que sigue al cursor en la carta/servicios. Como el negocio no tiene fotos propias publicadas (o casi), lleva fotos de ejemplo generadas con IA y marcadas «Imagen de ejemplo»; sustituir por fotos reales del local en cuanto las pase el dueño. Logos e ilustraciones propias se mantienen y se acreditan.
