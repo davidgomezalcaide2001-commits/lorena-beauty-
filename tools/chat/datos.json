@@ -598,5 +598,77 @@
     ""
    ]
   ]
+ },
+ "sirocco-burger-shop": {
+  "corto": "Sirocco",
+  "tipo": "restaurante",
+  "color": {
+   "accent": "#ff3d7f",
+   "ink": "#1b1033",
+   "paper": "#fff4e0"
+  },
+  "servicios": [
+   [
+    "The Clash",
+    "10,90 €"
+   ],
+   [
+    "American Woman (smash)",
+    "12,90 €"
+   ],
+   [
+    "Lebowski (smash)",
+    "14,40 €"
+   ],
+   [
+    "Tarantino",
+    "14,90 €"
+   ],
+   [
+    "Hot dog Hey Joe",
+    "10,90 €"
+   ]
+  ],
+  "horario": {
+   "lun": "Cerrado",
+   "mar": "Cerrado",
+   "mie": "19:30–00:00",
+   "jue": "19:30–00:00",
+   "vie": "19:30–00:00",
+   "sab": "19:30–00:00",
+   "dom": "19:30–00:00"
+  }
+ },
+ "mv-hairstudio": {
+  "corto": "MV",
+  "tipo": "barberia",
+  "color": {
+   "accent": "#f2f2ef",
+   "ink": "#0a0a0a",
+   "paper": "#f2f2ef"
+  },
+  "servicios": [
+   [
+    "Corte caballero",
+    "12 €"
+   ],
+   [
+    "Corte + arreglo de barba",
+    "15 €"
+   ],
+   [
+    "Arreglo de barba",
+    "5 €"
+   ]
+  ]
+ },
+ "el-rincon-del-automovil": {
+  "corto": "el taller",
+  "tipo": "taller",
+  "color": {
+   "accent": "#ff6a13",
+   "ink": "#16181b",
+   "paper": "#eceae4"
+  }
  }
 }

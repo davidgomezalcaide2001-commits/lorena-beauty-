@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- rediseno -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>El Rincón del Automóvil · Taller mecánico en Rincón de la Victoria</title>
+<meta name="description" content="El Rincón del Automóvil, taller mecánico en Camino Viejo de Vélez (Edificio Bellavista), Rincón de la Victoria. 4,9 con 52 opiniones en Google. Presupuesto por WhatsApp en el 675 66 48 12.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutoRepair", "name": "El Rincón del Automóvil", "telephone": "+34675664812", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "52"}, "address": {"@type": "PostalAddress", "streetAddress": "Camino Viejo de Vélez, 1B (Edificio Bellavista, local 3)", "addressLocality": "Rincón de la Victoria", "addressRegion": "Málaga", "postalCode": "29730", "addressCountry": "ES"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "16:00"}], "url": "https://el-rincon-del-automovil.vercel.app"}</script>
+<meta name="theme-color" content="#16181b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316181b'/%3E%3Ccircle cx='32' cy='34' r='18' fill='none' stroke='%23ff6a13' stroke-width='5'/%3E%3Cpath d='M32 34l10-10' stroke='%23eceae4' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* base común de los rediseños (Marejada) */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.ph{position:relative;overflow:hidden;margin:0}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ej{position:absolute;right:10px;bottom:10px;z-index:2;font:600 9px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.42);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:6px 8px;border-radius:99px;pointer-events:none}
+.proposal{position:fixed;left:12px;bottom:12px;z-index:80;font:600 10px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:99px;background:rgba(255,255,255,.86);color:#222;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 12px rgba(0,0,0,.12)}
+.mbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:70;display:none;grid-template-columns:1.4fr 1fr 1fr;gap:6px;padding:6px;border-radius:18px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.mbar a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:13px;text-decoration:none;font-weight:600;font-size:14px}
+@media (max-width:820px){.mbar{display:grid}.proposal{display:none}body{padding-bottom:76px}}
+[data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+[data-reveal].in{opacity:1;transform:none}
+[data-reveal="clip"]{opacity:1;transform:none;clip-path:inset(0 0 100% 0);transition:clip-path 1.3s cubic-bezier(.7,0,.2,1)}
+[data-reveal="clip"].in{clip-path:inset(0 0 0 0)}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,currentColor 14%,transparent)}
+.hours li.today{font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}[data-reveal]{opacity:1;transform:none;clip-path:none}}
+.btn{white-space:nowrap;max-width:100%}
+@media (max-width:400px){.btn{padding-left:20px!important;padding-right:20px!important}}
+h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
+
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:24px;padding:8px 8px 8px 22px;border-radius:99px;background:var(--navbg);color:var(--navfg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px var(--line),0 14px 30px -20px rgba(0,0,0,.45);transition:transform .6s var(--ease);white-space:nowrap}
+.nav.is-hidden{transform:translate(-50%,-140%)}
+.nav nav{display:flex;gap:20px;font-size:14px;font-weight:500}
+.nav nav a{text-decoration:none;opacity:.7}.nav nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 18px 15px 26px;border-radius:99px;font:600 15px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform .5s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-style:normal;transition:transform .5s var(--ease)}
+.btn:hover i{transform:translate(2px,-2px) scale(1.06)}
+.btn--l{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px currentColor;padding:15px 26px}
+.nav .btn{padding:11px 12px 11px 18px;font-size:14px}.nav .btn i{width:24px;height:24px}
+@media (max-width:820px){.nav nav{display:none}.nav{gap:14px}}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+section{padding:clamp(90px,12vw,150px) 0}
+.intro{max-width:36em;opacity:.75;margin:0 0 50px}
+.note{font-size:14px;opacity:.7}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.vgrid h3{font:600 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;margin:0 0 14px;color:var(--acc)}
+.vgrid p{margin:0 0 6px;font-size:18px}
+@media (max-width:820px){.vgrid{grid-template-columns:1fr;gap:28px}}
+footer{font-size:13px;padding:24px 0 30px;opacity:.8}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.sent{font-size:clamp(24px,3vw,42px);line-height:1.5;max-width:20em;margin:0 0 34px}
+.sent select,.sent input{font:inherit;color:var(--acc);background:transparent;border:0;border-bottom:2px solid var(--acc);padding:0 4px;border-radius:0;field-sizing:content;min-width:2ch;max-width:100%}
+.sent input{width:7em}
+
+/* capa cinematográfica */
+.pre{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:var(--pre-bg,#111);color:var(--pre-fg,#fff);transition:transform 1s cubic-bezier(.76,0,.24,1)}
+.pre b{font:inherit;font-family:var(--disp);font-size:clamp(34px,6vw,72px);letter-spacing:-.01em;overflow:hidden;display:block}
+.pre b span{display:inline-block;transform:translateY(105%);animation:preUp .8s cubic-bezier(.32,.72,0,1) .1s forwards}
+.pre i{position:absolute;left:50%;bottom:22%;width:min(220px,40vw);height:2px;transform:translateX(-50%);background:rgba(255,255,255,.18);overflow:hidden}
+.pre i::after{content:"";position:absolute;inset:0;background:var(--pre-acc,#fff);transform-origin:left;transform:scaleX(0);animation:preBar 1s cubic-bezier(.32,.72,0,1) .2s forwards}
+.pre.out{transform:translateY(-101%)}
+@keyframes preUp{to{transform:none}}@keyframes preBar{to{transform:scaleX(1)}}
+.grain{position:fixed;inset:-50%;z-index:150;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr 1.2s steps(4) infinite}
+@keyframes gr{25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-1%,3%)}}
+.wm{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em;margin-bottom:-.06em}
+.wm>span{display:inline-block;transform:translateY(108%);filter:blur(6px);opacity:0;transition:transform 1s cubic-bezier(.32,.72,0,1),filter 1s,opacity .6s}
+.split-in .wm>span{transform:none;filter:none;opacity:1}
+@media (prefers-reduced-motion:reduce){.pre{display:none}.grain{animation:none}.wm>span{transform:none;filter:none;opacity:1;transition:none}}
+
+:root{--asf:#16181b;--nar:#ff6a13;--pap:#eceae4;--azul:#1f3b57;--acc:#ff6a13;--line:rgba(236,234,228,.15);--navbg:rgba(22,24,27,.8);--navfg:#eceae4;--disp:'Big Shoulders Display',Impact,sans-serif;--sans:'Barlow',system-ui,sans-serif;--pad:clamp(18px,4.5vw,64px);--ease:cubic-bezier(.32,.72,0,1);--pre-bg:#16181b;--pre-fg:#eceae4;--pre-acc:#ff6a13}
+body{background:var(--asf);color:var(--pap);font:400 17px/1.6 var(--sans)}
+.nav b{font:900 20px/1 var(--disp);text-transform:uppercase;letter-spacing:.02em}.nav b span{color:var(--nar)}
+.btn--b{background:var(--nar);color:#16181b}.btn--b i{background:#16181b;color:var(--nar)}
+.btn--m{background:var(--pap);color:#16181b}.btn--m i{background:var(--nar);color:#16181b}
+.hero{min-height:100svh;display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:40px;padding:140px var(--pad) 80px;max-width:1400px;margin:0 auto;background:repeating-linear-gradient(90deg,transparent 0 119px,rgba(236,234,228,.04) 119px 120px)}
+.kick{font:600 13px/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--nar);margin:0 0 18px}
+.hero h1{font:900 clamp(56px,8.4vw,140px)/.88 var(--disp);text-transform:uppercase;margin:0;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--nar)}
+.lead{max-width:30em;font-size:clamp(17px,1.4vw,20px);margin:26px 0;opacity:.85}
+.gauge{position:relative}.gauge svg{width:100%;max-width:520px;display:block;margin:0 auto}
+.gval{text-align:center;margin:-40px 0 0}.gval b{display:block;font:900 clamp(64px,8vw,120px)/1 var(--disp)}.gval span{font-size:13px;letter-spacing:.16em;text-transform:uppercase;opacity:.7}
+#gneedle{transition:transform 1.8s var(--ease)}#garc{transition:stroke-dashoffset 1.8s var(--ease)}
+@media (max-width:900px){.hero{grid-template-columns:1fr;padding-top:120px}.gauge{max-width:340px;margin:0 auto}}
+.rev{position:relative;height:280vh;background:var(--azul)}
+.rev .stick{position:sticky;top:0;height:100svh;display:grid;place-items:center;padding:80px var(--pad) 30px}
+.sheet{width:min(640px,100%);background:var(--pap);color:#16181b;padding:clamp(22px,4vw,44px);border-radius:4px;box-shadow:0 40px 60px -30px rgba(0,0,0,.6);transform:rotate(-1.5deg);background-image:repeating-linear-gradient(0deg,transparent 0 35px,rgba(31,59,87,.12) 35px 36px)}
+.sh-h{display:flex;justify-content:space-between;font:900 clamp(22px,3vw,34px)/1 var(--disp);text-transform:uppercase;border-bottom:3px solid #16181b;padding-bottom:14px;margin-bottom:8px}
+.sh-h b{color:var(--nar);font-variant-numeric:tabular-nums;letter-spacing:.06em}
+.chk{list-style:none;margin:0;padding:0}
+.chk li{display:grid;grid-template-columns:40px 1fr;gap:2px 14px;padding:16px 0;border-bottom:1px dashed rgba(22,24,27,.3);opacity:.35;transition:opacity .5s}
+.chk li.ok{opacity:1}
+.chk i{grid-row:1/3;width:30px;height:30px;border:3px solid #16181b;border-radius:4px;position:relative}
+.chk li.ok i::after{content:"";position:absolute;left:7px;top:1px;width:9px;height:17px;border:solid var(--nar);border-width:0 5px 5px 0;transform:rotate(40deg)}
+.chk span{font:700 clamp(20px,2.4vw,28px)/1.1 var(--disp);text-transform:uppercase}.chk small{font-size:14px;opacity:.7}
+.sig{font:900 clamp(30px,4vw,48px)/1 var(--disp);text-transform:uppercase;color:var(--nar);margin:22px 0 0;transform:rotate(-4deg) scale(.6);opacity:0;transition:all .6s var(--ease);transform-origin:left}
+.sig.on{opacity:1;transform:rotate(-4deg)}
+.h2{font:900 clamp(48px,7vw,110px)/.9 var(--disp);text-transform:uppercase;margin:0 0 26px}.h2 em{font-style:normal;color:var(--nar)}
+.op{background:var(--pap);color:#16181b}
+.ogrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.ogrid b{display:block;font:900 clamp(56px,7vw,100px)/1 var(--disp);text-transform:uppercase;color:var(--azul)}.ogrid p{margin:8px 0 0;max-width:18em}
+@media (max-width:820px){.ogrid{grid-template-columns:1fr}}
+.pres{background:var(--nar);color:#16181b;--acc:#16181b}.pres .h2 em{color:#fff}
+.sent input{width:8em}
+.pres small{display:block;margin-top:16px;font-size:14px}
+.visita .vgrid h3{color:var(--nar)}
+.end{background:var(--pap);color:#16181b;text-align:center;padding:clamp(100px,14vw,180px) 0}.end .ctas{justify-content:center}
+footer{background:#0d0e10}
+.mbar{background:rgba(13,14,16,.92)}.mbar a{color:var(--pap)}.mbar a:first-child{background:var(--nar);color:#16181b}
+
+</style>
+</head>
+<body>
+<div class="pre" aria-hidden="true"><b><span>El Rincón del Automóvil</span></b><i></i></div><div class="grain" aria-hidden="true"></div>
+<div class="proposal">Propuesta de Marejada Estudio</div>
+<header class="nav" data-nav>
+  <b>El Rincón <span>del Automóvil</span></b>
+  <nav aria-label="Secciones"><a href="#revision">Revisión</a><a href="#presupuesto">Presupuesto</a><a href="#visita">Dónde</a></nav>
+  <a class="btn btn--b" href="#presupuesto">Presupuesto <i aria-hidden="true">↗</i></a>
+</header>
+
+<main>
+<div class="hero">
+  <div class="hin">
+    <p class="kick" data-reveal><span data-status></span></p>
+    <h1 data-split>Tu coche, <em>en buenas manos</em> y a buen precio.</h1>
+    <p class="lead" data-reveal data-delay="160">Taller mecánico en el Camino Viejo de Vélez, en Rincón de la Victoria. Las opiniones repiten dos cosas: precios justos y rapidez.</p>
+    <div class="ctas" data-reveal data-delay="240">
+      <a class="btn btn--b" href="#presupuesto">Pedir presupuesto <i aria-hidden="true">↗</i></a>
+      <a class="btn btn--l" href="tel:+34675664812">Llamar</a>
+    </div>
+  </div>
+  <div class="gauge" aria-hidden="true">
+    <svg viewBox="0 0 400 260"><path d="M40 230a160 160 0 0 1 320 0" fill="none" stroke="#2a2e33" stroke-width="26" stroke-linecap="round"/><path id="garc" d="M40 230a160 160 0 0 1 320 0" fill="none" stroke="#ff6a13" stroke-width="26" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/>
+    <g stroke="#eceae4" stroke-width="3" opacity=".5"><path d="M200 70v22"/><path d="M87 117l15 15"/><path d="M313 117l-15 15"/><path d="M40 230h22"/><path d="M360 230h-22"/></g>
+    <line id="gneedle" x1="200" y1="230" x2="200" y2="96" stroke="#eceae4" stroke-width="6" stroke-linecap="round" transform="rotate(-90 200 230)"/><circle cx="200" cy="230" r="14" fill="#eceae4"/></svg>
+    <p class="gval"><b>4,9</b><span>52 opiniones en Google</span></p>
+  </div>
+</div>
+
+<div class="rev" id="revision" aria-label="Hoja de revisión">
+  <div class="stick">
+    <div class="sheet">
+      <div class="sh-h"><span>Hoja de taller</span><span>Nº <b data-km>000000</b></span></div>
+      <ol class="chk">
+        <li><i></i><span>Nos cuentas qué le pasa</span><small>Por WhatsApp, con la frase de abajo</small></li>
+        <li><i></i><span>Te pasamos presupuesto</span><small>Antes de traerlo</small></li>
+        <li><i></i><span>Lo dejas en el taller</span><small>Camino Viejo de Vélez, Edificio Bellavista</small></li>
+        <li><i></i><span>Lo recoges</span><small>[PENDIENTE: servicios y plazos habituales]</small></li>
+      </ol>
+      <p class="sig">Listo para rodar.</p>
+    </div>
+  </div>
+</div>
+
+<section class="op">
+  <div class="wrap ogrid">
+    <div data-reveal><b>4,9</b><p>de nota media en Google, con 52 opiniones.</p></div>
+    <div data-reveal data-delay="80"><b>Precio</b><p>Lo que más destacan los clientes, junto con la rapidez.</p></div>
+    <div data-reveal data-delay="160"><b>L–V</b><p>De 8:00 a 16:00, según directorios. [PENDIENTE: confirmar horario]</p></div>
+  </div>
+</section>
+
+<section class="pres" id="presupuesto" data-wa="34675664812">
+  <div class="wrap">
+    <h2 class="h2" data-split>Presupuesto <em>en una frase</em></h2>
+    <p class="sent" data-reveal>
+      Tengo un <input id="p-coche" type="text" placeholder="marca y modelo" aria-label="Coche">
+      y necesito <select id="p-que" aria-label="Qué necesita"><option>una revisión</option><option>cambiar aceite y filtros</option><option>mirar los frenos</option><option>pasar la ITV</option><option>que le echéis un vistazo a un ruido</option><option>otra cosa</option></select>.
+      Me llamo <input id="p-nom" type="text" placeholder="tu nombre" aria-label="Nombre" autocomplete="given-name">.
+    </p>
+    <div class="ctas">
+      <a class="btn btn--m" id="p-go" href="https://wa.me/34675664812" target="_blank" rel="noopener">Enviar por WhatsApp <i aria-hidden="true">↗</i></a>
+      <a class="btn btn--l" href="tel:+34952402060">Llamar al 952 40 20 60</a>
+    </div>
+    <small>Es una consulta: el taller te contesta con el presupuesto.</small>
+  </div>
+</section>
+
+<section id="visita" class="visita">
+  <div class="wrap">
+    <h2 class="h2" data-split>Camino Viejo <em>de Vélez</em></h2>
+    <div class="vgrid">
+      <div data-reveal><h3>Dónde</h3><p>Camino Viejo de Vélez, 1B</p><p>Edificio Bellavista, local 3</p><p>29730 Rincón de la Victoria</p></div>
+      <div data-reveal data-delay="80"><h3>Cuándo</h3><ul class="hours" id="hours">
+        <li data-d="1"><span>Lunes a viernes</span><span>8:00–16:00</span></li><li data-d="6"><span>Sábado y domingo</span><span>Cerrado</span></li></ul><p style="font-size:13px;opacity:.6;margin-top:8px">[PENDIENTE: confirmar horario]</p></div>
+      <div data-reveal data-delay="160"><h3>Contacto</h3><p><a href="https://wa.me/34675664812">WhatsApp 675 66 48 12</a></p><p><a href="tel:+34952402060">Taller 952 40 20 60</a></p></div>
+    </div>
+    <div class="ctas" style="margin-top:40px">
+      <a class="btn btn--b" href="#presupuesto">Pedir presupuesto <i aria-hidden="true">↗</i></a>
+      <a class="btn btn--l" href="https://www.google.com/maps/search/?api=1&query=El%20Rinc%C3%B3n%20del%20Autom%C3%B3vil%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+  </div>
+</section>
+
+<div class="end"><div class="wrap"><h2 class="h2" data-split>¿Te suena<br>algo raro?</h2><div class="ctas"><a class="btn btn--b" href="#presupuesto">Cuéntanoslo <i aria-hidden="true">↗</i></a></div></div></div>
+</main>
+<footer><div class="wrap"><span>El Rincón del Automóvil · Rincón de la Victoria</span><span>Propuesta de Marejada Estudio</span></div></footer>
+<nav class="mbar" aria-label="Acciones rápidas"><a href="#presupuesto">Presupuesto</a><a href="tel:+34675664812">Llamar</a><a href="https://www.google.com/maps/search/?api=1&query=El%20Rinc%C3%B3n%20del%20Autom%C3%B3vil%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Llegar</a></nav>
+
+<script>
+(() => {
+  const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+  const HOR = [[], [[480, 960]], [[480, 960]], [[480, 960]], [[480, 960]], [[480, 960]], []];
+  const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' })), d = now.getDay(), m = now.getHours() * 60 + now.getMinutes();
+  $$('#hours li[data-d]').forEach(li => li.classList.toggle('today', +li.dataset.d === d));
+  if (HOR) {
+    const prev = HOR[(d + 6) % 7] || [], late = prev.some(([a, b]) => b > 1440 && m < b - 1440);
+    const rs = HOR[d] || [], open = late || rs.some(([a, b]) => m >= a && m < b);
+    const hhmm = x => Math.floor((x % 1440) / 60) + ':' + String(x % 60).padStart(2, '0');
+    let txt = open ? 'Abierto ahora' : 'Cerrado ahora';
+    if (open) { const r = rs.find(([a, b]) => m >= a && m < b) || prev.find(([a, b]) => b > 1440); if (r) txt += ' · cierra a las ' + hhmm(r[1]); }
+    else { const nx = rs.find(([a]) => a > m); if (nx) txt += ' · abre a las ' + hhmm(nx[0]); }
+    $$('[data-status]').forEach(s => { s.textContent = txt; s.classList.toggle('open', open); });
+  }
+  const nav = document.querySelector('[data-nav]');
+  if (nav) { let last = 0; addEventListener('scroll', () => { const y = scrollY; nav.classList.toggle('solid', y > 40); nav.classList.toggle('is-hidden', y > last && y > 600); last = y; }, { passive: true }); }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  $$('[data-reveal]').forEach(el => { el.style.transitionDelay = (+el.dataset.delay || 0) + 'ms'; io.observe(el); });
+  document.documentElement.classList.add('ready');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const par = $$('[data-par]');
+  if (par.length) {
+    let tick = false;
+    const run = () => { par.forEach(el => { const r = el.parentNode.getBoundingClientRect(), k = +el.dataset.par || .08, lim = r.height * .06; const y = Math.max(-lim, Math.min(lim, (r.top + r.height / 2 - innerHeight / 2) * -k)); el.style.transform = `translate3d(0,${y}px,0) scale(1.14)`; }); tick = false; };
+    addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(run); } }, { passive: true }); run();
+  }
+})();
+
+
+</script>
+<script>
+(() => {
+  const n = document.getElementById('gneedle'), a = document.getElementById('garc');
+  if (n) setTimeout(() => { n.setAttribute('transform', 'rotate(' + (-90 + 180 * .98) + ' 200 230)'); a.style.strokeDashoffset = 2; }, 900);
+  const s = document.getElementById('revision'); if (!s) return;
+  const L = [...s.querySelectorAll('.chk li')], sig = s.querySelector('.sig'), km = s.querySelector('[data-km]');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const run = () => {
+    const r = s.getBoundingClientRect();
+    const p = reduce ? 1 : Math.min(1, Math.max(0, -r.top / (r.height - innerHeight) * 1.1));
+    const k = Math.floor(p * 5);
+    L.forEach((e, i) => e.classList.toggle('ok', i < k)); sig.classList.toggle('on', k >= 5);
+    km.textContent = String(Math.round(p * 124530)).padStart(6, '0');
+  };
+  let t = false; addEventListener('scroll', () => { if (!t) { t = true; requestAnimationFrame(() => { run(); t = false; }); } }, { passive: true });
+  run();
+})();
+(() => {
+  const go = document.getElementById('p-go'); if (!go) return;
+  const v = id => document.getElementById(id).value.trim();
+  const upd = () => { go.href = 'https://wa.me/34675664812?text=' + encodeURIComponent(`Hola! Tengo un ${v('p-coche') || '[coche]'} y necesito ${v('p-que')}. ¿Me podéis dar presupuesto?${v('p-nom') ? ' Soy ' + v('p-nom') + '.' : ''} Gracias!`); };
+  document.querySelectorAll('#presupuesto select,#presupuesto input').forEach(e => e.addEventListener('input', upd)); upd();
+})();
+
+(() => {
+  const box = document.getElementById('reservar'); if (!box) return;
+  const tel = box.dataset.wa, neg = box.dataset.neg;
+  const dia = document.getElementById('r-dia');
+  const D = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+  for (let i = 0; i < 10; i++) { const d = new Date(); d.setDate(d.getDate() + i); const o = document.createElement('option'); o.textContent = i === 0 ? 'hoy' : i === 1 ? 'mañana' : `el ${D[d.getDay()]} ${d.getDate()}`; dia.append(o); }
+  const go = document.getElementById('r-go');
+  const upd = () => { const v = id => document.getElementById(id).value; const n = v('r-nom').trim();
+    go.href = `https://wa.me/${tel}?text=` + encodeURIComponent(`Hola! Quería reservar mesa en ${neg}: somos ${v('r-pax')}, ${v('r-dia')} a las ${v('r-hora')}${n ? ', a nombre de ' + n : ''}. ¿Tenéis sitio?`); };
+  box.querySelectorAll('select,input').forEach(e => e.addEventListener('input', upd)); upd();
+})();
+
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
+  const pre = document.querySelector('.pre');
+  const out = () => { if (pre && !pre.classList.contains('out')) { pre.classList.add('out'); setTimeout(() => pre.remove(), 1100); } };
+  if (pre) { if (reduce) pre.remove(); else { setTimeout(out, 1500); addEventListener('load', () => setTimeout(out, 900)); } }
+  if (!reduce) document.querySelectorAll('[data-split]').forEach(el => {
+    const walk = n => { [...n.childNodes].forEach(c => {
+      if (c.nodeType === 3) { const f = document.createDocumentFragment(); c.textContent.split(/(\s+)/).forEach(p => { if (!p) return; if (!p.trim()) { f.append(p); return; } const m = document.createElement('span'); m.className = 'wm'; const w = document.createElement('span'); w.textContent = p; m.append(w); f.append(m); }); c.replaceWith(f); }
+      else if (c.nodeType === 1 && c.tagName !== 'BR' && !c.classList.contains('wm')) walk(c);
+    }); };
+    el.setAttribute('aria-label', el.textContent.replace(/\s+/g, ' ').trim()); walk(el);
+    el.querySelectorAll('.wm>span').forEach((s, i) => s.style.transitionDelay = (i * 55) + 'ms');
+    const go = () => el.classList.add('split-in');
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { setTimeout(go, el.closest('.hero') ? 1300 : 0); io.disconnect(); } }), { rootMargin: '0px 0px -12% 0px' });
+    io.observe(el);
+  });
+  if (fine && !reduce) document.querySelectorAll('.btn:not(.nav .btn)').forEach(b => {
+    b.addEventListener('mousemove', e => { const r = b.getBoundingClientRect(); b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .18}px,${(e.clientY - r.top - r.height / 2) * .28}px)`; });
+    b.addEventListener('mouseleave', () => b.style.transform = '');
+  });
+})();
+
+</script>
+<!-- chat:inicio -->
+<script>window.MAREJADA_CHAT={"nombre": "El Rincón del Automóvil", "direccion": "Camino Viejo de Vélez, 1B (Edificio Bellavista, local 3), Rincón de la Victoria", "maps": "https://www.google.com/maps/search/?api=1&query=El%20Rincón%20del%20Automóvil%20Rincón%20de%20la%20Victoria", "wa": "34675664812", "tel": "675 66 48 12", "corto": "el taller", "tipo": "taller", "color": {"accent": "#ff6a13", "ink": "#16181b", "paper": "#eceae4"}};</script>
+<script src="chat.js" defer></script>
+<!-- chat:fin -->
+</body>
+</html>

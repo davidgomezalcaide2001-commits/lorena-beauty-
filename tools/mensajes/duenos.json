@@ -140,5 +140,20 @@
  "panaderia-salvador": {
   "nombre": "",
   "gancho": "He visto que en HappyCow os ponen entre las mejores panaderías del pueblo 😄"
+ },
+ "sirocco-burger-shop": {
+  "nombre": "Pablo",
+  "gancho": "Me encanta lo de ponerle a cada burger el nombre de una leyenda, la Lebowski tiene una pinta tremenda 😄",
+  "fuente": "Titular en el aviso legal de siroccoburgershop.com (Pablo Rodríguez Pérez); carta de su web"
+ },
+ "mv-hairstudio": {
+  "nombre": "José",
+  "gancho": "He visto que tenéis 257 reseñas en Booksy y 256 de cinco estrellas, qué barbaridad 😄",
+  "fuente": "Booksy: José Martín Villegas, empresario; 5,0 con 257 reseñas"
+ },
+ "el-rincon-del-automovil": {
+  "nombre": "",
+  "gancho": "He visto que tenéis un 4,9 en Google y que la gente destaca lo bien de precio y lo rápido que sois 👌",
+  "fuente": "autospezial.es / comparayrepara.com (4,9 con 52 valoraciones)"
  }
 }
