@@ -173,6 +173,13 @@ footer{background:#0d0e10}
 .mbar{background:rgba(13,14,16,.92)}.mbar a{color:var(--pap)}.mbar a:first-child{background:var(--nar);color:#16181b}
 .pres input::placeholder{color:rgba(20,22,25,.55)}.pres .sent select,.pres .sent input{color:#141619;border-bottom-color:#141619}
 
+.sym{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 44px;max-width:900px}
+.sym button{text-align:left;display:grid;gap:6px;padding:18px 18px 16px;border-radius:14px;border:1px solid rgba(20,22,25,.25);background:rgba(255,255,255,.12);color:#141619;cursor:pointer;transition:background .35s var(--ease),color .35s,transform .35s var(--ease)}
+.sym button:hover{background:rgba(255,255,255,.22)}.sym button:active{transform:scale(.98)}
+.sym b{font:900 24px/1 var(--disp);text-transform:uppercase}.sym span{font-size:14px;opacity:.75}
+.sym button[aria-pressed=true]{background:#141619;color:var(--pap);border-color:#141619}
+@media (max-width:700px){.sym{grid-template-columns:1fr 1fr}.sym b{font-size:20px}}
+
 </style>
 </head>
 <body>
@@ -249,10 +256,18 @@ footer{background:#0d0e10}
 <section class="pres" id="presupuesto" data-wa="34675664812">
   <div class="wrap">
     <h2 class="h2" data-split>Presupuesto <em>en una frase</em></h2>
+    <div class="sym" role="group" aria-label="¿Qué le pasa al coche?">
+      <button type="button" data-v="una revisión" aria-pressed="true"><b>Revisión</b><span>Que le echen un ojo entero</span></button>
+      <button type="button" data-v="cambiar aceite y filtros" aria-pressed="false"><b>Aceite y filtros</b><span>Toca el cambio</span></button>
+      <button type="button" data-v="mirar los frenos" aria-pressed="false"><b>Frenos</b><span>Chirrían o frenan menos</span></button>
+      <button type="button" data-v="pasar la ITV" aria-pressed="false"><b>ITV</b><span>Dejarlo listo para pasarla</span></button>
+      <button type="button" data-v="que le echéis un vistazo a un ruido" aria-pressed="false"><b>Un ruido raro</b><span>Algo suena y no sé qué es</span></button>
+      <button type="button" data-v="otra cosa" aria-pressed="false"><b>Otra cosa</b><span>Te lo cuento por WhatsApp</span></button>
+    </div>
     <p class="sent" data-reveal>
       Tengo un <input id="p-coche" type="text" placeholder="marca y modelo" aria-label="Coche">
       y necesito <select id="p-que" aria-label="Qué necesita"><option>una revisión</option><option>cambiar aceite y filtros</option><option>mirar los frenos</option><option>pasar la ITV</option><option>que le echéis un vistazo a un ruido</option><option>otra cosa</option></select>.
-      Me llamo <input id="p-nom" type="text" placeholder="tu nombre" aria-label="Nombre" autocomplete="given-name">.
+      Me llamo <span style="white-space:nowrap"><input id="p-nom" type="text" placeholder="tu nombre" aria-label="Nombre" autocomplete="given-name">.</span>
     </p>
     <div class="ctas">
       <a class="btn btn--m" id="p-go" href="https://wa.me/34675664812" target="_blank" rel="noopener">Enviar por WhatsApp <i aria-hidden="true">↗</i></a>
@@ -339,6 +354,12 @@ footer{background:#0d0e10}
   const v = id => document.getElementById(id).value.trim();
   const upd = () => { go.href = 'https://wa.me/34675664812?text=' + encodeURIComponent(`Hola! Tengo un ${v('p-coche') || '[coche]'} y necesito ${v('p-que')}. ¿Me podéis dar presupuesto?${v('p-nom') ? ' Soy ' + v('p-nom') + '.' : ''} Gracias!`); };
   document.querySelectorAll('#presupuesto select,#presupuesto input').forEach(e => e.addEventListener('input', upd)); upd();
+})();
+
+(() => {
+  const sel = document.getElementById('p-que'), bs = [...document.querySelectorAll('.sym button')]; if (!sel || !bs.length) return;
+  bs.forEach(b => b.addEventListener('click', () => { bs.forEach(x => x.setAttribute('aria-pressed', x === b)); sel.value = b.dataset.v; sel.dispatchEvent(new Event('input')); }));
+  sel.addEventListener('change', () => { bs.forEach(x => x.setAttribute('aria-pressed', x.dataset.v === sel.value)); sel.dispatchEvent(new Event('input')); });
 })();
 
 (() => {
