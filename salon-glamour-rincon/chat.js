@@ -26,7 +26,7 @@
     else {
       var lis = document.querySelectorAll('#hours li[data-d]'), HH = {}, alg = false;
       [].forEach.call(lis, function (li) {
-        var t = li.textContent, fr = [], re = /(\d{1,2}):(\d{2})\s*[–-]\s*(\d{1,2}):(\d{2})/g, m;
+        var t = li.textContent, fr = [], re = /(\d{1,2})[:.](\d{2})\s*(?:–|-|a)\s*(\d{1,2})[:.](\d{2})/g, m;
         while ((m = re.exec(t))) { var a = +m[1] * 60 + +m[2], b = +m[3] * 60 + +m[4]; if (b <= a) b += 1440; fr.push([a, b]); }
         HH[li.getAttribute('data-d')] = fr; if (fr.length) alg = true;
       });
@@ -139,6 +139,20 @@
   }
   function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
   var conPrecio = (C.servicios || []).filter(function (s) { return s[1]; });
+  var VACIAS = ['cuanto', 'cuesta', 'cuestan', 'vale', 'valen', 'precio', 'precios', 'euros', 'tiene', 'teneis', 'quiero', 'quisiera', 'saber', 'para', 'esta', 'estan', 'hola', 'buenas', 'sale', 'salen', 'cobrais'];
+  function raiz(w) { return w.replace(/(es|s)$/, ''); }
+  function buscar(q) {
+    var qs = norm(q).replace(/[^a-z0-9ñ ]/g, ' ').split(/\s+/).filter(function (w) { return w.length > 3 && VACIAS.indexOf(w) < 0; }).map(raiz);
+    if (!qs.length) return [];
+    var best = 0, res = [];
+    conPrecio.forEach(function (x) {
+      var ws = norm(x[0]).replace(/[^a-z0-9ñ ]/g, ' ').split(/\s+/).filter(function (w) { return w.length > 2; }).map(raiz);
+      var sc = qs.filter(function (w) { return ws.some(function (v) { return v === w || (w.length > 4 && v.indexOf(w) === 0); }); }).length;
+      if (sc > best) { best = sc; res = [x]; } else if (sc && sc === best) res.push(x);
+    });
+    return res.slice(0, 8);
+  }
+  function aCarta() { var c = document.getElementById('carta'); return c ? '<a class="go" href="#carta">Ver la carta</a>' : ''; }
 
   var paso = null;
   /* Cita guiada: servicio → día con hueco → hora libre → mensaje escrito.
@@ -232,12 +246,14 @@
       return say(C.direccion ? 'Estamos en ' + C.direccion + ' 📍\n' + go(C.maps, 'Cómo llegar') : 'La dirección exacta te la confirma ' + CORTO + ':\n' + contacto('¡Hola! ¿Me pasáis la dirección?'));
     }
     if (has(q, ['precio', 'cuanto', 'cuesta', 'vale ', 'tarifa', 'euros', '€', 'cobr'])) {
-      var s = (C.servicios || []).filter(function (x) { return x[1] && has(q, norm(x[0]).split(/\s+/).filter(function (w) { return w.length > 3; })); });
-      if (s.length) return say(s.map(function (x) { return x[0] + ': ' + x[1]; }).join('\n'));
+      var s = buscar(q);
+      if (s.length) return say(s.map(function (x) { return '· ' + x[0] + ': ' + x[1]; }).join('\n') + (conPrecio.length > 12 ? '\n\nLa carta completa, con todos los precios:\n' + aCarta() : ''));
+      if (conPrecio.length > 12) return say('Dime qué plato o producto y te digo el precio 😊 Por ejemplo: «¿cuánto valen las croquetas?».\n\nO mira la carta completa con todos los precios:\n' + aCarta());
       if (conPrecio.length) return say('Te paso los que tengo:\n' + conPrecio.map(function (x) { return '· ' + x[0] + ': ' + x[1]; }).join('\n') + '\n\nPara otro servicio, pregúntaselo a ' + CORTO + ':\n' + contacto('¡Hola! Quería saber el precio de: ' + qRaw));
       return say('Los precios no los tengo confirmados y prefiero no decirte uno mal. ' + (C.booksy ? 'En Booksy salen todos:\n' + go(C.booksy, 'Ver precios en Booksy') : 'Pregúntaselo a ' + CORTO + ':\n' + contacto('¡Hola! Quería saber el precio de: ' + qRaw)));
     }
     if (has(q, ['servicio', 'que haceis', 'que hacen', 'ofreceis', 'trabajais', 'carta', 'menu', 'teneis'])) {
+      if ((C.servicios || []).length > 12) return say('La carta completa, con precios, está aquí:\n' + aCarta() + '\n\nSi buscas algo concreto, dime el nombre y te digo el precio.');
       if ((C.servicios || []).length) return say('Esto es lo que hacemos:\n' + C.servicios.map(function (x) { return '· ' + x[0]; }).join('\n') + '\n\n¿Quieres ' + T.cita + '?');
     }
     if (has(q, ['telefono', 'llamar', 'whatsapp', 'numero', 'contacto', 'instagram'])) {
@@ -261,6 +277,7 @@
   [['🕐 Horario', 'Horario'], ['💶 Precios', 'Precios'], ['📍 Dónde estáis', 'Dónde estáis'], ['📅 ' + cap(T.cita), cap(T.cita)]].forEach(function (c) {
     var b = document.createElement('button'); b.type = 'button'; b.textContent = c[0]; b.onclick = function () { enviar(c[1]); }; chips.appendChild(b);
   });
+  log.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href^="#"]'); if (a) close(); });
   box.querySelector('form').onsubmit = function (e) { e.preventDefault(); enviar(inp.value); inp.value = ''; };
   var abierto = false, saludado = false;
   function open() { abierto = true; box.classList.add('on'); btn.style.visibility = 'hidden'; if (!saludado) { saludado = true; say(pick(['¡Hola! 👋 Soy el asistente de ' + C.nombre + '. ¿En qué te ayudo?', '¡Buenas! 👋 ¿Qué necesitas? Te respondo al momento.'])); } setTimeout(function () { if (matchMedia('(min-width:860px)').matches) inp.focus(); }, 300); }
