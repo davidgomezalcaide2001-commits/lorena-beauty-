@@ -761,5 +761,41 @@
    "ink": "#0b0b0b",
    "paper": "#f5f1e8"
   }
+ },
+ "don-barber": {
+  "corto": "Don Barber",
+  "tipo": "barberia",
+  "color": {
+   "accent": "#e3b23c",
+   "ink": "#121212",
+   "paper": "#efebe3"
+  }
+ },
+ "peluqueria-juanma": {
+  "corto": "Juanma",
+  "tipo": "barberia",
+  "color": {
+   "accent": "#c0662d",
+   "ink": "#24170f",
+   "paper": "#f3e7d0"
+  }
+ },
+ "omega-barbershop": {
+  "corto": "Omega",
+  "tipo": "barberia",
+  "color": {
+   "accent": "#d8b15e",
+   "ink": "#0a0a0a",
+   "paper": "#f4efe6"
+  }
+ },
+ "criss-nails-studio": {
+  "corto": "Cris's Nails",
+  "tipo": "unas",
+  "color": {
+   "accent": "#b0915a",
+   "ink": "#2e241e",
+   "paper": "#fbf8f3"
+  }
  }
 }
