@@ -1,0 +1,1525 @@
+[
+ {
+  "id": "juanfran-peluqueros",
+  "negocio": "JuanFran Peluqueros",
+  "saludo": "Juanfran",
+  "ciudad": "Málaga",
+  "direccion": "Calle Río Guareña, 5 (Calle Sin Salida), 29006, Málaga",
+  "tipo": "Barbería",
+  "nota": 4.97,
+  "resenas": 1237,
+  "instagram": "@juanfranpeluquero",
+  "booksy": "https://booksy.com/es-es/2782_juanfran-peluqueros_barberia_29485_malaga",
+  "equipo": [
+   "JuanFran",
+   "Blanca",
+   "Alejandro",
+   "Rafa"
+  ]
+ },
+ {
+  "id": "la-septima-barberia",
+  "negocio": "La Séptima Barberia",
+  "saludo": "Martín",
+  "ciudad": "Málaga",
+  "direccion": "Calle Ibrahin, 14, 29011, Málaga",
+  "tipo": "Barbería",
+  "nota": 4.98,
+  "resenas": 1071,
+  "instagram": "@laseptimabarberia",
+  "booksy": "https://booksy.com/es-es/96589_la-septima-barberia_barberia_29485_malaga",
+  "equipo": [
+   "Yeye",
+   "Hugo",
+   "Martin",
+   "Adri"
+  ]
+ },
+ {
+  "id": "rs-hair-studio",
+  "negocio": "RS HAIR STUDIO",
+  "saludo": "Rubén",
+  "ciudad": "Benalmádena",
+  "direccion": "Los Carmenes, 7, 29631, Benalmádena",
+  "tipo": "Barbería",
+  "nota": 4.99,
+  "resenas": 846,
+  "instagram": "@rshairstudio_",
+  "booksy": "https://booksy.com/es-es/8646_rs-hair-studio_barberia_29214_arroyo-de-la-miel",
+  "equipo": [
+   "Alex",
+   "Ivan",
+   "Sergio",
+   "Rubén Suárez"
+  ]
+ },
+ {
+  "id": "oh-my-hair",
+  "negocio": "Oh My Hair!",
+  "saludo": "Gema",
+  "ciudad": "Benalmádena",
+  "direccion": "Calle Navarra, Bloque 2 Local 4, 29631, Benalmádena",
+  "tipo": "Peluquería",
+  "nota": 4.97,
+  "resenas": 796,
+  "instagram": "@ohmyhairbenalmadena",
+  "booksy": "https://booksy.com/es-es/49466_oh-my-hair_peluqueria_29214_arroyo-de-la-miel",
+  "equipo": [
+   "Gema",
+   "Paloma",
+   "Cristina",
+   "Jessica"
+  ]
+ },
+ {
+  "id": "palacios-barbershop",
+  "negocio": "PALACIOS BARBERSHOP",
+  "saludo": "Carlos",
+  "ciudad": "Málaga",
+  "direccion": "Ortega y Gasset, 29, 29006, Málaga",
+  "tipo": "Barbería",
+  "nota": 4.98,
+  "resenas": 780,
+  "instagram": "@cpalaciosreina",
+  "booksy": "https://booksy.com/es-es/1105_palacios-barbershop_barberia_29485_malaga",
+  "equipo": [
+   "Jero Rodríguez",
+   "Carlos Palacios Reina",
+   "Cristian Oviawe",
+   "Fran Pincay"
+  ]
+ },
+ {
+  "id": "mr-barberos",
+  "negocio": "MR Barberos",
+  "saludo": "Riduan",
+  "ciudad": "Málaga",
+  "direccion": "Camino Suárez, 59, Bailén-Miraflores, 29010, Málaga",
+  "tipo": "Barbería",
+  "nota": 4.98,
+  "resenas": 747,
+  "instagram": "@mrbarberos1",
+  "booksy": "https://booksy.com/es-es/102454_mr-barberos_barberia_29485_malaga",
+  "equipo": [
+   "Riduan",
+   "Francis",
+   "Pablo",
+   "Moisés"
+  ]
+ },
+ {
+  "id": "don-barber",
+  "negocio": "Don Barber",
+  "saludo": "Christian",
+  "ciudad": "Benalmádena",
+  "direccion": "Avenida Del Chorrillo 9, 9, 29639, Benalmádena",
+  "tipo": "Barbería",
+  "nota": 4.99,
+  "resenas": 691,
+  "instagram": "@don_barber_",
+  "booksy": "https://booksy.com/es-es/8242_don-barber_barberia_29219_pueblo-benalmadena",
+  "equipo": [
+   "Julio Medina",
+   "Agustín Escalante",
+   "Christian Rafael Zorrilla Evans"
+  ]
+ },
+ {
+  "id": "peluqueria-d-hombres-juanma",
+  "negocio": "Peluquería D'hombres Juanma",
+  "saludo": "Juanma",
+  "ciudad": "Málaga",
+  "direccion": "Obispo Bartolomé Espejo n° 7, 29014, Málaga",
+  "tipo": "Peluquería",
+  "nota": 4.98,
+  "resenas": 665,
+  "instagram": "@juanmapeluka",
+  "booksy": "https://booksy.com/es-es/730_peluqueria-d-hombres-juanma_peluqueria_29485_malaga",
+  "equipo": [
+   "Juanma Ortiz Abad",
+   "Jorge"
+  ]
+ },
+ {
+  "id": "omega-barbershop",
+  "negocio": "Omega Barbershop",
+  "saludo": "Jovanny",
+  "ciudad": "Málaga",
+  "direccion": "Calle Blas de Lezo, Blas de Lezo 11 local 2, 29011, Málaga",
+  "tipo": "Barbería",
+  "nota": 4.97,
+  "resenas": 590,
+  "instagram": "@omegabarbershop",
+  "booksy": "https://booksy.com/es-es/87667_omega-barbershop_barberia_29485_malaga",
+  "equipo": [
+   "Jovanny (OMEGA)",
+   "Danny Barber 🇨🇴",
+   "Andrés Barber 🇨🇴",
+   "Donis Barber 🇨🇴",
+   "ALBERTH BARBER HN 🇭🇳"
+  ]
+ },
+ {
+  "id": "daniel-luque-peluqueria-barberia",
+  "negocio": "Daniel Luque Peluquería Barbería",
+  "saludo": "Daniel",
+  "ciudad": "Málaga",
+  "direccion": "Calle Periodista Juanito Cortés, 7, 29013, Málaga",
+  "tipo": "Barbería",
+  "nota": 4.98,
+  "resenas": 579,
+  "instagram": "@danielluquebarberia",
+  "booksy": "https://booksy.com/es-es/87466_daniel-luque-peluqueria-barberia_barberia_29485_malaga",
+  "equipo": [
+   "José Daniel Luque Blanco"
+  ]
+ },
+ {
+  "id": "studio-39",
+  "negocio": "Studio 39",
+  "saludo": "Laura",
+  "ciudad": "Torremolinos",
+  "direccion": "Avenida Benalmádena, 39, 29620, Torremolinos",
+  "tipo": "Barbería",
+  "nota": 5.0,
+  "resenas": 564,
+  "instagram": "@studio39___",
+  "booksy": "https://booksy.com/es-es/12772_studio-39_barberia_29275_torremolinos",
+  "equipo": [
+   "Mario",
+   "Adri",
+   "Laura"
+  ]
+ },
+ {
+  "id": "criss-nails-studio",
+  "negocio": "Cris’s Nails Studio",
+  "saludo": "Cristina",
+  "ciudad": "Málaga",
+  "direccion": "Calle Manuel Altolaguirre 30, 29003, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 4.98,
+  "resenas": 555,
+  "instagram": "@criss_nailsstudio",
+  "booksy": "https://booksy.com/es-es/65502_criss-nails-studio_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Cristina",
+   "Cristina Rubiales Fernández",
+   "Belinda"
+  ]
+ },
+ {
+  "id": "yoli-katam",
+  "negocio": "Yoli_katam",
+  "saludo": "Yoli",
+  "ciudad": "Málaga",
+  "direccion": "C. Cuarteles, 13, 3 b, 29002, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 4.95,
+  "resenas": 521,
+  "instagram": "@yoli_katam",
+  "booksy": "https://booksy.com/es-es/10537_yoli-katam_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Yoli"
+  ]
+ },
+ {
+  "id": "rose-skin-barbershop",
+  "negocio": "Rose Skin Barbershop",
+  "saludo": "David",
+  "ciudad": "Málaga",
+  "direccion": "Calle Sondalezas, 5, 29010, Málaga",
+  "tipo": "Barbería",
+  "nota": 4.96,
+  "resenas": 485,
+  "instagram": "@roseskinbarbershop",
+  "booksy": "https://booksy.com/es-es/55520_rose-skin-barbershop_barberia_29485_malaga",
+  "equipo": [
+   "David Coronil",
+   "Pablo Moreno"
+  ]
+ },
+ {
+  "id": "abigail-vilchez-salon-de-unas",
+  "negocio": "Abigail Vilchez Salón de Uñas",
+  "saludo": "Abigail",
+  "ciudad": "Málaga",
+  "direccion": "Grupo Los Millones, Bloque 3 Local 2, 29010, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 4.98,
+  "resenas": 450,
+  "instagram": "@abigailvilchez.nails",
+  "booksy": "https://booksy.com/es-es/96352_abigail-vilchez-salon-de-unas_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Abigail Vilchez",
+   "Marina Cañete"
+  ]
+ },
+ {
+  "id": "fuoriclasse-hair-salon",
+  "negocio": "Fuoriclasse Hair Salon",
+  "saludo": "José",
+  "ciudad": "Málaga",
+  "direccion": "Avenida Europa, 63, 29003, Málaga",
+  "tipo": "Barbería",
+  "nota": 5.0,
+  "resenas": 437,
+  "instagram": "@fuoriclasse_hair_salon",
+  "booksy": "https://booksy.com/es-es/81470_fuoriclasse-hair-salon_barberia_29485_malaga",
+  "equipo": [
+   "David Ramos",
+   "Jose Barrabino Luque",
+   "Deivi"
+  ]
+ },
+ {
+  "id": "dinais",
+  "negocio": "Dinais",
+  "saludo": "Aiskel",
+  "ciudad": "Málaga",
+  "direccion": "C. Alonso de Palencia, 11, local 26, 29007, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 4.98,
+  "resenas": 410,
+  "instagram": "@dinais.19",
+  "booksy": "https://booksy.com/es-es/25350_dinais_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Aiskel",
+   "Dey",
+   "Gabriela",
+   "Lusbely Rivas",
+   "Vanessa"
+  ]
+ },
+ {
+  "id": "darkside-hair-salon",
+  "negocio": "DARKSIDE Hair Salon",
+  "saludo": "Luis",
+  "ciudad": "Torremolinos",
+  "direccion": "Avenida Salvador Dalí, 5 local 2A, 29620, Torremolinos",
+  "tipo": "Barbería",
+  "nota": 4.99,
+  "resenas": 401,
+  "instagram": "@darksidehairsalon",
+  "booksy": "https://booksy.com/es-es/10804_darkside-hair-salon_barberia_29275_torremolinos",
+  "equipo": [
+   "Luis Navarrete"
+  ]
+ },
+ {
+  "id": "patrick-studio",
+  "negocio": "Patrick Studio",
+  "saludo": "Patricio",
+  "ciudad": "Vélez-Málaga",
+  "direccion": "Del Clavel, 2, 29700, Vélez-Málaga",
+  "tipo": "Barbería",
+  "nota": 4.99,
+  "resenas": 395,
+  "instagram": "@patriickstudio",
+  "booksy": "https://booksy.com/es-es/21771_patrick-studio_barberia_29456_cabrillas",
+  "equipo": [
+   "Patricio Diaz Ruiz"
+  ]
+ },
+ {
+  "id": "nereanovel",
+  "negocio": "NereaNovel",
+  "saludo": "Nerea",
+  "ciudad": "Málaga",
+  "direccion": "Doctor Miguel Díaz Recio 24.Local 2, 29010, Málaga",
+  "tipo": "Cejas y pestañas",
+  "nota": 4.98,
+  "resenas": 372,
+  "instagram": "@nereanovel",
+  "booksy": "https://booksy.com/es-es/15842_nereanovel_cejas-y-pestanas_29485_malaga",
+  "equipo": [
+   "Nerea Martin Novel"
+  ]
+ },
+ {
+  "id": "barberia-distrito4",
+  "negocio": "Barberia Distrito4",
+  "saludo": "Antonio",
+  "ciudad": "Málaga",
+  "direccion": "Camino Castillejos Local 6, 29010, Málaga",
+  "tipo": "Barbería",
+  "nota": 4.98,
+  "resenas": 367,
+  "instagram": "@barberia_distrito_4",
+  "booksy": "https://booksy.com/es-es/105454_barberia-distrito4_barberia_29485_malaga",
+  "equipo": [
+   "ANTONIO",
+   "Ismael"
+  ]
+ },
+ {
+  "id": "the-new-barber",
+  "negocio": "The New Barber",
+  "saludo": "Salvador",
+  "ciudad": "Málaga",
+  "direccion": "Calle Pedro Alonso García, Local 3, 29007, Málaga",
+  "tipo": "Barbería",
+  "nota": 4.98,
+  "resenas": 367,
+  "instagram": "@the.new.barber",
+  "booksy": "https://booksy.com/es-es/16216_the-new-barber_barberia_29485_malaga",
+  "equipo": [
+   "Salvador Parra Leon"
+  ]
+ },
+ {
+  "id": "next-level-barbers",
+  "negocio": "NEXT LEVEL BARBERS",
+  "saludo": "Rafael",
+  "ciudad": "Benalmádena",
+  "direccion": "Calle las flores 31 local 2, 29639, Benalmádena",
+  "tipo": "Barbería",
+  "nota": 5,
+  "resenas": 357,
+  "instagram": "@nxt_lvl_barbers",
+  "booksy": "https://booksy.com/es-es/148134_next-level-barbers_barberia_29219_pueblo-benalmadena",
+  "equipo": [
+   "Alvaro luna",
+   "Rafael Montoro",
+   "Alvaro calero"
+  ]
+ },
+ {
+  "id": "barberiadepunto",
+  "negocio": "BarberiaDePunto",
+  "saludo": "Dionisio",
+  "ciudad": "Málaga",
+  "direccion": "Plaza Federico Alba Varela, Número 70 local 2, 29006, Málaga",
+  "tipo": "Barbería",
+  "nota": 5.0,
+  "resenas": 357,
+  "instagram": "@barberiadepunto",
+  "booksy": "https://booksy.com/es-es/91716_barberiadepunto_barberia_29485_malaga",
+  "equipo": [
+   "Luigy Gálvez",
+   "Dionisio Aragón"
+  ]
+ },
+ {
+  "id": "yfbarber",
+  "negocio": "YFbarber",
+  "saludo": "Yeray",
+  "ciudad": "Málaga",
+  "direccion": "Rotonda de Suárez, 17, 29011, Málaga",
+  "tipo": "Barbería",
+  "nota": 4.99,
+  "resenas": 344,
+  "instagram": "@yfbarber__",
+  "booksy": "https://booksy.com/es-es/187720_yfbarber_barberia_29485_malaga",
+  "equipo": [
+   "Yeray Fernández"
+  ]
+ },
+ {
+  "id": "estudio-daniel-romero",
+  "negocio": "Estudio Daniel Romero",
+  "saludo": "Daniel",
+  "ciudad": "Málaga",
+  "direccion": "Calle Cortina del Muelle, 5, 29015, Málaga",
+  "tipo": "Cejas y pestañas",
+  "nota": 4.99,
+  "resenas": 342,
+  "instagram": "@estudiodanielromero",
+  "booksy": "https://booksy.com/es-es/23025_estudio-daniel-romero_cejas-y-pestanas_29485_malaga",
+  "equipo": [
+   "Daniel Romero"
+  ]
+ },
+ {
+  "id": "nails-art-by-nataliia",
+  "negocio": "Nails Art by Nataliia",
+  "saludo": "Nataliia",
+  "ciudad": "Málaga",
+  "direccion": "Av. de Carlos Haya, 3, 29010, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 4.97,
+  "resenas": 339,
+  "instagram": "@malaga_nail",
+  "booksy": "https://booksy.com/es-es/49104_nails-art-by-nataliia_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Natalia",
+   "Diana"
+  ]
+ },
+ {
+  "id": "apexx-barberia",
+  "negocio": "APEXX BARBERÍA",
+  "saludo": "Solomon",
+  "ciudad": "Málaga",
+  "direccion": "Avenida de san sebastian 7, APEXX, 29010, Málaga",
+  "tipo": "Barbería",
+  "nota": 4.99,
+  "resenas": 325,
+  "instagram": "@APEXX_BARBERSHOP",
+  "booksy": "https://booksy.com/es-es/3806_apexx-barberia_barberia_29485_malaga",
+  "equipo": [
+   "SOLOMON"
+  ]
+ },
+ {
+  "id": "la-barbera",
+  "negocio": "LA BARBERA",
+  "saludo": "Lupe",
+  "ciudad": "Málaga",
+  "direccion": "C. Victoria, 78, 29012, Málaga",
+  "tipo": "Barbería",
+  "nota": 4.97,
+  "resenas": 324,
+  "instagram": "@labarberamalaga",
+  "booksy": "https://booksy.com/es-es/12087_la-barbera_barberia_29485_malaga",
+  "equipo": [
+   "Lupe La Barbera"
+  ]
+ },
+ {
+  "id": "la-barberia-de-nueva-malaga",
+  "negocio": "La Barbería de Nueva Málaga",
+  "saludo": "Abrahán",
+  "ciudad": "Málaga",
+  "direccion": "Grupo los Millones, 3, 29010, Málaga",
+  "tipo": "Barbería",
+  "nota": 4.99,
+  "resenas": 299,
+  "instagram": "@labarberiadenuevamalaga",
+  "booksy": "https://booksy.com/es-es/184670_la-barberia-de-nueva-malaga_barberia_29485_malaga",
+  "equipo": [
+   "Abrahán",
+   "Diego"
+  ]
+ },
+ {
+  "id": "mimos-glam",
+  "negocio": "Mimos Glam",
+  "saludo": "Ana",
+  "ciudad": "Vélez-Málaga",
+  "direccion": "Calle Camino De Málaga N 9, N 9 Bajo 1, 29700, Vélez-Málaga",
+  "tipo": "Cejas y pestañas",
+  "nota": 4.99,
+  "resenas": 286,
+  "instagram": "@anar.pendashair.makeup",
+  "booksy": "https://booksy.com/es-es/107349_mimos-glam_cejas-y-pestanas_29456_cabrillas",
+  "equipo": [
+   "Ana Rodríguez Pendás",
+   "Viviane Oliveira"
+  ]
+ },
+ {
+  "id": "bembela-nails",
+  "negocio": "Bembela Nails",
+  "saludo": "Yandra",
+  "ciudad": "Málaga",
+  "direccion": "Avenida Imperio Argentina 6, Local comercial , Bembela, 29004, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 4.94,
+  "resenas": 264,
+  "instagram": "@bembela_nailspecialist",
+  "booksy": "https://booksy.com/es-es/101853_bembela-nails_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Yandra",
+   "verónica"
+  ]
+ },
+ {
+  "id": "barberia-013",
+  "negocio": "Barbería 013",
+  "saludo": "Noel",
+  "ciudad": "Málaga",
+  "direccion": "Alameda del Patrocinio, 2, 29013, Málaga",
+  "tipo": "Barbería",
+  "nota": 4.99,
+  "resenas": 264,
+  "instagram": "@barberia013",
+  "booksy": "https://booksy.com/es-es/162186_barberia-013_barberia_29485_malaga",
+  "equipo": [
+   "Noel",
+   "Samuel"
+  ]
+ },
+ {
+  "id": "the-last-real-barber",
+  "negocio": "The Last Real Barber",
+  "saludo": "Miguel",
+  "ciudad": "Málaga",
+  "direccion": "Calle Brahms, 4, Local 6, 29004, Málaga",
+  "tipo": "Barbería",
+  "nota": 4.85,
+  "resenas": 258,
+  "instagram": "@thelastrealbarber",
+  "booksy": "https://booksy.com/es-es/62109_the-last-real-barber_barberia_29485_malaga",
+  "equipo": [
+   "Miguel Angel Padial Florin"
+  ]
+ },
+ {
+  "id": "tinas-estudio-de-belleza",
+  "negocio": "Tinas estudio de belleza",
+  "saludo": "Maira",
+  "ciudad": "Benalmádena",
+  "direccion": "Calle las flores 33, 29631, Benalmádena",
+  "tipo": "Salón de uñas",
+  "nota": 4.98,
+  "resenas": 256,
+  "instagram": "@tinasestudio",
+  "booksy": "https://booksy.com/es-es/141843_tinas-estudio-de-belleza_salon-de-unas_29214_arroyo-de-la-miel",
+  "equipo": [
+   "Lucía",
+   "Maira",
+   "Delfina"
+  ]
+ },
+ {
+  "id": "502-barber-studio",
+  "negocio": "502 Barber Studio",
+  "saludo": "Óscar",
+  "ciudad": "Málaga",
+  "direccion": "C. Mármoles, 41, 29007, Málaga",
+  "tipo": "Barbería",
+  "nota": 5,
+  "resenas": 254,
+  "instagram": "@502barberstudio",
+  "booksy": "https://booksy.com/es-es/185979_502-barber-studio_barberia_29485_malaga",
+  "equipo": [
+   "Oscar Mejicanos",
+   "Angel pinto"
+  ]
+ },
+ {
+  "id": "rn-barber",
+  "negocio": "RN Barber",
+  "saludo": "Raúl",
+  "ciudad": "Málaga",
+  "direccion": "Calle Doctor Sáenz de Tejada 26, 29006, Málaga",
+  "tipo": "Barbería",
+  "nota": 4.97,
+  "resenas": 235,
+  "instagram": "@rn_barber_",
+  "booksy": "https://booksy.com/es-es/110622_rn-barber_barberia_29485_malaga",
+  "equipo": [
+   "Juan",
+   "Raúl Nuñez Fernandez",
+   "Alberto falcon"
+  ]
+ },
+ {
+  "id": "kevin-the-barber",
+  "negocio": "Kevin The Barber",
+  "saludo": "Kevin",
+  "ciudad": "Vélez-Málaga",
+  "direccion": "C. José Beltrán Niño Vélez, 14, 29700, Vélez-Málaga",
+  "tipo": "Barbería",
+  "nota": 4.97,
+  "resenas": 228,
+  "instagram": "@kevinthebarber23",
+  "booksy": "https://booksy.com/es-es/16205_kevin-the-barber_barberia_29456_cabrillas",
+  "equipo": [
+   "Kevin Alcaraz"
+  ]
+ },
+ {
+  "id": "nayara-nails",
+  "negocio": "Nayara Nails",
+  "saludo": "Nayara",
+  "ciudad": "Torremolinos",
+  "direccion": "Av. Joan Miró, 38, local 4 Local 4, 29620, Torremolinos",
+  "tipo": "Salón de uñas",
+  "nota": 4.98,
+  "resenas": 228,
+  "instagram": "@nayaraa.nailss",
+  "booksy": "https://booksy.com/es-es/33004_nayara-nails_salon-de-unas_29275_torremolinos",
+  "equipo": [
+   "nayara barranco"
+  ]
+ },
+ {
+  "id": "alma-beauty-malaga",
+  "negocio": "Alma Beauty Málaga",
+  "saludo": "María",
+  "ciudad": "Málaga",
+  "direccion": "Camino de la Térmica, 18, 29004, Málaga",
+  "tipo": "Peluquería",
+  "nota": 4.91,
+  "resenas": 210,
+  "instagram": "@almabeautymalaga",
+  "booksy": "https://booksy.com/es-es/108238_alma-beauty-malaga_peluqueria_29485_malaga",
+  "equipo": [
+   "María Naranjo Vega",
+   "Ana Belén",
+   "Azahara Garcia"
+  ]
+ },
+ {
+  "id": "legendarios-barber-shop-arroyo-de-la-miel",
+  "negocio": "Legendarios Barber Shop (Arroyo de la miel)",
+  "saludo": "Juandy",
+  "ciudad": "Benalmádena",
+  "direccion": "Calle Huerta Peralta, Local 4, 29631, Benalmádena",
+  "tipo": "Barbería",
+  "nota": 5,
+  "resenas": 209,
+  "instagram": "@legendariosbarbershop_oficial",
+  "booksy": "https://booksy.com/es-es/121952_legendarios-barber-shop-arroyo-de-la-miel_barberia_29214_arroyo-de-la-miel",
+  "equipo": [
+   "Luis",
+   "Juandy"
+  ]
+ },
+ {
+  "id": "ritual-barbers-hotel-ritual",
+  "negocio": "RITUAL BARBER’S Hotel Ritual",
+  "saludo": "Emiliano",
+  "ciudad": "Málaga",
+  "direccion": "calle brasil 2 torremolinos, 29620, Málaga",
+  "tipo": "Peluquería",
+  "nota": 4.99,
+  "resenas": 205,
+  "instagram": "@emiliano.sosabarber",
+  "booksy": "https://booksy.com/es-es/134687_ritual-barbers-hotel-ritual_peluqueria_29275_torremolinos",
+  "equipo": [
+   "Mauro",
+   "Emiliano"
+  ]
+ },
+ {
+  "id": "chato-s-studio",
+  "negocio": "Chato'S Studio",
+  "saludo": "Máximo",
+  "ciudad": "Torremolinos",
+  "direccion": "Pasaje Fuenmolinos, Local 5, 29620, Torremolinos",
+  "tipo": "Barbería",
+  "nota": 4.93,
+  "resenas": 198,
+  "instagram": "@elchatobarber",
+  "booksy": "https://booksy.com/es-es/17458_chato-s-studio_barberia_29275_torremolinos",
+  "equipo": [
+   "Máximo Aguilar Burrezo"
+  ]
+ },
+ {
+  "id": "romy-nails",
+  "negocio": "Romy.nails",
+  "saludo": "Romi",
+  "ciudad": "Málaga",
+  "direccion": "Calle Alcalde Joaquín Alonso, 14, 29003, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 4.96,
+  "resenas": 192,
+  "instagram": "@romy.nails32",
+  "booksy": "https://booksy.com/es-es/104391_romy-nails_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Romi Aguilera ordoñez",
+   "Brenda Sofia",
+   "Marta Ruiz",
+   "Sara Mnoumer garcia"
+  ]
+ },
+ {
+  "id": "clara-romero-estilista",
+  "negocio": "Clara Romero Estilista",
+  "saludo": "Clara",
+  "ciudad": "Vélez-Málaga",
+  "direccion": "Calle Cristo, 34, Portal 3 Local 3a, 29700, Vélez-Málaga",
+  "tipo": "Peluquería",
+  "nota": 4.96,
+  "resenas": 187,
+  "instagram": "@clararomeroestilista",
+  "booksy": "https://booksy.com/es-es/32412_clara-romero-estilista_peluqueria_29456_cabrillas",
+  "equipo": [
+   "Jennifer Ruiz",
+   "Teresa Agudo",
+   "Mayte Hijano",
+   "Clara Romero",
+   "MARI"
+  ]
+ },
+ {
+  "id": "alberto-herrera-hair-studio",
+  "negocio": "Alberto Herrera Hair Studio",
+  "saludo": "Alberto",
+  "ciudad": "Vélez-Málaga",
+  "direccion": "Calle San Andrés, 80, Edf. Necturno, 29740, Vélez-Málaga",
+  "tipo": "Barbería",
+  "nota": 4.99,
+  "resenas": 186,
+  "instagram": "@ah.hairstudio",
+  "booksy": "https://booksy.com/es-es/86900_alberto-herrera-hair-studio_barberia_29465_torre-del-mar",
+  "equipo": [
+   "Alberto Herrera"
+  ]
+ },
+ {
+  "id": "azahar-beauty",
+  "negocio": "Azahar Beauty",
+  "saludo": "Inés",
+  "ciudad": "Málaga",
+  "direccion": "Calle Valle de Abdalajis, 3, 29006, Málaga",
+  "tipo": "Peluquería",
+  "nota": 4.96,
+  "resenas": 185,
+  "instagram": "@azaharbeauty_",
+  "booksy": "https://booksy.com/es-es/123600_azahar-beauty_peluqueria_29485_malaga",
+  "equipo": [
+   "Inés Gómez Rivero",
+   "Paloma"
+  ]
+ },
+ {
+  "id": "ferreira-cuts",
+  "negocio": "Ferreira Cuts",
+  "saludo": "Ángel",
+  "ciudad": "Málaga",
+  "direccion": "Pasaje Mármoles, 51, 29007, Málaga",
+  "tipo": "Barbería",
+  "nota": 4.94,
+  "resenas": 180,
+  "instagram": "@ferreiracuts___",
+  "booksy": "https://booksy.com/es-es/95277_ferreira-cuts_barberia_29485_malaga",
+  "equipo": [
+   "Lucas Barber",
+   "Ángel Barber"
+  ]
+ },
+ {
+  "id": "nono-barber",
+  "negocio": "Nono barber",
+  "saludo": "Antonio",
+  "ciudad": "Vélez-Málaga",
+  "direccion": "Calle Azalea, 3, Calle Azalea , local 3, 29700, Vélez-Málaga",
+  "tipo": "Barbería",
+  "nota": 4.99,
+  "resenas": 177,
+  "instagram": "@nonobarber",
+  "booksy": "https://booksy.com/es-es/53835_nono-barber_barberia_29456_cabrillas",
+  "equipo": [
+   "Antonio García",
+   "Esteban"
+  ]
+ },
+ {
+  "id": "ladies-hair-salon",
+  "negocio": "Ladies Hair Salon",
+  "saludo": "Silvia",
+  "ciudad": "Málaga",
+  "direccion": "Avenida de los Guindos, 29, 29004, Málaga",
+  "tipo": "Peluquería",
+  "nota": 4.94,
+  "resenas": 176,
+  "instagram": "@ladies_hairsalon",
+  "booksy": "https://booksy.com/es-es/32762_ladies-hair-salon_peluqueria_29485_malaga",
+  "equipo": [
+   "Silvia"
+  ]
+ },
+ {
+  "id": "elegant-hair-studio",
+  "negocio": "Elegant Hair Studio",
+  "saludo": "Marcos",
+  "ciudad": "Benalmádena",
+  "direccion": "Calle Andalucía, 19, 29630, Benalmádena",
+  "tipo": "Barbería",
+  "nota": 4.94,
+  "resenas": 174,
+  "instagram": "@eleganthairstudio._",
+  "booksy": "https://booksy.com/es-es/128226_elegant-hair-studio_barberia_29218_la-capellania",
+  "equipo": [
+   "Ismael",
+   "Marcos Maldonado"
+  ]
+ },
+ {
+  "id": "beauty-bellabell",
+  "negocio": "BEAUTY BELLABELL",
+  "saludo": "Mariana",
+  "ciudad": "Málaga",
+  "direccion": "Calle José María Freuiller 5, 29010, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 4.99,
+  "resenas": 168,
+  "instagram": "@beautybellabel",
+  "booksy": "https://booksy.com/es-es/59876_beauty-bellabell_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Mariana Aranda Gonzalez"
+  ]
+ },
+ {
+  "id": "maria-sanchez-beauty-studio",
+  "negocio": "María Sánchez Beauty Studio",
+  "saludo": "María",
+  "ciudad": "Torremolinos",
+  "direccion": "Avenida Manuel Fraga Iribarne 3, Local 14, 29620, Torremolinos",
+  "tipo": "Belleza",
+  "nota": 4.98,
+  "resenas": 167,
+  "instagram": "@mariasanchezbeautystudio",
+  "booksy": "https://booksy.com/es-es/103847_maria-sanchez-beauty-studio_cuidado-de-la-piel_29275_torremolinos",
+  "equipo": [
+   "Irene",
+   "María Sánchez Monedero",
+   "Noelia"
+  ]
+ },
+ {
+  "id": "savage-beauty",
+  "negocio": "Savage Beauty",
+  "saludo": "Elena",
+  "ciudad": "Torremolinos",
+  "direccion": "Avenida Palma de Mallorca 45, Local 3, 29620, Torremolinos",
+  "tipo": "Salón de uñas",
+  "nota": 4.99,
+  "resenas": 164,
+  "instagram": "@savagebx_",
+  "booksy": "https://booksy.com/es-es/37483_savage-beauty_salon-de-unas_29275_torremolinos",
+  "equipo": [
+   "Elena Rodriguez Preciados"
+  ]
+ },
+ {
+  "id": "maria-bejar-estetica-integral",
+  "negocio": "María Béjar Estética Integral",
+  "saludo": "María",
+  "ciudad": "Vélez-Málaga",
+  "direccion": "Calle Piscis 9, Local 3, Torre del Mar, 29740, Vélez-Málaga",
+  "tipo": "Belleza",
+  "nota": 5,
+  "resenas": 163,
+  "instagram": "@mariabejar.estetica",
+  "booksy": "https://booksy.com/es-es/104715_maria-bejar-estetica-integral_otro_29465_torre-del-mar",
+  "equipo": [
+   "Marta Martin Ruiz",
+   "María del Carmen Béjar Orozco"
+  ]
+ },
+ {
+  "id": "lucia-lucena",
+  "negocio": "Lucia Lucena",
+  "saludo": "Lucía",
+  "ciudad": "Vélez-Málaga",
+  "direccion": "Calle Piscis local bajo 1 C, torre del mar, 29740, Vélez-Málaga",
+  "tipo": "Peluquería",
+  "nota": 5,
+  "resenas": 161,
+  "instagram": "@lucia_lucena_peluqueria",
+  "booksy": "https://booksy.com/es-es/132458_lucia-lucena_peluqueria_29465_torre-del-mar",
+  "equipo": [
+   "Lucia"
+  ]
+ },
+ {
+  "id": "marcel-bellezza",
+  "negocio": "Marcel Bellezza",
+  "saludo": "María",
+  "ciudad": "Málaga",
+  "direccion": "Calle Doctor Miguel Díaz Recio, 38, Salón Raquel Mata (teatinos), 29010, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 4.95,
+  "resenas": 153,
+  "instagram": "@marcelbellezza",
+  "booksy": "https://booksy.com/es-es/151585_marcel-bellezza_salon-de-unas_29485_malaga",
+  "equipo": [
+   "María",
+   "Cheli"
+  ]
+ },
+ {
+  "id": "marina-pelaez-studio-beauty",
+  "negocio": "MARINA PELAEZ • STUDIO BEAUTY",
+  "saludo": "Marina",
+  "ciudad": "Málaga",
+  "direccion": "Calle Emilio Lafuente Alcántara, 14, 4a, 29003, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 5,
+  "resenas": 150,
+  "instagram": "@glamurous_nails5",
+  "booksy": "https://booksy.com/es-es/111170_marina-pelaez-studio-beauty_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Marina Pelaez"
+  ]
+ },
+ {
+  "id": "maren",
+  "negocio": "MAREN",
+  "saludo": "Carmen",
+  "ciudad": "Málaga",
+  "direccion": "C. Eugenio Oneguin, 7, local bajo A, 29006, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 4.98,
+  "resenas": 142,
+  "instagram": "@carmenguerrero___",
+  "booksy": "https://booksy.com/es-es/184057_maren_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Carmen "
+  ]
+ },
+ {
+  "id": "akasha-vegan-beauty",
+  "negocio": "Akasha Vegan Beauty",
+  "saludo": "Ana",
+  "ciudad": "Benalmádena",
+  "direccion": "Avenida Inmaculada Concepción, 12, Local 1, 29631, Benalmádena",
+  "tipo": "Belleza",
+  "nota": 4.97,
+  "resenas": 142,
+  "instagram": "@akashaveganbeauty",
+  "booksy": "https://booksy.com/es-es/30085_akasha-vegan-beauty_otro_29214_arroyo-de-la-miel",
+  "equipo": [
+   "Julieta López Imsand",
+   "Ana María Oneata"
+  ]
+ },
+ {
+  "id": "lorena-moran-estilista",
+  "negocio": "LORENA MORÁN ESTILISTA",
+  "saludo": "Lorena",
+  "ciudad": "Málaga",
+  "direccion": "Avenida Jose Ribera,3 Universidad de Teatinos, 29010, Málaga",
+  "tipo": "Peluquería",
+  "nota": 4.99,
+  "resenas": 137,
+  "instagram": "@lorenamoran.estilista",
+  "booksy": "https://booksy.com/es-es/33826_lorena-moran-estilista_peluqueria_29485_malaga",
+  "equipo": [
+   "Lorena Morán Lainez"
+  ]
+ },
+ {
+  "id": "si-o-que-barber",
+  "negocio": "SÍ O QUÉ BARBER",
+  "saludo": "Óscar",
+  "ciudad": "Vélez-Málaga",
+  "direccion": "Calle Pintor Antonio Hidalgo, 18, LOCAL 3, 29700, Vélez-Málaga",
+  "tipo": "Barbería",
+  "nota": 5,
+  "resenas": 129,
+  "instagram": "@Oscaarr.cutz",
+  "booksy": "https://booksy.com/es-es/149688_si-o-que-barber_barberia_29456_cabrillas",
+  "equipo": [
+   "ÓSCAR",
+   "Cornel"
+  ]
+ },
+ {
+  "id": "bella-s-peluqueria-estetica",
+  "negocio": "Bella's Peluquería & Estética",
+  "saludo": "Virginia",
+  "ciudad": "Málaga",
+  "direccion": "Av. Jane Bowles, 12, Bajo, 29011, Málaga",
+  "tipo": "Peluquería",
+  "nota": 4.98,
+  "resenas": 128,
+  "instagram": "@bellas_peluqueras",
+  "booksy": "https://booksy.com/es-es/170376_bella-s-peluqueria-estetica_peluqueria_29485_malaga",
+  "equipo": [
+   "Virginia Alcoholado Lozano",
+   "Inma"
+  ]
+ },
+ {
+  "id": "farid-barber-c-z",
+  "negocio": "Farid.Barber.C Z",
+  "saludo": "Farid",
+  "ciudad": "Málaga",
+  "direccion": "Calle Blas de Lezo, 11, 29011, Málaga",
+  "tipo": "Barbería",
+  "nota": 5,
+  "resenas": 127,
+  "instagram": "@farid.barber.cz",
+  "booksy": "https://booksy.com/es-es/175365_farid-barber-c-z_barberia_29485_malaga",
+  "equipo": [
+   "Farid.Barber.C Z"
+  ]
+ },
+ {
+  "id": "salon-ly-nails",
+  "negocio": "Salon LY Nails",
+  "saludo": "Yexcenia",
+  "ciudad": "Torremolinos",
+  "direccion": "Pje. de las Gitanillas, 1, 29620, Torremolinos",
+  "tipo": "Salón de uñas",
+  "nota": 4.95,
+  "resenas": 124,
+  "instagram": "@salonlynails",
+  "booksy": "https://booksy.com/es-es/180071_salon-ly-nails_salon-de-unas_29275_torremolinos",
+  "equipo": [
+   "Yexcenia "
+  ]
+ },
+ {
+  "id": "beauty-relax",
+  "negocio": "Beauty & Relax",
+  "saludo": "Iris",
+  "ciudad": "Málaga",
+  "direccion": "Calle Sevilla, 35, 1º-1, 29009, Málaga",
+  "tipo": "Cejas y pestañas",
+  "nota": 5,
+  "resenas": 123,
+  "instagram": "@lashbeautyrelax_",
+  "booksy": "https://booksy.com/es-es/82208_beauty-relax_cejas-y-pestanas_29485_malaga",
+  "equipo": [
+   "Iris García González"
+  ]
+ },
+ {
+  "id": "la-reina-del-glow",
+  "negocio": "La Reina Del Glow",
+  "saludo": "Naiara",
+  "ciudad": "Málaga",
+  "direccion": "Calle Río Guadiana N°8 local 2, 29006, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 5,
+  "resenas": 121,
+  "instagram": "@lareinadelgloww",
+  "booksy": "https://booksy.com/es-es/152496_la-reina-del-glow_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Naiara Atencia Sanchez"
+  ]
+ },
+ {
+  "id": "nereida-lozano",
+  "negocio": "Nereida Lozano",
+  "saludo": "Nereida",
+  "ciudad": "Torremolinos",
+  "direccion": "Calle Doctor Jiménez Encina, 22, 29620, Torremolinos",
+  "tipo": "Salón de uñas",
+  "nota": 4.99,
+  "resenas": 113,
+  "instagram": "@nereida.lozano.nl",
+  "booksy": "https://booksy.com/es-es/39813_nereida-lozano_salon-de-unas_29275_torremolinos",
+  "equipo": [
+   "Nereida Lozano"
+  ]
+ },
+ {
+  "id": "cm-cuidado-bienestar",
+  "negocio": "CM.cuidado&bienestar",
+  "saludo": "Carmen",
+  "ciudad": "Vélez-Málaga",
+  "direccion": "C. Cam. Viejo de Vélez, 12, local 5, 29700, Vélez-Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 4.91,
+  "resenas": 109,
+  "instagram": "@youlook_estudio",
+  "booksy": "https://booksy.com/es-es/155344_cm-cuidado-bienestar_salon-de-unas_29456_cabrillas",
+  "equipo": [
+   "Carmen maria Cabrera espejo"
+  ]
+ },
+ {
+  "id": "quieresnails",
+  "negocio": "Quieresnails",
+  "saludo": "María",
+  "ciudad": "Vélez-Málaga",
+  "direccion": "Calle Jerez, 29700, Vélez-Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 4.97,
+  "resenas": 108,
+  "instagram": "@quieresnails",
+  "booksy": "https://booksy.com/es-es/141900_quieresnails_salon-de-unas_29456_cabrillas",
+  "equipo": [
+   "maria",
+   "Claudia"
+  ]
+ },
+ {
+  "id": "carlaprincenails",
+  "negocio": "Carlaprincenails",
+  "saludo": "Carla",
+  "ciudad": "Málaga",
+  "direccion": "Calle Magistrado Salvador Barbera, 10, 29010, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 4.98,
+  "resenas": 108,
+  "instagram": "@carlaprincenails",
+  "booksy": "https://booksy.com/es-es/90284_carlaprincenails_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Carla Rodríguez Cuellar"
+  ]
+ },
+ {
+  "id": "caribbean-style",
+  "negocio": "Caribbean Style",
+  "saludo": "Orianna",
+  "ciudad": "Málaga",
+  "direccion": "C. Vandelvira, 4, 29010, Málaga",
+  "tipo": "Cejas y pestañas",
+  "nota": 4.95,
+  "resenas": 106,
+  "instagram": "@Caribbean_style2",
+  "booksy": "https://booksy.com/es-es/158505_caribbean-style_cejas-y-pestanas_29485_malaga",
+  "equipo": [
+   "Orianna de la Cruz",
+   "Ashley de la Cruz"
+  ]
+ },
+ {
+  "id": "adrian-pardo-hair-studio",
+  "negocio": "Adrian Pardo Hair Studio",
+  "saludo": "Adrián",
+  "ciudad": "Málaga",
+  "direccion": "Pje. Esperanto, 4, 29007 Málaga, 29007, Málaga",
+  "tipo": "Peluquería",
+  "nota": 4.97,
+  "resenas": 106,
+  "instagram": "@adrian_pardo_hairstudio",
+  "booksy": "https://booksy.com/es-es/26300_adrian-pardo-hair-studio_peluqueria_29485_malaga",
+  "equipo": [
+   "Adrián Pardo Gómez"
+  ]
+ },
+ {
+  "id": "estudio-03",
+  "negocio": "Estudio.03",
+  "saludo": "José",
+  "ciudad": "Torremolinos",
+  "direccion": "C. Carmen Montes, 81, 29620, Torremolinos",
+  "tipo": "Barbería",
+  "nota": 4.99,
+  "resenas": 105,
+  "instagram": "@3studio.03",
+  "booksy": "https://booksy.com/es-es/165621_estudio-03_barberia_29275_torremolinos",
+  "equipo": [
+   "Jose",
+   "Sergio"
+  ]
+ },
+ {
+  "id": "juan-alex-aloha",
+  "negocio": "Juan alex Aloha",
+  "saludo": "Juan",
+  "ciudad": "Torremolinos",
+  "direccion": "Avenida Carlota Alessandri, 25, 29620, Torremolinos",
+  "tipo": "Peluquería",
+  "nota": 5,
+  "resenas": 104,
+  "instagram": "@juanalexpeluquero",
+  "booksy": "https://booksy.com/es-es/155181_juan-alex-aloha_peluqueria_29275_torremolinos",
+  "equipo": [
+   "Juan Armayones"
+  ]
+ },
+ {
+  "id": "centro-de-unas-y-estetica-belen-armas",
+  "negocio": "Centro De Uñas Y Estética Belén Armas",
+  "saludo": "Belén",
+  "ciudad": "Benalmádena",
+  "direccion": "Calle Los Cármenes, 10, Local 3, 29631, Benalmádena",
+  "tipo": "Salón de uñas",
+  "nota": 5,
+  "resenas": 99,
+  "instagram": "@belen.armas._centro_de_unas",
+  "booksy": "https://booksy.com/es-es/110204_centro-de-unas-y-estetica-belen-armas_salon-de-unas_29214_arroyo-de-la-miel",
+  "equipo": [
+   "Belén"
+  ]
+ },
+ {
+  "id": "alegria-requena-beauty",
+  "negocio": "Alegría Requena Beauty",
+  "saludo": "Alegría",
+  "ciudad": "Benalmádena",
+  "direccion": "Av. Cdad. de Melilla, 58, local 1, 29630, Benalmádena",
+  "tipo": "Salón de uñas",
+  "nota": 4.99,
+  "resenas": 98,
+  "instagram": "@alegriarequena_beauty",
+  "booksy": "https://booksy.com/es-es/169324_alegria-requena-beauty_salon-de-unas_29218_la-capellania",
+  "equipo": [
+   "Alegria Requena"
+  ]
+ },
+ {
+  "id": "axys-hair-salon",
+  "negocio": "AXYS Hair Salon",
+  "saludo": "Julio",
+  "ciudad": "Torremolinos",
+  "direccion": "Av. Palma de Mallorca, 46, 29620, Torremolinos",
+  "tipo": "Barbería",
+  "nota": 5,
+  "resenas": 98,
+  "instagram": "@axys_hair",
+  "booksy": "https://booksy.com/es-es/192631_axys-hair-salon_barberia_29275_torremolinos",
+  "equipo": [
+   "Julio Martos"
+  ]
+ },
+ {
+  "id": "indiana-orellana-studio",
+  "negocio": "Indiana Orellana Studio",
+  "saludo": "Indiana",
+  "ciudad": "Málaga",
+  "direccion": "Gimnasio Nexxo Club, C. Bodegueros, 28, 29006, Málaga",
+  "tipo": "Cejas y pestañas",
+  "nota": 4.99,
+  "resenas": 98,
+  "instagram": "@indianaorellanastudio",
+  "booksy": "https://booksy.com/es-es/43740_indiana-orellana-studio_cejas-y-pestanas_29485_malaga",
+  "equipo": [
+   "Indiana Nestal Orellana"
+  ]
+ },
+ {
+  "id": "barberia-dkokos",
+  "negocio": "Barberia D’KOKOS",
+  "saludo": "Domingo",
+  "ciudad": "Málaga",
+  "direccion": "Calle Eduardo R España, 4 local 6, 29006, Málaga",
+  "tipo": "Barbería",
+  "nota": 5,
+  "resenas": 97,
+  "instagram": "@barberia_dkokos",
+  "booksy": "https://booksy.com/es-es/47800_barberia-dkokos_barberia_29485_malaga",
+  "equipo": [
+   "Domingo Martínez Fernandez"
+  ]
+ },
+ {
+  "id": "peluqueria-silvia-jurado",
+  "negocio": "Peluquería Silvia Jurado",
+  "saludo": "Silvia",
+  "ciudad": "Málaga",
+  "direccion": "Calle Maestro Alonso 1, 29002, Málaga",
+  "tipo": "Peluquería",
+  "nota": 4.96,
+  "resenas": 91,
+  "instagram": "@peluqueria.silviajurado",
+  "booksy": "https://booksy.com/es-es/119200_peluqueria-silvia-jurado_peluqueria_29485_malaga",
+  "equipo": [
+   "Silvia "
+  ]
+ },
+ {
+  "id": "al-ma-beauty",
+  "negocio": "Al.ma Beauty",
+  "saludo": "Alba",
+  "ciudad": "Málaga",
+  "direccion": "C. Martínez de la Rosa, 77, 29010, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 4.94,
+  "resenas": 87,
+  "instagram": "@al.ma_beauty",
+  "booksy": "https://booksy.com/es-es/173352_al-ma-beauty_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Alba",
+   "Maria",
+   "Antonella"
+  ]
+ },
+ {
+  "id": "kyh-beautystudio",
+  "negocio": "KYH BeautyStudio",
+  "saludo": "Yolimar",
+  "ciudad": "Málaga",
+  "direccion": "Av. Ingeniero José María Garnica, 11, 29002, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 5,
+  "resenas": 85,
+  "instagram": "@kyh_beautystudio",
+  "booksy": "https://booksy.com/es-es/155825_kyh-beautystudio_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Yolimar Ruiz",
+   "Karla Rodriguez"
+  ]
+ },
+ {
+  "id": "gaby-nails",
+  "negocio": "Gaby Nails",
+  "saludo": "Gabriela",
+  "ciudad": "Málaga",
+  "direccion": "Micro Beauty, C. Gerona, 27, 29006, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 5,
+  "resenas": 84,
+  "instagram": "@gabynailsmalaga",
+  "booksy": "https://booksy.com/es-es/191741_gaby-nails_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Gabriela Franco"
+  ]
+ },
+ {
+  "id": "salon-de-belleza-r-n",
+  "negocio": "Salón de belleza R&N",
+  "saludo": "Rosa",
+  "ciudad": "Málaga",
+  "direccion": "Calle Casa Balate, local 1, Algarrobo Costa, 29750, Málaga",
+  "tipo": "Peluquería",
+  "nota": 4.98,
+  "resenas": 82,
+  "instagram": "@salondebellezarn",
+  "booksy": "https://booksy.com/es-es/47555_salon-de-belleza-r-n_peluqueria_29322_algarrobo",
+  "equipo": [
+   "Rosa María Campos Rodríguez"
+  ]
+ },
+ {
+  "id": "libertad-estetica-y-belleza",
+  "negocio": "LIBERTAD ESTÉTICA Y BELLEZA",
+  "saludo": "Libertad",
+  "ciudad": "Málaga",
+  "direccion": "Calle Pasaje begoña numero 2, Local 5, 29010, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 5,
+  "resenas": 79,
+  "instagram": "@libertad_88",
+  "booksy": "https://booksy.com/es-es/133577_libertad-estetica-y-belleza_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Libertad"
+  ]
+ },
+ {
+  "id": "maria-jimenez-peluqueria-y-estetica-avanzada",
+  "negocio": "Maria Jiménez peluquería y estética avanzada",
+  "saludo": "María",
+  "ciudad": "Vélez-Málaga",
+  "direccion": "Calle camino de Algarrobo, Número 45 ( Antigua Farmacia Romeral), 29700, Vélez-Málaga",
+  "tipo": "Belleza",
+  "nota": 4.96,
+  "resenas": 76,
+  "instagram": "@maria.jimenezpeluyestetica",
+  "booksy": "https://booksy.com/es-es/46388_maria-jimenez-peluqueria-y-estetica-avanzada_servicios-profesionales_29456_cabrillas",
+  "equipo": [
+   "María Jiménez"
+  ]
+ },
+ {
+  "id": "catalinails-benalmadena",
+  "negocio": "CataliNails Benalmadena",
+  "saludo": "Catalina",
+  "ciudad": "Benalmádena",
+  "direccion": "Calle San Telmo, 18, Bajo B, 29631, Benalmádena",
+  "tipo": "Salón de uñas",
+  "nota": 5,
+  "resenas": 70,
+  "instagram": "@catalinails.benalmadena",
+  "booksy": "https://booksy.com/es-es/143399_catalinails-benalmadena_salon-de-unas_29214_arroyo-de-la-miel",
+  "equipo": [
+   "Catalina Guerrero"
+  ]
+ },
+ {
+  "id": "maria-cerdan-nails-beauty",
+  "negocio": "MARIA CERDAN NAILS BEAUTY",
+  "saludo": "María",
+  "ciudad": "Torremolinos",
+  "direccion": "Calle Buenos Aires, 12, local, 29620, Torremolinos",
+  "tipo": "Salón de uñas",
+  "nota": 5,
+  "resenas": 69,
+  "instagram": "@mariacerdan_nailsbeauty",
+  "booksy": "https://booksy.com/es-es/112993_maria-cerdan-nails-beauty_salon-de-unas_29275_torremolinos",
+  "equipo": [
+   "MARIA"
+  ]
+ },
+ {
+  "id": "montea",
+  "negocio": "Montea",
+  "saludo": "Linda",
+  "ciudad": "Málaga",
+  "direccion": "Calle Domingo de Orueta, 12, Local, 29002, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 4.89,
+  "resenas": 65,
+  "instagram": "@montea.es",
+  "booksy": "https://booksy.com/es-es/147347_montea_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Paula",
+   "Ana María",
+   "Linda"
+  ]
+ },
+ {
+  "id": "la-connect-barberia-alejandro-salazar",
+  "negocio": "La.connect Barberia Alejandro Salazar",
+  "saludo": "Alejandro",
+  "ciudad": "Málaga",
+  "direccion": "Calle Escritor Atienza Huertos, 7, 29190, Málaga",
+  "tipo": "Barbería",
+  "nota": 5,
+  "resenas": 64,
+  "instagram": "@barberialaconnect",
+  "booksy": "https://booksy.com/es-es/164888_la-connect-barberia-alejandro-salazar_barberia_29485_malaga",
+  "equipo": [
+   "Alejandro salazar"
+  ]
+ },
+ {
+  "id": "estudio-de-peluqueria-y-estetica-dimarina",
+  "negocio": "Estudio de peluqueria y estetica DIMARINA",
+  "saludo": "Vladimir",
+  "ciudad": "Torremolinos",
+  "direccion": "Pasaje Alberto Ginastera, 1, 29620, Torremolinos",
+  "tipo": "Peluquería",
+  "nota": 4.94,
+  "resenas": 64,
+  "instagram": "@dima_costa_del_sol",
+  "booksy": "https://booksy.com/es-es/83651_estudio-de-peluqueria-y-estetica-dimarina_peluqueria_29275_torremolinos",
+  "equipo": [
+   "Vladimir",
+   "Dmitry",
+   "Galina"
+  ]
+ },
+ {
+  "id": "mk-belleza",
+  "negocio": "MK Belleza",
+  "saludo": "María",
+  "ciudad": "Málaga",
+  "direccion": "Calle Concejal Peña Abizanda 2, Local 11, 29010, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 5,
+  "resenas": 63,
+  "instagram": "@mkbelleza_",
+  "booksy": "https://booksy.com/es-es/161882_mk-belleza_salon-de-unas_29485_malaga",
+  "equipo": [
+   "María "
+  ]
+ },
+ {
+  "id": "eloisa-molina-beauty-experience",
+  "negocio": "Eloísa Molina Beauty Experience",
+  "saludo": "Eloísa",
+  "ciudad": "Málaga",
+  "direccion": "Calle Fray Luis de León, 14, Farmacia Eloísa Molina, 29014, Málaga",
+  "tipo": "Belleza",
+  "nota": 4.98,
+  "resenas": 62,
+  "instagram": "@eloisamolinabeauty",
+  "booksy": "https://booksy.com/es-es/86522_eloisa-molina-beauty-experience_cuidado-de-la-piel_29485_malaga",
+  "equipo": [
+   "Eloísa Martín Molina"
+  ]
+ },
+ {
+  "id": "noor-beauty",
+  "negocio": "NOOR BEAUTY",
+  "saludo": "Judith",
+  "ciudad": "Málaga",
+  "direccion": "C. Mefistofeles, 11, 29006, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 5,
+  "resenas": 61,
+  "instagram": "@noorbeautybyjudith",
+  "booksy": "https://booksy.com/es-es/189976_noor-beauty_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Judith "
+  ]
+ },
+ {
+  "id": "sara-nails-malaga",
+  "negocio": "Sara Nails Málaga",
+  "saludo": "Sara",
+  "ciudad": "Málaga",
+  "direccion": "C. Martínez de la Rosa, 46, Local 3, 29010, Málaga",
+  "tipo": "Salón de uñas",
+  "nota": 5,
+  "resenas": 60,
+  "instagram": "@saranailsmalaga",
+  "booksy": "https://booksy.com/es-es/191276_sara-nails-malaga_salon-de-unas_29485_malaga",
+  "equipo": [
+   "Sara Gómez"
+  ]
+ }
+]
