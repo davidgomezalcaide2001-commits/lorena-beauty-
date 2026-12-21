@@ -670,5 +670,15 @@
    "ink": "#16181b",
    "paper": "#eceae4"
   }
+ },
+ "lorena-totalan": {
+  "corto": "Lorena",
+  "tipo": "restaurante",
+  "color": {
+   "accent": "#b4432b",
+   "ink": "#2b2420",
+   "paper": "#f1ebe0"
+  },
+  "media": "De media, comer o cenar aquí sale entre 15 y 30 € por persona."
  }
 }
