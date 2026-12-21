@@ -41,7 +41,6 @@ def sector(tipo, nombre):
 def textos(slug, nombre, tipo, url, video=None, prueba=None):
     n = DUE.get(slug, {}).get('nombre', '')
     acc, lista, tiempo = sector(tipo, nombre)
-    hola = f"Hola, ¿{n}? 😊" if n else "Buenas! 😊"
     if slug in CON_WEB:
         falta = (f"He visto la web de {nombre}, pero le falta un asistente que contesta solo a tus clientes y {acc}, "
                  f"para que no pierdas el tiempo {tiempo}.\n\n"
@@ -53,17 +52,27 @@ def textos(slug, nombre, tipo, url, video=None, prueba=None):
                  f"Y en la web pones {lista} con sus precios, que le da mucha más profesionalidad al negocio.")
         prep = f"Te he preparado una de ejemplo con el nombre de {nombre} 👉 {url}"
     vid = f"\nEn vídeo, en un minuto 👉 {video}" if video else ""
-    mensaje = f"{hola} Soy David, de aquí del Rincón.\n\n{falta}\n\n{prep}{vid}\n\n¿Le echas un ojo y me dices? 🙂"
-    seguimiento = (f"Buenas{', ' + n if n else ''}! 😊 ¿Pudiste ver la web de {nombre}? "
-                   f"Si quieres me paso un día y te la enseño en el móvil, son 5 minutos.")
     prueba = prueba or 'escribir en el chat como si fueras un cliente'
-    si = (f"Genial! 😊 Lo hago yo todo: tú solo me pasas fotos y precios, y yo me encargo de dejarla lista, "
-          f"de que salga en Google y de que el asistente conteste bien a tus clientes.\n\n"
-          f"Prueba a {prueba} y verás cómo contesta.\n\n"
-          f"¿Te viene bien que me pase un día por {nombre} y lo vemos juntos?\n\n"
-          f"— Si pregunta cuánto cuesta: que es una cuota al mes y que se lo cuentas cuando os veáis.\n"
-          f"— Si no es quien lo lleva: «Vale, gracias! 😊 ¿Le puedes decir que le ha escrito David, del Rincón, "
-          f"por la web del negocio? Cuando pueda, que me diga.»")
+    venta = f"{falta}\n\n{prep}{vid}\n\n¿Le echas un ojo y me dices? 🙂"
+    despues = (f"— Si le gusta: «Perfecto! 😊 Lo hago yo todo: tú solo me pasas fotos y precios, y yo me encargo de dejarla lista, "
+               f"de que salga en Google y de que el asistente conteste bien a tus clientes. Prueba a {prueba} y verás cómo contesta. "
+               f"¿Te viene bien que me pase un día por {nombre} y lo vemos juntos?»\n"
+               f"— Si pregunta cuánto cuesta: que es una cuota al mes y que se lo cuentas cuando os veáis.")
+    if n:
+        # 22 dic, pedido de David: con nombre, primero «Hola, ¿qué tal, X?» y confirmar que es quien lo lleva;
+        # cuando dice que sí, «tengo algo que os va a gustar e interesar mucho» + la venta con el enlace.
+        mensaje = f"Hola, ¿qué tal, {n}? 😊 Soy David, de aquí del Rincón. ¿Eres tú quien lleva {nombre}?"
+        seguimiento = f"Buenas, {n}! 😊 ¿Pudiste leerme? Es solo un momentito."
+        si = (f"Genial! 😊 Mira, tengo algo que os va a gustar e interesar mucho para {nombre}.\n\n{venta}\n\n{despues}\n"
+              f"— Si no es quien lo lleva: «Vale, gracias! 😊 ¿Le puedes decir a {n} que le ha escrito David, del Rincón, "
+              f"por un tema del negocio? Cuando pueda, que me diga.»")
+    else:
+        mensaje = f"Buenas! 😊 Soy David, de aquí del Rincón.\n\n{venta}"
+        seguimiento = (f"Buenas! 😊 ¿Pudiste ver la web de {nombre}? "
+                       f"Si quieres me paso un día y te la enseño en el móvil, son 5 minutos.")
+        si = (f"{despues}\n"
+              f"— Si no es quien lo lleva: «Vale, gracias! 😊 ¿Le puedes decir que le ha escrito David, del Rincón, "
+              f"por la web del negocio? Cuando pueda, que me diga.»")
     no = "Vale, sin problema 😊 Gracias por contestar. Si algún día te hace falta, aquí me tienes."
     return mensaje, seguimiento, si, no
 

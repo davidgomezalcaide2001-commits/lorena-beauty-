@@ -91,7 +91,8 @@ Si no hay móvil: 👉 [Abrir su Instagram/Facebook](<url>) y pega esto:
 ```
 **Mensaje al negocio: venta directa (21 dic, pedido de David; reemplaza a todos los anteriores).** «Vamos a vender: he visto que a tu negocio le falta esto y te puedo ayudar con esto para que no pierdas el tiempo en responder mensajes y coger citas con tus clientes, y con tu web también puedes exponer todos tus productos y servicios con sus precios, así le darás más profesionalidad al negocio.» Y: «no quiero que digas nada de me gusta cómo quedan tus uñas ni nada de eso».
 Generador: `python3 tools/mensajes/mensaje-dueno.py <carpeta con negocios/*.json exportados del panel>` → `<carpeta>/upd/<slug>.json` (mensaje, seguimiento, siContesta, siNo). La acción del asistente sale del tipo: cita (peluquería, estética, fisio…), reservas (bares y restaurantes), pedidos (burgers), encargos (obradores), presupuesto (talleres).
-1. **Primer mensaje** (`mensaje`, con enlace y vídeo):
+0. **Si sabemos el nombre de quien lo lleva (22 dic, pedido de David)**: primero solo «Hola, ¿qué tal, <Nombre>? 😊 Soy David, de aquí del Rincón. ¿Eres tú quien lleva <Negocio>?». Cuando dice que sí, `siContesta` empieza por «Genial! 😊 Mira, tengo algo que os va a gustar e interesar mucho para <Negocio>.» y sigue con el texto de venta del paso 1 (enlace y vídeo). Busca el nombre siempre: Booksy (`contactName`, con `nuxtc.py`), prensa local, aviso legal de su web o el nombre del negocio. Sin fuente, no hay nombre.
+1. **Primer mensaje sin nombre** (`mensaje`, con enlace y vídeo):
    > Hola, ¿<nombre del dueño>? 😊 (o «Buenas! 😊» si no lo sabemos) Soy David, de aquí del Rincón.
    >
    > He visto que <Negocio> no tiene web propia y te puedo ayudar con eso: una web con un asistente que contesta solo a tus clientes y les coge la cita, para que no pierdas el tiempo respondiendo mensajes y cogiendo citas.
