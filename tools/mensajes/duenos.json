@@ -1,29 +1,29 @@
 {
- "_nota": "Nombre de quien lleva el negocio y un detalle real para el saludo. Solo datos con fuente; si no hay, se deja vacío y el saludo pregunta por quien lo lleva.",
+ "_nota": "Nombre de quien lleva el negocio, con fuente. Desde el 21 dic no se usan ganchos ni halagos (pedido de David): el mensaje es de venta directa.",
  "casa-kiko-espetos": {
   "nombre": "Kiko",
   "fuente": "Infobae, junio 2026 (Francisco «Kiko» Rodríguez)",
-  "gancho": "He visto la entrevista que te hicieron en Infobae, lo de los 500 espetos el finde es una locura 😄"
+  "gancho": ""
  },
  "casa-antonio-tapas": {
   "nombre": "",
-  "gancho": "He visto que salís en la Guía Repsol con la ensaladilla y las brochetas de rape 😄"
+  "gancho": ""
  },
  "acrotera-idiomas": {
   "nombre": "",
-  "gancho": "He visto que sois centro examinador de LanguageCert aquí en Torre, no lo sabía 😄"
+  "gancho": ""
  },
  "venta-la-chalaura": {
   "nombre": "",
-  "gancho": "He visto que la gente habla muchísimo de vuestro chivo lechal 😄"
+  "gancho": ""
  },
  "avante-claro-la-cala": {
   "nombre": "",
-  "gancho": "He visto que salís en la Guía Repsol por el marisco 😄"
+  "gancho": ""
  },
  "barberia-cancela": {
   "nombre": "",
-  "gancho": "He visto que tenéis casi 300 reseñas con un 4,8, eso no lo tiene cualquiera 😄"
+  "gancho": ""
  },
  "barberia-jaime-jimenez": {
   "nombre": "Jaime",
@@ -38,19 +38,19 @@
  "belleza-anoreta": {
   "nombre": "Karina",
   "fuente": "nombre del negocio (by Karina Casco)",
-  "gancho": "He visto que te ponen un 9,4 en las opiniones 😄"
+  "gancho": ""
  },
  "cafe-y-chocolate": {
   "nombre": "",
-  "gancho": "He visto que la gente habla maravillas de vuestras palmeras de pistacho 😄"
+  "gancho": ""
  },
  "calma-beauty-nails": {
   "nombre": "",
-  "gancho": "He visto que tienes un 5 en Booksy con más de 100 reseñas 😄"
+  "gancho": ""
  },
  "clinica-lopez-cruzado": {
   "nombre": "",
-  "gancho": "He visto que tenéis un 4,9 con más de 80 opiniones 😄"
+  "gancho": ""
  },
  "custi-molina": {
   "nombre": "Custi",
@@ -69,106 +69,106 @@
  },
  "globerbiker-rincon": {
   "nombre": "",
-  "gancho": "He visto las reseñas y todo el mundo habla del trato que dais 😄"
+  "gancho": ""
  },
  "juethalma-estilismo-canino": {
   "nombre": "",
-  "gancho": "He visto que tenéis un 5 en Google y todos hablan de la paciencia que tenéis con los perros 😄"
+  "gancho": ""
  },
  "manju-yoga": {
   "nombre": "",
-  "gancho": "He visto que tienes un 5 en todas las opiniones 😄"
+  "gancho": ""
  },
  "mar-garrido-estudio": {
   "nombre": "Mar",
   "fuente": "nombre del negocio (María del Mar Garrido)",
-  "gancho": "He visto que tienes un 5 en Booksy con un montón de reseñas 😄"
+  "gancho": ""
  },
  "maribel-ruiz-micro": {
   "nombre": "Maribel",
   "fuente": "nombre del negocio",
-  "gancho": "He visto que tienes un 5 en Booksy 😄"
+  "gancho": ""
  },
  "matias-racing": {
   "nombre": "Matías",
   "fuente": "nombre del negocio",
-  "gancho": "He visto que tenéis TikTok del taller 😄"
+  "gancho": ""
  },
  "nora-arifi-estilistas": {
   "nombre": "Nora",
   "fuente": "nombre del negocio y reseñas",
-  "gancho": "He visto en las reseñas que te traen las mechas que salieron mal en otro sitio para que las arregles tú 😄"
+  "gancho": ""
  },
  "redrum-tattoo": {
   "nombre": "",
-  "gancho": "He visto que tenéis un 4,7 con más de 100 opiniones 😄"
+  "gancho": ""
  },
  "rincon-21-barber-shop": {
   "nombre": "",
-  "gancho": "He visto que tenéis un 5 en Booksy 😄"
+  "gancho": ""
  },
  "rocio-perez-beauty": {
   "nombre": "Rocío",
   "fuente": "nombre del negocio",
-  "gancho": "He visto que tienes casi un 5 en Booksy 😄"
+  "gancho": ""
  },
  "salon-glamour-rincon": {
   "nombre": "",
-  "gancho": "He visto que tenéis un 4,8 en Booksy 😄"
+  "gancho": ""
  },
  "taberna-el-rinconcito": {
   "nombre": "",
-  "gancho": "He visto que la gente habla de los gin tonics que prepara el dueño 😄"
+  "gancho": ""
  },
  "talleres-automotive": {
   "nombre": "",
-  "gancho": "He visto que todas vuestras reseñas son de 5 estrellas 😄"
+  "gancho": ""
  },
  "the-cut-shop-622": {
   "nombre": "",
-  "gancho": "He visto que tenéis un 4,8 con más de 100 reseñas 😄"
+  "gancho": ""
  },
  "nonna-helado-artesanal": {
   "nombre": "Enrique",
   "fuente": "El Español de Málaga, abril y mayo 2026 (Enrique Rodríguez, propietario)",
-  "gancho": "Me alegró mucho leer en El Español que habéis vuelto a abrir después del incendio de la nave, mucho ánimo 💪"
+  "gancho": ""
  },
  "alma-playa": {
   "nombre": "",
-  "gancho": "He visto que tenéis el Solete de la Guía Repsol, enhorabuena 😄"
+  "gancho": ""
  },
  "panaderia-salvador": {
   "nombre": "",
-  "gancho": "He visto que en HappyCow os ponen entre las mejores panaderías del pueblo 😄"
+  "gancho": ""
  },
  "sirocco-burger-shop": {
   "nombre": "Pablo",
-  "gancho": "Me encanta lo de ponerle a cada burger el nombre de una leyenda, la Lebowski tiene una pinta tremenda 😄",
+  "gancho": "",
   "fuente": "Titular en el aviso legal de siroccoburgershop.com (Pablo Rodríguez Pérez); carta de su web"
  },
  "mv-hairstudio": {
   "nombre": "José",
-  "gancho": "He visto que tenéis 257 reseñas en Booksy y 256 de cinco estrellas, qué barbaridad 😄",
+  "gancho": "",
   "fuente": "Booksy: José Martín Villegas, empresario; 5,0 con 257 reseñas"
  },
  "el-rincon-del-automovil": {
   "nombre": "",
-  "gancho": "He visto que tenéis un 4,9 en Google y que la gente destaca lo bien de precio y lo rápido que sois 👌",
+  "gancho": "",
   "fuente": "autospezial.es / comparayrepara.com (4,9 con 52 valoraciones)"
  },
  "alazne-peluqueria": {
   "nombre": "Alazne",
-  "gancho": "He visto que tenéis un 5 en Booksy con más de 100 reseñas, y una clienta dice que ir allí es «un paréntesis en la rutina», qué bonito 😊",
+  "gancho": "",
   "fuente": "Booksy: contacto Alazne Regueira Castaño; 5,0 con 102 reseñas; reseña de Soledad P."
  },
  "indara-nails-beauty": {
   "nombre": "Indara",
-  "gancho": "He visto tus manicuras en Booksy, el rojo cereza y las de Navidad te quedan preciosas, y un 5 con 50 reseñas 👏",
+  "gancho": "",
   "fuente": "Booksy: Indara Nails & beauty (staff: Indara); 5,0 con 50 reseñas; fotos de su perfil"
  },
  "quartier": {
   "nombre": "",
-  "gancho": "He visto que tenéis 557 reseñas en Booksy con un 5, eso es una locura 😄",
+  "gancho": "",
   "fuente": "Booksy: Quartier, 4,97 con 557 reseñas; staff Carlos, Alba y Jimmy Loren"
  }
 }

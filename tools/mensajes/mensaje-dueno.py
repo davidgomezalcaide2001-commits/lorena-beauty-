@@ -1,36 +1,87 @@
-# Método «como si entraras al bar» (18 dic, pedido de David). Convierte los mensajes del panel:
-# 1) saludo corto preguntando por quien lleva el negocio, sin enlace;
-# 2) si contesta, presentación y pedir permiso para pasar lo preparado;
-# 3) solo si dice que sí, enlace (+ vídeo si existe <slug>/video.mp4) y la prueba.
-# Uso: exportar la colección negocios a ./negocios, versions.txt con "slug version"; escribe ./upd/<slug>.json
-import json,glob,os,re,sys
-REPO=sys.argv[1] if len(sys.argv)>1 else '/home/user/lorena-beauty-'
-DUE=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'duenos.json')))
-def saludo(slug,nombre):
-    d=DUE.get(slug,{}); n=d.get('nombre',''); g=d.get('gancho','')
-    g=(' '+g) if g else ''
-    if n: return f"Hola, ¿{n}? 😊 Soy David, de aquí del Rincón.{g} ¿Te puedo comentar una cosilla del negocio?", f"Buenas, {n}! 😊 ¿Pudiste leerme? Es solo un momentito."
-    return f"Buenas! 😊 Soy David, de aquí del Rincón.{g} ¿Hablo con quien lleva {nombre}?", f"Buenas! 😊 Perdona, ¿me podrías decir quién lleva {nombre}? Es solo un momentito."
-def textos(nombre,url,acc,cl,video,slug=''):
-    m,sg=saludo(slug,nombre)
-    paso3=f"Mira, aquí lo tienes 👉 {url}\n\n"+(f"Y en vídeo, que se ve en un minuto 👉 {video}\n\n" if video else "")+f"Prueba a {acc} como si fueras {cl} y ya me dices qué te parece 🙂"
-    sc=(f"Encantado! 😊 Te cuento rápido: estoy ayudando a negocios de la zona con los WhatsApp que entran cuando estáis a tope y no podéis contestar, para que no se escape ningún cliente.\n\n"
-        f"He preparado una cosa con el nombre de {nombre} para que la veas. ¿Te la paso y le echas un ojo cuando tengas un rato? Sin ningún compromiso 🙂\n\n"
-        f"— Si te dice que sí, mándale:\n{paso3}\n\n"
-        f"— Si no es quien lo lleva:\nVale, gracias! 😊 ¿Le puedes decir que le ha escrito David, del Rincón, por un tema de los WhatsApp del negocio? Cuando pueda, que me diga.")
-    no="Vale, sin problema 😊 Gracias por contestar. Si algún día te ves con muchos mensajes, aquí me tienes."
-    return m,sc,no,sg
-if __name__=='__main__':
-    os.makedirs('upd',exist_ok=True); bad=[]; n=0
-    ver=dict(l.split() for l in open('versions.txt') if l.strip())
-    old={}
-    for s in ver:
-        x=json.load(open(f'negocios/{s}.json')); m=x['mensaje']+'\n'+x.get('siContesta','')
-        nom=re.search(r'WhatsApp de (.+?)\?',m); url=re.search(r'(https://[a-z0-9-]+\.vercel\.app)',m)
-        acc=re.search(r'Pr(?:ueba|obad) a (.+?) como si (?:fuerais|fueras) (.+?) y me d',m)
-        if not(nom and url and acc): bad.append(s); continue
-        slug=url.group(1).split('//')[1].split('.')[0]
-        vid=f"{url.group(1)}/video.mp4" if os.path.exists(f'{REPO}/{slug}/video.mp4') else None
-        a,c,no,sg=textos(nom.group(1),url.group(1),acc.group(1),acc.group(2),vid,s)
-        json.dump({'mensaje':a,'siContesta':c,'siNo':no,'seguimiento':sg},open(f'upd/{s}.json','w'),ensure_ascii=False); n+=1
-    print(n,'ok; sin datos:',bad)
+# Mensaje de venta directa (21 dic, pedido de David):
+# «vamos a vender: he visto que a tu negocio le falta esto y te puedo ayudar con esto para que no
+#  pierdas el tiempo en responder mensajes y coger citas con tus clientes, y con tu web también puedes
+#  exponer todos tus productos y servicios con sus precios, así le darás más profesionalidad al negocio».
+# Nada de halagos («me gusta cómo quedan tus uñas»), ni cifras inventadas, ni precios, ni «de nuevo».
+# Uso: python3 mensaje-dueno.py <carpeta con negocios/*.json exportados> [repo]
+#      escribe <carpeta>/upd/<slug>.json con mensaje, seguimiento, siContesta y siNo.
+import json, os, re, sys
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+DUE = json.load(open(os.path.join(AQUI, 'duenos.json')))
+
+# Negocios que ya tienen web propia: no se les dice que «les falta web».
+CON_WEB = {'nonna-helado-artesanal', 'alma-playa', 'panaderia-salvador', 'sirocco-burger-shop',
+           'el-rincon-del-automovil', 'avante-claro-la-cala'}
+
+# (palabras del tipo, qué hace el asistente, qué se enseña en la web, qué pierde el dueño)
+SECTORES = [
+    (('hamburgues', 'shoarma', 'kebab'), 'les toma los pedidos', 'toda tu carta', 'respondiendo mensajes y cogiendo pedidos'),
+    (('confiter', 'panader', 'helader', 'obrador'), 'les apunta los encargos', 'todos tus productos', 'respondiendo mensajes y apuntando encargos'),
+    (('cafeter',), 'les resuelve las dudas y les apunta las reservas', 'toda tu carta', 'respondiendo mensajes'),
+    (('restaur', 'bar', 'taberna', 'tapas', 'taper', 'chiringuito', 'asador', 'marisquer', 'braser',
+      'venta', 'espeto', 'picoteo', 'italiano', 'japon', 'mexican'), 'les coge las reservas', 'toda tu carta', 'respondiendo mensajes y cogiendo reservas'),
+    (('taller', 'motor', 'moto', 'fontaner', 'bicicleta'), 'les pide los datos para el presupuesto o la cita', 'todos tus servicios', 'respondiendo mensajes y dando citas'),
+    (('academia', 'idiomas'), 'les resuelve las dudas y les apunta a la prueba de nivel', 'todos tus cursos', 'respondiendo mensajes'),
+    (('gimnas', 'yoga', 'pilates'), 'les resuelve las dudas y les apunta a una clase', 'todas tus clases', 'respondiendo mensajes'),
+]
+CITA = ('les coge la cita', 'todos tus servicios', 'respondiendo mensajes y cogiendo citas')
+
+def sector(tipo, nombre):
+    if not tipo:  # sin tipo en el panel: no suponer que coge citas
+        return ('les resuelve las dudas al momento', 'todo lo que ofreces', 'respondiendo mensajes')
+    t = tipo.lower()
+    if any(c in t for c in ('barber', 'peluq', 'uñas', 'estétic', 'belleza', 'tatua')):
+        return CITA
+    for claves, acc, lista, tiempo in SECTORES:
+        if any(c in t for c in claves):
+            return acc, lista, tiempo
+    return CITA
+
+def textos(slug, nombre, tipo, url, video=None, prueba=None):
+    n = DUE.get(slug, {}).get('nombre', '')
+    acc, lista, tiempo = sector(tipo, nombre)
+    hola = f"Hola, ¿{n}? 😊" if n else "Buenas! 😊"
+    if slug in CON_WEB:
+        falta = (f"He visto la web de {nombre}, pero le falta un asistente que contesta solo a tus clientes y {acc}, "
+                 f"para que no pierdas el tiempo {tiempo}.\n\n"
+                 f"Y que tenga {lista} con sus precios bien a la vista, que le da mucha más profesionalidad al negocio.")
+        prep = f"Te he preparado cómo quedaría {nombre} con todo eso 👉 {url}"
+    else:
+        falta = (f"He visto que {nombre} no tiene web propia y te puedo ayudar con eso: una web con un asistente que "
+                 f"contesta solo a tus clientes y {acc}, para que no pierdas el tiempo {tiempo}.\n\n"
+                 f"Y en la web pones {lista} con sus precios, que le da mucha más profesionalidad al negocio.")
+        prep = f"Te he preparado una de ejemplo con el nombre de {nombre} 👉 {url}"
+    vid = f"\nEn vídeo, en un minuto 👉 {video}" if video else ""
+    mensaje = f"{hola} Soy David, de aquí del Rincón.\n\n{falta}\n\n{prep}{vid}\n\n¿Le echas un ojo y me dices? 🙂"
+    seguimiento = (f"Buenas{', ' + n if n else ''}! 😊 ¿Pudiste ver la web de {nombre}? "
+                   f"Si quieres me paso un día y te la enseño en el móvil, son 5 minutos.")
+    prueba = prueba or 'escribir en el chat como si fueras un cliente'
+    si = (f"Genial! 😊 Lo hago yo todo: tú solo me pasas fotos y precios, y yo me encargo de dejarla lista, "
+          f"de que salga en Google y de que el asistente conteste bien a tus clientes.\n\n"
+          f"Prueba a {prueba} y verás cómo contesta.\n\n"
+          f"¿Te viene bien que me pase un día por {nombre} y lo vemos juntos?\n\n"
+          f"— Si pregunta cuánto cuesta: que es una cuota al mes y que se lo cuentas cuando os veáis.\n"
+          f"— Si no es quien lo lleva: «Vale, gracias! 😊 ¿Le puedes decir que le ha escrito David, del Rincón, "
+          f"por la web del negocio? Cuando pueda, que me diga.»")
+    no = "Vale, sin problema 😊 Gracias por contestar. Si algún día te hace falta, aquí me tienes."
+    return mensaje, seguimiento, si, no
+
+if __name__ == '__main__':
+    base = sys.argv[1]; repo = sys.argv[2] if len(sys.argv) > 2 else os.path.dirname(os.path.dirname(AQUI))
+    os.makedirs(os.path.join(base, 'upd'), exist_ok=True); hechos, saltados = [], []
+    for f in sorted(os.listdir(os.path.join(base, 'negocios'))):
+        s = f[:-5]; x = json.load(open(os.path.join(base, 'negocios', f)))
+        url = (x.get('demo') or '').split(' ')[0]
+        if not url.startswith('https://') or 'vercel.app' not in url or x.get('estado') in ('alta', 'cliente', 'visitado') \
+           or 'pendiente de publicar' in x.get('demo', ''):
+            saltados.append(s); continue
+        dslug = url.split('//')[1].split('.')[0]
+        video = f"{url}/video.mp4" if any(os.path.exists(os.path.join(repo, d, 'video.mp4')) for d in (s, dslug)) else None
+        m = re.search(r'Prueba a (.+?) como si fueras', x.get('siContesta', ''))
+        prueba = (m.group(1) + ' como si fueras un cliente') if m else None
+        a, sg, si, no = textos(s, x['nombre'], x.get('tipo', ''), url, video, prueba)
+        json.dump({'mensaje': a, 'seguimiento': sg, 'siContesta': si, 'siNo': no, '_v': x.get('_version')},
+                  open(os.path.join(base, 'upd', s + '.json'), 'w'), ensure_ascii=False)
+        hechos.append(s)
+    print(len(hechos), 'mensajes; saltados:', saltados)

@@ -89,28 +89,26 @@ Genera `<slug>-movil.mp4` (vertical, para WhatsApp) y `<slug>-escritorio.mp4`. R
 Si no hay móvil: 👉 [Abrir su Instagram/Facebook](<url>) y pega esto:
 > <mensaje>
 ```
-Reglas del mensaje al negocio (pedido de David, 15 dic por la tarde, reemplaza a todos los anteriores): «que no diga nada de os vendo una web; que sea como: tengo algo que os puede interesar mucho, sin esto perdéis clientes todos los días y tendréis clientes insatisfechos, por eso os quiero ayudar; y os vais a ahorrar mucho tiempo de no tener que atender todas las llamadas o mensajes». Y «no digas "de nuevo" si nunca he hablado con ellos».
-**Prohibido en el mensaje**: las palabras «web», «página», «os vendo», «os he montado», «hago webs», «de nuevo», «otra vez», precios y halagos vacíos. Lo que se ofrece es **«un asistente que contesta por vosotros»**; el enlace se presenta como «para que lo veáis funcionando».
-**Método «como si entraras al bar» (18 dic, pedido de David: «nadie contesta, mucho mensaje y con miedo; entrarle como si entráramos al bar preguntando por el dueño»).** Sustituye al mensaje único. Se va paso a paso y el enlace solo se manda cuando la persona dice que sí. Generador: `tools/mensajes/mensaje-dueno.py`.
-0. **Nombre y gancho (18 dic, pedido de David: «busca el nombre del dueño y di hola Juan, y algo para que se note que lo conoces»).** En el estudio busca quién lleva el negocio: prensa local, reseñas que lo nombren («nos atendió Juan»), la bio de Instagram o el propio nombre del negocio. Busca también un detalle real para el gancho: una entrevista, un plato o servicio que nombran las reseñas o la nota con su número de opiniones. Guárdalo en `tools/mensajes/duenos.json` con su fuente. Si no estás seguro del nombre, déjalo vacío: es mejor preguntar por quien lo lleva que acertar mal. Nunca inventes el gancho.
-   - Con nombre: «Hola, ¿Kiko? 😊 Soy David, de aquí del Rincón. He visto la entrevista que te hicieron en Infobae, lo de los 500 espetos el finde es una locura 😄 ¿Te puedo comentar una cosilla del negocio?»
-   - Sin nombre: «Buenas! 😊 Soy David, de aquí del Rincón. <gancho> ¿Hablo con quien lleva <Nombre>?»
-1. **Primer mensaje** (`mensaje`; corto, sin enlace, sin vender):
-   > Buenas! 😊 Soy David, de aquí del Rincón. ¿Hablo con quien lleva <Nombre>?
-2. **Si contesta** (`siContesta`, en «tú»; ya hablas con una persona):
-   > Encantado! 😊 Te cuento rápido: estoy ayudando a negocios de la zona con los WhatsApp que entran cuando estáis a tope y no podéis contestar, para que no se escape ningún cliente.
+**Mensaje al negocio: venta directa (21 dic, pedido de David; reemplaza a todos los anteriores).** «Vamos a vender: he visto que a tu negocio le falta esto y te puedo ayudar con esto para que no pierdas el tiempo en responder mensajes y coger citas con tus clientes, y con tu web también puedes exponer todos tus productos y servicios con sus precios, así le darás más profesionalidad al negocio.» Y: «no quiero que digas nada de me gusta cómo quedan tus uñas ni nada de eso».
+Generador: `python3 tools/mensajes/mensaje-dueno.py <carpeta con negocios/*.json exportados del panel>` → `<carpeta>/upd/<slug>.json` (mensaje, seguimiento, siContesta, siNo). La acción del asistente sale del tipo: cita (peluquería, estética, fisio…), reservas (bares y restaurantes), pedidos (burgers), encargos (obradores), presupuesto (talleres).
+1. **Primer mensaje** (`mensaje`, con enlace y vídeo):
+   > Hola, ¿<nombre del dueño>? 😊 (o «Buenas! 😊» si no lo sabemos) Soy David, de aquí del Rincón.
    >
-   > He preparado una cosa con el nombre de <Nombre> para que la veas. ¿Te la paso y le echas un ojo cuando tengas un rato? Sin ningún compromiso 🙂
-   - Si dice que sí: «Mira, aquí lo tienes 👉 <enlace>» + «Y en vídeo, que se ve en un minuto 👉 <enlace>/video.mp4» (si existe) + «Prueba a <acción> como si fueras <un cliente/una clienta> y ya me dices qué te parece 🙂».
-   - Si no es quien lo lleva: «Vale, gracias! 😊 ¿Le puedes decir que le ha escrito David, del Rincón, por un tema de los WhatsApp del negocio? Cuando pueda, que me diga.»
-3. **Si dice que no** (`siNo`): «Vale, sin problema 😊 Gracias por contestar. Si algún día te ves con muchos mensajes, aquí me tienes.» Y no insistir.
-4. **Si no contesta en 2–3 días** (una sola vez, `seguimiento`): «Buenas! 😊 Perdona, ¿me podrías decir quién lleva <Nombre>? Es solo un momentito.»
-5. **Si preguntan «¿quién eres?»**: «Perdona, no nos conocemos 😊 Soy David, vivo aquí en el Rincón…» y el paso 2.
+   > He visto que <Negocio> no tiene web propia y te puedo ayudar con eso: una web con un asistente que contesta solo a tus clientes y les coge la cita, para que no pierdas el tiempo respondiendo mensajes y cogiendo citas.
+   >
+   > Y en la web pones todos tus servicios con sus precios, que le da mucha más profesionalidad al negocio.
+   >
+   > Te he preparado una de ejemplo con el nombre de <Negocio> 👉 <enlace>
+   > En vídeo, en un minuto 👉 <enlace>/video.mp4
+   >
+   > ¿Le echas un ojo y me dices? 🙂
+   - Si ya tiene web propia: «He visto la web de <Negocio>, pero le falta un asistente que contesta solo a tus clientes y … Y que tenga … con sus precios bien a la vista…» + «Te he preparado cómo quedaría <Negocio> con todo eso 👉».
+2. **Si contesta** (`siContesta`): «Genial! 😊 Lo hago yo todo: tú solo me pasas fotos y precios…», que pruebe el chat y proponer pasar un día a enseñárselo. Si pregunta el precio: cuota al mes y se lo cuenta David en persona.
+3. **Si dice que no** (`siNo`): «Vale, sin problema 😊 Gracias por contestar. Si algún día te hace falta, aquí me tienes.» Y no insistir.
+4. **Si no contesta en 2–3 días** (`seguimiento`, una vez): «Buenas! 😊 ¿Pudiste ver la web de <Negocio>? Si quieres me paso un día y te la enseño en el móvil, son 5 minutos.»
+**Prohibido**: halagos y ganchos («me gusta cómo quedan tus uñas», «tenéis un 5 con 500 reseñas»), cifras inventadas, precios en el primer mensaje, «de nuevo», «otra vez». El nombre del dueño (`tools/mensajes/duenos.json`) solo si tiene fuente; si no, «Buenas!».
 
-Por qué: un primer mensaje largo con enlace de un número desconocido parece spam o estafa y da miedo abrirlo. Uno corto que pregunta por el dueño es lo mismo que entrar al bar y preguntar por él.
-
-Reglas de envío: 8–10 mensajes al día como mucho (muchos a desconocidos desde un número nuevo pueden hacer que WhatsApp lo bloquee), a horas tranquilas (bares 16–18 h, peluquerías y talleres a primera hora, nunca en hora punta). Lo que más vende sigue siendo ir en persona con el móvil: el WhatsApp es para abrir la puerta, no para cerrar.
-El generador está en `tools/mensajes/msgventa.py` y el panel muestra los 4 textos en cada tarjeta. Prohibido igual que antes: «web», «página», precios, «de nuevo», «otra vez», cifras inventadas.
+Reglas de envío: 8–10 mensajes al día como mucho (muchos a desconocidos desde un número nuevo pueden hacer que WhatsApp lo bloquee), a horas tranquilas (bares 16–18 h, peluquerías y talleres a primera hora, nunca en hora punta). Lo que más vende sigue siendo ir en persona con el móvil.
 
 **Enlaces de WhatsApp**: usa `https://api.whatsapp.com/send?phone=34XXXXXXXXX&text=<mensaje codificado>` (no `wa.me`). Recuérdale a David que el botón «Abrir WhatsApp de <negocio>» del panel abre siempre el chat del negocio pulsado (en el ordenador, en una sola pestaña de WhatsApp Web que cambia de chat).
 
