@@ -734,5 +734,32 @@
    "ink": "#231c1e",
    "paper": "#fbe4e6"
   }
+ },
+ "la-septima-barberia": {
+  "corto": "La Séptima",
+  "tipo": "barberia",
+  "color": {
+   "accent": "#9b1c1c",
+   "ink": "#141414",
+   "paper": "#efe9df"
+  }
+ },
+ "palacios-barbershop": {
+  "corto": "Palacios",
+  "tipo": "barberia",
+  "color": {
+   "accent": "#e03ac0",
+   "ink": "#0b0810",
+   "paper": "#f3f0f7"
+  }
+ },
+ "mr-barberos": {
+  "corto": "MR Barberos",
+  "tipo": "barberia",
+  "color": {
+   "accent": "#c9a25a",
+   "ink": "#0b0b0b",
+   "paper": "#f5f1e8"
+  }
  }
 }
