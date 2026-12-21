@@ -680,5 +680,32 @@
    "paper": "#f1ebe0"
   },
   "media": "De media, comer o cenar aquí sale entre 15 y 30 € por persona."
+ },
+ "alazne-peluqueria": {
+  "corto": "Alazne",
+  "tipo": "peluqueria",
+  "color": {
+   "accent": "#a85f36",
+   "ink": "#2a2420",
+   "paper": "#f3ede4"
+  }
+ },
+ "indara-nails-beauty": {
+  "corto": "Indara",
+  "tipo": "estetica",
+  "color": {
+   "accent": "#6e1626",
+   "ink": "#2b1d1f",
+   "paper": "#f6ece6"
+  }
+ },
+ "quartier": {
+  "corto": "Quartier",
+  "tipo": "barberia",
+  "color": {
+   "accent": "#c4862f",
+   "ink": "#151412",
+   "paper": "#f2ece1"
+  }
  }
 }
