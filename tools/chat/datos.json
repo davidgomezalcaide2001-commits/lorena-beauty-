@@ -707,5 +707,32 @@
    "ink": "#151412",
    "paper": "#f2ece1"
   }
+ },
+ "juanfran-peluqueros": {
+  "corto": "JuanFran",
+  "tipo": "barberia",
+  "color": {
+   "accent": "#d3262e",
+   "ink": "#0c0d10",
+   "paper": "#eef0f2"
+  }
+ },
+ "rs-hair-studio": {
+  "corto": "RS Studio",
+  "tipo": "barberia",
+  "color": {
+   "accent": "#2f6b4f",
+   "ink": "#0d0d0d",
+   "paper": "#f4f4f1"
+  }
+ },
+ "oh-my-hair": {
+  "corto": "Oh My Hair!",
+  "tipo": "peluqueria",
+  "color": {
+   "accent": "#2fa58a",
+   "ink": "#231c1e",
+   "paper": "#fbe4e6"
+  }
  }
 }
