@@ -824,5 +824,32 @@
    "ink": "#1d3a2c",
    "paper": "#fbf1ee"
   }
+ },
+ "melany-nails": {
+  "corto": "Melany",
+  "tipo": "unas",
+  "color": {
+   "accent": "#8a1f45",
+   "ink": "#2a1620",
+   "paper": "#faf7f4"
+  }
+ },
+ "rocio-martin": {
+  "corto": "Rocío Martín",
+  "tipo": "estetica",
+  "color": {
+   "accent": "#8e6bb0",
+   "ink": "#33213d",
+   "paper": "#fbf7f6"
+  }
+ },
+ "azure-hair-studio": {
+  "corto": "Azure",
+  "tipo": "peluqueria",
+  "color": {
+   "accent": "#2f6fb3",
+   "ink": "#0f1a26",
+   "paper": "#f6f8fb"
+  }
  }
 }

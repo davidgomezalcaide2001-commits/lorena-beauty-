@@ -44,7 +44,7 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 .nav::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--navbg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line);opacity:.0;transition:opacity .4s}
 .nav.solid{padding-top:10px;padding-bottom:10px}.nav.solid::before{opacity:1}
 .nav.is-hidden{transform:translateY(-110%)}
-.nav>img,.nav>a:first-child{margin-right:auto}
+.nav>:first-child{margin-right:auto}
 .nav nav{display:flex;gap:30px;font-size:15px;font-weight:500}
 .nav nav a{position:relative;text-decoration:none;opacity:.8;padding:6px 0}.nav nav a:hover{opacity:1}
 .nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
@@ -82,6 +82,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .sent{font-size:clamp(24px,3vw,42px);line-height:1.5;max-width:20em;margin:0 0 34px}
 .sent select,.sent input{font:inherit;color:var(--acc);background:transparent;border:0;border-bottom:2px solid var(--acc);padding:0 4px;border-radius:0;field-sizing:content;min-width:2ch;max-width:100%}
 .sent input{width:7em}
+
+@keyframes pgIn{from{opacity:0}}body{animation:pgIn .7s cubic-bezier(.32,.72,0,1) both}@media (prefers-reduced-motion:reduce){body{animation:none}}
 
 /* capa cinematográfica */
 .pre{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:var(--pre-bg,#111);color:var(--pre-fg,#fff);transition:transform 1s cubic-bezier(.76,0,.24,1)}
@@ -237,7 +239,7 @@ footer{background:var(--red);color:var(--paper)}
 </style>
 </head>
 <body>
-<div class="pre" aria-hidden="true"><b><span>La Séptima</span></b><i></i></div><div class="grain" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
 <div class="proposal">Propuesta de Marejada Estudio</div>
 <header class="nav" data-nav>
   <img class="nlogo" src="img/logo.webp" alt="La Séptima Barbería" width="1280" height="1280">
