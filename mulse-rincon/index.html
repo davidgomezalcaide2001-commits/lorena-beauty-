@@ -154,6 +154,7 @@ figure{position:relative}
 .tcap p{max-width:26em;margin:14px auto 0;font-size:1.1rem}
 .tcap .tk{font:600 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--amb);margin:0 auto 10px}
 .tcap .ctas{justify-content:center;margin-top:24px}
+.tcap.on .ctas a{pointer-events:auto}
 .thint{position:absolute;left:50%;bottom:40px;width:1px;height:44px;background:linear-gradient(var(--amb),#0000);animation:th 1.8s infinite}
 @keyframes th{0%{transform:scaleY(0);transform-origin:top}60%{transform:scaleY(1);transform-origin:top}100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.tun{height:100svh}.tcap{transition:none}.thint{display:none}}
@@ -233,7 +234,8 @@ figure{position:relative}
 footer{background:var(--ink);color:var(--mut)}
 
 /* carta en pestañas */
-.menu{margin-top:clamp(70px,9vw,120px);padding:clamp(26px,4vw,56px);border-radius:34px;background:var(--paper);color:var(--ink)}
+.cartasec{background:var(--ink);padding-top:clamp(60px,8vw,110px)}
+.menu{padding:clamp(26px,4vw,56px);border-radius:34px;background:var(--paper);color:var(--ink)}
 .mhead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:30px}
 .mtit{font:400 clamp(64px,8vw,130px)/.85 var(--disp);text-transform:uppercase;margin:0}
 .tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
@@ -261,14 +263,36 @@ footer{background:var(--ink);color:var(--mut)}
 <section id="tunel" class="tun" aria-label="Llegada a Mulse por el túnel del Cantal">
   <div class="tpin">
     <canvas id="cv" aria-hidden="true"></canvas>
-    <div class="tcap on"><p class="tk" data-status>Calle El Túnel, 10 · Playa del Tajo</p><h1>Mulse</h1><p>Bar y restaurante. Al salir del túnel, frente al mar.</p></div>
+    <div class="tcap on"><p class="tk" data-status>Calle El Túnel, 10 · Playa del Tajo</p><h1>Mulse</h1><p>Bar y restaurante. Al salir del túnel, frente al mar.</p><div class="ctas"><a class="btn btn--a" href="#la-carta">Ver la carta <i aria-hidden="true">↓</i></a><a class="btn btn--g" href="#reservar" data-reservar>Reservar mesa</a></div></div>
     <div class="tcap"><h2>Sigue la luz</h2><p>Vienes andando por el túnel del Cantal, con la brisa ya en la cara.</p></div>
-    <div class="tcap"><h2>Y aquí, tu caña</h2><p>Playa del Tajo. Cervezas de grifo, cócteles y música en directo desde 2002.</p><div class="ctas"><a class="btn btn--a" href="#reservar" data-reservar>Reservar mesa <i aria-hidden="true">↗</i></a><a class="btn btn--g" href="#casa">Ver la casa</a></div></div>
+    <div class="tcap"><h2>Y aquí, tu caña</h2><p>Playa del Tajo. Cervezas de grifo, cócteles y música en directo desde 2002.</p><div class="ctas"><a class="btn btn--a" href="#reservar" data-reservar>Reservar mesa <i aria-hidden="true">↗</i></a><a class="btn btn--g" href="#la-carta">Ver la carta</a></div></div>
     <i class="thint" id="thint" aria-hidden="true"></i>
   </div>
 </section>
 
 <div class="tape" data-mq data-speed="40"><div class="mq-in"><span>Cervezas de grifo ✦ Cócteles ✦ Paella ✦ Tataki de atún ✦ Croquetas y bravas ✦ Música en directo ✦ Desde 2002 ✦&nbsp;</span></div></div>
+
+<section id="la-carta" class="cartasec" aria-label="Carta">
+  <div class="wrap">
+    <div class="menu">
+      <div class="mhead"><h3 class="mtit">La carta</h3><div class="tabs" role="tablist" aria-label="Secciones de la carta"><button role="tab" data-tab="m-cocina">Cocina · arriba</button><button role="tab" data-tab="m-barra">Barra · abajo</button></div></div>
+      <div id="m-cocina" role="tabpanel"><ul class="mlist">
+        <li><div><span>Tataki de atún</span><small>Con puré de papas, furikake y mayonesa de cítricos.</small></div><b>De la casa</b></li>
+        <li><div><span>Paella</span><small>Para compartir, con el mar delante.</small></div><b>Recomendada</b></li>
+        <li><div><span>Croquetas</span><small>Para abrir la mesa.</small></div><b></b></li>
+        <li><div><span>Patatas bravas</span><small>Para picar mientras decidís.</small></div><b></b></li>
+      </ul></div>
+      <div id="m-barra" role="tabpanel" hidden><ul class="mlist">
+        <li><div><span>Guinness de grifo</span><small>«Bien tirada», según sus clientes.</small></div><b>De la casa</b></li>
+        <li><div><span>Cervezas de grifo</span><small>Gran variedad, para todos los gustos.</small></div><b></b></li>
+        <li><div><span>Mojito</span><small>Con hierbabuena y lima.</small></div><b></b></li>
+        <li><div><span>Piña colada</span><small>De las de terraza junto al mar.</small></div><b></b></li>
+        <li><div><span>Vinos tintos andaluces</span><small>Una buena selección de la tierra.</small></div><b></b></li>
+      </ul></div>
+      <p class="mnote">Platos y bebidas que más nombran sus clientes. La carta completa con precios se pone con la carta actual de Mulse.</p>
+    </div>
+  </div>
+</section>
 
 <section id="casa" class="casa">
   <div class="wrap">
@@ -316,23 +340,6 @@ footer{background:var(--ink);color:var(--mut)}
       <article class="kc" data-stack-card><figure><img src="img/tapas.webp" alt="Croquetas y patatas bravas con dos cañas (imagen de ejemplo)" width="1536" height="1024" loading="lazy"><span class="ej">Imagen de ejemplo</span></figure><div><p class="kn">03</p><h3>Croquetas y bravas</h3><p>Para picar mientras decidís.</p></div></article>
       <article class="kc" data-stack-card><figure><img src="img/grifo.webp" alt="Grifos de cerveza con una pinta negra y una rubia (imagen de ejemplo)" width="1536" height="1024" loading="lazy"><span class="ej">Imagen de ejemplo</span></figure><div><p class="kn">04</p><h3>Cerveza de grifo</h3><p>«Una Guinness bien tirada», dice Albertini en Google.</p></div></article>
       <article class="kc" data-stack-card><figure><img src="img/cocteles.webp" alt="Mojito y piña colada (imagen de ejemplo)" width="1024" height="1536" loading="lazy"><span class="ej">Imagen de ejemplo</span></figure><div><p class="kn">05</p><h3>Cócteles</h3><p>Mojito, piña colada y el que te recomienden en la barra.</p></div></article>
-    </div>
-    <div class="menu" id="la-carta">
-      <div class="mhead"><h3 class="mtit">La carta</h3><div class="tabs" role="tablist" aria-label="Secciones de la carta"><button role="tab" data-tab="m-cocina">Cocina · arriba</button><button role="tab" data-tab="m-barra">Barra · abajo</button></div></div>
-      <div id="m-cocina" role="tabpanel"><ul class="mlist">
-        <li><div><span>Tataki de atún</span><small>Con puré de papas, furikake y mayonesa de cítricos.</small></div><b>De la casa</b></li>
-        <li><div><span>Paella</span><small>Para compartir, con el mar delante.</small></div><b>Recomendada</b></li>
-        <li><div><span>Croquetas</span><small>Para abrir la mesa.</small></div><b></b></li>
-        <li><div><span>Patatas bravas</span><small>Para picar mientras decidís.</small></div><b></b></li>
-      </ul></div>
-      <div id="m-barra" role="tabpanel" hidden><ul class="mlist">
-        <li><div><span>Guinness de grifo</span><small>«Bien tirada», según sus clientes.</small></div><b>De la casa</b></li>
-        <li><div><span>Cervezas de grifo</span><small>Gran variedad, para todos los gustos.</small></div><b></b></li>
-        <li><div><span>Mojito</span><small>Con hierbabuena y lima.</small></div><b></b></li>
-        <li><div><span>Piña colada</span><small>De las de terraza junto al mar.</small></div><b></b></li>
-        <li><div><span>Vinos tintos andaluces</span><small>Una buena selección de la tierra.</small></div><b></b></li>
-      </ul></div>
-      <p class="mnote">Platos y bebidas que más nombran sus clientes. La carta completa con precios se pone con la carta actual de Mulse.</p>
     </div>
   </div>
 </section>
