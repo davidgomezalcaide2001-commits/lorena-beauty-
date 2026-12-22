@@ -20,7 +20,7 @@
   var D = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
   var M = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var st = { servicio: null, dia: null, hora: null, nombre: '', tel: '' };
+  var st = { servicio: null, dia: null, hora: null, nombre: '', tel: '', pax: C.personas ? C.personas[0] : '' };
 
   function esc(v) { return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function pad(n) { return (n < 10 ? '0' : '') + n; }
@@ -65,7 +65,7 @@
   /* ---------- panel ---------- */
   var ov = document.createElement('div');
   ov.className = 'mr-ov'; ov.hidden = true;
-  ov.innerHTML = '<div class="mr-p" role="dialog" aria-modal="true" aria-labelledby="mr-t"><div class="mr-h"><b id="mr-t">Reservar cita</b><button class="mr-x" type="button" aria-label="Cerrar">×</button></div><p class="mr-sub">' + esc(C.negocio) + '</p><div class="mr-steps" aria-hidden="true"><i></i><i></i><i></i></div><div class="mr-body"></div></div>';
+  ov.innerHTML = '<div class="mr-p" role="dialog" aria-modal="true" aria-labelledby="mr-t"><div class="mr-h"><b id="mr-t">' + esc(C.titulo || 'Reservar cita') + '</b><button class="mr-x" type="button" aria-label="Cerrar">×</button></div><p class="mr-sub">' + esc(C.negocio) + '</p><div class="mr-steps" aria-hidden="true"><i></i><i></i><i></i></div><div class="mr-body"></div></div>';
   document.body.appendChild(ov);
   var body = ov.querySelector('.mr-body'), steps = ov.querySelectorAll('.mr-steps i'), lastFocus = null;
 
@@ -94,7 +94,7 @@
   /* ---------- paso 1: servicio ---------- */
   function paso1() {
     prog(1);
-    body.innerHTML = '<p class="mr-l">¿Qué te hacemos?</p><div class="mr-g">' + (C.servicios || []).map(function (s) {
+    body.innerHTML = '<p class="mr-l">' + esc(C.pregunta || '¿Qué te hacemos?') + '</p><div class="mr-g">' + (C.servicios || []).map(function (s) {
       return '<button class="mr-o" type="button" data-s="' + esc(s.id) + '" aria-pressed="' + (st.servicio && st.servicio.id === s.id) + '">' + esc(s.nombre) + (s.info ? '<small>' + esc(s.info) + '</small>' : '') + '</button>';
     }).join('') + '</div>';
     body.querySelectorAll('[data-s]').forEach(function (b) {
@@ -150,8 +150,8 @@
 
   /* ---------- paso 3: datos y envío ---------- */
   function texto() {
-    return 'Hola, quiero pedir cita en ' + C.negocio + ':\n' +
-      '• Servicio: ' + st.servicio.nombre + '\n' +
+    return 'Hola, quiero ' + (C.pedir || 'pedir cita') + ' en ' + C.negocio + ':\n' +
+      '• ' + (C.etiqueta || 'Servicio') + ': ' + st.servicio.nombre + '\n' + (C.personas ? '• Personas: ' + st.pax + '\n' : '') +
       '• Día: ' + D[st.dia.getDay()] + ' ' + st.dia.getDate() + ' de ' + M[st.dia.getMonth()] + '\n' +
       '• Hora: ' + horaTxt() + '\n' +
       '• Nombre: ' + st.nombre + (st.tel ? '\n• Teléfono: ' + st.tel : '') + '\n(Enviado desde la web)';
@@ -159,16 +159,18 @@
   function paso3() {
     prog(3);
     var cta = C.canal === 'whatsapp' ? 'Enviar por WhatsApp' : C.canal === 'booksy' ? 'Confirmar en Booksy' : 'Ver cómo confirmarla';
-    body.innerHTML = '<div class="mr-sum"><div><span>Servicio</span><b>' + esc(st.servicio.nombre) + '</b></div><div><span>Día</span><b>' + D[st.dia.getDay()] + ' ' + st.dia.getDate() + ' ' + M[st.dia.getMonth()] + '</b></div><div><span>Hora</span><b>' + horaTxt() + '</b></div></div>' +
+    body.innerHTML = '<div class="mr-sum"><div><span>' + esc(C.etiqueta || 'Servicio') + '</span><b>' + esc(st.servicio.nombre) + '</b></div><div><span>Día</span><b>' + D[st.dia.getDay()] + ' ' + st.dia.getDate() + ' ' + M[st.dia.getMonth()] + '</b></div><div><span>Hora</span><b>' + horaTxt() + '</b></div></div>' +
+      (C.personas ? '<p class="mr-l">¿Cuántos sois?</p><div class="mr-g c4">' + C.personas.map(function (n) { return '<button class="mr-o t" type="button" data-pax="' + esc(n) + '" aria-pressed="' + (String(st.pax) === String(n)) + '">' + esc(n) + '</button>'; }).join('') + '</div>' : '') +
       '<div class="mr-f"><label for="mr-n">Tu nombre</label><input id="mr-n" autocomplete="given-name" value="' + esc(st.nombre) + '"></div>' +
       '<div class="mr-f"><label for="mr-tel">Teléfono (opcional)</label><input id="mr-tel" type="tel" inputmode="tel" autocomplete="tel" value="' + esc(st.tel) + '"></div>' +
       '<p class="mr-err" role="alert"></p>' +
       '<div class="mr-row"><button class="mr-b sec" type="button" data-back>Atrás</button><button class="mr-b" type="button" data-send>' + cta + '</button></div>' +
       '<p class="mr-note">' + (C.aviso || 'Es una solicitud: el local te confirma la hora por el mismo canal.') + '</p>';
     body.querySelector('[data-back]').addEventListener('click', paso2);
+    body.querySelectorAll('[data-pax]').forEach(function (b) { b.addEventListener('click', function () { st.nombre = body.querySelector('#mr-n').value.trim(); st.tel = body.querySelector('#mr-tel').value.trim(); st.pax = b.getAttribute('data-pax'); paso3(); }); });
     body.querySelector('[data-send]').addEventListener('click', function () {
       st.nombre = body.querySelector('#mr-n').value.trim(); st.tel = body.querySelector('#mr-tel').value.trim();
-      if (!st.nombre) { body.querySelector('.mr-err').textContent = 'Dinos tu nombre para la cita.'; body.querySelector('#mr-n').focus(); return; }
+      if (!st.nombre) { body.querySelector('.mr-err').textContent = 'Dinos tu nombre, porfa.'; body.querySelector('#mr-n').focus(); return; }
       enviar();
     });
   }
