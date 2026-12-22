@@ -232,6 +232,21 @@ figure{position:relative}
 .giant{font:400 clamp(120px,22vw,360px)/1 var(--disp);color:transparent;-webkit-text-stroke:1.5px rgba(28,18,4,.35);white-space:nowrap;margin:50px 0 -0.14em}
 footer{background:var(--ink);color:var(--mut)}
 
+/* carta en pestañas */
+.menu{margin-top:clamp(70px,9vw,120px);padding:clamp(26px,4vw,56px);border-radius:34px;background:var(--paper);color:var(--ink)}
+.mhead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:30px}
+.mtit{font:400 clamp(64px,8vw,130px)/.85 var(--disp);text-transform:uppercase;margin:0}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:0 0 auto;font:600 15px/1 var(--sans);padding:14px 22px;border-radius:99px;border:0;background:rgba(13,24,29,.08);color:var(--ink);cursor:pointer;transition:background .35s var(--ease),color .35s}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--amb)}
+.mlist{list-style:none;margin:0;padding:0;columns:2;column-gap:clamp(30px,5vw,80px)}
+.mlist li{break-inside:avoid;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid rgba(13,24,29,.14)}
+.mlist span{display:block;font:400 clamp(30px,2.6vw,40px)/1 var(--disp);text-transform:uppercase}
+.mlist small{display:block;color:#4a5658;font-size:15px;margin-top:6px}
+.mlist b{font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--cor);white-space:nowrap}
+.mnote{margin:26px 0 0;color:#4a5658;font-size:14px}
+@media (max-width:820px){.mlist{columns:1}}
+
 </style>
 </head>
 <body>
@@ -239,7 +254,7 @@ footer{background:var(--ink);color:var(--mut)}
 <div class="proposal">Propuesta de Marejada Estudio</div>
 <header class="nav" data-nav>
   <a class="mlogo" href="#tunel">Mulse</a>
-  <nav aria-label="Secciones"><a href="#casa">La casa</a><a href="#carta">Carta</a><a href="#noche">Noches</a><a href="#opiniones">Opiniones</a><a href="#visita">Dónde</a></nav>
+  <nav aria-label="Secciones"><a href="#casa">La casa</a><a href="#la-carta">Carta</a><a href="#noche">Noches</a><a href="#opiniones">Opiniones</a><a href="#visita">Dónde</a></nav>
   <a class="btn btn--a" href="#reservar" data-reservar>Reservar <i aria-hidden="true">↗</i></a>
 </header>
 <main>
@@ -301,6 +316,23 @@ footer{background:var(--ink);color:var(--mut)}
       <article class="kc" data-stack-card><figure><img src="img/tapas.webp" alt="Croquetas y patatas bravas con dos cañas (imagen de ejemplo)" width="1536" height="1024" loading="lazy"><span class="ej">Imagen de ejemplo</span></figure><div><p class="kn">03</p><h3>Croquetas y bravas</h3><p>Para picar mientras decidís.</p></div></article>
       <article class="kc" data-stack-card><figure><img src="img/grifo.webp" alt="Grifos de cerveza con una pinta negra y una rubia (imagen de ejemplo)" width="1536" height="1024" loading="lazy"><span class="ej">Imagen de ejemplo</span></figure><div><p class="kn">04</p><h3>Cerveza de grifo</h3><p>«Una Guinness bien tirada», dice Albertini en Google.</p></div></article>
       <article class="kc" data-stack-card><figure><img src="img/cocteles.webp" alt="Mojito y piña colada (imagen de ejemplo)" width="1024" height="1536" loading="lazy"><span class="ej">Imagen de ejemplo</span></figure><div><p class="kn">05</p><h3>Cócteles</h3><p>Mojito, piña colada y el que te recomienden en la barra.</p></div></article>
+    </div>
+    <div class="menu" id="la-carta">
+      <div class="mhead"><h3 class="mtit">La carta</h3><div class="tabs" role="tablist" aria-label="Secciones de la carta"><button role="tab" data-tab="m-cocina">Cocina · arriba</button><button role="tab" data-tab="m-barra">Barra · abajo</button></div></div>
+      <div id="m-cocina" role="tabpanel"><ul class="mlist">
+        <li><div><span>Tataki de atún</span><small>Con puré de papas, furikake y mayonesa de cítricos.</small></div><b>De la casa</b></li>
+        <li><div><span>Paella</span><small>Para compartir, con el mar delante.</small></div><b>Recomendada</b></li>
+        <li><div><span>Croquetas</span><small>Para abrir la mesa.</small></div><b></b></li>
+        <li><div><span>Patatas bravas</span><small>Para picar mientras decidís.</small></div><b></b></li>
+      </ul></div>
+      <div id="m-barra" role="tabpanel" hidden><ul class="mlist">
+        <li><div><span>Guinness de grifo</span><small>«Bien tirada», según sus clientes.</small></div><b>De la casa</b></li>
+        <li><div><span>Cervezas de grifo</span><small>Gran variedad, para todos los gustos.</small></div><b></b></li>
+        <li><div><span>Mojito</span><small>Con hierbabuena y lima.</small></div><b></b></li>
+        <li><div><span>Piña colada</span><small>De las de terraza junto al mar.</small></div><b></b></li>
+        <li><div><span>Vinos tintos andaluces</span><small>Una buena selección de la tierra.</small></div><b></b></li>
+      </ul></div>
+      <p class="mnote">Platos y bebidas que más nombran sus clientes. La carta completa con precios se pone con la carta actual de Mulse.</p>
     </div>
   </div>
 </section>
@@ -405,6 +437,9 @@ footer{background:var(--ink);color:var(--mut)}
 </script>
 <script>
 (() => {
+  const tabs = [...document.querySelectorAll('.tabs [data-tab]')];
+  const show = id => tabs.forEach(b => { const on = b.dataset.tab === id; b.setAttribute('aria-selected', on); document.getElementById(b.dataset.tab).hidden = !on; });
+  if (tabs.length) { show(tabs[0].dataset.tab); tabs.forEach(b => b.addEventListener('click', () => { show(b.dataset.tab); window.ScrollTrigger && ScrollTrigger.refresh(); })); }
   const RM = matchMedia('(prefers-reduced-motion: reduce)').matches, $ = i => document.getElementById(i);
   const cv = $('cv'); if (cv) {
     var x=cv.getContext('2d'),T=$('tunel'),caps=document.querySelectorAll('.tcap'),W,H,D,p=0,sp=0,N=17,vis=true;
