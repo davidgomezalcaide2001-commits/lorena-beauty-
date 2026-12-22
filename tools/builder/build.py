@@ -14,6 +14,8 @@ def build(slug):
     js += '\n' + open(f'{S}/cine.js').read()
     if ag: js += '\n' + open(f'{S}/agency.js').read()
     libs = '<script src="js/gsap.min.js"></script>\n<script src="js/ScrollTrigger.min.js"></script>\n<script src="js/lenis.min.js"></script>\n' if ag else ''
+    import re as _re
+    body = _re.sub(r'\s*<nav class="mbar".*?</nav>', '', body, flags=_re.S)
     if p.get('pre'): body = '<div class="grain" aria-hidden="true"></div>\n' + body
     hor = json.dumps(p.get('hor')) if p.get('hor') else 'null'
     res = ''
