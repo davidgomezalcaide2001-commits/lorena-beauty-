@@ -896,5 +896,6 @@
    "ink": "#111111",
    "paper": "#f4f4f2"
   }
- }
+ },
+  "mulse-rincon": {"corto": "Mulse", "tipo": "restaurante", "color": {"accent": "#d9583a", "ink": "#0d181d", "paper": "#f1ecdf"}, "servicios": [["Cervezas de grifo", ""], ["Cócteles", ""], ["Paella", ""], ["Tataki de atún", ""], ["Croquetas y bravas", ""]]}
 }
