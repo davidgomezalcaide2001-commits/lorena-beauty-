@@ -797,5 +797,32 @@
    "ink": "#2e241e",
    "paper": "#fbf8f3"
   }
+ },
+ "yoli-katam": {
+  "corto": "Yoli Katam",
+  "tipo": "unas",
+  "color": {
+   "accent": "#8fd3e8",
+   "ink": "#0d0f1c",
+   "paper": "#f6f3ee"
+  }
+ },
+ "nereanovel": {
+  "corto": "Nerea Novel",
+  "tipo": "estetica",
+  "color": {
+   "accent": "#7f9a80",
+   "ink": "#26302a",
+   "paper": "#f3f0e7"
+  }
+ },
+ "abigail-vilchez": {
+  "corto": "Abigail Vílchez",
+  "tipo": "unas",
+  "color": {
+   "accent": "#e39aa3",
+   "ink": "#1d3a2c",
+   "paper": "#fbf1ee"
+  }
  }
 }
