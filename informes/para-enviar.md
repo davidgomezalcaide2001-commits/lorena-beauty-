@@ -13,6 +13,12 @@ Primero solo el saludo. Cuando diga que sí, me avisas y te preparo el mensaje c
 7. **Matías Racing** (Matías) · web hecha → [Abrir WhatsApp](https://api.whatsapp.com/send?phone=34605882829&text=Hola%2C%20%C2%BFqu%C3%A9%20tal%2C%20Mat%C3%ADas%3F%20%F0%9F%98%8A%20Soy%20David%2C%20de%20Rinc%C3%B3n%20de%20la%20Victoria.%20%C2%BFEres%20t%C3%BA%20quien%20lleva%20Mat%C3%ADas%20Racing%3F)
 8. **Nonna** (Enrique) · web hecha → [Abrir WhatsApp](https://api.whatsapp.com/send?phone=34639183917&text=Hola%2C%20%C2%BFqu%C3%A9%20tal%2C%20Enrique%3F%20%F0%9F%98%8A%20Soy%20David%2C%20de%20Rinc%C3%B3n%20de%20la%20Victoria.%20%C2%BFEres%20t%C3%BA%20quien%20lleva%20Nonna%3F)
 
+## Nuevos 22 dic (con web hecha, por WhatsApp)
+
+- **Rêve Beauty** (Adriana) → [Abrir WhatsApp](https://api.whatsapp.com/send?phone=34652458387&text=Hola%2C%20%C2%BFqu%C3%A9%20tal%2C%20Adriana%3F%20%F0%9F%98%8A%20Soy%20David%2C%20de%20Rinc%C3%B3n%20de%20la%20Victoria.%20%C2%BFEres%20t%C3%BA%20quien%20lleva%20R%C3%AAve%20Beauty%3F)
+- **Susana Passos Salón de Belleza** (Susana) → [Abrir WhatsApp](https://api.whatsapp.com/send?phone=34744660335&text=Hola%2C%20%C2%BFqu%C3%A9%20tal%2C%20Susana%3F%20%F0%9F%98%8A%20Soy%20David%2C%20de%20Rinc%C3%B3n%20de%20la%20Victoria.%20%C2%BFEres%20t%C3%BA%20quien%20lleva%20Susana%20Passos%20Sal%C3%B3n%20de%20Belleza%3F)
+- **Trendy Beauty by Carmen** (Carmen) → [Abrir WhatsApp](https://api.whatsapp.com/send?phone=34654856107&text=Hola%2C%20%C2%BFqu%C3%A9%20tal%2C%20Carmen%3F%20%F0%9F%98%8A%20Soy%20David%2C%20de%20Rinc%C3%B3n%20de%20la%20Victoria.%20%C2%BFEres%20t%C3%BA%20quien%20lleva%20Trendy%20Beauty%20by%20Carmen%3F)
+
 ## Por Instagram (101)
 
 Abre el enlace y pega el saludo que va debajo.
