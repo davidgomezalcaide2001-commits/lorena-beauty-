@@ -896,5 +896,28 @@
    "ink": "#111111",
    "paper": "#f4f4f2"
   }
+ },
+ "mulse": {
+  "corto": "Mulse",
+  "tipo": "restaurante",
+  "color": {
+   "accent": "#e2674a",
+   "ink": "#141826",
+   "paper": "#efe4d2"
+  },
+  "servicios": [
+   [
+    "Tataki de atún",
+    ""
+   ],
+   [
+    "Pescado y marisco del día",
+    ""
+   ],
+   [
+    "Vinos tintos andaluces",
+    ""
+   ]
+  ]
  }
 }
