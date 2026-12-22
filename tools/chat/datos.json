@@ -860,5 +860,32 @@
    "ink": "#0b0b0c",
    "paper": "#f2f1ee"
   }
+ },
+ "reve-beauty": {
+  "corto": "Rêve",
+  "tipo": "unas",
+  "color": {
+   "accent": "#7a1730",
+   "ink": "#141113",
+   "paper": "#f7f2ec"
+  }
+ },
+ "susana-passos": {
+  "corto": "Susana",
+  "tipo": "peluqueria",
+  "color": {
+   "accent": "#a8834a",
+   "ink": "#2b2220",
+   "paper": "#fbf6f1"
+  }
+ },
+ "trendy-beauty-carmen": {
+  "corto": "Trendy Beauty",
+  "tipo": "estetica",
+  "color": {
+   "accent": "#2f5f59",
+   "ink": "#1f2f2c",
+   "paper": "#f7f1ea"
+  }
  }
 }
