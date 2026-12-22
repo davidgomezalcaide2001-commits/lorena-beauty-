@@ -887,5 +887,14 @@
    "ink": "#1f2f2c",
    "paper": "#f7f1ea"
   }
+ },
+ "barberia-de-punto": {
+  "corto": "DePunto",
+  "tipo": "barberia",
+  "color": {
+   "accent": "#5f7259",
+   "ink": "#111111",
+   "paper": "#f4f4f2"
+  }
  }
 }
