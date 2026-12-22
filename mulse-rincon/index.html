@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mulse · Bar y restaurante al salir del túnel, Rincón de la Victoria</title>
+<meta name="description" content="Mulse, bar y restaurante frente al mar en la Playa del Tajo, al salir del túnel del Cantal. Cervezas de grifo, cócteles y música en directo.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d181d">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%230d181d' d='M0 0h32v32H0z'/><path fill='%23eba43c' d='M7 28V16a9 9 0 0 1 18 0v12z'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=League+Gothic&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BarOrPub","name":"Mulse","telephone":"+34600962712","address":{"@type":"PostalAddress","streetAddress":"Calle El Túnel, 10","postalCode":"29730","addressLocality":"Rincón de la Victoria","addressRegion":"Málaga","addressCountry":"ES"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday"],"opens":"19:00","closes":"01:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"19:00","closes":"02:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"18:00","closes":"03:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"13:00","closes":"03:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"13:00","closes":"01:00"}]}
+</script>
+<style>
+:root{--ink:#0d181d;--wall:#17272e;--stone:#e2dccd;--amb:#eba43c;--sea:#1c6274;--cor:#d9583a;--mut:#93a4a8}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--stone);font:400 17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3,.g{font-family:"League Gothic",Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;line-height:.95;letter-spacing:.005em}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:99px;font-weight:600;text-decoration:none;transition:transform .35s,background .35s,color .35s}
+.btn:active{transform:scale(.97)}
+.b1{background:var(--amb);color:#1c1204}.b2{border:1px solid currentColor}
+@media(hover:hover){.b1:hover{background:#f6b95c}.b2:hover{background:var(--stone);color:var(--ink)}}
+:focus-visible{outline:3px solid var(--amb);outline-offset:3px}
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:16px 20px;transition:background .4s}
+nav.on{background:#0d181de6;backdrop-filter:blur(8px)}
+nav .g{font-size:1.9rem;text-decoration:none}
+nav .btn{min-height:44px;padding:0 18px;font-size:.95rem}
+#tunel{height:420vh;position:relative}
+.pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.cap{position:absolute;inset:auto 0 0;padding:0 20px clamp(110px,16vh,150px);text-align:center;opacity:0;transform:translateY(24px);transition:opacity .6s,transform .8s cubic-bezier(.2,.8,.2,1);pointer-events:none;text-shadow:0 2px 24px #0009}
+.cap.on{opacity:1;transform:none}.cap.on a{pointer-events:auto;text-shadow:none}
+.cap h1{font-size:clamp(7.5rem,31vw,21rem);line-height:.84}
+.cap h2{font-size:clamp(3.4rem,11vw,8.5rem)}
+.cap p{max-width:26em;margin:14px auto 0;font-size:1.1rem}
+.row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:24px}
+.hint{position:absolute;left:50%;bottom:92px;width:1px;height:44px;background:linear-gradient(var(--amb),#0000);animation:h 1.8s infinite}
+@keyframes h{0%{transform:scaleY(0);transform-origin:top}60%{transform:scaleY(1);transform-origin:top}100%{opacity:0}}
+section{padding:clamp(76px,11vw,150px) 0}
+.big{font-size:clamp(3.6rem,11vw,8.6rem)}
+.casa{background:var(--stone);color:var(--ink)}
+.casa .lead{max-width:33em;font-size:1.15rem;margin-top:18px}
+.pl{display:grid;gap:0;margin-top:56px;border-top:2px solid var(--ink)}
+.pl>div{padding:34px 0 40px;border-bottom:2px solid var(--ink);display:grid;gap:22px}
+.pl h3{font-size:clamp(4.4rem,17vw,11.5rem);line-height:.82}
+.pl .s{font-weight:600;margin-top:12px}
+.pl ul{list-style:none;padding:0;display:grid;gap:0}
+.pl li{padding:16px 0;border-top:1px solid #0d181d33}.pl li:first-child{border-top:0;padding-top:4px}
+.pl li b{display:block;font:400 2rem/1 "League Gothic",Impact,sans-serif;text-transform:uppercase;margin-bottom:4px}
+.pl .up h3{color:var(--sea)}.pl .dn h3{color:var(--cor)}
+.op{background:var(--sea)}
+.nota{display:flex;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.nota .g{font-size:clamp(9rem,30vw,19rem);line-height:.78;color:var(--amb)}
+.qs{display:grid;gap:30px;margin-top:60px}
+blockquote{font-size:1.5rem;line-height:1.3;font-weight:500}
+blockquote cite{display:block;font:400 .95rem/1.4 "Instrument Sans",sans-serif;margin-top:12px;color:#cfe0e2}
+.plan{background:var(--amb);color:#1c1204}
+.fr{font-size:clamp(1.7rem,5.4vw,3.2rem);line-height:1.5;font-weight:500;margin-top:30px;max-width:22em;letter-spacing:-.01em}
+.fr select,.fr input{font:inherit;color:inherit;background:none;border:0;border-bottom:2px solid;border-radius:0;padding:0 4px;max-width:100%;cursor:pointer;-webkit-appearance:none;appearance:none}
+.fr input{width:6.2em;cursor:text}.fr input::placeholder{color:#1c120499}
+.fr option{font-size:16px;color:#111}
+.plan .btn{background:var(--ink);color:var(--stone)}.plan small{display:block;margin-top:14px;font-size:.95rem}
+.vis .gr{display:grid;gap:44px;margin-top:44px}
+#hours{list-style:none;padding:0}
+#hours li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid #ffffff22;font-variant-numeric:tabular-nums}
+#hours li.hoy{color:var(--amb);font-weight:600}
+.dir{font-size:1.35rem;line-height:1.4}
+footer{padding:34px 0 120px;color:var(--mut);font-size:.92rem;border-top:1px solid #ffffff1c}
+.bb{position:fixed;z-index:30;inset:auto 10px 10px;display:grid;grid-template-columns:1.5fr 1fr 1fr;background:#0b1317f2;border-radius:18px;padding:6px;transform:translateY(140%);transition:transform .5s}
+.bb.on{transform:none}
+.bb a{min-height:48px;display:grid;place-items:center;text-decoration:none;font-weight:600;font-size:.96rem;border-radius:13px}.bb a:first-child{background:var(--amb);color:#1c1204}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}.rv.in,.nojs .rv{opacity:1;transform:none}
+@media(min-width:860px){.pl>div{grid-template-columns:1.05fr 1fr;align-items:center;padding:54px 0}.qs{grid-template-columns:repeat(3,1fr);gap:44px}.vis .gr{grid-template-columns:1fr 1fr;gap:90px}.bb{display:none}footer{padding-bottom:40px}}
+@media(prefers-reduced-motion:reduce){.rv,.cap{transition:none}.hint{display:none}#tunel{height:100svh}}
+</style>
+</head>
+<body>
+<nav id="nav"><a class="g" href="#tunel">Mulse</a><a class="btn b1" href="#plan">Reservar</a></nav>
+<main>
+<div id="tunel"><div class="pin">
+  <canvas id="cv" aria-hidden="true"></canvas>
+  <div class="cap on"><h1>Mulse</h1><p>Bar y restaurante. Al salir del túnel, frente al mar.</p></div>
+  <div class="cap"><h2>Sigue la luz</h2><p>Vienes andando por el túnel del Cantal, con la brisa ya en la cara.</p></div>
+  <div class="cap"><h2>Y aquí, tu caña</h2><p>Playa del Tajo. Cervezas de grifo, cócteles y música en directo desde 2002.</p><div class="row"><a class="btn b1" href="#plan">Reservar mesa</a><a class="btn b2" href="https://www.google.com/maps/search/?api=1&query=Bar%20Mulse%20Calle%20El%20T%C3%BAnel%2010%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Cómo llegar</a></div></div>
+  <i class="hint" id="hint" aria-hidden="true"></i>
+</div></div>
+
+<section class="casa" id="casa"><div class="w">
+  <h2 class="big rv">¿Subes o te quedas abajo?</h2>
+  <p class="lead rv">Dos plantas y un ascensor. Abajo, el bar. Arriba, el restaurante con el mar delante.</p>
+  <div class="pl">
+    <div class="up rv"><div><h3>Arriba</h3><p class="s">El restaurante, con vistas al Mediterráneo</p></div>
+      <ul><li><b>Paella</b>De las que se comen mirando al mar.</li><li><b>Tataki de atún</b>Uno de los platos que más se recomiendan.</li><li><b>Croquetas y bravas</b>Para picar mientras decidís.</li></ul></div>
+    <div class="dn rv"><div><h3>Abajo</h3><p class="s">El bar y la terraza</p></div>
+      <ul><li><b>Cervezas</b>De grifo y para todos los gustos.</li><li><b>Cócteles</b>Mojito, piña colada y el que te recomienden.</li><li><b>Directo</b>Música en vivo, con el mar al lado.</li></ul></div>
+  </div>
+</div></section>
+
+<section class="op" id="opiniones"><div class="w">
+  <div class="nota rv"><span class="g">4,4</span><p><b>de 5 en Google</b><br>1.939 reseñas · diciembre de 2026</p></div>
+  <div class="qs">
+    <blockquote class="rv">«Un lugar magnífico, gran variedad de cervezas y cócteles.»<cite>HoldenCauldfiel, en Google</cite></blockquote>
+    <blockquote class="rv">«Una Guinness bien tirada.»<cite>Albertini, en Google</cite></blockquote>
+    <blockquote class="rv">«Sitio especial con un ambiente muy agradable.»<cite>Joha, en Google</cite></blockquote>
+  </div>
+</div></section>
+
+<section class="plan" id="plan"><div class="w">
+  <h2 class="big rv">Dilo y te guardan sitio</h2>
+  <p class="fr rv">Somos <select id="pax" aria-label="Personas"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7 o más</option></select>, vamos <select id="dia" aria-label="Día"></select> a las <select id="hora" aria-label="Hora"></select>, para <select id="que" aria-label="Plan"><option value="cenar en el restaurante">cenar arriba</option><option value="unas cañas en el bar">unas cañas abajo</option><option value="unos cócteles">unos cócteles</option><option value="el directo">el directo</option></select>. Me llamo <input id="nom" placeholder="tu nombre" aria-label="Tu nombre" autocomplete="given-name">.</p>
+  <div class="row" style="justify-content:flex-start"><a class="btn" id="go" href="https://wa.me/34600962712" target="_blank" rel="noopener">Enviar por WhatsApp</a></div>
+  <small>Es una solicitud: Mulse te confirma la mesa.</small>
+</div></section>
+
+<section class="vis" id="visita"><div class="w">
+  <h2 class="big rv">Al final del túnel</h2>
+  <div class="gr">
+    <div class="rv"><p class="dir">Calle El Túnel, 10<br>Playa del Tajo<br>29730 Rincón de la Victoria</p><div class="row" style="justify-content:flex-start"><a class="btn b1" href="https://www.google.com/maps/search/?api=1&query=Bar%20Mulse%20Calle%20El%20T%C3%BAnel%2010%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Cómo llegar</a><a class="btn b2" href="tel:+34600962712">600 96 27 12</a></div></div>
+    <ul id="hours" class="rv"><li data-d="1"><span>Lunes</span><span>19:00–1:00</span></li><li data-d="2"><span>Martes</span><span>19:00–1:00</span></li><li data-d="3"><span>Miércoles</span><span>19:00–1:00</span></li><li data-d="4"><span>Jueves</span><span>19:00–2:00</span></li><li data-d="5"><span>Viernes</span><span>18:00–3:00</span></li><li data-d="6"><span>Sábado</span><span>13:00–3:00</span></li><li data-d="0"><span>Domingo</span><span>13:00–1:00</span></li></ul>
+  </div>
+</div></section>
+</main>
+<footer><div class="w">Mulse · Rincón de la Victoria · Propuesta de Marejada Estudio</div></footer>
+<div class="bb" id="bb"><a href="#plan">Reservar</a><a href="tel:+34600962712">Llamar</a><a href="https://www.google.com/maps/search/?api=1&query=Bar%20Mulse%20Calle%20El%20T%C3%BAnel%2010%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Llegar</a></div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// apariciones
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(x){io.observe(x)});
+// horario y reserva
+var HO={0:[13,25],1:[19,25],2:[19,25],3:[19,25],4:[19,26],5:[18,27],6:[13,27]},now=new Date(),li=document.querySelector('#hours li[data-d="'+now.getDay()+'"]');if(li)li.classList.add('hoy');
+var dn=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'],dia=$('dia'),hora=$('hora');
+for(var i=0;i<8;i++){var d=new Date(now.getTime()+i*864e5),o=new Option(i===0?'hoy':i===1?'mañana':'el '+dn[d.getDay()]+' '+d.getDate(),d.getDay());dia.add(o)}
+function horas(){var h=HO[dia.value],v=hora.value;hora.innerHTML='';for(var t=h[0];t<=23;t+=.5){var s=Math.floor(t)+':'+(t%1?'30':'00');hora.add(new Option(s,s))}hora.value=v;if(!hora.value)hora.value='21:00';msg()}
+function msg(){var n=$('nom').value.trim();$('go').href='https://wa.me/34600962712?text='+encodeURIComponent('¡Hola! Quería reservar para '+$('pax').value+', '+dia.options[dia.selectedIndex].text+' a las '+hora.value+', para '+$('que').value+'.'+(n?' A nombre de '+n+'.':'')+' ¿Tenéis sitio?')}
+dia.onchange=horas;['pax','hora','que'].forEach(function(k){$(k).onchange=msg});$('nom').oninput=msg;horas();
+// túnel
+var cv=$('cv'),x=cv.getContext('2d'),T=$('tunel'),caps=document.querySelectorAll('.cap'),W,H,D,p=0,sp=0,N=17,vis=true;
+function size(){D=Math.min(devicePixelRatio||1,1.6);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*D;cv.height=H*D}
+size();addEventListener('resize',function(){size();if(RM)draw(0)});
+function prog(){var r=T.getBoundingClientRect();p=RM?1:Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));vis=r.bottom>0;
+  var k=p<.22?0:p<.66?1:2;caps.forEach(function(c,i){c.classList.toggle('on',i===k)});$('hint').style.display=p>.04?'none':'';
+  $('nav').classList.toggle('on',r.bottom<80);$('bb').classList.toggle('on',p>.7)}
+addEventListener('scroll',prog,{passive:true});prog();sp=p;
+function arch(cx,cy,s){x.moveTo(cx-s,cy+s*.95);x.lineTo(cx-s,cy);x.arc(cx,cy,s,Math.PI,0);x.lineTo(cx+s,cy+s*.95);x.closePath()}
+function mix(a,b,t){return 'rgb('+a.map(function(v,i){return Math.round(v+(b[i]-v)*t)}).join(',')+')'}
+function sea(t,q){var hz=H*.5,g=x.createLinearGradient(0,0,0,hz);g.addColorStop(0,'#2b4a66');g.addColorStop(.45,'#c9705a');g.addColorStop(.82,'#f0a04a');g.addColorStop(1,'#fbd38a');x.fillStyle=g;x.fillRect(0,0,W,hz);
+  var R=Math.min(W,H)*.085,sy=hz-R*(1.15-q*.75);g=x.createRadialGradient(W/2,sy,R*.4,W/2,sy,R*6);g.addColorStop(0,'#fff0c0cc');g.addColorStop(1,'#ffb45400');x.fillStyle=g;x.fillRect(0,0,W,hz);x.fillStyle='#fff3d2';x.beginPath();x.arc(W/2,sy,R,0,7);x.fill();
+  g=x.createLinearGradient(0,hz,0,H);g.addColorStop(0,'#c98a5c');g.addColorStop(.1,'#3f7480');g.addColorStop(.5,'#1a4e5e');g.addColorStop(1,'#0d2a35');x.fillStyle=g;x.fillRect(0,hz,W,H-hz);
+  for(var i=0;i<46;i++){var f=i/46,y=hz+2+Math.pow(f,1.9)*(H-hz),w=R*(.5+f*3.4)*(.55+.45*Math.sin(i*7.3+t*1.3)),ox=Math.sin(i*12.9+t*.7)*R*(.15+f);x.fillStyle='rgba(255,214,140,'+(.62*(1-f)+.06)+')';x.fillRect(W/2+ox-w/2,y,w,1+f*3)}}
+function draw(t){x.setTransform(D,0,0,D,0,0);var u=Math.min(1,sp/.74),c=(N+.02)*(1-Math.pow(1-u,1.7)),m=Math.min(W,H*.8),F=m*1.5,cx=W/2,cy=H*.44+(RM?0:Math.sin(c*3.1)*H*.006*(1-u));
+  sea(t,sp);
+  if(u<1)for(var k=N-1;k>=0;k--){var z1=k-c,z2=k+1-c;if(z2<=.03)continue;var s2=F/(z2*1.0+.0001),s1=z1>.06?F/z1:0,l=Math.pow((k+1)/N,3.2)*.95+.05;
+    x.beginPath();if(s1&&s1<W*4)arch(cx,cy,s1);else x.rect(-5,-5,W+10,H+10);arch(cx,cy,s2);x.fillStyle=mix([15,25,31],[214,160,104],l*(k%2?.92:1));x.fill('evenodd');
+    // sillares
+    var so=s1&&s1<W*4?s1:W*3;x.strokeStyle='rgba(6,12,16,'+(.5-.2*l)+')';x.lineWidth=Math.max(.6,Math.min(3,s2*.006));x.beginPath();for(var a=0;a<=10;a++){var an=Math.PI+(a+(k%2?.5:0))*Math.PI/10;if(an>Math.PI*2)break;x.moveTo(cx+Math.cos(an)*s2,cy+Math.sin(an)*s2);x.lineTo(cx+Math.cos(an)*so,cy+Math.sin(an)*so)}
+    [.32,.64].forEach(function(b){x.moveTo(cx-s2,cy+s2*b);x.lineTo(cx-so,cy+so*b);x.moveTo(cx+s2,cy+s2*b);x.lineTo(cx+so,cy+so*b)});x.stroke();x.beginPath();arch(cx,cy,s2);x.stroke();
+    // suelo
+    x.beginPath();x.moveTo(cx-s2,cy+s2*.95);x.lineTo(cx+s2,cy+s2*.95);x.lineTo(cx+so,cy+so*.95);x.lineTo(cx-so,cy+so*.95);x.closePath();x.fillStyle=mix([10,17,21],[196,134,74],l*.8);x.fill();
+    x.beginPath();x.moveTo(cx-s2*.2,cy+s2*.95);x.lineTo(cx+s2*.2,cy+s2*.95);x.lineTo(cx+so*.2,cy+so*.95);x.lineTo(cx-so*.2,cy+so*.95);x.closePath();x.fillStyle='rgba(255,196,110,'+(.05+.3*l)+')';x.fill();
+    // farol
+    if(k%4===2&&s2<W*3){var ly=cy-s2*.86,r=s2*.42,g=x.createRadialGradient(cx,ly,0,cx,ly,r);g.addColorStop(0,'rgba(255,205,120,.75)');g.addColorStop(.12,'rgba(255,180,84,.3)');g.addColorStop(1,'rgba(255,170,70,0)');x.fillStyle=g;x.fillRect(cx-r,ly-r,r*2,r*2)}}
+  var v=x.createLinearGradient(0,H*.45,0,H);v.addColorStop(0,'#0d181d00');v.addColorStop(1,'#0d181dd9');x.fillStyle=v;x.fillRect(0,H*.45,W,H*.55)}
+if(RM)draw(0);else(function loop(t){if(vis){sp+=(p-sp)*.12;draw(t/1000)}requestAnimationFrame(loop)})(0);
+})();
+</script>
+<!-- chat:inicio -->
+<script>window.MAREJADA_CHAT={"nombre": "Mulse", "direccion": "Calle El Túnel, 10, Rincón de la Victoria", "maps": "https://www.google.com/maps/search/?api=1&query=Mulse%20Rincón%20de%20la%20Victoria", "wa": "34600962712", "tel": "600 96 27 12", "horario": {"0": [[780, 1500]], "1": [[1140, 1500]], "2": [[1140, 1500]], "3": [[1140, 1500]], "4": [[1140, 1560]], "5": [[1080, 1620]], "6": [[780, 1620]]}, "corto": "Mulse", "tipo": "restaurante", "color": {"accent": "#d9583a", "ink": "#0d181d", "paper": "#f1ecdf"}, "servicios": [["Cervezas de grifo", ""], ["Cócteles", ""], ["Paella", ""], ["Tataki de atún", ""], ["Croquetas y bravas", ""]]};</script>
+<script src="chat.js" defer></script>
+<!-- chat:fin -->
+</body>
+</html>
