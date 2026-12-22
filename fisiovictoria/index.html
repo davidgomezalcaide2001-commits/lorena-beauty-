@@ -205,12 +205,12 @@ body{background:var(--w);color:var(--ink);font:400 16px/1.65 var(--sans)}
   <span class="pill" data-reveal>Tratamientos</span>
   <h2 class="h2" data-reveal>Lo que podemos <span class="it">hacer por ti.</span></h2>
   <div class="svs">
-    <article class="sv" data-reveal><figure class="ph"><img src="img/sala.jpg" alt="Camilla en la sala de tratamiento (imagen de ejemplo)" width="1264" height="848" loading="lazy" style="object-position:60% 50%"><span class="ej">Imagen de ejemplo</span></figure><div class="c"><h3>Primera visita</h3><p>Valoración y primer tratamiento.</p><div class="m"><span>60 min · desde 35 €*</span><button type="button" data-reservar data-servicio="primera">Reservar</button></div></div></article>
-    <article class="sv" data-reveal data-delay="80"><figure class="ph"><img src="img/rodilla.jpg" alt="Rodilla con vendaje neuromuscular en camilla (imagen de ejemplo)" width="928" height="1152" loading="lazy"><span class="ej">Imagen de ejemplo</span></figure><div class="c"><h3>Fisioterapia deportiva</h3><p>Lesiones y recuperación.</p><div class="m"><span>Precio a confirmar</span><button type="button" data-reservar data-servicio="deportiva">Reservar</button></div></div></article>
+    <article class="sv" data-reveal><figure class="ph"><img src="img/sala.jpg" alt="Camilla en la sala de tratamiento (imagen de ejemplo)" width="1264" height="848" loading="lazy" style="object-position:60% 50%"><span class="ej">Imagen de ejemplo</span></figure><div class="c"><h3>Primera visita</h3><p>Valoración y primer tratamiento.</p><div class="m"><span>Sesión · 40 €*</span><button type="button" data-reservar data-servicio="primera">Reservar</button></div></div></article>
+    <article class="sv" data-reveal data-delay="80"><figure class="ph"><img src="img/rodilla.jpg" alt="Rodilla con vendaje neuromuscular en camilla (imagen de ejemplo)" width="928" height="1152" loading="lazy"><span class="ej">Imagen de ejemplo</span></figure><div class="c"><h3>Fisioterapia deportiva</h3><p>Lesiones y recuperación.</p><div class="m"><span>Pregunta precio</span><button type="button" data-reservar data-servicio="deportiva">Reservar</button></div></div></article>
     <article class="sv" data-reveal data-delay="160"><figure class="ph"><img src="img/hombro.jpg" alt="Fisioterapeuta tratando el hombro de una paciente (imagen de ejemplo)" width="928" height="1152" loading="lazy" style="object-position:50% 30%"><span class="ej">Imagen de ejemplo</span></figure><div class="c"><h3>Fisioterapia de ATM</h3><p>Mandíbula y zona cervical.</p><div class="m"><span>45 min</span><button type="button" data-reservar data-servicio="atm">Reservar</button></div></div></article>
-    <article class="sv" data-reveal data-delay="240"><div class="ph none" aria-hidden="true">a casa</div><div class="c"><h3>A domicilio</h3><p>Si no puedes desplazarte, vamos a tu casa.</p><div class="m"><span>Precio a confirmar</span><button type="button" data-reservar data-servicio="domicilio">Reservar</button></div></div></article>
+    <article class="sv" data-reveal data-delay="240"><div class="ph none" aria-hidden="true">a casa</div><div class="c"><h3>A domicilio</h3><p>Si no puedes desplazarte, vamos a tu casa.</p><div class="m"><span>Pregunta precio</span><button type="button" data-reservar data-servicio="domicilio">Reservar</button></div></div></article>
   </div>
-  <p class="note">* Primera visita desde 35 € según directorio (a confirmar). Resto de precios [PENDIENTE].</p>
+  <p class="note">* Tarifa publicada por la clínica. Bono de 6 sesiones: 195 €.</p>
 </div></section>
 
 <section class="sec" id="visita" style="padding-top:0"><div class="wrap">
@@ -221,7 +221,7 @@ body{background:var(--w);color:var(--ink);font:400 16px/1.65 var(--sans)}
       <div class="vcard"><h3>Dirección</h3><p class="big">Calle Ronda, 13 (Edif. Ronda)<br>29730 Rincón de la Victoria</p><a class="lk" href="https://www.google.com/maps/search/?api=1&query=FisioVictoria%20Calle%20Ronda%2013%20Rinc%C3%B3n%20de%20la%20Victoria" target="_blank" rel="noopener">Cómo llegar →</a></div>
       <figure class="ph vimg"><img src="img/sala.jpg" alt="Sala de fisioterapia (imagen de ejemplo)" width="1264" height="848" loading="lazy" data-par=".05"><span class="ej">Imagen de ejemplo</span></figure>
     </div>
-    <div class="vcard" data-reveal data-delay="120"><h3>Cita y horario</h3><p class="big"><a href="tel:+34644548289" style="text-decoration:none">644 54 82 89</a></p><p style="color:var(--mute);margin:0 0 18px">Teléfono y WhatsApp</p><!-- HORARIO: pendiente de confirmar --><ul class="hours" id="hours"><li><span>Horario</span><span>[PENDIENTE de confirmar]</span></li></ul><p style="color:var(--mute);font-size:14px;margin-top:14px">Domingo cerrado.</p></div>
+    <div class="vcard" data-reveal data-delay="120"><h3>Cita y horario</h3><p class="big"><a href="tel:+34644548289" style="text-decoration:none">644 54 82 89</a></p><p style="color:var(--mute);margin:0 0 18px">Teléfono y WhatsApp</p><!-- HORARIO: pendiente de confirmar --><ul class="hours" id="hours"><li data-d="1"><span>Lunes a viernes</span><span>9:00–13:30<br>16:00–20:00</span></li></ul><p style="color:var(--mute);font-size:14px;margin-top:14px">Sábado y domingo cerrado.</p></div>
   </div>
 </div></section>
 </main>
@@ -265,9 +265,9 @@ body{background:var(--w);color:var(--ink);font:400 16px/1.65 var(--sans)}
 (() => {
   const Z = {
     cuello: ['Mandíbula y cuello', 'Dolor al masticar, chasquidos, tensión en la mandíbula o en la zona cervical. En FisioVictoria tratan la ATM (articulación de la mandíbula).', 'atm', 'Fisioterapia de ATM', '45 min'],
-    hombro: ['Hombro', 'Molestias al levantar el brazo, rigidez o dolor tras el deporte o el trabajo. Lo valoramos en la primera visita.', 'primera', 'Primera visita', '60 min · desde 35 € (a confirmar)'],
-    espalda: ['Espalda', 'Lumbares, dorsales, contracturas o esa tensión que no se va. Empezamos con una valoración y un primer tratamiento.', 'primera', 'Primera visita', '60 min · desde 35 € (a confirmar)'],
-    rodilla: ['Rodilla y deporte', 'Lesiones deportivas, sobrecargas o una vuelta a entrenar sin miedo. Fisioterapia deportiva adaptada a tu caso.', 'deportiva', 'Fisioterapia deportiva', 'Precio a confirmar']
+    hombro: ['Hombro', 'Molestias al levantar el brazo, rigidez o dolor tras el deporte o el trabajo. Lo valoramos en la primera visita.', 'primera', 'Primera visita', 'Sesión · 40 €'],
+    espalda: ['Espalda', 'Lumbares, dorsales, contracturas o esa tensión que no se va. Empezamos con una valoración y un primer tratamiento.', 'primera', 'Primera visita', 'Sesión · 40 €'],
+    rodilla: ['Rodilla y deporte', 'Lesiones deportivas, sobrecargas o una vuelta a entrenar sin miedo. Fisioterapia deportiva adaptada a tu caso.', 'deportiva', 'Fisioterapia deportiva', 'Pregunta precio']
   };
   const panel = document.getElementById('panel'), btns = [...document.querySelectorAll('[data-z]')];
   const set = z => { const [t, p, id, n, m] = Z[z];
@@ -277,11 +277,11 @@ body{background:var(--w);color:var(--ink);font:400 16px/1.65 var(--sans)}
 })();
 </script>
 <script>/* RESERVAS: canal whatsapp. Para calendario real: canal "cal" + cal:"usuario/evento" de Cal.eu */
-window.MAREJADA_RESERVAS = {"negocio": "FisioVictoria", "canal": "whatsapp", "whatsapp": "34644548289", "telefono": "+34644548289", "telefonoTxt": "644 54 82 89", "intervalo": 30, "diasVista": 8, "servicios": [{"id": "primera", "nombre": "Primera visita", "info": "Desde 35 € (según directorio, a confirmar)", "min": 60}, {"id": "deportiva", "nombre": "Fisioterapia deportiva", "info": "Precio a confirmar", "min": 60}, {"id": "atm", "nombre": "Fisioterapia de ATM", "info": "Precio a confirmar", "min": 45}, {"id": "domicilio", "nombre": "A domicilio", "info": "Precio a confirmar", "min": 60}], "cerrados": [0], "franjas": ["Mañana", "Tarde"]};</script>
+window.MAREJADA_RESERVAS = {"negocio": "FisioVictoria", "canal": "whatsapp", "whatsapp": "34644548289", "telefono": "+34644548289", "telefonoTxt": "644 54 82 89", "intervalo": 30, "diasVista": 8, "servicios": [{"id": "primera", "nombre": "Primera visita", "info": "Sesión · 40 €", "min": 60}, {"id": "deportiva", "nombre": "Fisioterapia deportiva", "info": "Pregunta precio", "min": 60}, {"id": "atm", "nombre": "Fisioterapia de ATM", "info": "Pregunta precio", "min": 45}, {"id": "domicilio", "nombre": "A domicilio", "info": "Pregunta precio", "min": 60}], "cerrados": [0,6], "franjas": ["Mañana", "Tarde"]};</script>
 <script src="reservas.js" defer></script>
 <style>:root{--mr-bg:#ffffff;--mr-fg:#0d2628;--mr-muted:#5b6f70;--mr-line:#0d262822;--mr-card:#eef5f4;--mr-accent:#0e766f;--mr-on-accent:#ffffff;--mr-r:16px;--mr-title:800 26px/1.1 'Plus Jakarta Sans',system-ui,sans-serif}</style>
 <!-- chat:inicio -->
-<script>window.MAREJADA_CHAT={"nombre": "FisioVictoria", "direccion": "Calle Ronda, 13 (Edif. Ronda), Rincón de la Victoria", "maps": "https://www.google.com/maps/search/?api=1&query=FisioVictoria%20Rincón%20de%20la%20Victoria", "wa": "34644548289", "tel": "644 54 82 89", "servicios": [["Primera visita", ""], ["Fisioterapia deportiva", ""], ["Fisioterapia de ATM", ""], ["A domicilio", ""]], "corto": "la clínica", "tipo": "fisio", "color": {"accent": "#2f7d6d", "ink": "#12221f", "paper": "#eef2f1"}};</script>
+<script>window.MAREJADA_CHAT={"nombre": "FisioVictoria", "direccion": "Calle Ronda, 13 (Edif. Ronda), Rincón de la Victoria", "maps": "https://www.google.com/maps/search/?api=1&query=FisioVictoria%20Rincón%20de%20la%20Victoria", "wa": "34644548289", "tel": "644 54 82 89", "servicios": [["Sesión de fisioterapia", "40 €"], ["Fisioterapia deportiva", ""], ["Fisioterapia de ATM", ""], ["A domicilio", ""]], "corto": "la clínica", "tipo": "fisio", "color": {"accent": "#2f7d6d", "ink": "#12221f", "paper": "#eef2f1"}};</script>
 <script src="chat.js" defer></script>
 <!-- chat:fin -->
 </body>
