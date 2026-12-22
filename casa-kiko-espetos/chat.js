@@ -150,7 +150,7 @@
       var sc = qs.filter(function (w) { return ws.some(function (v) { return v === w || (w.length > 4 && v.indexOf(w) === 0); }); }).length;
       if (sc > best) { best = sc; res = [x]; } else if (sc && sc === best) res.push(x);
     });
-    return res.slice(0, 8);
+    return res;
   }
   function aCarta() { var c = document.getElementById('carta'); return c ? '<a class="go" href="#carta">Ver la carta</a>' : ''; }
 
@@ -245,10 +245,10 @@
       if (has(q, ['aparc'])) return say('Sobre el aparcamiento no tengo información confirmada. ' + (C.direccion ? 'La dirección es ' + C.direccion + '.' : '') + '\n' + go(C.maps, 'Abrir en Google Maps'));
       return say(C.direccion ? 'Estamos en ' + C.direccion + ' 📍\n' + go(C.maps, 'Cómo llegar') : 'La dirección exacta te la confirma ' + CORTO + ':\n' + contacto('¡Hola! ¿Me pasáis la dirección?'));
     }
-    if (has(q, ['precio', 'cuanto', 'cuesta', 'vale ', 'tarifa', 'euros', '€', 'cobr'])) {
-      var s = buscar(q);
-      if (s.length) return say(s.map(function (x) { return '· ' + x[0] + ': ' + x[1]; }).join('\n') + (conPrecio.length > 12 ? '\n\nLa carta completa, con todos los precios:\n' + aCarta() : ''));
-      if (conPrecio.length > 12) return say('Dime qué plato o producto y te digo el precio 😊 Por ejemplo: «¿cuánto valen las croquetas?».\n\nO mira la carta completa con todos los precios:\n' + aCarta());
+    if (has(q, ['precio', 'cuanto', 'cuesta', 'vale ', 'valen', 'tarifa', 'euros', '€', 'cobr', 'por persona', 'de media'])) {
+      var s = buscar(q), MED = C.media ? '\n\n' + C.media : '';
+      if (s.length) return say(s.map(function (x) { return '· ' + x[0] + ': ' + x[1]; }).join('\n') + MED + (conPrecio.length > 12 ? '\n\nLa carta completa, con todos los precios:\n' + aCarta() : ''));
+      if (conPrecio.length > 12) return say((C.media ? C.media + '\n\n' : '') + 'Dime qué plato o producto y te digo el precio 😊 Por ejemplo: «¿cuánto valen las croquetas?».\n\nO mira la carta completa con todos los precios:\n' + aCarta());
       if (conPrecio.length) return say('Te paso los que tengo:\n' + conPrecio.map(function (x) { return '· ' + x[0] + ': ' + x[1]; }).join('\n') + '\n\nPara otro servicio, pregúntaselo a ' + CORTO + ':\n' + contacto('¡Hola! Quería saber el precio de: ' + qRaw));
       return say('Los precios no los tengo confirmados y prefiero no decirte uno mal. ' + (C.booksy ? 'En Booksy salen todos:\n' + go(C.booksy, 'Ver precios en Booksy') : 'Pregúntaselo a ' + CORTO + ':\n' + contacto('¡Hola! Quería saber el precio de: ' + qRaw)));
     }
