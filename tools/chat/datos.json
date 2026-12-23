@@ -950,5 +950,14 @@
         ""
       ]
     ]
+  },
+  "legendarios-barber-shop": {
+    "corto": "Legendarios",
+    "tipo": "barberia",
+    "color": {
+      "accent": "#59e1ec",
+      "ink": "#0e1011",
+      "paper": "#eceae4"
+    }
   }
 }
