@@ -3,393 +3,456 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Vergel · Jardinería, piscinas y mantenimiento de casas · Costa del Sol</title>
-<meta name="description" content="Jardinería, piscinas, limpieza y mantenimiento de casas en Rincón de la Victoria, Málaga y la Costa del Sol. Presupuesto gratis y sin compromiso por WhatsApp, en español o inglés.">
+<title>Vergel · Jardinería, piscinas y mantenimiento de casas en toda la provincia de Málaga</title>
+<meta name="description" content="Jardinería, poda, piscinas, riego, limpieza y mantenimiento de casas en toda la provincia de Málaga: Málaga capital, Costa del Sol, Axarquía, Guadalhorce, Antequera y Serranía de Ronda. Presupuesto gratis por WhatsApp en español o inglés.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0f2a1c">
+<meta name="theme-color" content="#0b2418">
+<meta property="og:title" content="Vergel · Jardín, piscina y casa en toda la provincia de Málaga">
+<meta property="og:description" content="Presupuesto gratis y sin compromiso por WhatsApp.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2316a34a'/%3E%3Cpath d='M32 50C32 30 20 22 14 18c12 0 22 8 18 32zm0 0c0-16 10-24 18-26-6 6-10 14-18 26z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--g:#16a34a;--g2:#15803d;--gl:#dcfce7;--d:#0f2a1c;--t:#334155;--m:#64748b;--bg:#f6f8f5;--w:#fff;--line:#e2e8e4;--y:#facc15;--e:cubic-bezier(.32,.72,0,1)}
-*{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{font:400 16.5px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--t);background:var(--w);overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-h1,h2,h3{color:var(--d);letter-spacing:-.025em;line-height:1.08;font-weight:800}
-.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 15px "Plus Jakarta Sans";border:0;cursor:pointer;border-radius:12px;padding:15px 22px;background:var(--g);color:#fff;transition:transform .4s var(--e),background .3s,box-shadow .3s;box-shadow:0 10px 24px -10px rgba(22,163,74,.7)}
-.btn:hover{background:var(--g2);transform:translateY(-2px)}
-.btn:active{transform:scale(.98)}
-.btn.ghost{background:transparent;color:var(--d);border:1.5px solid var(--line);box-shadow:none}
-.btn.ghost:hover{background:var(--bg)}
-.btn svg{width:19px;height:19px}
-.pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--g2);background:var(--gl);padding:7px 13px;border-radius:99px}
-/* topbar + nav */
-.top{background:var(--d);color:#cfe8d8;font-size:13px;padding:9px 0}
-.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.top b{color:#fff;font-weight:600}
-header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;gap:26px;height:72px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;color:var(--d);letter-spacing:-.03em}
-.logo i{width:36px;height:36px;border-radius:10px;background:var(--g);display:grid;place-items:center}
-.logo i svg{width:20px;fill:#fff}
-.nav nav{display:flex;gap:24px;margin-left:auto;font-size:15px;font-weight:600}
-.nav nav a:hover{color:var(--g)}
-.lang{font:700 13px "Plus Jakarta Sans";border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:9px 11px;cursor:pointer;color:var(--d)}
-.nav .btn{padding:11px 16px;font-size:14px}
-@media(max-width:900px){.nav nav{display:none}.lang{margin-left:auto}.nav .btn span{display:none}.top .hide-m{display:none}}
-/* hero */
-.hero{background:radial-gradient(1200px 500px at 85% -10%,#e3f6e8 0,transparent 60%),var(--bg);padding:64px 0 80px;position:relative;overflow:hidden}
-.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}
-.hero h1{font-size:clamp(38px,5.4vw,66px);margin:18px 0 20px}
-.hero h1 span{color:var(--g)}
-.hero .lead{font-size:18.5px;max-width:540px;color:var(--t)}
-.checks{list-style:none;display:grid;gap:10px;margin:26px 0 30px}
-.checks li{display:flex;gap:10px;align-items:center;font-weight:600;color:var(--d)}
-.checks svg{flex:none;width:22px;height:22px}
-.hcta{display:flex;flex-wrap:wrap;gap:12px}
-@media(max-width:960px){.hgrid{grid-template-columns:minmax(0,1fr);gap:40px}}
-/* quote card */
-.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 40px 80px -40px rgba(15,42,28,.35),0 2px 6px rgba(15,42,28,.05)}
-.card h2{font-size:23px;margin-bottom:4px}
-.card .sub{font-size:14px;color:var(--m);margin-bottom:20px}
-.fld{display:grid;gap:7px;margin-bottom:15px;font-size:13.5px;font-weight:700;color:var(--d)}
-.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.svc input{position:absolute;opacity:0;pointer-events:none}
-.svc span{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:12px 6px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;text-align:center;transition:all .3s var(--e);color:var(--t)}
-.svc span svg{width:24px;height:24px;stroke:var(--g);fill:none;stroke-width:1.7}
-.svc input:checked+span{border-color:var(--g);background:var(--gl);color:var(--d)}
-.svc input:focus-visible+span{outline:2px solid var(--g);outline-offset:2px}
-input[type=text],select,textarea{font:500 15px "Plus Jakarta Sans";color:var(--d);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:12px 13px;width:100%;transition:border .3s}
-input:focus,select:focus,textarea:focus{outline:0;border-color:var(--g);background:#fff}
-textarea{min-height:76px;resize:vertical}
-.f2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
-.card .btn{width:100%;margin-top:4px;padding:16px}
-.small{font-size:12.5px;color:var(--m);text-align:center;margin-top:12px}
-@media(max-width:460px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.f2{grid-template-columns:minmax(0,1fr)}.card{padding:22px}}
-/* trust bar */
-.trust{border-block:1px solid var(--line);background:#fff}
-.trust .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-.trust div{display:flex;gap:12px;align-items:center;padding:24px 18px;font-weight:700;color:var(--d);font-size:15px}
-.trust div+div{border-left:1px solid var(--line)}
-.trust svg{width:30px;height:30px;flex:none;stroke:var(--g);fill:none;stroke-width:1.6}
-.trust small{display:block;font-weight:500;color:var(--m);font-size:13px}
-@media(max-width:860px){.trust .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.trust div:nth-child(3){border-left:0}.trust div:nth-child(n+3){border-top:1px solid var(--line)}}
-@media(max-width:420px){.trust div{padding:18px 10px;font-size:14px}}
-/* sections */
-section{padding:clamp(80px,10vw,120px) 0}
-.head{max-width:680px;margin-bottom:48px}
-.head.c{text-align:center;margin-inline:auto}
-.head h2{font-size:clamp(32px,4vw,48px);margin:14px 0 14px}
-.head p{font-size:17.5px}
-/* services */
-.sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.s{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;transition:transform .5s var(--e),box-shadow .5s var(--e),border-color .3s;display:flex;flex-direction:column}
-.s:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(15,42,28,.3);border-color:#bfe5cb}
-.s .ic{width:54px;height:54px;border-radius:14px;background:var(--gl);display:grid;place-items:center;margin-bottom:22px}
-.s .ic svg{width:28px;height:28px;stroke:var(--g2);fill:none;stroke-width:1.7}
-.s h3{font-size:21px;margin-bottom:8px}
-.s p{font-size:15px;margin-bottom:16px}
-.s ul{list-style:none;display:grid;gap:7px;font-size:14.5px;margin-bottom:22px}
-.s li{display:flex;gap:8px}.s li:before{content:"✓";color:var(--g);font-weight:800}
-.s a.more{margin-top:auto;font-weight:700;color:var(--g2);font-size:14.5px;display:inline-flex;gap:6px;align-items:center}
-.s a.more:hover{gap:10px}
-.s.feat{background:var(--d);border-color:var(--d);color:#c9dccf}
-.s.feat h3{color:#fff}.s.feat .ic{background:rgba(255,255,255,.08)}.s.feat .ic svg{stroke:#4ade80}.s.feat a.more{color:#4ade80}
-@media(max-width:900px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.sgrid{grid-template-columns:minmax(0,1fr)}}
-/* before after */
-.ba{background:var(--bg)}
-.bagrid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:center}
-.slider{position:relative;aspect-ratio:4/3;border-radius:22px;overflow:hidden;user-select:none;box-shadow:0 40px 80px -40px rgba(15,42,28,.4);--p:50%}
-.slider .pane{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:30px}
-.pane.before{background:repeating-linear-gradient(135deg,#a8a27f 0 14px,#9c9672 14px 28px)}
-.pane.after{background:repeating-linear-gradient(135deg,#4caf6e 0 14px,#43a364 14px 28px);clip-path:inset(0 0 0 var(--p))}
-.pane b{background:rgba(15,42,28,.78);color:#fff;font-size:14px;font-weight:600;padding:10px 14px;border-radius:10px;max-width:260px}
-.tag{position:absolute;top:16px;z-index:3;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:#fff;color:var(--d);padding:6px 11px;border-radius:8px}
-.tag.l{left:16px}.tag.r{right:16px;background:var(--g);color:#fff}
-.handle{position:absolute;top:0;bottom:0;left:var(--p);width:3px;background:#fff;z-index:2;transform:translateX(-50%)}
-.handle:after{content:"‹ ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:var(--d);display:grid;place-items:center;font-weight:800;box-shadow:0 6px 20px rgba(0,0,0,.2)}
-.slider input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4;margin:0}
-@media(max-width:900px){.bagrid{grid-template-columns:minmax(0,1fr);gap:36px}}
-/* process */
-.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:p}
-.p{position:relative;padding:30px;border-radius:20px;background:var(--bg)}
-.p b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--g);color:#fff;font-size:18px;font-weight:800;margin-bottom:20px}
-.p h3{font-size:20px;margin-bottom:8px}
-@media(max-width:800px){.pgrid{grid-template-columns:minmax(0,1fr)}}
-/* why */
-.why{background:var(--d);color:#c9dccf}
-.why h2{color:#fff}.why .pill{background:rgba(74,222,128,.12);color:#4ade80}
-.wgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.w{padding:26px;border-radius:18px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03)}
-.w svg{width:30px;height:30px;stroke:#4ade80;fill:none;stroke-width:1.6;margin-bottom:18px}
-.w h3{color:#fff;font-size:18.5px;margin-bottom:8px}.w p{font-size:15px}
-@media(max-width:960px){.wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.wgrid{grid-template-columns:minmax(0,1fr)}}
-/* areas */
-.agrid{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
-.agrid span{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--d);padding:12px 18px;border:1.5px solid var(--line);border-radius:12px;background:#fff}
-.agrid span:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--g)}
-/* faq */
-.faq{background:var(--bg)}
-.fq{max-width:820px;margin-inline:auto;display:grid;gap:12px}
-details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:4px 22px;transition:border-color .3s}
-details[open]{border-color:#bfe5cb}
-summary{list-style:none;cursor:pointer;font-weight:700;color:var(--d);font-size:16.5px;padding:18px 0;display:flex;justify-content:space-between;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"+";font-size:22px;line-height:1;color:var(--g);transition:transform .4s var(--e)}
-details[open] summary:after{transform:rotate(45deg)}
-details p{padding:0 0 20px;font-size:15.5px}
-/* cta + pros */
-.cta{padding:0 0 clamp(80px,10vw,120px)}
-.ctabox{border-radius:28px;background:linear-gradient(120deg,var(--g2),var(--g));color:#eafff0;padding:clamp(36px,6vw,70px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:30px;align-items:center}
-.ctabox h2{color:#fff;font-size:clamp(30px,3.8vw,46px);margin-bottom:12px}
-.ctabox .btn{background:#fff;color:var(--g2);box-shadow:none}
-.ctabox .btn:hover{background:var(--gl)}
-.ctabox .acts{display:grid;gap:12px;justify-items:start}
-.pros{border-top:1px solid var(--line)}
-.prosbox{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px;align-items:center}
-.prosbox h2{font-size:clamp(28px,3.2vw,38px);margin:14px 0 12px}
-@media(max-width:820px){.ctabox,.prosbox{grid-template-columns:minmax(0,1fr)}}
-footer{background:var(--d);color:#9fb7a8;padding:56px 0 34px;font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
-footer .logo{color:#fff}
-.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}
-.mbar .btn{flex:1;padding:14px}
-@media(max-width:760px){.mbar{display:flex}body{padding-bottom:76px}.proposal{bottom:84px}}
-.proposal{position:fixed;left:10px;bottom:10px;z-index:70;font-size:11px;background:rgba(15,42,28,.85);color:#bbf7d0;padding:5px 9px;border-radius:99px;pointer-events:none}
-.js .rv{opacity:0;transform:translateY(36px);filter:blur(8px);transition:opacity .9s var(--e),transform .9s var(--e),filter .9s var(--e)}
-.js .rv.in{opacity:1;transform:none;filter:none}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.js .rv{opacity:1;transform:none;filter:none}}
-</style>
+<link rel="stylesheet" href="css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Vergel","description":"Jardinería, piscinas, limpieza y mantenimiento de casas en la provincia de Málaga.","areaServed":{"@type":"AdministrativeArea","name":"Provincia de Málaga"},"knowsLanguage":["es","en"],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mantenimiento de jardines"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Poda y desbroce"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mantenimiento de piscinas"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Instalación de riego"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Limpieza"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mantenimiento de casas vacacionales"}}]}</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></symbol>
-  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 21c0-9 5-15 15-16-1 10-7 15-15 16zm0 0 8-8"/></symbol>
-  <symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 22v-7m0 0-3-3m3 3 3-3M7 13a5 5 0 1 1 3-9 5 5 0 0 1 7 4 4 4 0 0 1-1 8H8a3 3 0 0 1-1-3z"/></symbol>
-  <symbol id="i-pool" viewBox="0 0 24 24"><path d="M2 17c2-1.5 3.5 1.5 5 0s3 1.5 5 0 3 1.5 5 0 3 1.5 5 0M2 21c2-1.5 3.5 1.5 5 0s3 1.5 5 0 3 1.5 5 0 3 1.5 5 0M8 14V5a2 2 0 0 1 4 0m4 9V5a2 2 0 0 0-4 0M8 9h8"/></symbol>
-  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></symbol>
-  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM19 15l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/></symbol>
-  <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 8-8M3 21l6-6"/><path d="M14.7 6.3 12 9"/></symbol>
-  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
-  <symbol id="i-euro" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5a4 4 0 1 0 0 7M7 11h6M7 13.5h6"/></symbol>
-  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
-  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
-  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
-  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M5 21c0-9 5-15 15-16-1 10-7 15-15 16zm0 0 8-8"/></symbol>
+  <symbol id="tree" viewBox="0 0 24 24"><path d="M12 22v-6m0 0-3-3m3 3 3-3M7 14a5 5 0 1 1 3-9.5 5 5 0 0 1 7 4A4 4 0 0 1 16 16H8a3 3 0 0 1-1-2z"/></symbol>
+  <symbol id="pool" viewBox="0 0 24 24"><path d="M2 17c2-1.5 3.5 1.5 5 0s3 1.5 5 0 3 1.5 5 0 3 1.5 5 0M2 21c2-1.5 3.5 1.5 5 0s3 1.5 5 0 3 1.5 5 0 3 1.5 5 0M8 14V5a2 2 0 0 1 4 0m4 9V5a2 2 0 0 0-4 0M8 9h8"/></symbol>
+  <symbol id="drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM19 15l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/></symbol>
+  <symbol id="tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 8-8M3 21l6-6M14.7 6.3 12 9"/></symbol>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="build" viewBox="0 0 24 24"><path d="M4 21V5l8-3v19M12 21V8l8 3v10M2 21h20M7 8h2M7 12h2M7 16h2M15 13h2M15 17h2"/></symbol>
+  <symbol id="key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9m-3 3 3 3m-6 0 2 2"/></symbol>
+  <symbol id="shop" viewBox="0 0 24 24"><path d="M3 9l2-5h14l2 5M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM5 13v8h14v-8M10 21v-5h4v5"/></symbol>
+  <symbol id="euro" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5a4 4 0 1 0 0 7M7 11h6M7 13.5h6"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="cam" viewBox="0 0 24 24"><path d="M3 8h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="13.5" r="3.5"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="tick" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></symbol>
+  <symbol id="logo" viewBox="0 0 24 24"><path d="M12 21C12 12 7 8 3 6c6 0 10 4 9 15zm0 0c0-7 4-11 9-12-3 3-5 6-9 12z"/></symbol>
 </svg>
 
 <div class="top"><div class="wrap">
-  <span><b data-es="Presupuesto gratis" data-en="Free quote">Presupuesto gratis</b> · <span data-es="sin compromiso" data-en="no obligation">sin compromiso</span></span>
-  <span class="hide-m" data-es="Atendemos en español e inglés" data-en="We speak English and Spanish">Atendemos en español e inglés</span>
+  <div class="tl">
+    <span><svg class="ico"><use href="#pin"/></svg><span data-en="<b>Across Málaga province</b> · 101 towns">Toda la <b>provincia de Málaga</b> · 101 municipios</span></span>
+    <span class="hide-m"><svg class="ico"><use href="#globe"/></svg><span data-en="We speak English and Spanish">Atendemos en español e inglés</span></span>
+  </div>
+  <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
 </div></div>
 
-<header class="nav"><div class="wrap">
-  <a class="logo" href="#top"><i><svg viewBox="0 0 24 24"><path d="M12 21C12 12 7 8 3 6c6 0 10 4 9 15zm0 0c0-7 4-11 9-12-3 3-5 6-9 12z"/></svg></i>Vergel</a>
-  <nav><a href="#servicios" data-es="Servicios" data-en="Services">Servicios</a><a href="#trabajos" data-es="Trabajos" data-en="Our work">Trabajos</a><a href="#como" data-es="Cómo funciona" data-en="How it works">Cómo funciona</a><a href="#faq" data-es="Preguntas" data-en="FAQ">Preguntas</a></nav>
-  <button class="lang" id="lang" aria-label="Change language">EN</button>
-  <a class="btn" href="#presupuesto"><svg><use href="#i-wa"/></svg><span data-es="Presupuesto gratis" data-en="Free quote">Presupuesto gratis</span></a>
+<header class="hdr" id="hdr"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Vergel, inicio"><i><svg><use href="#logo"/></svg></i><span>Vergel<small data-en="Home services">Servicios del hogar</small></span></a>
+  <ul class="menu">
+    <li id="mm"><button type="button" aria-expanded="false" aria-controls="mega"><span data-en="Services">Servicios</span><svg class="ico chev"><use href="#chev"/></svg></button>
+      <div class="mega" id="mega">
+        <a href="#servicios" data-tab="jardin"><i class="mi"><svg class="ico"><use href="#leaf"/></svg></i><div><b data-en="Garden maintenance">Mantenimiento de jardín</b><span data-en="Lawn, hedges and regular upkeep">Césped, setos y cuidado periódico</span></div></a>
+        <a href="#servicios" data-tab="poda"><i class="mi"><svg class="ico"><use href="#tree"/></svg></i><div><b data-en="Pruning & clearing">Poda y desbroce</b><span data-en="Trees, palms and overgrown plots">Árboles, palmeras y parcelas</span></div></a>
+        <a href="#servicios" data-tab="piscina"><i class="mi"><svg class="ico"><use href="#pool"/></svg></i><div><b data-en="Pools">Piscinas</b><span data-en="Cleaning and water care">Limpieza y control del agua</span></div></a>
+        <a href="#servicios" data-tab="riego"><i class="mi"><svg class="ico"><use href="#drop"/></svg></i><div><b data-en="Irrigation">Riego</b><span data-en="Drip systems and timers">Goteo, programadores y fugas</span></div></a>
+        <a href="#servicios" data-tab="limpieza"><i class="mi"><svg class="ico"><use href="#spark"/></svg></i><div><b data-en="Cleaning">Limpieza</b><span data-en="Deep cleans and outdoor areas">A fondo, terrazas y exteriores</span></div></a>
+        <a href="#servicios" data-tab="vacacional"><i class="mi"><svg class="ico"><use href="#key"/></svg></i><div><b data-en="Holiday homes">Casas vacacionales</b><span data-en="We look after it while you're away">Cuidamos la casa cuando no estás</span></div></a>
+      </div></li>
+    <li><a href="#planes" data-en="Plans">Planes</a></li>
+    <li><a href="#zonas" data-en="Areas">Zonas</a></li>
+    <li><a href="#como" data-en="How it works">Cómo funciona</a></li>
+    <li><a href="#faq" data-en="FAQ">Preguntas</a></li>
+  </ul>
+  <div class="cta">
+    <a class="btn ghost" href="#pros" data-en="Join as a pro">Soy profesional</a>
+    <a class="btn" href="#presupuesto"><svg class="wa"><use href="#wa"/></svg><span data-en="Free quote">Presupuesto gratis</span></a>
+    <button class="burger" id="burger" type="button" aria-label="Menú" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+  </div>
 </div></header>
+<nav class="drawer" id="drawer" aria-label="Menú móvil">
+  <a href="#servicios"><span data-en="Services">Servicios</span><svg class="ico"><use href="#arrow"/></svg></a>
+  <a href="#planes"><span data-en="Maintenance plans">Planes de mantenimiento</span><svg class="ico"><use href="#arrow"/></svg></a>
+  <a href="#zonas"><span data-en="Areas we cover">Zonas</span><svg class="ico"><use href="#arrow"/></svg></a>
+  <a href="#como"><span data-en="How it works">Cómo funciona</span><svg class="ico"><use href="#arrow"/></svg></a>
+  <a href="#faq"><span data-en="FAQ">Preguntas frecuentes</span><svg class="ico"><use href="#arrow"/></svg></a>
+  <a href="#pros"><span data-en="Join as a pro">Soy profesional</span><svg class="ico"><use href="#arrow"/></svg></a>
+  <a class="btn" href="#presupuesto"><svg class="wa"><use href="#wa"/></svg><span data-en="Get a free quote">Pedir presupuesto gratis</span></a>
+</nav>
 
 <main id="top">
-<section class="hero" style="padding-top:56px">
+<!-- HERO -->
+<section class="hero" style="padding-top:64px">
+  <div class="grid-bg"></div>
   <div class="wrap hgrid">
     <div>
-      <span class="pill"><svg width="14" height="14"><use href="#i-pin"/></svg><span data-es="Rincón de la Victoria · Málaga · Costa del Sol" data-en="Rincón de la Victoria · Málaga · Costa del Sol">Rincón de la Victoria · Málaga · Costa del Sol</span></span>
-      <h1 data-es-html="Jardín, piscina y casa <span>siempre a punto</span>." data-en-html="Garden, pool and home <span>always looking great</span>.">Jardín, piscina y casa <span>siempre a punto</span>.</h1>
-      <p class="lead" data-es="Jardinería, piscinas, limpieza y mantenimiento con profesionales de la zona. Nos cuentas qué necesitas y te damos precio por WhatsApp." data-en="Gardening, pools, cleaning and maintenance by local professionals. Tell us what you need and we'll send you a price on WhatsApp.">Jardinería, piscinas, limpieza y mantenimiento con profesionales de la zona. Nos cuentas qué necesitas y te damos precio por WhatsApp.</p>
+      <span class="eyebrow"><svg class="ico" style="width:15px;height:15px"><use href="#pin"/></svg><span data-en="Málaga · Costa del Sol · Axarquía · Ronda">Málaga · Costa del Sol · Axarquía · Ronda</span></span>
+      <h1 data-en="Your garden, pool and home, <span class='hl'>sorted<svg viewBox='0 0 200 20' preserveAspectRatio='none'><path d='M3 14C60 4 140 4 197 12'/></svg></span>.">Tu jardín, tu piscina y tu casa, <span class="hl">a punto<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M3 14C60 4 140 4 197 12"/></svg></span>.</h1>
+      <p class="lead" data-en="Gardening, pools, irrigation, cleaning and maintenance anywhere in Málaga province. Tell us what you need and get a price on WhatsApp, no obligation.">Jardinería, piscinas, riego, limpieza y mantenimiento en cualquier punto de la provincia de Málaga. Nos cuentas qué necesitas y te damos precio por WhatsApp, sin compromiso.</p>
       <ul class="checks">
-        <li><svg><use href="#i-check"/></svg><span data-es="Presupuesto gratis y sin compromiso" data-en="Free, no-obligation quote">Presupuesto gratis y sin compromiso</span></li>
-        <li><svg><use href="#i-check"/></svg><span data-es="Sabes el precio antes de empezar" data-en="You know the price before we start">Sabes el precio antes de empezar</span></li>
-        <li><svg><use href="#i-check"/></svg><span data-es="Trabajos puntuales o mantenimiento fijo" data-en="One-off jobs or regular maintenance">Trabajos puntuales o mantenimiento fijo</span></li>
+        <li><i class="ok"><svg><use href="#tick"/></svg></i><span data-en="Free, no-obligation quote">Presupuesto gratis y sin compromiso</span></li>
+        <li><i class="ok"><svg><use href="#tick"/></svg></i><span data-en="Clear price before any work starts">Precio cerrado antes de empezar</span></li>
+        <li><i class="ok"><svg><use href="#tick"/></svg></i><span data-en="One-off jobs or regular maintenance plans">Trabajos puntuales o planes de mantenimiento</span></li>
       </ul>
       <div class="hcta">
-        <a class="btn" href="#presupuesto" data-es="Pedir presupuesto" data-en="Get a quote">Pedir presupuesto</a>
-        <a class="btn ghost" href="#servicios" data-es="Ver servicios" data-en="See services">Ver servicios</a>
+        <a class="btn" href="#presupuesto"><span data-en="Get my quote">Calcular mi presupuesto</span><i class="arr"><svg class="ico" style="width:16px;height:16px"><use href="#arrow"/></svg></i></a>
+        <a class="btn ghost" href="#servicios" data-en="See services">Ver servicios</a>
       </div>
+      <div class="hnote"><svg class="ico"><use href="#globe"/></svg><span data-en="<b>Live abroad part of the year?</b> We look after your house and keep you updated on WhatsApp, in English.">¿<b>Vives fuera parte del año?</b> Cuidamos tu casa y te informamos por WhatsApp, en español o inglés.</span></div>
     </div>
 
-    <form class="card rv" id="presupuesto">
-      <h2 data-es="Pide tu presupuesto" data-en="Get your free quote">Pide tu presupuesto</h2>
-      <p class="sub" data-es="1 minuto. Te contestamos por WhatsApp." data-en="1 minute. We'll reply on WhatsApp.">1 minuto. Te contestamos por WhatsApp.</p>
-      <div class="fld"><span data-es="¿Qué necesitas?" data-en="What do you need?">¿Qué necesitas?</span>
-        <div class="svc">
-          <label><input type="checkbox" name="s" value="Jardinería|Gardening" checked><span><svg><use href="#i-leaf"/></svg><em data-es="Jardín" data-en="Garden" style="font-style:normal">Jardín</em></span></label>
-          <label><input type="checkbox" name="s" value="Poda|Pruning"><span><svg><use href="#i-tree"/></svg><em data-es="Poda" data-en="Pruning" style="font-style:normal">Poda</em></span></label>
-          <label><input type="checkbox" name="s" value="Piscina|Pool"><span><svg><use href="#i-pool"/></svg><em data-es="Piscina" data-en="Pool" style="font-style:normal">Piscina</em></span></label>
-          <label><input type="checkbox" name="s" value="Riego|Irrigation"><span><svg><use href="#i-drop"/></svg><em data-es="Riego" data-en="Irrigation" style="font-style:normal">Riego</em></span></label>
-          <label><input type="checkbox" name="s" value="Limpieza|Cleaning"><span><svg><use href="#i-spark"/></svg><em data-es="Limpieza" data-en="Cleaning" style="font-style:normal">Limpieza</em></span></label>
-          <label><input type="checkbox" name="s" value="Manitas|Handyman"><span><svg><use href="#i-tool"/></svg><em data-es="Manitas" data-en="Handyman" style="font-style:normal">Manitas</em></span></label>
-        </div></div>
-      <div class="f2">
-        <label class="fld"><span data-es="Zona" data-en="Area">Zona</span><input type="text" name="zona" data-ph-es="Ej. La Cala del Moral" data-ph-en="e.g. La Cala del Moral" placeholder="Ej. La Cala del Moral"></label>
-        <label class="fld"><span data-es="¿Cada cuánto?" data-en="How often?">¿Cada cuánto?</span>
-          <select name="freq"><option value="Solo una vez|One-off" data-es="Solo una vez" data-en="One-off">Solo una vez</option><option value="Cada semana|Weekly" data-es="Cada semana" data-en="Weekly">Cada semana</option><option value="Cada 15 días|Every two weeks" data-es="Cada 15 días" data-en="Every two weeks">Cada 15 días</option><option value="Cada mes|Monthly" data-es="Cada mes" data-en="Monthly">Cada mes</option></select></label>
+    <!-- WIZARD -->
+    <form class="wiz rv" id="presupuesto" novalidate>
+      <div class="wiz-h">
+        <h2 data-en="Get your quote in 1 minute">Tu presupuesto en 1 minuto</h2>
+        <p id="wstep" data-en="Step 1 of 4 · Service">Paso 1 de 4 · Servicio</p>
+        <div class="prog" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
       </div>
-      <label class="fld"><span data-es="Cuéntanos (opcional)" data-en="Details (optional)">Cuéntanos (opcional)</span><textarea name="msg" data-ph-es="Tamaño del jardín, qué hay que hacer, cuándo te viene bien…" data-ph-en="Garden size, what needs doing, when suits you…" placeholder="Tamaño del jardín, qué hay que hacer, cuándo te viene bien…"></textarea></label>
-      <label class="fld"><span data-es="Tu nombre" data-en="Your name">Tu nombre</span><input type="text" name="nombre" autocomplete="given-name"></label>
-      <button class="btn" type="submit"><svg><use href="#i-wa"/></svg><span data-es="Pedir presupuesto por WhatsApp" data-en="Request quote on WhatsApp">Pedir presupuesto por WhatsApp</span></button>
-      <p class="small" data-es="Gratis y sin compromiso. Solo usamos tus datos para contestarte." data-en="Free and no obligation. We only use your details to reply.">Gratis y sin compromiso. Solo usamos tus datos para contestarte.</p>
+      <div style="overflow:hidden">
+      <div class="steps-w" id="steps">
+        <fieldset class="st" style="border:0">
+          <h3><legend data-en="What do you need?">¿Qué necesitas?</legend> <small data-en="Pick one or more">Elige uno o varios</small></h3>
+          <div class="opts">
+            <label class="opt"><input type="checkbox" name="s" value="Mantenimiento de jardín|Garden maintenance"><span><svg class="ico"><use href="#leaf"/></svg><em style="font-style:normal" data-en="Garden">Jardín</em></span></label>
+            <label class="opt"><input type="checkbox" name="s" value="Poda y desbroce|Pruning & clearing"><span><svg class="ico"><use href="#tree"/></svg><em style="font-style:normal" data-en="Pruning">Poda</em></span></label>
+            <label class="opt"><input type="checkbox" name="s" value="Piscina|Pool"><span><svg class="ico"><use href="#pool"/></svg><em style="font-style:normal" data-en="Pool">Piscina</em></span></label>
+            <label class="opt"><input type="checkbox" name="s" value="Riego|Irrigation"><span><svg class="ico"><use href="#drop"/></svg><em style="font-style:normal" data-en="Irrigation">Riego</em></span></label>
+            <label class="opt"><input type="checkbox" name="s" value="Limpieza|Cleaning"><span><svg class="ico"><use href="#spark"/></svg><em style="font-style:normal" data-en="Cleaning">Limpieza</em></span></label>
+            <label class="opt"><input type="checkbox" name="s" value="Casa vacacional|Holiday home"><span><svg class="ico"><use href="#key"/></svg><em style="font-style:normal" data-en="Holiday home">Casa vacacional</em></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="st" style="border:0">
+          <h3><legend data-en="Tell us about the property">Sobre la propiedad</legend></h3>
+          <span class="lbl" data-en="Type">Tipo</span>
+          <div class="opts two">
+            <label class="opt"><input type="radio" name="tipo" value="Casa o chalet|House or villa" checked><span><svg class="ico"><use href="#home"/></svg><em style="font-style:normal" data-en="House or villa">Casa o chalet</em></span></label>
+            <label class="opt"><input type="radio" name="tipo" value="Comunidad de vecinos|Residential community"><span><svg class="ico"><use href="#build"/></svg><em style="font-style:normal" data-en="Community">Comunidad</em></span></label>
+            <label class="opt"><input type="radio" name="tipo" value="Alquiler vacacional|Holiday rental"><span><svg class="ico"><use href="#key"/></svg><em style="font-style:normal" data-en="Holiday rental">Alquiler vacacional</em></span></label>
+            <label class="opt"><input type="radio" name="tipo" value="Negocio u hotel|Business or hotel"><span><svg class="ico"><use href="#shop"/></svg><em style="font-style:normal" data-en="Business / hotel">Negocio u hotel</em></span></label>
+          </div>
+          <span class="lbl" data-en="Outdoor area size">Tamaño del exterior</span>
+          <div class="opts two">
+            <label class="opt"><input type="radio" name="tam" value="Pequeño (menos de 100 m²)|Small (under 100 m²)"><span data-en="Small · &lt;100 m²">Pequeño · &lt;100 m²</span></label>
+            <label class="opt"><input type="radio" name="tam" value="Mediano (100–500 m²)|Medium (100–500 m²)" checked><span data-en="Medium · 100–500 m²">Mediano · 100–500 m²</span></label>
+            <label class="opt"><input type="radio" name="tam" value="Grande (más de 500 m²)|Large (over 500 m²)"><span data-en="Large · &gt;500 m²">Grande · &gt;500 m²</span></label>
+            <label class="opt"><input type="radio" name="tam" value="No lo sé|Not sure"><span data-en="Not sure">No lo sé</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="st" style="border:0">
+          <h3><legend data-en="Where and when?">¿Dónde y cuándo?</legend></h3>
+          <label class="lbl" for="muni" data-en="Town">Municipio</label>
+          <div class="ac" id="acw"><input class="inp" id="muni" name="muni" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="acl" aria-autocomplete="list" placeholder="Ej. Marbella, Nerja, Ronda…" data-en-ph="e.g. Marbella, Nerja, Ronda…"><ul id="acl" role="listbox"></ul></div>
+          <span class="lbl" data-en="How often?">¿Cada cuánto?</span>
+          <div class="opts two">
+            <label class="opt"><input type="radio" name="freq" value="Una sola vez|One-off" checked><span data-en="One-off">Una sola vez</span></label>
+            <label class="opt"><input type="radio" name="freq" value="Cada semana|Weekly"><span data-en="Weekly">Cada semana</span></label>
+            <label class="opt"><input type="radio" name="freq" value="Cada 15 días|Fortnightly"><span data-en="Fortnightly">Cada 15 días</span></label>
+            <label class="opt"><input type="radio" name="freq" value="Cada mes|Monthly"><span data-en="Monthly">Cada mes</span></label>
+          </div>
+          <label class="lbl" for="cuando" data-en="When?">¿Para cuándo?</label>
+          <select class="inp" id="cuando" name="cuando">
+            <option value="Lo antes posible|As soon as possible" data-en="As soon as possible">Lo antes posible</option>
+            <option value="Esta semana|This week" data-en="This week">Esta semana</option>
+            <option value="Este mes|This month" data-en="This month">Este mes</option>
+            <option value="Sin prisa|No rush" data-en="No rush">Sin prisa</option>
+          </select>
+        </fieldset>
+        <fieldset class="st" style="border:0">
+          <h3><legend data-en="Last step">Último paso</legend></h3>
+          <label class="lbl" for="nombre" data-en="Your name">Tu nombre</label>
+          <input class="inp" id="nombre" name="nombre" autocomplete="given-name">
+          <label class="lbl" for="msg" data-en="Anything else? (optional)">¿Algo más? (opcional)</label>
+          <textarea class="inp" id="msg" name="msg" placeholder="Qué hay que hacer, acceso, mascotas… Luego puedes mandar fotos por WhatsApp." data-en-ph="What needs doing, access, pets… You can send photos on WhatsApp afterwards."></textarea>
+        </fieldset>
+      </div>
+      </div>
+      <div class="st" style="padding-top:0">
+        <p class="err" id="werr" role="alert"></p>
+        <div class="wnav">
+          <button type="button" class="back" id="wback" data-en="← Back">← Atrás</button>
+          <button type="submit" class="btn" id="wnext"><span id="wnextt" data-en="Continue">Continuar</span><i class="arr"><svg class="ico" style="width:16px;height:16px"><use href="#arrow"/></svg></i></button>
+        </div>
+      </div>
+      <div class="wiz-f"><svg class="ico"><use href="#shield"/></svg><span data-en="Free and no obligation · We only use your details to reply">Gratis y sin compromiso · Solo usamos tus datos para contestarte</span></div>
     </form>
   </div>
 </section>
 
-<div class="trust"><div class="wrap">
-  <div><svg><use href="#i-euro"/></svg><span><span data-es="Presupuesto gratis" data-en="Free quote">Presupuesto gratis</span><small data-es="Sin compromiso" data-en="No obligation">Sin compromiso</small></span></div>
-  <div><svg><use href="#i-user"/></svg><span><span data-es="Gente de la zona" data-en="Local people">Gente de la zona</span><small data-es="Profesionales que conocemos" data-en="Pros we know personally">Profesionales que conocemos</small></span></div>
-  <div><svg><use href="#i-chat"/></svg><span><span data-es="Todo por WhatsApp" data-en="All via WhatsApp">Todo por WhatsApp</span><small data-es="Español e inglés" data-en="English and Spanish">Español e inglés</small></span></div>
-  <div><svg><use href="#i-home"/></svg><span><span data-es="Un solo contacto" data-en="One single contact">Un solo contacto</span><small data-es="Para toda la casa" data-en="For the whole house">Para toda la casa</small></span></div>
+<!-- STRIP -->
+<div class="strip"><div class="wrap">
+  <div><i class="si"><svg class="ico"><use href="#euro"/></svg></i><span><b data-en="Free quote">Presupuesto gratis</b><small data-en="No obligation">Sin compromiso</small></span></div>
+  <div><i class="si"><svg class="ico"><use href="#pin"/></svg></i><span><b data-en="All of Málaga">Toda la provincia</b><small data-en="101 towns">101 municipios</small></span></div>
+  <div><i class="si"><svg class="ico"><use href="#chat"/></svg></i><span><b data-en="All on WhatsApp">Todo por WhatsApp</b><small data-en="English and Spanish">Español e inglés</small></span></div>
+  <div><i class="si"><svg class="ico"><use href="#layers"/></svg></i><span><b data-en="One contact">Un solo contacto</b><small data-en="For the whole property">Para toda la casa</small></span></div>
 </div></div>
 
+<!-- SERVICES -->
 <section id="servicios">
   <div class="wrap">
-    <div class="head c rv">
-      <span class="pill" data-es="Servicios" data-en="Services">Servicios</span>
-      <h2 data-es="Todo lo que tu casa necesita" data-en="Everything your home needs">Todo lo que tu casa necesita</h2>
-      <p data-es="Un trabajo puntual o un mantenimiento fijo cada semana o cada mes. Tú eliges." data-en="A one-off job or regular weekly or monthly upkeep. You choose.">Un trabajo puntual o un mantenimiento fijo cada semana o cada mes. Tú eliges.</p>
-    </div>
-    <div class="sgrid">
-      <div class="s feat rv"><div class="ic"><svg><use href="#i-leaf"/></svg></div><h3 data-es="Mantenimiento de jardín" data-en="Garden maintenance">Mantenimiento de jardín</h3><p data-es="Que tu jardín esté siempre cuidado sin que tengas que pensar en él." data-en="Keep your garden looking cared-for without thinking about it.">Que tu jardín esté siempre cuidado sin que tengas que pensar en él.</p>
-        <ul><li data-es="Corte de césped" data-en="Lawn mowing">Corte de césped</li><li data-es="Recorte de setos" data-en="Hedge trimming">Recorte de setos</li><li data-es="Limpieza de hojas y restos" data-en="Leaf and debris removal">Limpieza de hojas y restos</li></ul>
-        <a class="more" href="#presupuesto" data-es="Pedir precio →" data-en="Get a price →">Pedir precio →</a></div>
-      <div class="s rv"><div class="ic"><svg><use href="#i-tree"/></svg></div><h3 data-es="Poda y desbroce" data-en="Pruning & clearing">Poda y desbroce</h3><p data-es="Árboles, palmeras, setos y parcelas llenas de hierba." data-en="Trees, palms, hedges and overgrown plots.">Árboles, palmeras, setos y parcelas llenas de hierba.</p>
-        <ul><li data-es="Poda de árboles" data-en="Tree pruning">Poda de árboles</li><li data-es="Desbroce de parcelas" data-en="Plot clearing">Desbroce de parcelas</li><li data-es="Retirada de restos" data-en="Green waste removal">Retirada de restos</li></ul>
-        <a class="more" href="#presupuesto" data-es="Pedir precio →" data-en="Get a price →">Pedir precio →</a></div>
-      <div class="s rv"><div class="ic"><svg><use href="#i-pool"/></svg></div><h3 data-es="Piscinas" data-en="Pools">Piscinas</h3><p data-es="Agua limpia y cristalina todo el año." data-en="Clean, crystal-clear water all year round.">Agua limpia y cristalina todo el año.</p>
-        <ul><li data-es="Limpieza de piscina" data-en="Pool cleaning">Limpieza de piscina</li><li data-es="Puesta a punto para el verano" data-en="Summer start-up">Puesta a punto para el verano</li><li data-es="Control del agua" data-en="Water treatment">Control del agua</li></ul>
-        <a class="more" href="#presupuesto" data-es="Pedir precio →" data-en="Get a price →">Pedir precio →</a></div>
-      <div class="s rv"><div class="ic"><svg><use href="#i-drop"/></svg></div><h3 data-es="Riego" data-en="Irrigation">Riego</h3><p data-es="Instalación y arreglo de riego para ahorrar agua y tiempo." data-en="Install and repair irrigation to save water and time.">Instalación y arreglo de riego para ahorrar agua y tiempo.</p>
-        <ul><li data-es="Riego por goteo" data-en="Drip irrigation">Riego por goteo</li><li data-es="Programadores" data-en="Timers">Programadores</li><li data-es="Reparación de fugas" data-en="Leak repairs">Reparación de fugas</li></ul>
-        <a class="more" href="#presupuesto" data-es="Pedir precio →" data-en="Get a price →">Pedir precio →</a></div>
-      <div class="s rv"><div class="ic"><svg><use href="#i-spark"/></svg></div><h3 data-es="Limpieza" data-en="Cleaning">Limpieza</h3><p data-es="Limpiezas a fondo, de fin de obra o entre huéspedes." data-en="Deep cleans, after building work or between guests.">Limpiezas a fondo, de fin de obra o entre huéspedes.</p>
-        <ul><li data-es="Limpieza a fondo" data-en="Deep cleaning">Limpieza a fondo</li><li data-es="Terrazas y exteriores" data-en="Terraces and outdoors">Terrazas y exteriores</li><li data-es="Pisos turísticos" data-en="Holiday rentals">Pisos turísticos</li></ul>
-        <a class="more" href="#presupuesto" data-es="Pedir precio →" data-en="Get a price →">Pedir precio →</a></div>
-      <div class="s rv"><div class="ic"><svg><use href="#i-home"/></svg></div><h3 data-es="Casas vacacionales" data-en="Holiday homes">Casas vacacionales</h3><p data-es="¿Vives fuera parte del año? Cuidamos de tu casa mientras no estás." data-en="Away part of the year? We look after your home while you're gone.">¿Vives fuera parte del año? Cuidamos de tu casa mientras no estás.</p>
-        <ul><li data-es="Jardín y piscina al día" data-en="Garden and pool kept up">Jardín y piscina al día</li><li data-es="Casa lista para tu llegada" data-en="House ready when you arrive">Casa lista para tu llegada</li><li data-es="Aviso por WhatsApp" data-en="Updates on WhatsApp">Aviso por WhatsApp</li></ul>
-        <a class="more" href="#presupuesto" data-es="Pedir precio →" data-en="Get a price →">Pedir precio →</a></div>
+    <div class="sh rv"><div class="t"><span class="eyebrow" data-en="Services">Servicios</span><h2 data-en="Everything outside and inside your home">Todo lo que necesita tu casa, por dentro y por fuera</h2><p data-en="Pick a service to see what's included.">Elige un servicio para ver qué incluye.</p></div><a class="btn dark" href="#presupuesto" data-en="Get a quote">Pedir presupuesto</a></div>
+    <div class="svc-wrap">
+      <div class="tabs rv" role="tablist" aria-label="Servicios">
+        <button class="tab" role="tab" aria-selected="true" data-t="jardin"><i class="ti"><svg class="ico"><use href="#leaf"/></svg></i><span><b data-en="Garden maintenance">Mantenimiento de jardín</b><small data-en="Weekly, fortnightly or monthly">Semanal, quincenal o mensual</small></span></button>
+        <button class="tab" role="tab" aria-selected="false" data-t="poda"><i class="ti"><svg class="ico"><use href="#tree"/></svg></i><span><b data-en="Pruning & clearing">Poda y desbroce</b><small data-en="Trees, palms, plots">Árboles, palmeras, parcelas</small></span></button>
+        <button class="tab" role="tab" aria-selected="false" data-t="piscina"><i class="ti"><svg class="ico"><use href="#pool"/></svg></i><span><b data-en="Pools">Piscinas</b><small data-en="Clean water all year">Agua limpia todo el año</small></span></button>
+        <button class="tab" role="tab" aria-selected="false" data-t="riego"><i class="ti"><svg class="ico"><use href="#drop"/></svg></i><span><b data-en="Irrigation">Riego</b><small data-en="Save water and time">Ahorra agua y tiempo</small></span></button>
+        <button class="tab" role="tab" aria-selected="false" data-t="limpieza"><i class="ti"><svg class="ico"><use href="#spark"/></svg></i><span><b data-en="Cleaning">Limpieza</b><small data-en="Deep, outdoor, rentals">A fondo, exteriores, alquileres</small></span></button>
+        <button class="tab" role="tab" aria-selected="false" data-t="vacacional"><i class="ti"><svg class="ico"><use href="#key"/></svg></i><span><b data-en="Holiday homes">Casas vacacionales</b><small data-en="While you're away">Mientras no estás</small></span></button>
+      </div>
+      <div class="rv d1">
+        <div class="panel on" data-p="jardin" role="tabpanel">
+          <span class="eyebrow" data-en="Most requested">El más pedido</span>
+          <h3 data-en="Garden maintenance">Mantenimiento de jardín</h3>
+          <p data-en="Your garden always looking cared-for, without you having to think about it. A fixed day, the same team and a WhatsApp update after each visit.">Tu jardín siempre cuidado sin que tengas que pensar en él. Un día fijo, el mismo equipo y un aviso por WhatsApp después de cada visita.</p>
+          <div class="incl">
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Lawn mowing & edging">Corte y perfilado de césped</b><span data-en="Natural or artificial lawn">Natural o artificial</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Hedges & shrubs">Setos y arbustos</b><span data-en="Shaping and trimming">Recorte y forma</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Weeds & leaves">Malas hierbas y hojas</b><span data-en="Beds, paths and terraces">Parterres, caminos y terrazas</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Waste removed">Retirada de restos</b><span data-en="We leave it clean">Lo dejamos todo limpio</span></div></div>
+          </div>
+          <div class="ideal"><span data-en="Villas">Chalets</span><span data-en="Communities">Comunidades</span><span data-en="Holiday rentals">Alquiler vacacional</span></div>
+          <a class="btn" href="#presupuesto" data-svc="Mantenimiento de jardín" data-en="Quote for garden maintenance">Presupuesto de mantenimiento</a>
+        </div>
+        <div class="panel" data-p="poda" role="tabpanel">
+          <h3 data-en="Pruning & clearing">Poda y desbroce</h3>
+          <p data-en="Trees, palms, hedges and plots taken over by weeds. Ideal before summer to reduce fire risk.">Árboles, palmeras, setos y parcelas llenas de hierba. Ideal antes del verano para reducir el riesgo de incendio.</p>
+          <div class="incl">
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Tree pruning">Poda de árboles</b><span data-en="Fruit, ornamental, olive">Frutales, ornamentales, olivos</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Palm trees">Palmeras</b><span data-en="Cleaning dry fronds">Limpieza de hojas secas</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Plot clearing">Desbroce de parcelas</b><span data-en="Fire-prevention clearing">Limpieza preventiva</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Green waste removed">Retirada de restos</b><span data-en="No mess left behind">Sin dejar nada atrás</span></div></div>
+          </div>
+          <a class="btn" href="#presupuesto" data-svc="Poda y desbroce" data-en="Quote for pruning">Presupuesto de poda</a>
+        </div>
+        <div class="panel" data-p="piscina" role="tabpanel">
+          <h3 data-en="Pools">Piscinas</h3>
+          <p data-en="Crystal-clear water and a pool ready to use whenever you want it.">Agua cristalina y una piscina lista para usar cuando tú quieras.</p>
+          <div class="incl">
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Regular cleaning">Limpieza periódica</b><span data-en="Floor, walls and waterline">Fondo, paredes y línea de agua</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Water treatment">Control del agua</b><span data-en="pH and chlorine">pH y cloro</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Summer start-up">Puesta a punto</b><span data-en="Ready for the season">Lista para la temporada</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Filter check">Revisión de filtros</b><span data-en="Pump and filter">Depuradora y filtro</span></div></div>
+          </div>
+          <a class="btn" href="#presupuesto" data-svc="Piscina" data-en="Quote for pool care">Presupuesto de piscina</a>
+        </div>
+        <div class="panel" data-p="riego" role="tabpanel">
+          <h3 data-en="Irrigation">Riego</h3>
+          <p data-en="Water only what's needed, when it's needed. Less water, less work, healthier plants.">Riega solo lo necesario, cuando hace falta. Menos agua, menos trabajo y plantas más sanas.</p>
+          <div class="incl">
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Drip irrigation">Riego por goteo</b><span data-en="New installations">Instalación nueva</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Timers">Programadores</b><span data-en="Set-up and adjustment">Instalación y ajuste</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Leak repairs">Reparación de fugas</b><span data-en="Pipes and drippers">Tuberías y goteros</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Sprinklers">Aspersores</b><span data-en="For lawns">Para césped</span></div></div>
+          </div>
+          <a class="btn" href="#presupuesto" data-svc="Riego" data-en="Quote for irrigation">Presupuesto de riego</a>
+        </div>
+        <div class="panel" data-p="limpieza" role="tabpanel">
+          <h3 data-en="Cleaning">Limpieza</h3>
+          <p data-en="From a one-off deep clean to changeovers between guests.">Desde una limpieza a fondo puntual hasta la limpieza entre huéspedes.</p>
+          <div class="incl">
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Deep cleaning">Limpieza a fondo</b><span data-en="The whole house">Toda la casa</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Terraces & outdoors">Terrazas y exteriores</b><span data-en="Floors, furniture, barbecue">Suelos, muebles, barbacoa</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="After building work">Fin de obra</b><span data-en="Dust and debris">Polvo y restos</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Holiday rentals">Pisos turísticos</b><span data-en="Between guests">Entre huéspedes</span></div></div>
+          </div>
+          <a class="btn" href="#presupuesto" data-svc="Limpieza" data-en="Quote for cleaning">Presupuesto de limpieza</a>
+        </div>
+        <div class="panel" data-p="vacacional" role="tabpanel">
+          <h3 data-en="Holiday homes">Casas vacacionales</h3>
+          <p data-en="Live abroad or only come in summer? We look after your house so it's perfect when you arrive.">¿Vives fuera o solo vienes en verano? Cuidamos tu casa para que esté perfecta cuando llegues.</p>
+          <div class="incl">
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Garden and pool">Jardín y piscina</b><span data-en="Kept up all year">Al día todo el año</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Updates with photos">Avisos con fotos</b><span data-en="On WhatsApp">Por WhatsApp</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="Ready for arrival">Lista para tu llegada</b><span data-en="Clean and aired">Limpia y ventilada</span></div></div>
+            <div><i class="ok"><svg><use href="#tick"/></svg></i><div><b data-en="In English">En inglés</b><span data-en="If you prefer">Si lo prefieres</span></div></div>
+          </div>
+          <a class="btn" href="#presupuesto" data-svc="Casa vacacional" data-en="Quote for my holiday home">Presupuesto para mi casa</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
+<!-- SECTORS -->
+<section class="sect">
+  <div class="wrap">
+    <div class="sh rv"><div class="t"><span class="eyebrow dk" data-en="Who we work for">Para quién trabajamos</span><h2 data-en="From a private villa to a whole community">De un chalet particular a una comunidad entera</h2></div></div>
+    <div class="sgrid">
+      <div class="sc rv"><div class="in"><svg class="ico"><use href="#home"/></svg><h3 data-en="Homeowners">Particulares</h3><p data-en="Houses and villas with a garden or pool.">Casas y chalets con jardín o piscina.</p><ul><li data-en="Regular or one-off">Fijo o puntual</li><li data-en="Same team every visit">El mismo equipo</li></ul></div></div>
+      <div class="sc rv d1"><div class="in"><svg class="ico"><use href="#build"/></svg><h3 data-en="Communities">Comunidades</h3><p data-en="Shared gardens and pools for residential communities.">Zonas verdes y piscinas comunitarias.</p><ul><li data-en="Fixed calendar">Calendario fijo</li><li data-en="Contact with the administrator">Trato con el administrador</li></ul></div></div>
+      <div class="sc rv d2"><div class="in"><svg class="ico"><use href="#key"/></svg><h3 data-en="Holiday rentals">Alquiler vacacional</h3><p data-en="Homes ready for every guest.">Casas listas para cada huésped.</p><ul><li data-en="Changeover cleaning">Limpieza entre estancias</li><li data-en="Garden and pool spotless">Jardín y piscina impecables</li></ul></div></div>
+      <div class="sc rv d3"><div class="in"><svg class="ico"><use href="#shop"/></svg><h3 data-en="Businesses & hotels">Negocios y hoteles</h3><p data-en="Terraces, entrances and outdoor areas.">Terrazas, entradas y zonas exteriores.</p><ul><li data-en="Outside opening hours">Fuera de horario</li><li data-en="Monthly plan">Plan mensual</li></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE / AFTER -->
 <section class="ba" id="trabajos">
   <div class="wrap bagrid">
     <div class="rv">
-      <span class="pill" data-es="Antes y después" data-en="Before & after">Antes y después</span>
-      <div class="head" style="margin:0"><h2 data-es="El cambio se ve a simple vista" data-en="You can see the difference">El cambio se ve a simple vista</h2>
-      <p data-es="Desliza para comparar. Aquí irán fotos reales de nuestros trabajos en la zona." data-en="Slide to compare. Real photos of our local jobs will go here.">Desliza para comparar. Aquí irán fotos reales de nuestros trabajos en la zona.</p></div>
-      <div class="hcta" style="margin-top:28px"><a class="btn" href="#presupuesto" data-es="Quiero este cambio" data-en="I want this result">Quiero este cambio</a></div>
+      <span class="eyebrow" data-en="Before & after">Antes y después</span>
+      <h2 class="h2" data-en="The difference shows at a glance">El cambio se nota a simple vista</h2>
+      <p data-en="Drag the slider to compare. Real photos of our work will go here.">Arrastra para comparar. Aquí irán fotos reales de nuestros trabajos.</p>
+      <div class="bapts">
+        <div><svg class="ico"><use href="#cam"/></svg><span data-en="<b>Photos of every job</b> sent on WhatsApp when we finish.">Te mandamos <b>fotos de cada trabajo</b> por WhatsApp al terminar.</span></div>
+        <div><svg class="ico"><use href="#cal"/></svg><span data-en="<b>A fixed day</b> for regular maintenance.">Un <b>día fijo</b> para el mantenimiento periódico.</span></div>
+      </div>
+      <a class="btn" href="#presupuesto" data-en="I want this result">Quiero este cambio</a>
     </div>
-    <div class="slider rv" id="slider">
-      <span class="tag l" data-es="Antes" data-en="Before">Antes</span><span class="tag r" data-es="Después" data-en="After">Después</span>
-      <div class="pane before"><b data-es="Foto «antes» de un trabajo real" data-en="Real 'before' photo">Foto «antes» de un trabajo real</b></div>
-      <div class="pane after"><b data-es="Foto «después» del mismo jardín" data-en="'After' photo of the same garden">Foto «después» del mismo jardín</b></div>
+    <div class="slider rv d1" id="slider">
+      <span class="tag l" data-en="Before">Antes</span><span class="tag r" data-en="After">Después</span>
+      <div class="pane before">
+        <svg class="scene" viewBox="0 0 800 550" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="800" height="550" fill="#cdbf8f"/><path d="M0 330h800v220H0z" fill="#a8995f"/><g fill="#8a7c45" opacity=".9"><path d="M40 340l8-60 8 60 10-80 6 80 12-50 6 50z"/><path d="M200 350l10-70 6 70 12-90 8 90 10-55 6 55z"/><path d="M420 345l8-50 8 50 12-85 6 85 10-60 8 60z"/><path d="M620 350l10-75 8 75 10-95 8 95 12-50 6 50z"/></g><rect x="520" y="170" width="220" height="170" fill="#e6dcc1"/><path d="M505 175l125-70 125 70z" fill="#b8875a"/><circle cx="150" cy="230" r="80" fill="#7f7440"/><rect x="142" y="270" width="16" height="80" fill="#5d4f2d"/></svg>
+        <b data-en="Real 'before' photo">Foto «antes» de un trabajo real</b></div>
+      <div class="pane after">
+        <svg class="scene" viewBox="0 0 800 550" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="800" height="550" fill="#cfe9d6"/><path d="M0 330h800v220H0z" fill="#3fa564"/><path d="M0 330h800v8H0z" fill="#2e8a4f"/><g fill="#2f8b52"><rect x="30" y="300" width="160" height="34" rx="17"/><rect x="250" y="300" width="160" height="34" rx="17"/></g><rect x="520" y="170" width="220" height="170" fill="#fff"/><path d="M505 175l125-70 125 70z" fill="#c46a3c"/><rect x="560" y="380" width="200" height="90" rx="10" fill="#5ec8e8"/><circle cx="150" cy="220" r="80" fill="#2f8b52"/><rect x="142" y="270" width="16" height="70" fill="#6b4f2d"/><g fill="#f06aa7"><circle cx="300" cy="420" r="7"/><circle cx="330" cy="430" r="7"/><circle cx="360" cy="418" r="7"/></g></svg>
+        <b data-en="'After' photo of the same garden">Foto «después» del mismo jardín</b></div>
       <div class="handle"></div>
       <input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después">
     </div>
   </div>
 </section>
 
+<!-- HOW -->
 <section id="como">
-  <div class="wrap">
-    <div class="head c rv"><span class="pill" data-es="Cómo funciona" data-en="How it works">Cómo funciona</span><h2 data-es="Tan fácil como mandar un WhatsApp" data-en="As easy as sending a WhatsApp">Tan fácil como mandar un WhatsApp</h2></div>
-    <div class="pgrid">
-      <div class="p rv"><b>1</b><h3 data-es="Nos cuentas qué necesitas" data-en="Tell us what you need">Nos cuentas qué necesitas</h3><p data-es="Rellena el formulario o escríbenos. Si quieres, mándanos fotos." data-en="Fill in the form or message us. Send photos if you like.">Rellena el formulario o escríbenos. Si quieres, mándanos fotos.</p></div>
-      <div class="p rv"><b>2</b><h3 data-es="Te damos precio y día" data-en="We send price and date">Te damos precio y día</h3><p data-es="Te pasamos el presupuesto por WhatsApp, sin compromiso." data-en="We send the quote on WhatsApp, no obligation.">Te pasamos el presupuesto por WhatsApp, sin compromiso.</p></div>
-      <div class="p rv"><b>3</b><h3 data-es="Hacemos el trabajo" data-en="We do the job">Hacemos el trabajo</h3><p data-es="Un profesional de la zona lo deja listo y tú solo lo disfrutas." data-en="A local professional gets it done, you just enjoy it.">Un profesional de la zona lo deja listo y tú solo lo disfrutas.</p></div>
+  <div class="wrap pgrid">
+    <div>
+      <div class="rv"><span class="eyebrow" data-en="How it works">Cómo funciona</span><h2 class="h2" data-en="As easy as sending a WhatsApp">Tan fácil como mandar un WhatsApp</h2></div>
+      <div class="plist">
+        <div class="ps rv"><b>1</b><div><h3 data-en="Tell us what you need">Nos cuentas qué necesitas</h3><p data-en="Use the quote form or message us directly. Photos help us price it right.">Con el formulario o escribiéndonos directamente. Con fotos te damos un precio más ajustado.</p></div></div>
+        <div class="ps rv d1"><b>2</b><div><h3 data-en="We send you a closed price">Te mandamos precio cerrado</h3><p data-en="On WhatsApp, with the price and a proposed day. No obligation.">Por WhatsApp, con el precio y un día propuesto. Sin compromiso.</p></div></div>
+        <div class="ps rv d2"><b>3</b><div><h3 data-en="We do the job">Hacemos el trabajo</h3><p data-en="A professional from your area does it and sends you photos when finished.">Un profesional de tu zona lo hace y te manda fotos al terminar.</p></div></div>
+        <div class="ps rv d3"><b>4</b><div><h3 data-en="And if you want, we come back">Y si quieres, repetimos</h3><p data-en="Turn it into a maintenance plan and forget about it.">Lo convertimos en un plan de mantenimiento y te olvidas.</p></div></div>
+      </div>
+    </div>
+    <div class="rv d1">
+      <div class="phone" aria-hidden="true"><div class="screen">
+        <div class="ph-top"><i><svg><use href="#logo"/></svg></i><div><b>Vergel</b><small data-en="online">en línea</small></div></div>
+        <div class="chat" id="chat">
+          <div class="bub me" data-en="Hi! I'd like a quote for my garden in Mijas 🌿<small>10:02</small>">Hola! Quería presupuesto para el jardín de mi casa en Mijas 🌿<small>10:02</small></div>
+          <div class="bub me" data-en="📷 Photo<small>10:02</small>">📷 Foto<small>10:02</small></div>
+          <div class="bub them" data-en="Hi! Thanks for the photo 🙂 About how many m² is it, and do you want it every 15 days?<small>10:05</small>">¡Hola! Gracias por la foto 🙂 ¿Cuántos m² tiene más o menos y lo quieres cada 15 días?<small>10:05</small></div>
+          <div class="bub me" data-en="About 200 m², yes every 15 days<small>10:06</small>">Unos 200 m², sí cada 15 días<small>10:06</small></div>
+          <div class="bub them" data-en="Perfect. Here's your closed price, and we could start next Tuesday ✅<small>10:09</small>">Perfecto. Aquí tienes el precio cerrado, y podríamos empezar el martes ✅<small>10:09</small></div>
+          <div class="typing" id="typing"><i></i><i></i><i></i></div>
+        </div>
+      </div></div>
+      <p class="ph-cap" data-en="Sample conversation">Conversación de ejemplo</p>
     </div>
   </div>
 </section>
 
+<!-- PLANS -->
+<section class="plans" id="planes">
+  <div class="wrap">
+    <div class="sh c rv"><div class="t"><span class="eyebrow" data-en="Maintenance plans">Planes de mantenimiento</span><h2 data-en="Choose how often, we handle the rest">Elige cada cuánto, nosotros nos encargamos del resto</h2><p data-en="Each property is different, so we price every plan individually after seeing it.">Cada casa es distinta, así que el precio de cada plan lo calculamos al verla.</p></div></div>
+    <div class="plgrid">
+      <div class="pl rv"><h3 data-en="Essential">Esencial</h3><p class="for" data-en="Small gardens and terraces">Jardines pequeños y terrazas</p>
+        <div class="freq"><svg class="ico"><use href="#cal"/></svg><span data-en="1 visit a month">1 visita al mes</span></div>
+        <ul><li><svg><use href="#tick"/></svg><span data-en="Lawn and hedges">Césped y setos</span></li><li><svg><use href="#tick"/></svg><span data-en="Weeds and leaves">Malas hierbas y hojas</span></li><li><svg><use href="#tick"/></svg><span data-en="Waste removed">Retirada de restos</span></li></ul>
+        <a class="btn ghost" href="#presupuesto" data-plan="Esencial (1 visita al mes)" data-en="Ask for price">Pedir precio</a></div>
+      <div class="pl pop rv d1"><span class="badge" data-en="Recommended">Recomendado</span><h3 data-en="Complete">Completo</h3><p class="for" data-en="Houses and villas with garden">Casas y chalets con jardín</p>
+        <div class="freq"><svg class="ico"><use href="#cal"/></svg><span data-en="Every 15 days">Cada 15 días</span></div>
+        <ul><li><svg><use href="#tick"/></svg><span data-en="Everything in Essential">Todo lo del Esencial</span></li><li><svg><use href="#tick"/></svg><span data-en="Seasonal pruning">Poda de temporada</span></li><li><svg><use href="#tick"/></svg><span data-en="Irrigation check">Revisión del riego</span></li><li><svg><use href="#tick"/></svg><span data-en="Photos after each visit">Fotos tras cada visita</span></li></ul>
+        <a class="btn" href="#presupuesto" data-plan="Completo (cada 15 días)" data-en="Ask for price">Pedir precio</a></div>
+      <div class="pl rv d2"><h3 data-en="Garden + pool">Jardín + piscina</h3><p class="for" data-en="Homes with pool and holiday homes">Casas con piscina y vacacionales</p>
+        <div class="freq"><svg class="ico"><use href="#cal"/></svg><span data-en="Weekly">Cada semana</span></div>
+        <ul><li><svg><use href="#tick"/></svg><span data-en="Everything in Complete">Todo lo del Completo</span></li><li><svg><use href="#tick"/></svg><span data-en="Pool cleaning">Limpieza de piscina</span></li><li><svg><use href="#tick"/></svg><span data-en="Water treatment">Control del agua</span></li><li><svg><use href="#tick"/></svg><span data-en="One single contact">Un solo contacto</span></li></ul>
+        <a class="btn ghost" href="#presupuesto" data-plan="Jardín + piscina (semanal)" data-en="Ask for price">Pedir precio</a></div>
+    </div>
+    <p class="plnote" data-en="Don't fit any plan? We make a custom one.">¿No encaja ningún plan? Te hacemos uno a medida.</p>
+  </div>
+</section>
+
+<!-- COVERAGE -->
+<section id="zonas">
+  <div class="wrap">
+    <div class="sh rv"><div class="t"><span class="eyebrow" data-en="Areas">Zonas</span><h2 data-en="Across the whole province of Málaga">En toda la provincia de Málaga</h2><p data-en="From the coast to the mountains. Search your town.">De la costa a la sierra. Busca tu municipio.</p></div></div>
+    <div class="cov-grid">
+      <div class="finder rv">
+        <h3 data-en="Do we cover your town?">¿Llegamos a tu municipio?</h3>
+        <p data-en="Type it and find out instantly.">Escríbelo y lo sabrás al momento.</p>
+        <div class="ac" id="facw"><svg class="ico sic"><use href="#search"/></svg><input class="inp" id="fmuni" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="facl" aria-autocomplete="list" placeholder="Ej. Estepona" data-en-ph="e.g. Estepona" aria-label="Municipio"><ul id="facl" role="listbox"></ul></div>
+        <div class="res" id="fres" aria-live="polite"></div>
+        <div class="fnum"><div><b>101</b><small data-en="towns">municipios</small></div><div><b>8</b><small data-en="districts">comarcas</small></div></div>
+      </div>
+      <div class="comarcas rv d1" id="comarcas"></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
 <section class="why">
   <div class="wrap">
-    <div class="head rv"><span class="pill" data-es="Por qué Vergel" data-en="Why Vergel">Por qué Vergel</span><h2 data-es="Lo que nos exigimos en cada casa" data-en="What we hold ourselves to">Lo que nos exigimos en cada casa</h2></div>
+    <div class="sh c rv"><div class="t"><span class="eyebrow" data-en="Why Vergel">Por qué Vergel</span><h2 data-en="What we hold ourselves to in every home">Lo que nos exigimos en cada casa</h2></div></div>
     <div class="wgrid">
-      <div class="w rv"><svg><use href="#i-user"/></svg><h3 data-es="Gente de aquí" data-en="Local people">Gente de aquí</h3><p data-es="Solo trabajamos con profesionales de la zona que conocemos." data-en="We only work with local pros we know personally.">Solo trabajamos con profesionales de la zona que conocemos.</p></div>
-      <div class="w rv"><svg><use href="#i-euro"/></svg><h3 data-es="Precio claro" data-en="Clear pricing">Precio claro</h3><p data-es="Sabes lo que vas a pagar antes de que nadie toque nada." data-en="You know what you'll pay before anyone starts.">Sabes lo que vas a pagar antes de que nadie toque nada.</p></div>
-      <div class="w rv"><svg><use href="#i-chat"/></svg><h3 data-es="Hablamos tu idioma" data-en="We speak your language">Hablamos tu idioma</h3><p data-es="Español e inglés, por WhatsApp, cuando te venga bien." data-en="English and Spanish, on WhatsApp, whenever suits you.">Español e inglés, por WhatsApp, cuando te venga bien.</p></div>
-      <div class="w rv"><svg><use href="#i-clock"/></svg><h3 data-es="Sin perder tu tiempo" data-en="No time wasted">Sin perder tu tiempo</h3><p data-es="Un solo contacto para jardín, piscina y casa." data-en="One contact for garden, pool and home.">Un solo contacto para jardín, piscina y casa.</p></div>
+      <div class="wc rv"><i class="wi"><svg class="ico"><use href="#user"/></svg></i><h3 data-en="Local professionals">Profesionales de la zona</h3><p data-en="We only work with people we know personally.">Solo trabajamos con gente que conocemos personalmente.</p></div>
+      <div class="wc rv d1"><i class="wi"><svg class="ico"><use href="#euro"/></svg></i><h3 data-en="Closed price">Precio cerrado</h3><p data-en="You know what you'll pay before anyone starts.">Sabes lo que vas a pagar antes de que nadie empiece.</p></div>
+      <div class="wc rv d2"><i class="wi"><svg class="ico"><use href="#cam"/></svg></i><h3 data-en="Photos of every job">Fotos de cada trabajo</h3><p data-en="You see the result even if you're not there.">Ves el resultado aunque no estés.</p></div>
+      <div class="wc rv"><i class="wi"><svg class="ico"><use href="#chat"/></svg></i><h3 data-en="Everything on WhatsApp">Todo por WhatsApp</h3><p data-en="No calls or paperwork. In English or Spanish.">Sin llamadas ni papeleo. En español o inglés.</p></div>
+      <div class="wc rv d1"><i class="wi"><svg class="ico"><use href="#layers"/></svg></i><h3 data-en="One contact for everything">Un contacto para todo</h3><p data-en="Garden, pool, cleaning and repairs.">Jardín, piscina, limpieza y arreglos.</p></div>
+      <div class="wc rv d2"><i class="wi"><svg class="ico"><use href="#clock"/></svg></i><h3 data-en="Fixed day">Día fijo</h3><p data-en="Regular plans always on the same day.">Los planes periódicos, siempre el mismo día.</p></div>
     </div>
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <div class="head c rv"><span class="pill" data-es="Zonas" data-en="Areas">Zonas</span><h2 data-es="Dónde trabajamos" data-en="Where we work">Dónde trabajamos</h2><p data-es="¿No ves tu zona? Escríbenos igualmente." data-en="Don't see your area? Message us anyway.">¿No ves tu zona? Escríbenos igualmente.</p></div>
-    <div class="agrid rv"><span>Rincón de la Victoria</span><span>La Cala del Moral</span><span>Torre de Benagalbón</span><span>Benajarafe</span><span>Málaga este</span><span>Totalán</span></div>
-  </div>
-</section>
-
-<section class="faq" id="faq">
-  <div class="wrap">
-    <div class="head c rv"><span class="pill" data-es="Preguntas frecuentes" data-en="FAQ">Preguntas frecuentes</span><h2 data-es="Lo que suelen preguntarnos" data-en="What people usually ask">Lo que suelen preguntarnos</h2></div>
-    <div class="fq rv">
-      <details><summary data-es="¿El presupuesto cuesta algo?" data-en="Does the quote cost anything?">¿El presupuesto cuesta algo?</summary><p data-es="No. Es gratis y sin compromiso: si no te convence, no pasa nada." data-en="No. It's free and with no obligation: if it doesn't suit you, that's fine.">No. Es gratis y sin compromiso: si no te convence, no pasa nada.</p></details>
-      <details><summary data-es="¿Hacéis trabajos sueltos o solo mantenimiento fijo?" data-en="Do you do one-off jobs or only regular maintenance?">¿Hacéis trabajos sueltos o solo mantenimiento fijo?</summary><p data-es="Las dos cosas. Puedes pedir un trabajo puntual, como una poda o un desbroce, o un mantenimiento cada semana, cada 15 días o cada mes." data-en="Both. You can book a one-off job, like pruning or clearing, or maintenance every week, two weeks or month.">Las dos cosas. Puedes pedir un trabajo puntual, como una poda o un desbroce, o un mantenimiento cada semana, cada 15 días o cada mes.</p></details>
-      <details><summary data-es="No vivo aquí todo el año, ¿podéis cuidar la casa?" data-en="I don't live here all year. Can you look after the house?">No vivo aquí todo el año, ¿podéis cuidar la casa?</summary><p data-es="Sí. Nos encargamos del jardín y la piscina mientras no estás y te mantenemos al tanto por WhatsApp." data-en="Yes. We take care of the garden and pool while you're away and keep you updated on WhatsApp.">Sí. Nos encargamos del jardín y la piscina mientras no estás y te mantenemos al tanto por WhatsApp.</p></details>
-      <details><summary data-es="¿Habláis inglés?" data-en="Do you speak English?">¿Habláis inglés?</summary><p data-es="Sí, atendemos en español y en inglés." data-en="Yes, we work in English and Spanish.">Sí, atendemos en español y en inglés.</p></details>
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap fqgrid">
+    <div class="fqside rv"><span class="eyebrow" data-en="FAQ">Preguntas frecuentes</span><h2 class="h2" data-en="What people usually ask">Lo que suelen preguntarnos</h2>
+      <div class="help"><b data-en="Can't find your answer?">¿No encuentras tu respuesta?</b><p data-en="Message us and we'll reply on WhatsApp.">Escríbenos y te contestamos por WhatsApp.</p><a class="btn" href="#" data-wa="q"><svg class="wa"><use href="#wa"/></svg><span data-en="Ask on WhatsApp">Preguntar por WhatsApp</span></a></div>
+    </div>
+    <div class="fq rv d1">
+      <details><summary data-en="Does the quote cost anything?">¿El presupuesto cuesta algo?</summary><p data-en="No. It's free and with no obligation. If it doesn't suit you, that's fine.">No. Es gratis y sin compromiso. Si no te convence, no pasa nada.</p></details>
+      <details><summary data-en="Do you really cover the whole province?">¿De verdad llegáis a toda la provincia?</summary><p data-en="Yes, from Málaga city and the Costa del Sol to the Axarquía, Antequera or the Serranía de Ronda. Search your town in the Areas section.">Sí, desde Málaga capital y la Costa del Sol hasta la Axarquía, Antequera o la Serranía de Ronda. Busca tu municipio en la sección de zonas.</p></details>
+      <details><summary data-en="Do you do one-off jobs or only plans?">¿Hacéis trabajos sueltos o solo planes?</summary><p data-en="Both. You can book a one-off job, like pruning or a deep clean, or a regular plan weekly, fortnightly or monthly.">Las dos cosas. Puedes pedir un trabajo puntual, como una poda o una limpieza a fondo, o un plan semanal, quincenal o mensual.</p></details>
+      <details><summary data-en="How do you calculate the price?">¿Cómo calculáis el precio?</summary><p data-en="It depends on the size, condition and frequency. With a few photos we can give you a closed price; if needed, we come and see it.">Depende del tamaño, el estado y la frecuencia. Con unas fotos te damos un precio cerrado; si hace falta, vamos a verlo.</p></details>
+      <details><summary data-en="I don't live here all year. Can you look after the house?">No vivo aquí todo el año, ¿podéis cuidar la casa?</summary><p data-en="Yes. We look after the garden and pool while you're away and send you photos on WhatsApp.">Sí. Nos encargamos del jardín y la piscina mientras no estás y te mandamos fotos por WhatsApp.</p></details>
+      <details><summary data-en="Do you speak English?">¿Habláis inglés?</summary><p data-en="Yes, we work in English and Spanish.">Sí, atendemos en español y en inglés.</p></details>
+      <details><summary data-en="Do I need to be home?">¿Tengo que estar en casa?</summary><p data-en="No. For outdoor work it's enough that we can access the garden; we'll agree on it beforehand.">No. Para trabajos de exterior basta con que podamos acceder al jardín; lo acordamos antes.</p></details>
     </div>
   </div>
 </section>
 
-<section class="cta" style="padding-top:clamp(80px,10vw,120px)">
-  <div class="wrap"><div class="ctabox rv">
-    <div><h2 data-es="¿Tu jardín necesita un cambio?" data-en="Does your garden need a refresh?">¿Tu jardín necesita un cambio?</h2><p data-es="Pide presupuesto gratis en un minuto. Te contestamos por WhatsApp." data-en="Get a free quote in one minute. We'll reply on WhatsApp.">Pide presupuesto gratis en un minuto. Te contestamos por WhatsApp.</p></div>
-    <div class="acts"><a class="btn" href="#presupuesto"><svg><use href="#i-wa"/></svg><span data-es="Pedir presupuesto" data-en="Get a quote">Pedir presupuesto</span></a></div>
+<!-- FINAL CTA -->
+<section class="fcta">
+  <div class="wrap"><div class="fbox rv">
+    <div><h2 data-en="Ready to forget about the garden?">¿Listo para olvidarte del jardín?</h2><p data-en="Get your free quote in one minute. We'll reply on WhatsApp.">Pide tu presupuesto gratis en un minuto. Te contestamos por WhatsApp.</p></div>
+    <div class="acts"><a class="btn white" href="#presupuesto"><span data-en="Get my quote">Calcular mi presupuesto</span><i class="arr" style="background:var(--gl)"><svg class="ico" style="width:16px;height:16px"><use href="#arrow"/></svg></i></a><small data-en="Free · No obligation · English & Spanish">Gratis · Sin compromiso · Español e inglés</small></div>
   </div></div>
 </section>
 
+<!-- PROS -->
 <section class="pros" id="pros">
-  <div class="wrap prosbox rv">
-    <div><span class="pill" data-es="Para profesionales" data-en="For professionals">Para profesionales</span>
-      <h2 data-es="¿Eres jardinero, piscinero o manitas en la zona?" data-en="Are you a local gardener, pool tech or handyman?">¿Eres jardinero, piscinero o manitas en la zona?</h2>
-      <p data-es="Si trabajas bien y quieres más clientes sin pelearte con webs ni anuncios, escríbenos y lo hablamos." data-en="If you do great work and want more clients without dealing with websites or ads, get in touch.">Si trabajas bien y quieres más clientes sin pelearte con webs ni anuncios, escríbenos y lo hablamos.</p></div>
-    <div><a class="btn ghost" id="joinbtn" href="#"><svg><use href="#i-wa"/></svg><span data-es="Quiero unirme" data-en="I want to join">Quiero unirme</span></a></div>
-  </div>
+  <div class="wrap"><div class="prosbox rv">
+    <div><span class="eyebrow" data-en="For professionals">Para profesionales</span><h2 class="h2" data-en="Are you a gardener, pool tech or cleaner in Málaga?">¿Eres jardinero, piscinero o de limpieza en Málaga?</h2>
+      <p data-en="Get more clients in your area without dealing with websites or ads. We send you the jobs, you do what you do best.">Consigue más clientes en tu zona sin pelearte con webs ni anuncios. Nosotros te pasamos los trabajos y tú haces lo que mejor sabes.</p>
+      <ul><li><svg class="ico"><use href="#tick"/></svg><span data-en="Jobs near you">Trabajos cerca de ti</span></li><li><svg class="ico"><use href="#tick"/></svg><span data-en="No marketing costs">Sin gastar en publicidad</span></li><li><svg class="ico"><use href="#tick"/></svg><span data-en="You choose which jobs to take">Tú eliges qué trabajos coges</span></li></ul></div>
+    <div><a class="btn dark" href="#" data-wa="pro"><svg class="wa"><use href="#wa"/></svg><span data-en="I want to join">Quiero unirme</span></a></div>
+  </div></div>
 </section>
 </main>
 
 <footer><div class="wrap">
-  <div><a class="logo" href="#top"><i><svg viewBox="0 0 24 24"><path d="M12 21C12 12 7 8 3 6c6 0 10 4 9 15zm0 0c0-7 4-11 9-12-3 3-5 6-9 12z"/></svg></i>Vergel</a>
-  <p style="margin-top:12px;max-width:340px" data-es="Jardinería, piscinas y mantenimiento de casas en la Costa del Sol." data-en="Gardening, pools and home maintenance on the Costa del Sol.">Jardinería, piscinas y mantenimiento de casas en la Costa del Sol.</p></div>
-  <div style="align-self:end">Web por Marejada Estudio</div>
+  <div class="fgrid">
+    <div><a class="logo" href="#top"><i><svg><use href="#logo"/></svg></i><span>Vergel</span></a><p style="margin-top:16px;max-width:320px" data-en="Gardening, pools, cleaning and home maintenance across the province of Málaga.">Jardinería, piscinas, limpieza y mantenimiento de casas en toda la provincia de Málaga.</p></div>
+    <div><h4 data-en="Services">Servicios</h4><ul><li><a href="#servicios" data-en="Garden maintenance">Mantenimiento de jardín</a></li><li><a href="#servicios" data-en="Pruning & clearing">Poda y desbroce</a></li><li><a href="#servicios" data-en="Pools">Piscinas</a></li><li><a href="#servicios" data-en="Irrigation">Riego</a></li><li><a href="#servicios" data-en="Cleaning">Limpieza</a></li><li><a href="#servicios" data-en="Holiday homes">Casas vacacionales</a></li></ul></div>
+    <div><h4 data-en="Areas">Zonas</h4><ul><li><a href="#zonas">Málaga capital</a></li><li><a href="#zonas">Costa del Sol</a></li><li><a href="#zonas">Axarquía</a></li><li><a href="#zonas">Valle del Guadalhorce</a></li><li><a href="#zonas" data-en="Antequera">Antequera</a></li><li><a href="#zonas">Serranía de Ronda</a></li></ul></div>
+    <div><h4 data-en="Company">Empresa</h4><ul><li><a href="#como" data-en="How it works">Cómo funciona</a></li><li><a href="#planes" data-en="Plans">Planes</a></li><li><a href="#faq" data-en="FAQ">Preguntas frecuentes</a></li><li><a href="#pros" data-en="Join as a pro">Soy profesional</a></li></ul></div>
+  </div>
+  <div class="fbot"><span>© <span id="yr">2026</span> Vergel · <span data-en="Province of Málaga">Provincia de Málaga</span></span><span>Web por Marejada Estudio</span></div>
 </div></footer>
 
-<div class="mbar"><a class="btn" href="#presupuesto"><svg><use href="#i-wa"/></svg><span data-es="Presupuesto gratis" data-en="Free quote">Presupuesto gratis</span></a></div>
-<div class="proposal" data-es="Borrador · Marejada Estudio" data-en="Draft · Marejada Estudio">Borrador · Marejada Estudio</div>
+<div class="mbar" id="mbar"><a class="btn" href="#presupuesto"><svg class="wa"><use href="#wa"/></svg><span data-en="Free quote">Presupuesto gratis</span></a></div>
+<div class="draft" data-en="Draft · Marejada Estudio">Borrador · Marejada Estudio</div>
 
-<script>
-// Número de WhatsApp de David (pendiente): 34 + 9 cifras
-var WA = "";
-document.documentElement.classList.replace('nojs','js');
-var lang='es';
-function setLang(l){
-  lang=l;document.documentElement.lang=l;
-  document.querySelectorAll('[data-es]').forEach(function(e){e.textContent=e.dataset[l]});
-  document.querySelectorAll('[data-es-html]').forEach(function(e){e.innerHTML=e.getAttribute('data-'+l+'-html')});
-  document.querySelectorAll('[data-ph-es]').forEach(function(e){e.placeholder=e.getAttribute('data-ph-'+l)});
-  document.getElementById('lang').textContent=l==='es'?'EN':'ES';
-}
-document.getElementById('lang').onclick=function(){setLang(lang==='es'?'en':'es')};
-if((navigator.language||'').slice(0,2)!=='es')setLang('en');
-function wa(t){return 'https://api.whatsapp.com/send?'+(WA?'phone='+WA+'&':'')+'text='+encodeURIComponent(t)}
-document.getElementById('presupuesto').onsubmit=function(ev){
-  ev.preventDefault();var f=this,i=lang==='es'?0:1;
-  var s=[].map.call(f.querySelectorAll('[name=s]:checked'),function(c){return c.value.split('|')[i]}).join(', ');
-  var fr=f.freq.value.split('|')[i];
-  var t=i===0
-   ?'Hola! Quería pedir presupuesto.\nServicio: '+(s||'-')+'\nZona: '+(f.zona.value||'-')+'\nFrecuencia: '+fr+(f.msg.value?'\n'+f.msg.value:'')+(f.nombre.value?'\nSoy '+f.nombre.value:'')
-   :'Hi! I would like a quote.\nService: '+(s||'-')+'\nArea: '+(f.zona.value||'-')+'\nFrequency: '+fr+(f.msg.value?'\n'+f.msg.value:'')+(f.nombre.value?'\nI am '+f.nombre.value:'');
-  window.open(wa(t),'_blank');
-};
-document.getElementById('joinbtn').onclick=function(e){e.preventDefault();window.open(wa(lang==='es'?'Hola! Soy profesional de la zona y me gustaría unirme a Vergel.':'Hi! I am a local professional and would like to join Vergel.'),'_blank')};
-var sl=document.getElementById('slider');sl.querySelector('input').addEventListener('input',function(){sl.style.setProperty('--p',this.value+'%')});
-var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -10% 0px'});
-document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
-</script>
+<script src="js/municipios.js"></script>
+<script src="js/app.js"></script>
 </body>
 </html>
