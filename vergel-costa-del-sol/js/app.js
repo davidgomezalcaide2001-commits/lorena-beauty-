@@ -37,7 +37,7 @@
 
   /* ---------- cabecera, menú y barra móvil ---------- */
   var hdr = $('#hdr'), mbar = $('#mbar'), hero = $('.hero');
-  addEventListener('scroll', function () { hdr.classList.toggle('sc', scrollY > 8); }, { passive: true });
+  addEventListener('scroll', function () { hdr.classList.toggle('scrolled', scrollY > 8); }, { passive: true });
   new IntersectionObserver(function (es) { mbar.classList.toggle('show', !es[0].isIntersecting); }).observe($('#presupuesto'));
 
   var mm = $('#mm'), mbtn = $('#mm > button');
@@ -102,34 +102,39 @@
     input.addEventListener('blur', function () { setTimeout(close, 120); });
   }
 
-  // buscador de cobertura
-  var fres = $('#fres'), found = null;
+  // muro de municipios + buscador
+  var wall = $('#wall'), fres = $('#fres'), found = null;
+  wall.innerHTML = MUNIS.map(function (x) { return '<button type="button" title="' + x.c + '">' + x.m + '</button>'; }).join('<i>/</i>');
+  var wbtns = $$('button', wall);
+  wbtns.forEach(function (b, i) { b.style.transitionDelay = (i * 12) + 'ms'; });
+  function startQuote(m) {
+    $('#muni').value = m;
+    $('#presupuesto').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+  }
+  wbtns.forEach(function (b) { b.addEventListener('click', function () { startQuote(b.textContent); }); });
   function renderFinder() {
     if (!fres) return;
-    var q = $('#fmuni').value.trim();
-    $$('.com .ml span').forEach(function (s) { s.classList.toggle('hit', !!found && s.textContent === found.m); });
+    var q = norm($('#fmuni').value);
+    wall.classList.toggle('q', !!q);
+    wbtns.forEach(function (b) { b.style.transitionDelay = q ? '0ms' : b.style.transitionDelay; b.classList.toggle('hit', !!q && norm(b.textContent).indexOf(q) > -1); });
     if (found) {
-      fres.innerHTML = '<div class="yes"><svg class="ico"><use href="#tick"/></svg><span>' + t('Sí, trabajamos en <b>' + found.m + '</b> (' + found.c + '). ', 'Yes, we cover <b>' + found.m + '</b> (' + found.c + '). ') + '<a href="#presupuesto" id="fgo">' + t('Pedir presupuesto', 'Get a quote') + '</a></span></div>';
-      $('#fgo').addEventListener('click', function () { $('#muni').value = found.m; });
+      fres.innerHTML = '<div class="yes"><svg class="ico"><use href="#tick"/></svg><span>' + t('Sí, trabajamos en <b>' + found.m + '</b>. ', 'Yes, we work in <b>' + found.m + '</b>. ') + '<a href="#presupuesto" id="fgo">' + t('Pedir presupuesto', 'Get a quote') + '</a></span></div>';
+      $('#fgo').addEventListener('click', function (ev) { ev.preventDefault(); startQuote(found.m); });
     } else if (q.length > 2 && !search(q).length) {
-      fres.innerHTML = '<div class="no">' + t('No lo encontramos en la lista, pero escríbenos igualmente y te decimos.', "We can't find it in the list, but message us anyway and we'll let you know.") + '</div>';
+      fres.innerHTML = t('No aparece en la lista. Escríbenos igualmente y te decimos si llegamos.', "It's not on the list. Message us anyway and we'll tell you if we can get there.");
     } else fres.innerHTML = '';
   }
-  autocomplete($('#fmuni'), $('#facl'), function (x) {
-    found = x; renderFinder();
-    if (x) { var det = $$('.com').filter(function (c) { return c.dataset.c === x.c; })[0]; if (det) det.open = true; }
-  });
-  // lista de comarcas
-  $('#comarcas').innerHTML = Object.keys(Z).map(function (c, i) {
-    return '<details class="com" data-c="' + c + '"' + (i === 1 ? ' open' : '') + '><summary>' + c + '<span class="cnt">' + Z[c].length + '</span><svg class="ico chev"><use href="#chev"/></svg></summary><div class="ml">' + Z[c].map(function (m) { return '<span>' + m + '</span>'; }).join('') + '</div></details>';
-  }).join('');
+  autocomplete($('#fmuni'), $('#facl'), function (x) { found = x; renderFinder(); });
+  // unico momento animado: el muro se enciende al llegar a el
+  new IntersectionObserver(function (es, o) { if (es[0].isIntersecting) { wall.classList.add('lit'); o.disconnect(); } }, { threshold: .3 }).observe(wall);
+  if (reduce) wall.classList.add('lit');
 
   /* ---------- asistente de presupuesto ---------- */
   var form = $('#presupuesto'), steps = $('#steps'), step = 0, N = 4;
-  var titles = [['Servicio', 'Service'], ['Propiedad', 'Property'], ['Zona y fecha', 'Area & date'], ['Tus datos', 'Your details']];
+  var titles = [['servicio', 'service'], ['propiedad', 'property'], ['zona y fecha', 'area and date'], ['tus datos', 'your details']];
   autocomplete($('#muni'), $('#acl'));
   function updateWizardLabels() {
-    $('#wstep').textContent = t('Paso ', 'Step ') + (step + 1) + t(' de ', ' of ') + N + ' · ' + titles[step][lang === 'es' ? 0 : 1];
+    $('#wstep').textContent = t('Paso ', 'Step ') + (step + 1) + t(' de ', ' of ') + N + ': ' + titles[step][lang === 'es' ? 0 : 1];
     $('#wnextt').textContent = step === N - 1 ? t('Enviar por WhatsApp', 'Send via WhatsApp') : t('Continuar', 'Continue');
   }
   function go(n) {
@@ -137,6 +142,7 @@
     steps.style.transform = 'translateX(' + (-100 * n) + '%)';
     $$('.prog i').forEach(function (p, i) { p.classList.toggle('on', i <= n); });
     $('#wback').classList.toggle('on', n > 0);
+    var cur = $$('.st', steps)[n]; if (cur) $('#sview').style.height = cur.offsetHeight + 'px';
     $$('.st', steps).forEach(function (s, i) { s.inert = i !== n; });
     $('#werr').textContent = '';
     updateWizardLabels();
@@ -204,3 +210,5 @@
   $('#yr').textContent = new Date().getFullYear();
   if ((navigator.language || 'es').slice(0, 2) !== 'es') setLang('en');
 })();
+
+(function(){function fit(){var v=document.getElementById("sview"),s=document.getElementById("steps");if(!v||!s)return;var i=Math.round(-parseFloat((s.style.transform.match(/-?[\d.]+/)||[0])[0])/100)||0;var c=s.querySelectorAll(".st")[i];if(c)v.style.height=c.offsetHeight+"px";}addEventListener("resize",fit);document.fonts&&document.fonts.ready.then(fit);addEventListener("load",fit);document.addEventListener("click",function(e){if(e.target.closest(".lang"))setTimeout(fit,50);});})();
