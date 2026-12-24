@@ -168,7 +168,14 @@
           <label class="lbl" for="nombre" data-en="Your name">Tu nombre</label>
           <input class="inp" id="nombre" name="nombre" autocomplete="given-name">
           <label class="lbl" for="msg" data-en="Anything else? (optional)">¿Algo más? (opcional)</label>
-          <textarea class="inp" id="msg" name="msg" placeholder="Qué hay que hacer, acceso, mascotas… Luego puedes mandar fotos por WhatsApp." data-en-ph="What needs doing, access, pets… You can send photos on WhatsApp afterwards."></textarea>
+          <textarea class="inp" id="msg" name="msg" placeholder="Qué hay que hacer, acceso, mascotas…" data-en-ph="What needs doing, access, pets…"></textarea>
+          <span class="lbl" data-en="Photos of the job (optional)">Fotos del trabajo (opcional)</span>
+          <input type="file" id="fotos" accept="image/*" multiple class="sr" aria-describedby="fotos-ayuda">
+          <label class="drop" for="fotos" id="fdrop">
+            <svg class="ico"><use href="#cam"/></svg>
+            <span><b data-en="Add photos">Añadir fotos</b><small id="fotos-ayuda" data-en="Up to 6. The professional sees the job and can give you a more accurate price.">Hasta 6. Así el profesional ve el trabajo y te da un precio más ajustado.</small></span>
+          </label>
+          <ul class="thumbs" id="thumbs" aria-label="Fotos añadidas"></ul>
         </fieldset>
       </div>
       </div>
@@ -454,5 +461,10 @@
 
 <script src="js/municipios.js"></script>
 <script src="js/app.js"></script>
+<script src="js/fotos.js"></script>
+<!-- chat:inicio -->
+<script>window.MAREJADA_CHAT={"nombre": "Vergel", "direccion": "", "maps": "https://www.google.com/maps/search/?api=1&query=Vergel", "corto": "Vergel", "tipo": "hogar", "form": "#presupuesto", "formTxt": "Pedir presupuesto", "color": {"accent": "#1c839a", "ink": "#1f3b2d", "paper": "#fdfdfb"}, "servicios": [["Mantenimiento de jardín", ""], ["Poda y desbroce", ""], ["Piscinas", ""], ["Riego", ""], ["Limpieza", ""], ["Casas vacacionales", ""]], "extra": [[["presupuesto", "cita", "reserv", "contratar", "quiero", "necesito"], "¡Claro! Rellena el presupuesto en 1 minuto: eliges el servicio, tu municipio y, si quieres, añades fotos para que el profesional vea el trabajo. Te contestamos por WhatsApp.\n<a class=\"go\" href=\"#presupuesto\">Pedir presupuesto</a>"], [["zona", "municipio", "pueblo", "llegais", "trabajais en", "venis", "provincia", "marbella", "nerja", "ronda", "antequera", "estepona", "mijas", "velez"], "Trabajamos en los 101 municipios de la provincia de Málaga, de la costa a la sierra. En la web tienes el buscador de municipios.\n<a class=\"go\" href=\"#presupuesto\">Pedir presupuesto</a>"], [["ingles", "english", "idioma"], "Sí, atendemos en español y en inglés. / Yes, we speak English."], [["gratis", "cuesta el presupuesto", "compromiso"], "El presupuesto es gratis y sin compromiso. Te lo damos por WhatsApp.\n<a class=\"go\" href=\"#presupuesto\">Pedir presupuesto</a>"], [["precio", "cuanto", "cuesta", "tarifa", "cobrais", "euros"], "El precio depende de cada casa (tamaño, estado y qué hay que hacer), así que no damos precios a ciegas. Rellena el presupuesto en 1 minuto, añade unas fotos si quieres, y te damos un precio cerrado por WhatsApp, gratis y sin compromiso.\n<a class=\"go\" href=\"#presupuesto\">Pedir presupuesto</a>"], [["foto", "imagen"], "Sí, y es lo mejor: en el último paso del presupuesto puedes añadir hasta 6 fotos. Así el profesional ve el trabajo y te da un precio más ajustado.\n<a class=\"go\" href=\"#presupuesto\">Pedir presupuesto</a>"], [["vacacional", "no vivo", "fuera", "extranjero", "segunda residencia", "ausente"], "Sí. Cuidamos el jardín y la piscina mientras no estás y te mandamos fotos por WhatsApp.\n<a class=\"go\" href=\"#presupuesto\">Pedir presupuesto</a>"], [["plan", "mantenimiento", "semanal", "cada semana", "quincenal", "mensual", "periodic"], "Puedes pedir un trabajo suelto o un plan: cada semana, cada 15 días o cada mes. El precio lo calculamos según tu casa.\n<a class=\"go\" href=\"#presupuesto\">Pedir presupuesto</a>"], [["estar en casa", "tengo que estar", "llave", "acceso"], "No hace falta que estés para trabajos de exterior: basta con que podamos acceder al jardín. Lo acordamos antes."], [["profesional", "trabajar con vosotros", "unirme", "jardinero soy", "empleo", "trabajo para mi"], "Si eres profesional de la zona y quieres más clientes, en la web tienes la sección «¿Eres jardinero, piscinero o de limpieza en Málaga?» para escribirnos."]], "chips": [["📋 Pedir presupuesto", "Quiero presupuesto"], ["💶 Precios", "¿Cuánto cuesta?"], ["📍 ¿Llegáis a mi pueblo?", "¿Trabajáis en mi municipio?"], ["📷 Mandar fotos", "¿Puedo mandar fotos?"], ["🌴 Casa vacacional", "No vivo aquí todo el año"]]};</script>
+<script src="chat.js" defer></script>
+<!-- chat:fin -->
 </body>
 </html>

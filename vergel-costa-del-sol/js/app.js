@@ -166,7 +166,7 @@
     var msg = L[0] + '\n' + L[1] + ': ' + s + '\n' + L[2] + ': ' + part(val('tipo')) + '\n' + L[3] + ': ' + part(val('tam')) +
       '\n' + L[4] + ': ' + $('#muni').value.trim() + '\n' + L[5] + ': ' + part(val('freq')) + '\n' + L[6] + ': ' + part($('#cuando').value) +
       ($('#msg').value.trim() ? '\n' + $('#msg').value.trim() : '') + '\n' + L[7] + ' ' + $('#nombre').value.trim();
-    open(msg);
+    if (window.VergelEnviar) window.VergelEnviar(msg, wa(msg), lang); else open(msg);
   });
   $('#wback').addEventListener('click', function () { if (step > 0) go(step - 1); });
   // botones que preseleccionan servicio o plan

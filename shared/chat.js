@@ -6,7 +6,9 @@
    Configuración (antes de cargar este archivo):
    window.MAREJADA_CHAT = {
      nombre: 'Nombre del negocio', corto: 'Nora',      // corto = cómo se le nombra en las respuestas
-     tipo: 'peluqueria' | 'unas' | 'estetica' | 'barberia' | 'canina' | 'cafeteria' | 'restaurante' | 'taller' | 'fisio',
+     tipo: 'peluqueria' | 'unas' | 'estetica' | 'barberia' | 'canina' | 'cafeteria' | 'restaurante' | 'taller' | 'fisio' | 'hogar',
+     form: '#presupuesto', formTxt: 'Pedir presupuesto',
+     chips: [['💶 Precios', 'Precios']],                // opcional: botones rápidos propios   // opcional: si no hay WhatsApp ni teléfono, se manda al formulario
      wa: '34600000000', tel: '600 00 00 00', booksy: 'https://…', ig: 'https://…',
      direccion: 'Calle…, Pueblo', maps: 'https://…',
      horario: { 1:[[570,840],[1020,1230]], …, 0:[] }   // minutos desde las 00:00; o texto: 'L–V 9–14'
@@ -40,7 +42,8 @@
     veterinaria: { cita: 'pedir cita', verbo: 'pedir cita', que: '¿Cómo se llama tu mascota, qué le pasa y qué día te viene bien?' },
     gimnasio: { cita: 'apuntarte o probar una clase', verbo: 'apuntarte', que: '¿Qué te gustaría hacer y qué días te vienen bien?' },
     canina: { cita: 'pedir cita', verbo: 'pedir cita', que: '¿Cómo se llama tu perro, qué raza es y qué día te viene bien?' },
-    fisio: { cita: 'pedir cita', verbo: 'pedir cita', que: '¿Qué te pasa y qué día te viene bien?' }
+    fisio: { cita: 'pedir cita', verbo: 'pedir cita', que: '¿Qué te pasa y qué día te viene bien?' },
+    hogar: { cita: 'pedir presupuesto', verbo: 'pedir presupuesto', que: '¿Qué trabajo necesitas, en qué municipio y para cuándo?' }
   })[C.tipo] || { cita: 'pedir cita', verbo: 'pedir cita', que: '¿Qué te quieres hacer y qué día te viene bien?' };
 
   var css = '#mjc-b{position:fixed;right:16px;bottom:88px;z-index:90;display:flex;align-items:center;gap:8px;border:0;cursor:pointer;background:' + INK + ';color:' + PAP + ';font:600 14px/1 system-ui,-apple-system,sans-serif;padding:12px 16px 12px 12px;border-radius:99px;box-shadow:0 10px 30px -8px #0006;transition:transform .3s}' +
@@ -93,6 +96,7 @@
     if (C.tel) return go('tel:+34' + C.tel.replace(/\D/g, '').replace(/^34/, ''), 'Llamar al ' + C.tel);
     if (C.booksy) return go(C.booksy, 'Abrir Booksy');
     if (C.ig) return go(C.ig, 'Escribir por Instagram');
+    if (C.form) return '<a class="go" href="' + esc(C.form) + '">' + (C.formTxt || 'Escribirnos') + '</a>';
     return '';
   }
 
@@ -274,7 +278,7 @@
     } else local(q);
   }
 
-  [['🕐 Horario', 'Horario'], ['💶 Precios', 'Precios'], ['📍 Dónde estáis', 'Dónde estáis'], ['📅 ' + cap(T.cita), cap(T.cita)]].forEach(function (c) {
+  (C.chips || [['🕐 Horario', 'Horario'], ['💶 Precios', 'Precios'], ['📍 Dónde estáis', 'Dónde estáis'], ['📅 ' + cap(T.cita), cap(T.cita)]]).forEach(function (c) {
     var b = document.createElement('button'); b.type = 'button'; b.textContent = c[0]; b.onclick = function () { enviar(c[1]); }; chips.appendChild(b);
   });
   log.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href^="#"]'); if (a) close(); });
