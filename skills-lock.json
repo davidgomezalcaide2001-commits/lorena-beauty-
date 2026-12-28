@@ -1,5 +1,245 @@
 {
   "skills": {
+    "accessibility": {
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "computedHash": "c668809f5df57feb87cc06f1bc37fb340d1d92e26bacb6edbeab9258d22e76a5",
+      "installMode": "copy",
+      "skillPath": "skills/accessibility/SKILL.md",
+      "source": "addyosmani/web-quality-skills",
+      "sourceType": "github"
+    },
+    "ad-creative": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "d5938e4e53e60fc935906faf8288ba17c455632efd1b4b8b95eb99fcee2a268b",
+      "installMode": "copy",
+      "skillPath": "skills/ad-creative/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "ads": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "65bf5640f50f409358bc6f1a16faa33d00e822138b4dffd8d044833f53a35209",
+      "installMode": "copy",
+      "skillPath": "skills/ads/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "ai-seo": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "aef248b22656dbf33c8c08fc8eb07f735abf297b9b58fe5b190363f4d48fe024",
+      "installMode": "copy",
+      "skillPath": "skills/ai-seo/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "analytics": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "03520f3205d1bc19696a59ffe7f48e50e388cdfbde2edc93d2523e9b900e1f87",
+      "installMode": "copy",
+      "skillPath": "skills/analytics/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "brand-profile": {
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "computedHash": "8cabc043e417efb03e80445536cbc3a6c21f12a3c3c6ae662bcaa187c74b7283",
+      "installMode": "copy",
+      "skillPath": "skills/brand-profile/SKILL.md",
+      "source": "social-media-skills/skills",
+      "sourceType": "github"
+    },
+    "canvas-design": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "1866477474e694f562261008bb6a817e53f027b6347b062fbd1e2ee2eb83f20d",
+      "installMode": "copy",
+      "skillPath": "skills/canvas-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "cold-call-opener": {
+      "commit": "b2ed3628695e523919af440eab77648e16c5eea8",
+      "computedHash": "c3afe11f44917507acf5596503b8c5334aa614f088e6220fc657ff3ec0aafe48",
+      "installMode": "copy",
+      "skillPath": "skills/cold-call-opener/SKILL.md",
+      "source": "mbfinotti/sales-skills",
+      "sourceType": "github"
+    },
+    "cold-email": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "57614a985e4057673f1085a43e73f18e19c7e118179d36fa2687e5763b9df971",
+      "installMode": "copy",
+      "skillPath": "skills/cold-email/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "competitor-profiling": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "76efcbc21f1aedb9003897638bba2adf265c05415e57444078c57a7a1021f3c2",
+      "installMode": "copy",
+      "skillPath": "skills/competitor-profiling/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "content-strategy": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "36d68269151f5cf18c122516124e9427a1034132a2eb4ba977cb96a6c5ab927c",
+      "installMode": "copy",
+      "skillPath": "skills/content-strategy/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "conversion-tracking": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "ba57892331e44c4f836461a0e5c25166c264320cc13ea6eef8e941aaa232a5da",
+      "installMode": "copy",
+      "skillPath": "skills/conversion-tracking/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "copy-editing": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "f419f842fb99de48fbc60d5b0105608c44e1f5a0cd7bff6e13785055bc1a4c30",
+      "installMode": "copy",
+      "skillPath": "skills/copy-editing/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "copywriting": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "2446a866518cae9503a96bb691c7233521bb99d0fc54b33a18d8bd8c4555609b",
+      "installMode": "copy",
+      "skillPath": "skills/copywriting/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "core-web-vitals": {
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "computedHash": "de50c203aa9dafa8dee9dd8c06782e3fc610704b83c1c408e4c5ee2337c4cd2a",
+      "installMode": "copy",
+      "skillPath": "skills/core-web-vitals/SKILL.md",
+      "source": "addyosmani/web-quality-skills",
+      "sourceType": "github"
+    },
+    "cro": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "1a0bee77286904e873563a1e2a15a2a98a4f7a73c317aa2dae779bbe257fbe86",
+      "installMode": "copy",
+      "skillPath": "skills/cro/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "customer-research": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "8acf4898d060811ac99940b75f47293fe37b1f8da4ecdf81aa2511618587d5bb",
+      "installMode": "copy",
+      "skillPath": "skills/customer-research/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "find-skills": {
+      "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802",
+      "computedHash": "049631f8f56e3cab50f24a50e0f05aaa2ba8f0181e68e15b4566dad0e5c03883",
+      "installMode": "copy",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
+    "google-business-profile": {
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "computedHash": "ca0bd567c9e0ef214563a88b27f058c958b5862dc6f8e4190f3cc465521843ec",
+      "installMode": "copy",
+      "skillPath": "skills/google-business-profile/SKILL.md",
+      "source": "boringmarketer/boring-marketing-skills",
+      "sourceType": "github"
+    },
+    "hook-writer": {
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "computedHash": "8bed89a2afd944a962b28c6bd2c3480c69c56936d90d5f2ed5e7c5427a1da058",
+      "installMode": "copy",
+      "skillPath": "skills/hook-writer/SKILL.md",
+      "source": "social-media-skills/skills",
+      "sourceType": "github"
+    },
+    "instagram-growth": {
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "computedHash": "5a38bd26d67f0846544fb56d83ce3569ba1f25dbf15e9bee15c83ca3efcb4b4f",
+      "installMode": "copy",
+      "skillPath": "skills/instagram-growth/SKILL.md",
+      "source": "social-media-skills/skills",
+      "sourceType": "github"
+    },
+    "marketing-psychology": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "9542dca644cf683b8d171b962054679a51b2e740bfad0692c2edcfd85d129c9c",
+      "installMode": "copy",
+      "skillPath": "skills/marketing-psychology/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "negotiation-concession-planner": {
+      "commit": "b2ed3628695e523919af440eab77648e16c5eea8",
+      "computedHash": "8a57b93f4c56c0f113ca0a8164f0b6d4c2142e3425881265f28f30b932e6f956",
+      "installMode": "copy",
+      "skillPath": "skills/negotiation-concession-planner/SKILL.md",
+      "source": "mbfinotti/sales-skills",
+      "sourceType": "github"
+    },
+    "offers": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "3641ad9980f4cfb0e5b8810b0cfecd7f724b9e0076152930c06de8884d1ad791",
+      "installMode": "copy",
+      "skillPath": "skills/offers/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "performance": {
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "computedHash": "06902ebc4a8b91bfb8d1a99a03f186f0535b03d1a776ef751206104ef9b86c4c",
+      "installMode": "copy",
+      "skillPath": "skills/performance/SKILL.md",
+      "source": "addyosmani/web-quality-skills",
+      "sourceType": "github"
+    },
+    "pricing": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "067870b996acc8f6d52b34c35e70e76c2ceb83dcdaad3ee1e1ef22910d2cd130",
+      "installMode": "copy",
+      "skillPath": "skills/pricing/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "product-marketing": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "c1106720e3d801e9b731110ef22e7b1b055f65a4de32136762683307a74707bc",
+      "installMode": "copy",
+      "skillPath": "skills/product-marketing/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "prospecting": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "7b6279f7827ee3918499cc7c9725e5ee3ee7b9fb3af6b060197fce954b083ccf",
+      "installMode": "copy",
+      "skillPath": "skills/prospecting/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "reels-script": {
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "computedHash": "86b79cd2c5bfc5787b685750ab5724fc523c4393680b2594ac9d4fdbf96358b7",
+      "installMode": "copy",
+      "skillPath": "skills/reels-script/SKILL.md",
+      "source": "social-media-skills/skills",
+      "sourceType": "github"
+    },
+    "referrals": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "42c702462e82f9c40063276db4c102c53b9562c4e49745f22c1520e43e89edf0",
+      "installMode": "copy",
+      "skillPath": "skills/referrals/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
     "remotion-best-practices": {
       "commit": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3",
       "computedHash": "d30d4c5fbb8d7cdafb3088bddad1f84c430e61cb1e5bc9333c1e4d544ee7bc14",
@@ -110,6 +350,70 @@
       "installMode": "copy",
       "skillPath": "skills/remotion-upgrade/SKILL.md",
       "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "sales-discovery-questions": {
+      "commit": "b2ed3628695e523919af440eab77648e16c5eea8",
+      "computedHash": "6247c1b6c8e1c48880ba036ac17bb59c9dec07b5b8227828de5734d3b80fe86c",
+      "installMode": "copy",
+      "skillPath": "skills/sales-discovery-questions/SKILL.md",
+      "source": "mbfinotti/sales-skills",
+      "sourceType": "github"
+    },
+    "sales-enablement": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "cf09cfa3179d67287af53514cd24abee9c7e685cb122f2cd6de5750471eb932e",
+      "installMode": "copy",
+      "skillPath": "skills/sales-enablement/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "sales-objection-handling": {
+      "commit": "b2ed3628695e523919af440eab77648e16c5eea8",
+      "computedHash": "2332509b634aa48512db203a71ef17279131b017da666d1480a0d308d972cab2",
+      "installMode": "copy",
+      "skillPath": "skills/sales-objection-handling/SKILL.md",
+      "source": "mbfinotti/sales-skills",
+      "sourceType": "github"
+    },
+    "sms": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "79d0a5a76437afcd2fcc8c049dbcef7392de767a7b14899037039c495939e706",
+      "installMode": "copy",
+      "skillPath": "skills/sms/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "social": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "04a090089fa5f39d2ddbe1ae1db0548a66101c8a541f8b3874769643bfcef7ad",
+      "installMode": "copy",
+      "skillPath": "skills/social/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "stripe-best-practices": {
+      "commit": "335fe82ee80360ef58431ed621446dcc5ecad105",
+      "computedHash": "a02754b00e589c829e0144d3daa539a7e8685a47553ffa3906bd73e5b0eb7dc8",
+      "installMode": "copy",
+      "skillPath": "skills/stripe-best-practices/SKILL.md",
+      "source": "stripe/ai",
+      "sourceType": "github"
+    },
+    "tiktok-growth": {
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "computedHash": "0862946f231ab39941680686e460e84e2d856914a1234f332fa05fb12ee0ec77",
+      "installMode": "copy",
+      "skillPath": "skills/tiktok-growth/SKILL.md",
+      "source": "social-media-skills/skills",
+      "sourceType": "github"
+    },
+    "tiktok-script": {
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "computedHash": "1777369c358bc61463eac150cbba96406c4c241495b949a9eb556c403be6fe06",
+      "installMode": "copy",
+      "skillPath": "skills/tiktok-script/SKILL.md",
+      "source": "social-media-skills/skills",
       "sourceType": "github"
     }
   },
