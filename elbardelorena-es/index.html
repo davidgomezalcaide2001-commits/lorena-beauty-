@@ -321,20 +321,20 @@ footer{padding:0 0 32px;font-size:15px;color:var(--gris)}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* fin de semana */
-.finde{padding:clamp(56px,8vw,120px) 0;background:var(--monte);border-top:1px solid var(--linea);color:var(--tinta)}
-.finde-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
-.finde .h2{color:#fff}
-.finde p.sub{color:rgba(238,242,236,.78);margin:18px 0 28px;max-width:30em}
-.board{position:relative;background:#1b211c;border:10px solid #4a3523;border-radius:6px;padding:clamp(22px,3vw,40px);box-shadow:0 30px 60px -30px rgba(0,0,0,.6),inset 0 0 60px rgba(0,0,0,.35)}
-.board h3{font-variation-settings:"wdth" 70;font-weight:800;font-size:clamp(30px,3vw,40px);color:#f3f1e8;margin-bottom:6px}
-.board .bt{font-size:14px;color:rgba(243,241,232,.65);margin-bottom:18px}
-.board li{display:flex;align-items:baseline;gap:12px;padding:10px 0;font-size:clamp(19px,1.7vw,23px);font-weight:600;color:#f3f1e8}
-.board li i{flex:1;border-bottom:2px dotted rgba(243,241,232,.3);transform:translateY(-5px)}
-.board li b{font-weight:650;color:#f2c48d;font-variant-numeric:tabular-nums}
-.board .bf{margin-top:14px;font-size:14px;color:rgba(243,241,232,.65)}
-.finde .btn--l{color:#fff}.finde .btn--l:hover{background:#fff;color:var(--monte);border-color:#fff}
-
-@media(max-width:860px){.finde-g{grid-template-columns:1fr}}
+.finde{background:var(--monte);border-top:1px solid var(--linea);color:var(--tinta)}
+.finde-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(100vh,920px)}
+.fd-ph{margin:0;position:relative;overflow:hidden}
+.fd-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fd-t{padding:clamp(56px,7vw,110px) max(20px,calc((100vw - 1240px)/2)) clamp(56px,7vw,110px) clamp(28px,5vw,88px);align-self:center}
+.fd-k{color:var(--anil);font-weight:600;font-size:15px;margin-bottom:14px}
+.finde .sub{color:var(--gris);margin:18px 0 30px;max-width:28em}
+.fd-l{border-top:1px solid var(--linea);margin-bottom:34px;max-width:560px}
+.fd-l li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:15px 0;border-bottom:1px solid var(--linea)}
+.fd-l span{font-variation-settings:"wdth" 75;font-weight:700;font-size:clamp(20px,1.8vw,24px);line-height:1.2}
+.fd-l small{display:block;font-variation-settings:"wdth" 100;font-weight:400;font-size:14px;color:var(--gris);margin-top:2px}
+.fd-l b{font-weight:600;color:var(--anil);font-variant-numeric:tabular-nums;white-space:nowrap}
+.finde .btn--l{color:var(--tinta)}.finde .btn--l:hover{background:var(--tinta);color:var(--osc);border-color:var(--tinta)}
+@media(max-width:860px){.finde-g{grid-template-columns:1fr;min-height:0}.fd-ph{aspect-ratio:4/3}.fd-t{padding:40px 20px 56px}}
 
 /* galería */
 .gal{padding:clamp(56px,8vw,120px) 0}
@@ -472,19 +472,14 @@ footer{padding:0 0 32px;font-size:15px;color:var(--gris)}
 </section>
 
 <section class="finde" id="finde">
-  <div class="w finde-g">
-    <div>
-      <h2 class="h2">Los findes, de cuchara</h2>
-      <p class="sub">Los sábados y domingos a mediodía sale la carta del fin de semana: migas, callos, gazpachuelo y cosas de la tierra, de las de siempre. Se llena pronto, mejor reservar.</p>
-      <div class="acts"><a class="btn btn--a" href="#reservar" data-finde>Reservar para el finde</a><a class="btn btn--l" href="#p-mediodia" data-tab="mediodia">Ver la carta del finde</a></div>
-    </div>
-    <div class="board">
-      <h3 data-bday>Este finde</h3>
-      <p class="bt">Sábados y domingos, a mediodía</p>
-      <ul>
-        <li>Migas<i></i><b>8,50 €</b></li><li>Callos<i></i><b>8,50 €</b></li><li>Gazpachuelo<i></i><b>8,00 €</b></li><li>Coles<i></i><b>8,50 €</b></li><li>Caracoles<i></i><b>8,00 €</b></li><li>Albóndigas en salsa de almendras<i></i><b>9,50 €</b></li><li>Boquerones fritos<i></i><b>9,00 €</b></li>
-      </ul>
-      <p class="bf">Y también jibia en salsa rosada, cachopo y milanesa a la napolitana.</p>
+  <div class="finde-g">
+    <figure class="fd-ph"><img src="img/sig-callos.webp" alt="Plato de callos con garbanzos" width="1100" height="1375" loading="lazy"></figure>
+    <div class="fd-t">
+      <p class="fd-k" data-bday>Sábados y domingos, a mediodía</p>
+      <h2 class="h2">Carta del fin de semana</h2>
+      <p class="sub">Cuchara y cosas de la tierra, de las de siempre. Se llena pronto: mejor reservar.</p>
+      <ul class="fd-l"><li><span>Migas</span><b>8,50 €</b></li><li><span>Callos<small>Caseros, a fuego lento</small></span><b>8,50 €</b></li><li><span>Gazpachuelo</span><b>8,00 €</b></li><li><span>Coles</span><b>8,50 €</b></li><li><span>Caracoles</span><b>8,00 €</b></li><li><span>Albóndigas<small>En salsa de almendras</small></span><b>9,50 €</b></li><li><span>Boquerones fritos</span><b>9,00 €</b></li><li><span>Jibia en salsa rosada</span><b>10,50 €</b></li></ul>
+      <div class="acts"><a class="btn btn--a" href="#reservar" data-finde>Reservar para el finde</a><a class="btn btn--l" href="#p-mediodia" data-tab="mediodia">Ver la carta completa</a></div>
     </div>
   </div>
 </section>
@@ -729,7 +724,7 @@ footer{padding:0 0 32px;font-size:15px;color:var(--gris)}
   $$('a', dr).forEach(a => a.addEventListener('click', () => setM(false)));
   addEventListener('keydown', e => { if (e.key === 'Escape' && dr.classList.contains('open')) setM(false); });
   // pizarra: hoy si es finde
-  if (finde) $('[data-bday]').textContent = 'Hoy, ' + D[d];
+  if (finde) $('[data-bday]').textContent = 'Hoy ' + D[d] + ', a mediodía';
   $$('[data-tab]').forEach(a => a.addEventListener('click', () => { const b = tabs.find(x => x.dataset.m === a.dataset.tab); if (b) show(b); }));
   // reservar para el finde: preselecciona almorzar y el próximo sábado
   $$('[data-finde]').forEach(a => a.addEventListener('click', () => {
