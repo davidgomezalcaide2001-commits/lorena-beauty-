@@ -40,6 +40,14 @@
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
+    "b2b-local-outreach": {
+      "commit": "71748a2bdee4f97306a58fa1bfc793e9ebdc7869",
+      "computedHash": "bae98a4bb379b3643ee46ed7118f09c229458b1044e075c6cf4c7e89fe5f9a50",
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "txampa/claude-skill-b2b-local-outreach",
+      "sourceType": "github"
+    },
     "brand-profile": {
       "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
       "computedHash": "8cabc043e417efb03e80445536cbc3a6c21f12a3c3c6ae662bcaa187c74b7283",
@@ -54,6 +62,22 @@
       "installMode": "copy",
       "skillPath": "skills/canvas-design/SKILL.md",
       "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "caption-animation": {
+      "commit": "51e1a78c4b9dd268fd2415e83a6db6d1892807e5",
+      "computedHash": "49f3bf6e2e1f90fb9a7e9a9a9c9681717ff60fdcaab36ea548e36a34d6b4361e",
+      "installMode": "copy",
+      "skillPath": "skills/caption-animation/SKILL.md",
+      "source": "iart-ai/tiktok-video-skills",
+      "sourceType": "github"
+    },
+    "client-deliverables": {
+      "commit": "fe9818c9f5f21e99c7bcf281ad29f60a6b502a08",
+      "computedHash": "1decac5398754b4dc97505b386cadb6803de90eb9b452c7cffadd9b0ecdf9f2b",
+      "installMode": "copy",
+      "skillPath": "skills/client-deliverables/SKILL.md",
+      "source": "garrettjsmith/localseoskills",
       "sourceType": "github"
     },
     "cold-call-opener": {
@@ -136,12 +160,36 @@
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
+    "customer-service-and-maintenance-proposals": {
+      "commit": "33db49feaf0697d6d85ff2c4b0cd87095dd99fef",
+      "computedHash": "398d48c035129fd90fbd3838843b29855e92137ccbcb867503ab2e5cd2841b4a",
+      "installMode": "copy",
+      "skillPath": "skills/strategy-positioning/customer-service-and-maintenance-proposals/SKILL.md",
+      "source": "peterbamuhigire/proposal-skills",
+      "sourceType": "github"
+    },
+    "favicon-gen": {
+      "commit": "1260fa7439b36b18dbf16648ccc7fb44783f6c23",
+      "computedHash": "d2c096a328785cb4b1902ca1e951135286b94b585d283185f3760c03d1c417c8",
+      "installMode": "copy",
+      "skillPath": "plugins/design-assets/skills/favicon-gen/SKILL.md",
+      "source": "jezweb/claude-skills",
+      "sourceType": "github"
+    },
     "find-skills": {
       "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802",
       "computedHash": "049631f8f56e3cab50f24a50e0f05aaa2ba8f0181e68e15b4566dad0e5c03883",
       "installMode": "copy",
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
+    "google-ads-spain": {
+      "commit": "38b0328ead187888ec7b91c6d4521184943c7159",
+      "computedHash": "9886ece0c678526b7d92ffe147b4c55b234a1ab4d865d16ef20b18e5accb1c6e",
+      "installMode": "copy",
+      "skillPath": "skills/google-ads-spain/SKILL.md",
+      "source": "Baker-Agency/paid-ads-skills-spain",
       "sourceType": "github"
     },
     "google-business-profile": {
@@ -160,6 +208,22 @@
       "source": "social-media-skills/skills",
       "sourceType": "github"
     },
+    "humanizar-texto-es": {
+      "commit": "5ff4a904816696ad6f088c8ec4e5e481240de4f3",
+      "computedHash": "1049e438fc3b5b82c02f0292c5bc69878dd2392905f59cc7be70ffaf5ac46df4",
+      "installMode": "copy",
+      "skillPath": "humanizar-texto-es/SKILL.md",
+      "source": "fernandotellado/ai-skills",
+      "sourceType": "github"
+    },
+    "image-processing": {
+      "commit": "1260fa7439b36b18dbf16648ccc7fb44783f6c23",
+      "computedHash": "7065677fbd9ccaead5944f930403535340c5642b0e4533f7bd22b91d953eb61e",
+      "installMode": "copy",
+      "skillPath": "plugins/design-assets/skills/image-processing/SKILL.md",
+      "source": "jezweb/claude-skills",
+      "sourceType": "github"
+    },
     "instagram-growth": {
       "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
       "computedHash": "5a38bd26d67f0846544fb56d83ce3569ba1f25dbf15e9bee15c83ca3efcb4b4f",
@@ -176,12 +240,28 @@
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
+    "meta-ads-spain": {
+      "commit": "38b0328ead187888ec7b91c6d4521184943c7159",
+      "computedHash": "66531d5712139748d7df718b05b0c5829fb81c12edae482b9444c08329afc9d0",
+      "installMode": "copy",
+      "skillPath": "skills/meta-ads-spain/SKILL.md",
+      "source": "Baker-Agency/paid-ads-skills-spain",
+      "sourceType": "github"
+    },
     "negotiation-concession-planner": {
       "commit": "b2ed3628695e523919af440eab77648e16c5eea8",
       "computedHash": "8a57b93f4c56c0f113ca0a8164f0b6d4c2142e3425881265f28f30b932e6f956",
       "installMode": "copy",
       "skillPath": "skills/negotiation-concession-planner/SKILL.md",
       "source": "mbfinotti/sales-skills",
+      "sourceType": "github"
+    },
+    "no-show-reducer": {
+      "commit": "4580a535eb37d5d4842b82a06aca36927f0efa14",
+      "computedHash": "d54add25589097d86fdf3b38e6362e19e06a741ca88db38e069faca011841f12",
+      "installMode": "copy",
+      "skillPath": "skills/no-show-reducer/SKILL.md",
+      "source": "heep-ai/restaurant-ai-skills",
       "sourceType": "github"
     },
     "offers": {
@@ -352,6 +432,38 @@
       "source": "remotion-dev/skills",
       "sourceType": "github"
     },
+    "restaurant-local-visibility": {
+      "commit": "4580a535eb37d5d4842b82a06aca36927f0efa14",
+      "computedHash": "586d5dfb8dfdd085031632907180685cc842bc6dc66cc1def38a8ddad3b51ec0",
+      "installMode": "copy",
+      "skillPath": "skills/restaurant-local-visibility/SKILL.md",
+      "source": "heep-ai/restaurant-ai-skills",
+      "sourceType": "github"
+    },
+    "restaurant-marketing": {
+      "commit": "4580a535eb37d5d4842b82a06aca36927f0efa14",
+      "computedHash": "b675f5ae94eff915eea7538a78d3853eb7129b671fd178fe63b0cff526012cb2",
+      "installMode": "copy",
+      "skillPath": "skills/restaurant-marketing/SKILL.md",
+      "source": "heep-ai/restaurant-ai-skills",
+      "sourceType": "github"
+    },
+    "restaurant-menu-copywriting": {
+      "commit": "4580a535eb37d5d4842b82a06aca36927f0efa14",
+      "computedHash": "76e12ca1588882a22f89cae37da8a834236b575090199d88e7d0eea65ef48167",
+      "installMode": "copy",
+      "skillPath": "skills/restaurant-menu-copywriting/SKILL.md",
+      "source": "heep-ai/restaurant-ai-skills",
+      "sourceType": "github"
+    },
+    "restaurant-menu-profitability": {
+      "commit": "4580a535eb37d5d4842b82a06aca36927f0efa14",
+      "computedHash": "642783fd19e99548f99f8db9197c2c00f741aa16a4c8de7dffbdeeb65c36dca3",
+      "installMode": "copy",
+      "skillPath": "skills/restaurant-menu-profitability/SKILL.md",
+      "source": "heep-ai/restaurant-ai-skills",
+      "sourceType": "github"
+    },
     "sales-discovery-questions": {
       "commit": "b2ed3628695e523919af440eab77648e16c5eea8",
       "computedHash": "6247c1b6c8e1c48880ba036ac17bb59c9dec07b5b8227828de5734d3b80fe86c",
@@ -374,6 +486,14 @@
       "installMode": "copy",
       "skillPath": "skills/sales-objection-handling/SKILL.md",
       "source": "mbfinotti/sales-skills",
+      "sourceType": "github"
+    },
+    "short-form-video": {
+      "commit": "51e1a78c4b9dd268fd2415e83a6db6d1892807e5",
+      "computedHash": "1aa2448b3679932f56bccddfa53ef1249047f0591df133b18db796d731fef575",
+      "installMode": "copy",
+      "skillPath": "skills/short-form-video/SKILL.md",
+      "source": "iart-ai/tiktok-video-skills",
       "sourceType": "github"
     },
     "sms": {
@@ -414,6 +534,30 @@
       "installMode": "copy",
       "skillPath": "skills/tiktok-script/SKILL.md",
       "source": "social-media-skills/skills",
+      "sourceType": "github"
+    },
+    "web-legal-audit": {
+      "commit": "8271761f7aa25f65b39be37932533f892cb267fd",
+      "computedHash": "0ce780daeb39923a3948e0517c91c4112798689da1894562177e30a6fcee20f1",
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "angelapaia/web-legal-audit",
+      "sourceType": "github"
+    },
+    "web-politicas-legales": {
+      "commit": "f2019aeabda05c03907b4cb3e53d15b85c682412",
+      "computedHash": "8bec72e439821862f351d02897b9ebb1fa6bf2f9ce5ed57ff6e18658bf029806",
+      "installMode": "copy",
+      "skillPath": "web-politicas-legales/SKILL.md",
+      "source": "david-ai-pro/web-politicas-legales",
+      "sourceType": "github"
+    },
+    "website-design-proposal-strategy": {
+      "commit": "33db49feaf0697d6d85ff2c4b0cd87095dd99fef",
+      "computedHash": "ee4df3290037d18ad84da9869d0333200977c6eda7e48442817808a4321e3d2e",
+      "installMode": "copy",
+      "skillPath": "skills/strategy-positioning/website-design-proposal-strategy/SKILL.md",
+      "source": "peterbamuhigire/proposal-skills",
       "sourceType": "github"
     }
   },
