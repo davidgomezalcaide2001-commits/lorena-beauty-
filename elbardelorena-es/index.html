@@ -12,23 +12,24 @@
 <meta property="og:title" content="El bar de Lorena, Totalán">
 <meta property="og:description" content="Desayunos, comida casera y terraza mirando a la Axarquía, en la plaza de Totalán.">
 <meta property="og:image" content="https://elbardelorena.es/img/f-terraza.webp">
-<meta name="theme-color" content="#fbfbf8">
+<meta name="theme-color" content="#0d0e0d">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "El bar de Lorena", "servesCuisine": ["Comida casera", "Tapas", "Desayunos"], "telephone": "+34657516930", "priceRange": "15-30 €", "address": {"@type": "PostalAddress", "streetAddress": "Plaza Antonio Molina, 5", "addressLocality": "Totalán", "addressRegion": "Málaga", "postalCode": "29197", "addressCountry": "ES"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.7666028, "longitude": -4.2975077}, "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.3", "reviewCount": "138"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"], "opens": "08:00", "closes": "22:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "01:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "01:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "18:00"}], "hasMenu": "https://elbardelorena.es/#carta", "url": "https://elbardelorena.es"}</script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232b4a78'/%3E%3Ctext x='32' y='47' text-anchor='middle' font-family='Arial Narrow,Arial,sans-serif' font-weight='800' font-size='40' fill='%23fbfbf8'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230d0e0d'/%3E%3Ctext x='32' y='47' text-anchor='middle' font-family='Arial Narrow,Arial,sans-serif' font-weight='800' font-size='40' fill='%23c8a46b'%3EL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/f-terraza.webp">
 <style>
 :root{
-  --cal:#fbfbf8;      /* blanco de cal */
-  --cal2:#eef1ee;     /* sombra de la cal */
-  --anil:#2b4a78;     /* azul del azulejo de la plaza */
-  --anil2:#1f3a61;
-  --monte:#26362b;    /* verde de los montes de la Axarquía */
-  --tinta:#1b221d;
-  --gris:#5d665f;
-  --linea:#d9ddd8;
-  --cielo:#dfe9f1;
+  --cal:#0d0e0d;      /* fondo: negro de carbón */
+  --cal2:#151715;     /* panel oscuro */
+  --anil:#c8a46b;     /* acento: latón */
+  --anil2:#dbbb85;
+  --monte:#121512;    /* verde casi negro */
+  --tinta:#ece7dc;    /* texto: hueso */
+  --gris:#9d9e97;
+  --linea:#2a2d2a;
+  --cielo:#1c1f1c;
+  --osc:#0d0e0d;
   --f:'Archivo',system-ui,sans-serif;
   --ease:cubic-bezier(.2,.7,.1,1);
 }
@@ -46,13 +47,13 @@ button{font:inherit;color:inherit}
 .h2{font-family:var(--f);font-variation-settings:"wdth" 70;font-weight:800;font-size:clamp(40px,6.2vw,84px);line-height:.92;letter-spacing:-.01em;text-wrap:balance}
 .lead{font-size:clamp(18px,1.6vw,21px);line-height:1.55;color:var(--gris);max-width:34em}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:650;font-size:16px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
-.btn--a{background:var(--anil);color:#fff}.btn--a:hover{background:var(--anil2)}
+.btn--a{background:var(--anil);color:var(--osc)}.btn--a:hover{background:var(--anil2)}
 .btn--l{border-color:currentColor;background:transparent}.btn--l:hover{background:var(--tinta);color:var(--cal);border-color:var(--tinta)}
 .btn svg{width:20px;height:20px;flex:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* cabecera */
-.top{position:sticky;top:0;z-index:50;background:rgba(251,251,248,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+.top{position:sticky;top:0;z-index:50;background:rgba(13,14,13,.86);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
 .top.line{border-color:var(--linea)}
 .top .w{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
 .logo{font-variation-settings:"wdth" 62;font-weight:800;font-size:26px;text-decoration:none;letter-spacing:.005em}
@@ -99,7 +100,7 @@ button{font:inherit;color:inherit}
 .sl-h{font-variation-settings:"wdth" 62;font-weight:800;text-transform:uppercase;font-size:clamp(52px,6.6vw,104px);line-height:.9;letter-spacing:0;color:#f3e3c8;margin:0 0 24px;text-wrap:balance}
 .sl-t p{font-size:clamp(17px,1.4vw,20px);line-height:1.55;color:rgba(243,241,232,.8);max-width:24em;margin-bottom:30px}
 .sl-t .btn{align-self:flex-start}
-.btn--w{background:#f3e3c8;color:var(--monte)}.btn--w:hover{background:#fff}
+.btn--w{background:var(--anil);color:var(--osc)}.btn--w:hover{background:var(--anil2)}
 .sl-ph{margin:0;overflow:hidden;position:relative}
 .sl-ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 7s linear}
 .sl.on .sl-ph img{transform:scale(1)}
@@ -144,11 +145,11 @@ button{font:inherit;color:inherit}
 @media(max-width:860px){.about-g{grid-template-columns:1fr}}
 
 /* a esta hora */
-.now{background:var(--anil);color:#fff;padding:clamp(56px,8vw,112px) 0}
+.now{background:var(--cal2);color:var(--tinta);border-top:1px solid var(--linea);padding:clamp(56px,8vw,112px) 0}
 .now-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,96px);align-items:start}
 .now .h2{color:#fff}
 .now p.sub{color:rgba(255,255,255,.78);margin:18px 0 28px;max-width:28em}
-.now .btn--l{color:#fff}.now .btn--l:hover{background:#fff;color:var(--anil);border-color:#fff}
+.now .btn--l{color:#fff}.now .btn--l:hover{background:var(--tinta);color:var(--osc);border-color:var(--tinta)}
 .menu-now{border-top:1px solid rgba(255,255,255,.28)}
 .menu-now li{display:flex;align-items:baseline;gap:16px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.28);font-size:clamp(19px,1.8vw,24px);font-weight:550}
 .menu-now li span{flex:1}
@@ -217,7 +218,7 @@ button{font:inherit;color:inherit}
   .tabs::-webkit-scrollbar{display:none}
   .tabs button{border:1.5px solid var(--linea);border-radius:999px;padding:9px 16px}
   .tabs button[aria-selected=true]{background:var(--anil);border-color:var(--anil)}
-  .tabs button[aria-selected=true] .tn{color:#fff}
+  .tabs button[aria-selected=true] .tn{color:var(--osc)}
   .tabs .tn{font-size:16px}.tabs .tsub{display:none}
   .thd,.rows--2 li{grid-template-columns:1fr 62px 62px}
 }
@@ -230,11 +231,11 @@ button{font:inherit;color:inherit}
 .form fieldset{border:0;padding:0;margin:0 0 24px}
 .form legend{font-weight:650;margin-bottom:10px;padding:0}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--linea);background:#fff;cursor:pointer;font-weight:550;font-size:15px}
-.chips button:hover{border-color:var(--tinta)}
-.chips button[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:var(--cal)}
+.chips button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--linea);background:transparent;cursor:pointer;font-weight:550;font-size:15px}
+.chips button:hover{border-color:var(--gris)}
+.chips button[aria-pressed=true]{background:var(--anil);border-color:var(--anil);color:var(--osc)}
 .form label{display:block;font-weight:650;margin-bottom:10px}
-.form input{width:100%;min-height:52px;border:1.5px solid var(--linea);border-radius:10px;padding:0 16px;font:inherit;background:#fff}
+.form input{width:100%;min-height:52px;border:1.5px solid var(--linea);border-radius:10px;padding:0 16px;font:inherit;color:var(--tinta);background:var(--cal2)}
 .form input:focus{outline:2px solid var(--anil);outline-offset:1px;border-color:transparent}
 .sum{margin:26px 0 18px;padding:18px 20px;border-radius:10px;background:var(--cielo);font-size:16px;line-height:1.5}
 @media(max-width:860px){.res-g{grid-template-columns:1fr}}
@@ -270,9 +271,9 @@ footer{padding:0 0 32px;font-size:15px;color:var(--gris)}
 .mbar{display:none}
 @media(max-width:860px){
   body{padding-bottom:78px}
-  .mbar{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:6px;position:fixed;left:10px;right:10px;bottom:10px;z-index:70;padding:6px;border-radius:16px;background:var(--tinta);box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}
-  .mbar a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:11px;color:var(--cal);text-decoration:none;font-weight:600;font-size:15px}
-  .mbar a:first-child{background:var(--anil)}
+  .mbar{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:6px;position:fixed;left:10px;right:10px;bottom:10px;z-index:70;padding:6px;border-radius:16px;background:#1a1d1a;border:1px solid var(--linea);box-shadow:0 10px 30px -10px rgba(0,0,0,.8)}
+  .mbar a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:11px;color:var(--tinta);text-decoration:none;font-weight:600;font-size:15px}
+  .mbar a:first-child{background:var(--anil);color:var(--osc)}
 }
 
 /* botón menú y panel lateral */
@@ -289,16 +290,16 @@ footer{padding:0 0 32px;font-size:15px;color:var(--gris)}
 @media(max-width:520px){.top .btn{display:none}}
 .drawer{position:fixed;inset:0;z-index:200;pointer-events:none;visibility:hidden;transition:visibility 0s .6s}
 .drawer::before{content:"";position:absolute;inset:0;background:rgba(20,26,22,.45);opacity:0;transition:opacity .5s var(--ease)}
-.dp{position:absolute;top:0;right:0;bottom:0;width:min(92vw,480px);background:var(--anil);color:#fff;display:flex;flex-direction:column;padding:22px clamp(22px,4vw,40px) calc(24px + env(safe-area-inset-bottom));overflow-y:auto;transform:translateX(100%);transition:transform .6s var(--ease)}
+.dp{position:absolute;top:0;right:0;bottom:0;width:min(92vw,480px);background:#151715;border-left:1px solid var(--linea);color:var(--tinta);display:flex;flex-direction:column;padding:22px clamp(22px,4vw,40px) calc(24px + env(safe-area-inset-bottom));overflow-y:auto;transform:translateX(100%);transition:transform .6s var(--ease)}
 .drawer.open{pointer-events:auto;visibility:visible;transition:visibility 0s}
 .drawer.open::before{opacity:1}.drawer.open .dp{transform:none}
 .dp-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:clamp(20px,4vh,44px)}
 .dp-top span{font-variation-settings:"wdth" 62;font-weight:800;font-size:24px}
 .dx{display:inline-flex;align-items:center;gap:10px;min-height:42px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.5);background:transparent;color:#fff;cursor:pointer;font-weight:650;font-size:15px}
-.dx:hover{background:#fff;color:var(--anil)}
+.dx:hover{background:var(--tinta);color:var(--osc)}
 .dnav a{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.22);text-decoration:none;font-variation-settings:"wdth" 70;font-weight:800;font-size:clamp(30px,4.6vh,42px);line-height:1.05;opacity:0;transform:translateX(28px);transition:opacity .45s,transform .6s var(--ease)}
 .dnav a small{font-variation-settings:"wdth" 100;font-weight:450;font-size:14px;color:rgba(255,255,255,.7)}
-.dnav a:hover{color:#dfe9f1}
+.dnav a:hover{color:var(--anil)}
 .drawer.open .dnav a{opacity:1;transform:none}
 .drawer.open .dnav a:nth-child(2){transition-delay:.05s}.drawer.open .dnav a:nth-child(3){transition-delay:.1s}.drawer.open .dnav a:nth-child(4){transition-delay:.15s}.drawer.open .dnav a:nth-child(5){transition-delay:.2s}.drawer.open .dnav a:nth-child(6){transition-delay:.25s}.drawer.open .dnav a:nth-child(7){transition-delay:.3s}
 .dinfo{margin-top:auto;padding-top:28px;display:grid;gap:6px;font-size:15px;color:rgba(255,255,255,.85)}
@@ -306,8 +307,8 @@ footer{padding:0 0 32px;font-size:15px;color:var(--gris)}
 .dinfo a{color:#fff}
 .dacts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
 .dacts .btn{justify-content:center;min-height:52px;padding:0 14px}
-.dacts .w1{background:#fff;color:var(--anil)}.dacts .w1:hover{background:var(--cielo)}
-.dacts .w2{border-color:rgba(255,255,255,.6);color:#fff}.dacts .w2:hover{background:#fff;color:var(--anil)}
+.dacts .w1{background:var(--anil);color:var(--osc)}.dacts .w1:hover{background:var(--anil2)}
+.dacts .w2{border-color:rgba(255,255,255,.6);color:#fff}.dacts .w2:hover{background:var(--tinta);color:var(--osc)}
 @media(max-width:520px){.dnav a{flex-direction:column;align-items:flex-start;gap:2px;font-size:30px;padding:10px 0}}
 .menu-open{overflow:hidden}
 .menu-open #mjc-b{opacity:0;pointer-events:none}
@@ -320,11 +321,11 @@ footer{padding:0 0 32px;font-size:15px;color:var(--gris)}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* fin de semana */
-.finde{padding:clamp(56px,8vw,120px) 0;background:var(--monte);color:#eef2ec}
+.finde{padding:clamp(56px,8vw,120px) 0;background:var(--monte);border-top:1px solid var(--linea);color:var(--tinta)}
 .finde-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
 .finde .h2{color:#fff}
 .finde p.sub{color:rgba(238,242,236,.78);margin:18px 0 28px;max-width:30em}
-.board{position:relative;background:#1d2620;border:10px solid #6b4a2f;border-radius:6px;padding:clamp(22px,3vw,40px);box-shadow:0 30px 60px -30px rgba(0,0,0,.6),inset 0 0 60px rgba(0,0,0,.35)}
+.board{position:relative;background:#1b211c;border:10px solid #4a3523;border-radius:6px;padding:clamp(22px,3vw,40px);box-shadow:0 30px 60px -30px rgba(0,0,0,.6),inset 0 0 60px rgba(0,0,0,.35)}
 .board h3{font-variation-settings:"wdth" 70;font-weight:800;font-size:clamp(30px,3vw,40px);color:#f3f1e8;margin-bottom:6px}
 .board .bt{font-size:14px;color:rgba(243,241,232,.65);margin-bottom:18px}
 .board li{display:flex;align-items:baseline;gap:12px;padding:10px 0;font-size:clamp(19px,1.7vw,23px);font-weight:600;color:#f3f1e8}
@@ -332,7 +333,7 @@ footer{padding:0 0 32px;font-size:15px;color:var(--gris)}
 .board li b{font-weight:650;color:#f2c48d;font-variant-numeric:tabular-nums}
 .board .bf{margin-top:14px;font-size:14px;color:rgba(243,241,232,.65)}
 .finde .btn--l{color:#fff}.finde .btn--l:hover{background:#fff;color:var(--monte);border-color:#fff}
-.finde .btn--a{background:#fff;color:var(--monte)}.finde .btn--a:hover{background:var(--cielo)}
+
 @media(max-width:860px){.finde-g{grid-template-columns:1fr}}
 
 /* galería */
@@ -360,12 +361,12 @@ footer{padding:0 0 32px;font-size:15px;color:var(--gris)}
 @media(max-width:860px){.enc-g{grid-template-columns:1fr}.enc-ph{aspect-ratio:16/10}.enc ul{grid-template-columns:1fr}}
 
 /* cierre */
-.end{padding:clamp(72px,10vw,150px) 0;background:var(--anil);color:#fff;text-align:center}
+.end{padding:clamp(72px,10vw,150px) 0;background:var(--monte);border-top:1px solid var(--linea);color:var(--tinta);text-align:center}
 .end .cond{font-size:clamp(52px,9vw,140px);text-wrap:balance}
 .end p{margin:22px auto 32px;color:rgba(255,255,255,.8);max-width:30em}
 .end .acts{justify-content:center}
-.end .btn--a{background:#fff;color:var(--anil)}.end .btn--a:hover{background:var(--cielo)}
-.end .btn--l{color:#fff}.end .btn--l:hover{background:#fff;color:var(--anil);border-color:#fff}
+
+.end .btn--l{color:var(--tinta)}.end .btn--l:hover{background:var(--tinta);color:var(--osc);border-color:var(--tinta)}
 
 /* pie */
 .foot-g{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px;padding:clamp(40px,5vw,64px) 0 28px}
@@ -742,7 +743,7 @@ footer{padding:0 0 32px;font-size:15px;color:var(--gris)}
 })();
 </script>
 <!-- chat:inicio -->
-<script>window.MAREJADA_CHAT={"nombre": "El bar de Lorena", "direccion": "Plaza Antonio Molina, 5, Totalán", "maps": "https://www.google.com/maps/search/?api=1&query=El%20bar%20de%20Lorena%20Totalán", "wa": "34657516930", "tel": "657 51 69 30", "horario": {"0": [[540, 1080]], "1": [], "2": [[480, 1320]], "3": [[480, 1320]], "4": [[480, 1320]], "5": [[480, 1500]], "6": [[540, 1500]]}, "servicios": [["Aceite (bocadillos)", "pitufo 1,70 € · viena 2,60 €"], ["Aceite y ajo (bocadillos)", "pitufo 1,80 € · viena 2,70 €"], ["Aceite y tomate (bocadillos)", "pitufo 2,00 € · viena 2,80 €"], ["Mantequilla (bocadillos)", "pitufo 1,80 € · viena 2,70 €"], ["Mantequilla y mermelada (bocadillos)", "pitufo 2,20 € · viena 2,90 €"], ["Sobrasada (bocadillos)", "pitufo 2,10 € · viena 2,90 €"], ["Zurrapa (bocadillos)", "pitufo 2,10 € · viena 2,90 €"], ["Paté (bocadillos)", "pitufo 2,10 € · viena 2,90 €"], ["York (bocadillos)", "pitufo 2,20 € · viena 3,10 €"], ["Mixto (bocadillos)", "pitufo 2,50 € · viena 3,50 €"], ["Serrano (bocadillos)", "pitufo 2,60 € · viena 3,60 €"], ["Catalana (bocadillos)", "pitufo 2,80 € · viena 4,00 €"], ["Bacon y queso (bocadillos)", "pitufo 2,70 € · viena 3,70 €"], ["Atún y tomate (bocadillos)", "pitufo 3,00 € · viena 4,00 €"], ["Manchego (bocadillos)", "pitufo 2,70 € · viena 3,80 €"], ["Tortilla francesa (bocadillos)", "pitufo 3,00 € · viena 4,20 €"], ["Lomo en manteca (bocadillos)", "pitufo 3,50 € · viena 4,50 €"], ["Mixto completo (bocadillos)", "pitufo 3,00 € · viena 4,50 €"], ["Bacon y queso completo (bocadillos)", "pitufo 3,20 € · viena 4,70 €"], ["Croissant (croissants, gofres y crepes)", "2,00 €"], ["Croissant mixto (croissants, gofres y crepes)", "3,50 €"], ["Croissant con mantequilla y mermelada (croissants, gofres y crepes)", "3,10 €"], ["Croissant de chocolate (croissants, gofres y crepes)", "2,20 €"], ["Nocilla (croissants, gofres y crepes)", "4,50 €"], ["Kinder (croissants, gofres y crepes)", "4,50 €"], ["Lotus (croissants, gofres y crepes)", "4,50 €"], ["Chocolate blanco (croissants, gofres y crepes)", "4,50 €"], ["Dulce de leche (croissants, gofres y crepes)", "4,50 €"], ["Fresa (croissants, gofres y crepes)", "4,50 €"], ["Crep de jamón y queso (croissants, gofres y crepes)", "5,00 €"], ["Extra de nata (croissants, gofres y crepes)", "0,30 €"], ["Extra de helado (croissants, gofres y crepes)", "1,00 €"], ["Espresso (café y bebidas)", "pequeño 1,50 € · doble 1,60 €"], ["Solo (café y bebidas)", "pequeño 1,50 € · doble 1,60 €"], ["Americano (café y bebidas)", "doble 1,60 €"], ["Café con leche (café y bebidas)", "pequeño 1,50 € · doble 1,60 €"], ["Capuchino (café y bebidas)", "doble 2,70 €"], ["Carajillo (café y bebidas)", "pequeño 1,90 € · doble 2,20 €"], ["Bombón (café y bebidas)", "pequeño 1,90 € · doble 2,20 €"], ["Chocolate (café y bebidas)", "doble 2,10 €"], ["Cola Cao (café y bebidas)", "doble 1,80 €"], ["Zumo de naranja (café y bebidas)", "doble 3,00 €"], ["Vaso de leche (café y bebidas)", "doble 1,60 €"], ["Zumo de piña o melocotón (café y bebidas)", "doble 1,90 €"], ["Batido de chocolate (café y bebidas)", "doble 2,00 €"], ["Con hielo (café y bebidas)", "pequeño 0,20 € · doble 0,20 €"], ["Manzanilla (infusiones y cafés especiales)", "1,50 €"], ["Tila (infusiones y cafés especiales)", "1,50 €"], ["Poleo menta (infusiones y cafés especiales)", "1,50 €"], ["Té verde (infusiones y cafés especiales)", "1,80 €"], ["Té negro (infusiones y cafés especiales)", "1,50 €"], ["Té rojo (infusiones y cafés especiales)", "1,80 €"], ["Rooibos (infusiones y cafés especiales)", "1,80 €"], ["Extra de leche (infusiones y cafés especiales)", "0,30 €"], ["Extra de canela (infusiones y cafés especiales)", "0,20 €"], ["Café irlandés (infusiones y cafés especiales)", "4,00 €"], ["Café vienés (infusiones y cafés especiales)", "3,70 €"], ["Capuchino con nata montada (infusiones y cafés especiales)", "3,70 €"], ["Tarta de queso (tartas y dulces caseros)", "5,50 €"], ["Tarta de queso y pistacho (tartas y dulces caseros)", "5,50 €"], ["Tarta de queso y Lotus (tartas y dulces caseros)", "5,50 €"], ["Tarta de chocolate (tartas y dulces caseros)", "5,50 €"], ["Lemon pie (tartas y dulces caseros)", "5,50 €"], ["Tarta de zanahoria (tartas y dulces caseros)", "5,50 €"], ["Alfajor de maicena (tartas y dulces caseros)", "2,50 €"], ["Tartaleta (tartas y dulces caseros)", "3,00 €"], ["Ensaladilla rusa (tapas y raciones)", "tapa 3,00 € · ración 6,00 €"], ["Salchichas encebolladas (tapas y raciones)", "tapa 3,00 € · ración 7,00 €"], ["Empanadilla de carne (tapas y raciones)", "tapa 3,00 €"], ["Magro con tomate (tapas y raciones)", "tapa 3,00 € · ración 7,00 €"], ["Habas con jamón (tapas y raciones)", "tapa 3,00 € · ración 7,00 €"], ["Gambas al pil-pil (tapas y raciones)", "tapa 5,00 € · ración 10,00 €"], ["Patatas bravas (tapas y raciones)", "tapa 3,00 € · ración 6,00 €"], ["Croquetas de cocido (tapas y raciones)", "ración 7,00 €"], ["Croquetas de jamón (tapas y raciones)", "ración 7,50 €"], ["Patatas fritas (tapas y raciones)", "ración 4,90 €"], ["Paella (tapas y raciones)", "tapa 3,00 € · ración 8,50 €"], ["Lentejas (tapas y raciones)", "tapa 3,00 € · ración 8,50 €"], ["Callos (tapas y raciones)", "tapa 3,00 € · ración 8,50 €"], ["Lomo, patatas y ensalada (platos combinados)", "8,50 €"], ["Pollo, patatas y ensalada (platos combinados)", "8,50 €"], ["Pollo empanado, patatas y ensalada (platos combinados)", "8,50 €"], ["Huevos rotos con jamón serrano (platos combinados)", "8,50 €"], ["Ensalada mixta (ensaladas)", "7,00 €"], ["Tomate picado (ensaladas)", "6,00 €"], ["Tomate picado y atún (ensaladas)", "7,90 €"], ["Ensalada de la casa (ensaladas)", "9,50 €"], ["Ensalada con queso de cabra (ensaladas)", "9,50 €"], ["Solomillo en salsa con papas (especialidades)", "9,50 €"], ["Pollo al horno con guarnición (especialidades)", "9,50 €"], ["Canelones de verdura y carne (especialidades)", "9,50 €"], ["Wok de langostinos (especialidades)", "9,50 €"], ["Secreto a la pizza (especialidades)", "9,50 €"], ["Lomo en manteca (especialidades)", "8,50 €"], ["Gambones al ajillo (especialidades)", "13,90 €"], ["Carrillada al vino tinto (especialidades)", "13,90 €"], ["Migas (fin de semana)", "8,50 €"], ["Callos (fin de semana)", "8,50 €"], ["Gazpachuelo (fin de semana)", "8,00 €"], ["Coles (fin de semana)", "8,50 €"], ["Caracoles (fin de semana)", "8,00 €"], ["Ensalada de la casa (fin de semana)", "9,50 €"], ["Jibia en salsa rosada (fin de semana)", "10,50 €"], ["Boquerones fritos (fin de semana)", "9,00 €"], ["Albóndigas en salsa de almendras (fin de semana)", "9,50 €"], ["Solomillo en salsa (fin de semana)", "10,50 €"], ["Milanesa de ternera a la napolitana (fin de semana)", "19,50 €"], ["Cachopo (fin de semana)", "24,00 €"], ["Secreto a la pizza (fin de semana)", "9,50 €"], ["Canelones de verduras y carne (fin de semana)", "9,50 €"], ["Nuggets con patatas (para los niños)", "6,50 €"], ["Filete de pollo empanado con patatas (para los niños)", "6,50 €"], ["Croquetas de pollo con patatas (para los niños)", "6,50 €"], ["Tarta de queso (postres)", "5,50 €"], ["Brownie con chocolate y helado (postres)", "6,90 €"], ["Coulant de chocolate (postres)", "6,90 €"], ["Panqueque de dulce de leche (postres)", "6,90 €"], ["Caña Alhambra (bebidas)", "1,80 €"], ["Copa Alhambra (bebidas)", "2,50 €"], ["Alhambra Especial 33 cl (bebidas)", "2,20 €"], ["Alhambra Sin 33 cl (bebidas)", "2,20 €"], ["Alhambra Radler 33 cl (bebidas)", "2,20 €"], ["Alhambra Verde 33 cl (bebidas)", "3,00 €"], ["Cruzcampo lata (bebidas)", "1,80 €"], ["Copa de vino blanco (bebidas)", "2,50 €"], ["Copa de vino tinto (bebidas)", "2,50 €"], ["Vino Cobos (bebidas)", "1,30 €"], ["Vino dulce (bebidas)", "1,60 €"], ["Tinto de verano (bebidas)", "3,50 €"], ["Refresco (bebidas)", "2,00 €"], ["Agua tónica (bebidas)", "2,20 €"], ["Zumo de piña o melocotón (bebidas)", "1,90 €"], ["Batido de chocolate (bebidas)", "2,00 €"], ["Agua (bebidas)", "1,00 €"], ["Agua con gas (bebidas)", "2,50 €"], ["Pintado (bebidas)", "1,60 €"], ["Licores (bebidas)", "3,50 €"], ["Combinado (bebidas)", "5,00 €"], ["Patatas fritas (para compartir)", "4,90 €"], ["Patatas con queso y bacon (para compartir)", "6,90 €"], ["Patatas kebab (para compartir)", "6,90 €"], ["Patatas bravas (para compartir)", "6,00 €"], ["Fingers de queso (para compartir)", "8,90 €"], ["Croquetas de pollo (para compartir)", "7,00 €"], ["Croquetas de jamón (para compartir)", "7,50 €"], ["Pollo (camperos)", "6,90 €"], ["Lomo (camperos)", "6,90 €"], ["Kebab (camperos)", "6,90 €"], ["Atún (camperos)", "6,90 €"], ["Serranito (camperos)", "6,90 €"], ["Mixto (camperos)", "5,90 €"], ["Lo de Lorena (camperos)", "8,90 €"], ["Margarita (pizzas)", "8,00 €"], ["Jamón york y champiñón (pizzas)", "8,50 €"], ["Barbacoa (pizzas)", "8,50 €"], ["Atún y cebolla (pizzas)", "8,50 €"], ["Kebab (pizzas)", "9,50 €"], ["4 quesos (pizzas)", "9,50 €"], ["Argentina (pizzas)", "9,50 €"], ["Hawaiana (pizzas)", "9,50 €"], ["Marinera (pizzas)", "10,50 €"]], "corto": "Lorena", "tipo": "restaurante", "color": {"accent": "#2b4a78", "ink": "#1b221d", "paper": "#fbfbf8"}, "media": "De media, comer o cenar aquí sale entre 15 y 30 € por persona."};</script>
+<script>window.MAREJADA_CHAT={"nombre": "El bar de Lorena", "direccion": "Plaza Antonio Molina, 5, Totalán", "maps": "https://www.google.com/maps/search/?api=1&query=El%20bar%20de%20Lorena%20Totalán", "wa": "34657516930", "tel": "657 51 69 30", "horario": {"0": [[540, 1080]], "1": [], "2": [[480, 1320]], "3": [[480, 1320]], "4": [[480, 1320]], "5": [[480, 1500]], "6": [[540, 1500]]}, "servicios": [["Aceite (bocadillos)", "pitufo 1,70 € · viena 2,60 €"], ["Aceite y ajo (bocadillos)", "pitufo 1,80 € · viena 2,70 €"], ["Aceite y tomate (bocadillos)", "pitufo 2,00 € · viena 2,80 €"], ["Mantequilla (bocadillos)", "pitufo 1,80 € · viena 2,70 €"], ["Mantequilla y mermelada (bocadillos)", "pitufo 2,20 € · viena 2,90 €"], ["Sobrasada (bocadillos)", "pitufo 2,10 € · viena 2,90 €"], ["Zurrapa (bocadillos)", "pitufo 2,10 € · viena 2,90 €"], ["Paté (bocadillos)", "pitufo 2,10 € · viena 2,90 €"], ["York (bocadillos)", "pitufo 2,20 € · viena 3,10 €"], ["Mixto (bocadillos)", "pitufo 2,50 € · viena 3,50 €"], ["Serrano (bocadillos)", "pitufo 2,60 € · viena 3,60 €"], ["Catalana (bocadillos)", "pitufo 2,80 € · viena 4,00 €"], ["Bacon y queso (bocadillos)", "pitufo 2,70 € · viena 3,70 €"], ["Atún y tomate (bocadillos)", "pitufo 3,00 € · viena 4,00 €"], ["Manchego (bocadillos)", "pitufo 2,70 € · viena 3,80 €"], ["Tortilla francesa (bocadillos)", "pitufo 3,00 € · viena 4,20 €"], ["Lomo en manteca (bocadillos)", "pitufo 3,50 € · viena 4,50 €"], ["Mixto completo (bocadillos)", "pitufo 3,00 € · viena 4,50 €"], ["Bacon y queso completo (bocadillos)", "pitufo 3,20 € · viena 4,70 €"], ["Croissant (croissants, gofres y crepes)", "2,00 €"], ["Croissant mixto (croissants, gofres y crepes)", "3,50 €"], ["Croissant con mantequilla y mermelada (croissants, gofres y crepes)", "3,10 €"], ["Croissant de chocolate (croissants, gofres y crepes)", "2,20 €"], ["Nocilla (croissants, gofres y crepes)", "4,50 €"], ["Kinder (croissants, gofres y crepes)", "4,50 €"], ["Lotus (croissants, gofres y crepes)", "4,50 €"], ["Chocolate blanco (croissants, gofres y crepes)", "4,50 €"], ["Dulce de leche (croissants, gofres y crepes)", "4,50 €"], ["Fresa (croissants, gofres y crepes)", "4,50 €"], ["Crep de jamón y queso (croissants, gofres y crepes)", "5,00 €"], ["Extra de nata (croissants, gofres y crepes)", "0,30 €"], ["Extra de helado (croissants, gofres y crepes)", "1,00 €"], ["Espresso (café y bebidas)", "pequeño 1,50 € · doble 1,60 €"], ["Solo (café y bebidas)", "pequeño 1,50 € · doble 1,60 €"], ["Americano (café y bebidas)", "doble 1,60 €"], ["Café con leche (café y bebidas)", "pequeño 1,50 € · doble 1,60 €"], ["Capuchino (café y bebidas)", "doble 2,70 €"], ["Carajillo (café y bebidas)", "pequeño 1,90 € · doble 2,20 €"], ["Bombón (café y bebidas)", "pequeño 1,90 € · doble 2,20 €"], ["Chocolate (café y bebidas)", "doble 2,10 €"], ["Cola Cao (café y bebidas)", "doble 1,80 €"], ["Zumo de naranja (café y bebidas)", "doble 3,00 €"], ["Vaso de leche (café y bebidas)", "doble 1,60 €"], ["Zumo de piña o melocotón (café y bebidas)", "doble 1,90 €"], ["Batido de chocolate (café y bebidas)", "doble 2,00 €"], ["Con hielo (café y bebidas)", "pequeño 0,20 € · doble 0,20 €"], ["Manzanilla (infusiones y cafés especiales)", "1,50 €"], ["Tila (infusiones y cafés especiales)", "1,50 €"], ["Poleo menta (infusiones y cafés especiales)", "1,50 €"], ["Té verde (infusiones y cafés especiales)", "1,80 €"], ["Té negro (infusiones y cafés especiales)", "1,50 €"], ["Té rojo (infusiones y cafés especiales)", "1,80 €"], ["Rooibos (infusiones y cafés especiales)", "1,80 €"], ["Extra de leche (infusiones y cafés especiales)", "0,30 €"], ["Extra de canela (infusiones y cafés especiales)", "0,20 €"], ["Café irlandés (infusiones y cafés especiales)", "4,00 €"], ["Café vienés (infusiones y cafés especiales)", "3,70 €"], ["Capuchino con nata montada (infusiones y cafés especiales)", "3,70 €"], ["Tarta de queso (tartas y dulces caseros)", "5,50 €"], ["Tarta de queso y pistacho (tartas y dulces caseros)", "5,50 €"], ["Tarta de queso y Lotus (tartas y dulces caseros)", "5,50 €"], ["Tarta de chocolate (tartas y dulces caseros)", "5,50 €"], ["Lemon pie (tartas y dulces caseros)", "5,50 €"], ["Tarta de zanahoria (tartas y dulces caseros)", "5,50 €"], ["Alfajor de maicena (tartas y dulces caseros)", "2,50 €"], ["Tartaleta (tartas y dulces caseros)", "3,00 €"], ["Ensaladilla rusa (tapas y raciones)", "tapa 3,00 € · ración 6,00 €"], ["Salchichas encebolladas (tapas y raciones)", "tapa 3,00 € · ración 7,00 €"], ["Empanadilla de carne (tapas y raciones)", "tapa 3,00 €"], ["Magro con tomate (tapas y raciones)", "tapa 3,00 € · ración 7,00 €"], ["Habas con jamón (tapas y raciones)", "tapa 3,00 € · ración 7,00 €"], ["Gambas al pil-pil (tapas y raciones)", "tapa 5,00 € · ración 10,00 €"], ["Patatas bravas (tapas y raciones)", "tapa 3,00 € · ración 6,00 €"], ["Croquetas de cocido (tapas y raciones)", "ración 7,00 €"], ["Croquetas de jamón (tapas y raciones)", "ración 7,50 €"], ["Patatas fritas (tapas y raciones)", "ración 4,90 €"], ["Paella (tapas y raciones)", "tapa 3,00 € · ración 8,50 €"], ["Lentejas (tapas y raciones)", "tapa 3,00 € · ración 8,50 €"], ["Callos (tapas y raciones)", "tapa 3,00 € · ración 8,50 €"], ["Lomo, patatas y ensalada (platos combinados)", "8,50 €"], ["Pollo, patatas y ensalada (platos combinados)", "8,50 €"], ["Pollo empanado, patatas y ensalada (platos combinados)", "8,50 €"], ["Huevos rotos con jamón serrano (platos combinados)", "8,50 €"], ["Ensalada mixta (ensaladas)", "7,00 €"], ["Tomate picado (ensaladas)", "6,00 €"], ["Tomate picado y atún (ensaladas)", "7,90 €"], ["Ensalada de la casa (ensaladas)", "9,50 €"], ["Ensalada con queso de cabra (ensaladas)", "9,50 €"], ["Solomillo en salsa con papas (especialidades)", "9,50 €"], ["Pollo al horno con guarnición (especialidades)", "9,50 €"], ["Canelones de verdura y carne (especialidades)", "9,50 €"], ["Wok de langostinos (especialidades)", "9,50 €"], ["Secreto a la pizza (especialidades)", "9,50 €"], ["Lomo en manteca (especialidades)", "8,50 €"], ["Gambones al ajillo (especialidades)", "13,90 €"], ["Carrillada al vino tinto (especialidades)", "13,90 €"], ["Migas (fin de semana)", "8,50 €"], ["Callos (fin de semana)", "8,50 €"], ["Gazpachuelo (fin de semana)", "8,00 €"], ["Coles (fin de semana)", "8,50 €"], ["Caracoles (fin de semana)", "8,00 €"], ["Ensalada de la casa (fin de semana)", "9,50 €"], ["Jibia en salsa rosada (fin de semana)", "10,50 €"], ["Boquerones fritos (fin de semana)", "9,00 €"], ["Albóndigas en salsa de almendras (fin de semana)", "9,50 €"], ["Solomillo en salsa (fin de semana)", "10,50 €"], ["Milanesa de ternera a la napolitana (fin de semana)", "19,50 €"], ["Cachopo (fin de semana)", "24,00 €"], ["Secreto a la pizza (fin de semana)", "9,50 €"], ["Canelones de verduras y carne (fin de semana)", "9,50 €"], ["Nuggets con patatas (para los niños)", "6,50 €"], ["Filete de pollo empanado con patatas (para los niños)", "6,50 €"], ["Croquetas de pollo con patatas (para los niños)", "6,50 €"], ["Tarta de queso (postres)", "5,50 €"], ["Brownie con chocolate y helado (postres)", "6,90 €"], ["Coulant de chocolate (postres)", "6,90 €"], ["Panqueque de dulce de leche (postres)", "6,90 €"], ["Caña Alhambra (bebidas)", "1,80 €"], ["Copa Alhambra (bebidas)", "2,50 €"], ["Alhambra Especial 33 cl (bebidas)", "2,20 €"], ["Alhambra Sin 33 cl (bebidas)", "2,20 €"], ["Alhambra Radler 33 cl (bebidas)", "2,20 €"], ["Alhambra Verde 33 cl (bebidas)", "3,00 €"], ["Cruzcampo lata (bebidas)", "1,80 €"], ["Copa de vino blanco (bebidas)", "2,50 €"], ["Copa de vino tinto (bebidas)", "2,50 €"], ["Vino Cobos (bebidas)", "1,30 €"], ["Vino dulce (bebidas)", "1,60 €"], ["Tinto de verano (bebidas)", "3,50 €"], ["Refresco (bebidas)", "2,00 €"], ["Agua tónica (bebidas)", "2,20 €"], ["Zumo de piña o melocotón (bebidas)", "1,90 €"], ["Batido de chocolate (bebidas)", "2,00 €"], ["Agua (bebidas)", "1,00 €"], ["Agua con gas (bebidas)", "2,50 €"], ["Pintado (bebidas)", "1,60 €"], ["Licores (bebidas)", "3,50 €"], ["Combinado (bebidas)", "5,00 €"], ["Patatas fritas (para compartir)", "4,90 €"], ["Patatas con queso y bacon (para compartir)", "6,90 €"], ["Patatas kebab (para compartir)", "6,90 €"], ["Patatas bravas (para compartir)", "6,00 €"], ["Fingers de queso (para compartir)", "8,90 €"], ["Croquetas de pollo (para compartir)", "7,00 €"], ["Croquetas de jamón (para compartir)", "7,50 €"], ["Pollo (camperos)", "6,90 €"], ["Lomo (camperos)", "6,90 €"], ["Kebab (camperos)", "6,90 €"], ["Atún (camperos)", "6,90 €"], ["Serranito (camperos)", "6,90 €"], ["Mixto (camperos)", "5,90 €"], ["Lo de Lorena (camperos)", "8,90 €"], ["Margarita (pizzas)", "8,00 €"], ["Jamón york y champiñón (pizzas)", "8,50 €"], ["Barbacoa (pizzas)", "8,50 €"], ["Atún y cebolla (pizzas)", "8,50 €"], ["Kebab (pizzas)", "9,50 €"], ["4 quesos (pizzas)", "9,50 €"], ["Argentina (pizzas)", "9,50 €"], ["Hawaiana (pizzas)", "9,50 €"], ["Marinera (pizzas)", "10,50 €"]], "corto": "Lorena", "tipo": "restaurante", "color": {"accent": "#c8a46b", "ink": "#1c1f1c", "paper": "#f3efe6"}, "media": "De media, comer o cenar aquí sale entre 15 y 30 € por persona."};</script>
 <script src="chat.js" defer></script>
 <!-- chat:fin -->
 </body>
