@@ -89,6 +89,50 @@ button{font:inherit;color:inherit}
   @keyframes rotulo2{from{font-variation-settings:"wdth" 125;opacity:0;transform:translateY(.12em)}40%{opacity:1}to{font-variation-settings:"wdth" 62;opacity:1;transform:none}}
 }
 
+
+/* portada: pase de diapositivas a pantalla partida */
+.hero{position:relative;height:min(calc(100dvh - 68px),880px);min-height:560px;background:var(--monte);color:#f3f1e8;overflow:hidden}
+.slides{position:absolute;inset:0}
+.sl{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,.42fr) minmax(0,.58fr);visibility:hidden;transition:visibility 0s 1s}
+.sl.on{visibility:visible;transition:none;z-index:2}
+.sl-t{display:flex;flex-direction:column;justify-content:center;padding:0 clamp(24px,4vw,72px) 90px max(20px,calc((100vw - 1240px)/2));background:var(--monte)}
+.sl-h{font-variation-settings:"wdth" 62;font-weight:800;text-transform:uppercase;font-size:clamp(52px,6.6vw,104px);line-height:.9;letter-spacing:0;color:#f3e3c8;margin:0 0 24px;text-wrap:balance}
+.sl-t p{font-size:clamp(17px,1.4vw,20px);line-height:1.55;color:rgba(243,241,232,.8);max-width:24em;margin-bottom:30px}
+.sl-t .btn{align-self:flex-start}
+.btn--w{background:#f3e3c8;color:var(--monte)}.btn--w:hover{background:#fff}
+.sl-ph{margin:0;overflow:hidden;position:relative}
+.sl-ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 7s linear}
+.sl.on .sl-ph img{transform:scale(1)}
+.sl-t>*{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .9s var(--ease)}
+.sl.on .sl-t>*{opacity:1;transform:none}
+.sl.on .sl-t>*:nth-child(2){transition-delay:.12s}.sl.on .sl-t>*:nth-child(3){transition-delay:.22s}
+.sl-ph{clip-path:inset(0 0 0 100%);transition:clip-path 1s var(--ease)}
+.sl.on .sl-ph{clip-path:inset(0 0 0 0)}
+.sl.out{visibility:visible;z-index:1}.sl.out .sl-ph{clip-path:inset(0 0 0 0);transition:none}
+.sl-ui{position:absolute;left:0;width:42%;bottom:28px;z-index:5}
+.sl-ui .w{display:flex;align-items:center;gap:18px;width:auto;margin:0;padding:0 clamp(24px,4vw,72px) 0 max(20px,calc((100vw - 1240px)/2))}
+.sl-n{font-size:14px;color:rgba(243,241,232,.75);font-variant-numeric:tabular-nums;white-space:nowrap}.sl-n b{color:#fff}
+.bars{flex:1;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px;max-width:520px}
+.bars button{height:24px;padding:0;border:0;background:transparent;cursor:pointer;display:flex;align-items:center}
+.bars i{display:block;width:100%;height:3px;border-radius:2px;background:rgba(243,241,232,.28);overflow:hidden;position:relative}
+.bars i::after{content:"";position:absolute;inset:0;background:#f3e3c8;transform:scaleX(var(--p,0));transform-origin:left}
+.sl-p{border:1.5px solid rgba(243,241,232,.4);background:transparent;color:#f3f1e8;border-radius:999px;min-height:36px;padding:0 14px;font-size:14px;font-weight:600;cursor:pointer}
+.sl-p:hover{background:#f3f1e8;color:var(--monte)}
+.hero-st{border-bottom:1px solid var(--linea)}
+.hero-st .w{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;padding:16px 0;font-size:15px;color:var(--gris)}
+.hero-st .live{margin:0;color:var(--tinta)}
+.hero-st a{color:var(--tinta);font-weight:600}
+@media(max-width:860px){
+  .hero{height:auto;min-height:0}
+  .slides{position:relative;height:calc(100svh - 150px);min-height:560px;max-height:760px}
+  .sl{grid-template-columns:1fr;grid-template-rows:46% 54%}
+  .sl-ph{grid-row:1}.sl-t{grid-row:2;padding:24px 20px 76px;justify-content:flex-start}
+  .sl-h{font-size:clamp(44px,12.5vw,60px);margin-bottom:14px}
+  .sl-t p{margin-bottom:20px;font-size:16px}
+  .sl-ui{top:14px;bottom:auto;width:100%}.sl-ui .w{padding:0 20px}.sl-p{display:none}.sl-n{text-shadow:0 1px 6px rgba(0,0,0,.6)}.bars i{background:rgba(255,255,255,.45);box-shadow:0 1px 4px rgba(0,0,0,.3)}.bars i::after{background:#fff}
+  .sl-t{padding-bottom:28px}
+}
+
 /* qué es */
 .about{padding:clamp(56px,8vw,120px) 0;border-top:1px solid var(--linea)}
 .about-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px)}
@@ -367,17 +411,36 @@ footer{padding:0 0 32px;font-size:15px;color:var(--gris)}
 </div>
 
 <main>
-<section class="hero">
-  <div class="w hero-g">
-    <div>
-      <h1 class="cond mark" aria-label="El bar de Lorena"><span aria-hidden="true">El bar</span><span class="de" aria-hidden="true">de</span><span aria-hidden="true">Lorena</span></h1>
-      <p class="live" data-live><i></i><span data-status>De martes a domingo, desde las 8:00</span></p>
-      <p class="where">En la plaza de Totalán, con terraza mirando a la Axarquía.</p>
-      <div class="acts"><a class="btn btn--a" href="#reservar">Reservar mesa</a><a class="btn btn--l" href="#carta">Ver la carta</a></div>
-    </div>
-    <figure class="hero-ph"><img src="img/f-terraza.webp" alt="Café y tarta en el muro de la terraza, con los montes de la Axarquía al fondo" width="1920" height="2400" fetchpriority="high"><figcaption>La terraza, a primera hora</figcaption></figure>
+<section class="hero" aria-roledescription="carrusel" aria-label="El bar de Lorena">
+  <div class="slides">
+<article class="sl on" aria-roledescription="diapositiva" aria-label="1 de 6">
+      <div class="sl-t"><h1 class="sl-h">El bar de Lorena</h1><p>En la plaza de Totalán, con terraza mirando a la Axarquía. De martes a domingo, desde las 8:00.</p><a class="btn btn--w" href="#reservar">Reservar mesa</a></div>
+      <figure class="sl-ph"><img src="img/f-terraza.webp" alt="Café y tarta en el muro de la terraza, con los montes al fondo" fetchpriority="high"></figure>
+    </article>
+<article class="sl" aria-roledescription="diapositiva" aria-label="2 de 6" aria-hidden="true">
+      <div class="sl-t"><h2 class="sl-h">Desayunos y meriendas</h2><p>Tostadas en pan pitufo o viena desde 1,70 €, café recién hecho, gofres y las tartas de la vitrina.</p><a class="btn btn--w" href="#carta" tabindex="-1">Ver los desayunos</a></div>
+      <figure class="sl-ph"><img src="img/f-meriendas.webp" alt="Bandeja con cafés, tarta de zanahoria y copas" loading="lazy"></figure>
+    </article>
+<article class="sl" aria-roledescription="diapositiva" aria-label="3 de 6" aria-hidden="true">
+      <div class="sl-t"><h2 class="sl-h">Comida casera</h2><p>A mediodía, tapas, cuchara y platos de la casa: ensaladilla, lentejas, solomillo en salsa o carrillada al vino tinto.</p><a class="btn btn--w" href="#carta" tabindex="-1">Ver los almuerzos</a></div>
+      <figure class="sl-ph"><img src="img/f-ensaladilla.webp" alt="Ensaladilla rusa con atún" loading="lazy"></figure>
+    </article>
+<article class="sl" aria-roledescription="diapositiva" aria-label="4 de 6" aria-hidden="true">
+      <div class="sl-t"><h2 class="sl-h">Los findes, de cuchara</h2><p>Sábados y domingos a mediodía: migas, callos, gazpachuelo, coles y caracoles.</p><a class="btn btn--w" href="#finde" tabindex="-1">Ver la pizarra</a></div>
+      <figure class="sl-ph"><img src="img/sig-callos.webp" alt="Plato de callos con garbanzos" loading="lazy"></figure>
+    </article>
+<article class="sl" aria-roledescription="diapositiva" aria-label="5 de 6" aria-hidden="true">
+      <div class="sl-t"><h2 class="sl-h">Por la noche</h2><p>Camperos, pizzas y cosas para compartir. El campero de la casa, Lo de Lorena, a 8,90 €.</p><a class="btn btn--w" href="#carta" tabindex="-1">Ver las cenas</a></div>
+      <figure class="sl-ph"><img src="img/b-filete.webp" alt="Secreto a la pizza con patatas" loading="lazy"></figure>
+    </article>
+<article class="sl" aria-roledescription="diapositiva" aria-label="6 de 6" aria-hidden="true">
+      <div class="sl-t"><h2 class="sl-h">Tartas de la vitrina</h2><p>Queso, pistacho, Lotus, zanahoria o lemon pie. Enteras por encargo con 24 horas.</p><a class="btn btn--w" href="#encargos" tabindex="-1">Encargar una tarta</a></div>
+      <figure class="sl-ph"><img src="img/f-pistacho.webp" alt="Tarta de queso y pistacho entera" loading="lazy"></figure>
+    </article>
   </div>
+  <div class="sl-ui"><div class="w"><p class="sl-n"><b data-n>1</b> / 6</p><div class="bars"><button type="button" aria-label="Ver El bar de Lorena"><i></i></button><button type="button" aria-label="Ver Desayunos y meriendas"><i></i></button><button type="button" aria-label="Ver Comida casera"><i></i></button><button type="button" aria-label="Ver Los findes, de cuchara"><i></i></button><button type="button" aria-label="Ver Por la noche"><i></i></button><button type="button" aria-label="Ver Tartas de la vitrina"><i></i></button></div><button class="sl-p" type="button" data-pause aria-label="Pausar">Pausar</button></div></div>
 </section>
+<div class="hero-st"><div class="w"><p class="live" data-live><i></i><span data-status>De martes a domingo, desde las 8:00</span></p><p>Plaza Antonio Molina, 5. Totalán, Málaga</p><a href="tel:+34657516930">657 51 69 30</a></div></div>
 
 <div class="mq" aria-hidden="true"><div class="mq-t"><span>Croquetas caseras</span><span>Callos a fuego lento</span><span>Tarta de queso y pistacho</span><span>Migas los findes</span><span>Carrillada al vino tinto</span><span>Ensaladilla rusa</span><span>Lo de Lorena</span><span>Gofre de Lotus</span><span>Croquetas caseras</span><span>Callos a fuego lento</span><span>Tarta de queso y pistacho</span><span>Migas los findes</span><span>Carrillada al vino tinto</span><span>Ensaladilla rusa</span><span>Lo de Lorena</span><span>Gofre de Lotus</span></div></div>
 
@@ -624,6 +687,38 @@ footer{padding:0 0 32px;font-size:15px;color:var(--gris)}
   nom.addEventListener('input', draw); draw();
 
 
+
+  // portada: pase automático
+  (() => {
+    const sls = $$('.sl'), bs = $$('.bars button'), nEl = $('[data-n]'), pb = $('[data-pause]'), hero = $('.hero');
+    if (!sls.length) return;
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, DUR = 6500;
+    let cur = 0, t0 = performance.now(), paused = reduce, hover = false;
+    const go = i => {
+      i = (i + sls.length) % sls.length; if (i === cur) return;
+      sls.forEach(s => s.classList.remove('out')); sls[cur].classList.add('out');
+      sls[cur].classList.remove('on'); sls[cur].setAttribute('aria-hidden', 'true'); $$('a', sls[cur]).forEach(a => a.tabIndex = -1);
+      cur = i; sls[i].classList.add('on'); sls[i].removeAttribute('aria-hidden'); $$('a', sls[i]).forEach(a => a.removeAttribute('tabindex'));
+      setTimeout(() => sls.forEach((s, k) => k !== cur && s.classList.remove('out')), 1000);
+      nEl.textContent = i + 1; t0 = performance.now();
+    };
+    bs.forEach((b, i) => b.addEventListener('click', () => go(i)));
+    pb.addEventListener('click', () => { paused = !paused; pb.textContent = paused ? 'Seguir' : 'Pausar'; pb.setAttribute('aria-label', pb.textContent); t0 = performance.now() - (parseFloat(getComputedStyle(bs[cur].firstChild).getPropertyValue('--p')) || 0) * DUR; });
+    hero.addEventListener('mouseenter', () => hover = true); hero.addEventListener('mouseleave', () => { hover = false; });
+    let sx = null; hero.addEventListener('touchstart', e => sx = e.touches[0].clientX, { passive: true });
+    hero.addEventListener('touchend', e => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) go(cur + (dx < 0 ? 1 : -1)); sx = null; });
+    let last = performance.now();
+    const tick = now => {
+      if (paused || hover || document.hidden) t0 += now - last;
+      last = now;
+      const k = Math.min(1, (now - t0) / DUR);
+      bs.forEach((b, i) => b.firstChild.style.setProperty('--p', i < cur ? 1 : i === cur ? k : 0));
+      if (k >= 1) go(cur + 1);
+      requestAnimationFrame(tick);
+    };
+    if (reduce) { pb.textContent = 'Seguir'; }
+    requestAnimationFrame(tick);
+  })();
   // menú lateral
   const dr = $('#menu'), mb = $('[data-menu]');
   const setM = o => { dr.classList.toggle('open', o); dr.setAttribute('aria-hidden', !o); mb.setAttribute('aria-expanded', o); document.documentElement.classList.toggle('menu-open', o); if (o) setTimeout(() => $('[data-close]').focus(), 50); else mb.focus({ preventScroll: true }); };
