@@ -118,12 +118,12 @@ def detras(dst, u):
             for e in (-1, 1): Q.pega(dst, "bigote", B @ T(.02 * e, -.20) @ E(.52 * g * e, .52 * g), tinte=(.45, .42, .9))
             a = abs(math.sin((t - en("calva")) * 4)) if t > en("calva") else 0; destello(dst, *P(L, -.22, 1.45), 75 * cam.z * a, a)
     if i == 5: g = suave((t - en("mayor") + .1) / 1.5); monstera(dst, cam, t, h="pavo" if g < .2 else "feliz", nuevas=g, k=132)
-    if i == 7 or (i == 6 and t > en("en") - .1): luz(dst, rayos(t, 1, .30)); copas(dst, t)
-    if i == 6 and t > en("en") - .1: monstera(dst, cam, t, "adulta", "feliz", k=124)
+    if i == 7 or (i == 6 and t > en("en") - .001): luz(dst, rayos(t, 1, .30)); copas(dst, t)
+    if i == 6 and t > en("en") - .001: monstera(dst, cam, t, "adulta", "feliz", k=124)
     if i == 7:
         k = mezcla(.80, 1.06, rebote((t - en("abarca")) / .5)); X, Y = cam.p(PX + 6, 1480); L = Q.lienzo(X, Y, 262 * cam.z * k) @ G(2 * math.sin(t * 1.4)); Q.pega(dst, "hoja_rota", L)
-    if i == 8 and t > en("ponla") - .1:
-        claro = t < en("que") - .1; cuarto(dst, cam, claro)
+    if i == 8 and t > en("ponla") - .001:
+        claro = t < en("que") - .001; cuarto(dst, cam, claro)
         if claro:
             k = rebote((t - en("ponla") + .1) / .4); X, Y = cam.p(430, 1120); Q.pega(dst, "ventana", Q.lienzo(X, Y, 215 * cam.z * k)); monstera(dst, cam, t, h="feliz")
         else: monstera(dst, cam, t, h="triste")
@@ -132,7 +132,7 @@ def detras(dst, u):
         if t < en("trepar") - .1: monstera(dst, cam, t, h="pavo")
         else:
             q = 1 + .07 * rebote((t - en("grandes")) / .35) if t > en("grandes") else 1; S = monstera(dst, cam, t, "trepa", "feliz", k=124 * q, alto=mezcla(.45, 1, g)); bandera(dst, S @ T(.0, 5.55), t, rebote((t - en("alpinista") + .05) / .35))
-    if i == 10 and t < en("que") - .1: monstera(dst, cam, t, h="susto")
+    if i == 10 and t < en("que") - .001: monstera(dst, cam, t, h="susto")
 def delante(dst, u):
     i, s, t, cam = u.i, u.s, u.t, u.cam; en = lambda p, k=0: R.sub_t(i, p, k)
     if i == 1 and t > en("edad"):
@@ -148,7 +148,7 @@ def delante(dst, u):
     if i == 5:
         k = (t - en("nuevas") + .1) / .3
         if k > 0: M.pega_img(dst, M.etiqueta("hoja nueva", 54), *cam.p(300, 690), rebote(k) * cam.z, 1, -3)
-    if i in (6, 7) and (i == 7 or t > en("en") - .1):
+    if i in (6, 7) and (i == 7 or t > en("en") - .001):
         if i == 6: luz(dst, rayos(t, .55, .74))
         if i == 6 and t > en("cachitos") - .1:
             for j in range(7): f = (t * .55 + j / 7) % 1; x, y = cam.p(90 + 140 * j - 60 * f, 560 + 900 * f); brillo(dst, x, y, 20, math.sin(math.pi * f))
@@ -159,19 +159,19 @@ def delante(dst, u):
                 else: g = (f - .7) / .3; brillo(dst, X, Y, (22 + 46 * g) * cam.z, (1 - g) * .8)
             k = (t - en("red") + .05) / .3
             if k > 0: M.pega_img(dst, M.etiqueta("red de sol", 62), *cam.p(300, 1560), rebote(k) * cam.z, 1, -4)
-    if i == 8 and t > en("ponla") - .1:
-        if t < en("que") - .1:
+    if i == 8 and t > en("ponla") - .001:
+        if t < en("que") - .001:
             m = np.zeros((240, 135), np.float32); q = [cam.p(*v) for v in ((300, 800), (700, 800), (620, 1700), (60, 1700))]; cv2.fillPoly(m, [np.int32([(a / 8, b / 8) for a, b in q])], .30 * suave((t - en("ponla")) / .4)); m = cv2.resize(cv2.GaussianBlur(m, (0, 0), 5), (M.W, M.H))[:, :, None]; luz(dst, 1 + m * np.array([.5, .9, 1.1], np.float32))
         else:
             luz(dst, np.array([.86, .74, .72], np.float32)); k = (t - en("rincón") + .05) / .3
             if k > 0: M.pega_img(dst, cartel("RINCÓN DE PENSAR"), *cam.p(352, 850), rebote(k) * cam.z * .56, 1, -3)
-    if i == 10 and t < en("que") - .1:
+    if i == 10 and t < en("que") - .001:
         k = sale((t - en("tú") + .1) / .5); ab = math.sin(t * 9) > 0; x, y = cam.p(mezcla(-420, -20, k), 1290 + 14 * math.sin(t * 6)); Q.pega(dst, "mano_tij_a" if ab else "mano_tij_c", Q.lienzo(x, y, 185 * cam.z) @ G(-62))
     if i == 11:
         k = (t - en("guarda") + .05) / .35; M.pega_img(dst, guardar(), 850, 700 + 10 * math.sin(t * 5), rebote(k) if k > 0 else 0, 1, 6 * math.sin(t * 5))
         k = (t - en("sígueme") + .05) / .35; M.pega_img(dst, M.etiqueta("Sígueme  " + CUENTA, 52, logo=True), 500, 1580, (rebote(k) if k > 0 else 0) * (1 + .02 * math.sin(t * 6)))
 def sonidos(R):
-    a = [x[0] for x in R.ti]; e = R.sub_t; q = [(x - .22, "viento", .5) for x in a[1:]]
+    a = [x[0] for x in R.ti]; e = R.sub_t; q = [(x - .34, "viento", .45) for x in a[1:]]
     return q + [(a[0], "pop", .8), (e(0, "pues"), "boing", .5), (e(1, "edad"), "boing", .6), (e(2, "podarín") - .05, "pop", .9), (e(2, "poco") - .12, "chas", 1.2), (e(3, "agujero") - .1, "pop", .9), (e(4, "como"), "pop", .8), (e(4, "calva"), "brillo", .8), (e(4, "cuñado") + .5, "redoble", .9),
         (e(5, "mayor"), "brillo", .9), (e(5, "nuevas"), "pop", .9), (e(6, "cachitos"), "brillo", .6), (e(7, "abarca"), "boing", .5), (e(7, "red"), "pop", .9), (e(8, "ponla"), "brillo", .7), (e(8, "que"), "golpe", 1.), (e(8, "rincón"), "pop", .8), (e(9, "trepar"), "boing", .6), (e(9, "alpinista"), "pop", .9), (e(9, "grandes"), "brillo", .7),
         (e(10, "tú"), "chas", .8), (e(10, "tijera") + .1, "chas", 1.), (e(10, "que"), "golpe", .9), (e(11, "guarda"), "pop", .9), (e(11, "sígueme"), "pop", .9)]
