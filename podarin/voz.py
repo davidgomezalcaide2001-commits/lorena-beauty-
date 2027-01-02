@@ -1,12 +1,13 @@
 """La voz de Podarín: natural, andaluza y siempre la misma (Qwen3-TTS, licencia Apache 2.0).
-Uso:  python voz.py <episodio> <salida.wav> [--tomas 4] [--minimo 2] [--ritmo 1.0] [--solo 3,7]
+Uso:  python voz.py <episodio> <salida.wav> [--tomas 4] [--minimo 2] [--dibujo 1.14] [--ritmo 1.0] [--solo 3,7]
 Imita piezas/voz_podarin.wav, una voz inventada que no es de nadie. Cada frase se graba, se transcribe para
-comprobar que se entiende y se repite si sale mal. De las tomas buenas se queda con la más expresiva. Guarda <salida.wav>.json con el tiempo de cada palabra.
+comprobar que se entiende y se repite si sale mal. De las tomas buenas se queda con la más expresiva. --dibujo la acelera como una cinta (más aguda y pequeña, sin sonar robótica); 1 la deja natural.
+Guarda <salida.wav>.json con el tiempo de cada palabra.
 Cada frase del guion puede llevar "voz": lo mismo que "t" escrito como suena (mismo número de palabras).
 Necesita: pip install qwen-tts faster-whisper opencv-python-headless   (unos 5 GB de modelos la primera vez; 5-10 min por vídeo)"""
 import sys, os, gc, json, time, argparse, importlib, difflib, subprocess, unicodedata, re
 import numpy as np
-A = argparse.ArgumentParser(); A.add_argument("ep"); A.add_argument("sal"); A.add_argument("--tomas", type=int, default=4); A.add_argument("--minimo", type=int, default=2); A.add_argument("--ritmo", type=float, default=1.0); A.add_argument("--solo"); A = A.parse_args()
+A = argparse.ArgumentParser(); A.add_argument("ep"); A.add_argument("sal"); A.add_argument("--tomas", type=int, default=4); A.add_argument("--minimo", type=int, default=2); A.add_argument("--dibujo", type=float, default=1.14); A.add_argument("--ritmo", type=float, default=1.0); A.add_argument("--solo"); A = A.parse_args()
 BUENA = .84; HERE = os.path.dirname(os.path.abspath(__file__)); MD = os.environ.get("PODARIN_MODELOS", ""); SR = 44100
 GUION = importlib.import_module(A.ep).GUION; TMP = A.sal + "_tomas"; os.makedirs(TMP, exist_ok=True)
 def norm(t): t = unicodedata.normalize("NFD", t.lower()); return re.sub(r"[^a-z0-9 ]", "", "".join(c for c in t if unicodedata.category(c) != "Mn")).strip()
@@ -45,13 +46,14 @@ valor = lambda b: min(b[0], .93) + .012 * min(b[4], 16)
 import torch, soundfile as sf
 from qwen_tts import Qwen3TTSModel
 from faster_whisper import WhisperModel
-torch.set_num_threads(os.cpu_count() or 4)
-W = WhisperModel(os.path.join(MD, "whisper") if MD else "small", device="cpu", compute_type="int8")
-M = Qwen3TTSModel.from_pretrained(os.path.join(MD, "base") if MD else "Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
-pr = M.create_voice_clone_prompt(ref_audio=os.path.join(HERE, "piezas", "voz_podarin.wav"), ref_text=open(os.path.join(HERE, "piezas", "voz_podarin.txt")).read().strip())
 E_ = os.path.join(TMP, "elegidas.json"); best = {int(k): v for k, v in json.load(open(E_)).items()} if os.path.exists(E_) else {}
 pend = [int(v) for v in A.solo.split(",")] if A.solo else [i for i in range(len(GUION)) if i not in best or best[i][0] < BUENA]
 for i in pend if A.solo else []: best.pop(i, None)
+if pend:
+    torch.set_num_threads(os.cpu_count() or 4)
+    W = WhisperModel(os.path.join(MD, "whisper") if MD else "small", device="cpu", compute_type="int8")
+    M = Qwen3TTSModel.from_pretrained(os.path.join(MD, "base") if MD else "Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
+    pr = M.create_voice_clone_prompt(ref_audio=os.path.join(HERE, "piezas", "voz_podarin.wav"), ref_text=open(os.path.join(HERE, "piezas", "voz_podarin.txt")).read().strip())
 for n in range(A.tomas):
     if not pend: break
     t = time.time()
@@ -65,6 +67,6 @@ for n in range(A.tomas):
     pend = [i for i in pend if best[i][0] < BUENA or n + 1 < A.minimo]; print(f"-- {time.time() - t:.0f} s, por repetir: {pend}", flush=True)
 pista, T, t = [np.zeros(int(SR * .05), np.float32)], [], .05
 for i, g in enumerate(GUION):
-    r, p, pal, d, _ = best[i]; x = leer(p, SR, ("-af", f"rubberband=tempo={A.ritmo}") if A.ritmo != 1 else ()); x = x / (np.sqrt((x[np.abs(x) > .02] ** 2).mean()) + 1e-6) * .13; h = np.zeros(int(SR * g.get("pausa", .14)), np.float32)
-    f = int(.012 * SR); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f); T.append(dict(ini=t, fin=t + len(x) / SR, palabras=[[t + a / A.ritmo, t + b / A.ritmo] for a, b in pal])); pista += [x, h]; t += (len(x) + len(h)) / SR
+    r, p, pal, d, _ = best[i]; v = A.ritmo * A.dibujo; x = leer(p, SR, ("-af", f"asetrate={round(sf.info(p).samplerate * A.dibujo)}" + (f",aresample=48000,rubberband=tempo={A.ritmo}" if A.ritmo != 1 else ""))); x = x / (np.sqrt((x[np.abs(x) > .02] ** 2).mean()) + 1e-6) * .13; h = np.zeros(int(SR * g.get("pausa", .14)), np.float32)
+    f = int(.012 * SR); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f); T.append(dict(ini=t, fin=t + len(x) / SR, palabras=[[t + a / v, t + b / v] for a, b in pal])); pista += [x, h]; t += (len(x) + len(h)) / SR
 y = np.concatenate(pista); y = np.tanh(y / np.abs(y).max() * 1.1) * .9; sf.write(A.sal, y, SR); json.dump(T, open(A.sal + ".json", "w")); print("voz lista:", round(t, 1), "s · nota mínima", round(min(b[0] for b in best.values()), 2))
