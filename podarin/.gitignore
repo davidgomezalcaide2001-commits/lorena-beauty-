@@ -3,3 +3,4 @@ __pycache__/
 *.wav.json
 videos/*.mp4
 nohup.out
+!piezas/voz_podarin.wav

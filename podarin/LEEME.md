@@ -10,14 +10,15 @@ Presentador animado de @saviasecreta: una maceta de barro con melena de hojas, b
 
 1. Copiar `ep01_el_jefe.py` a `ep02_loquesea.py` y cambiar `GUION` (una frase por escena), `detras`, `delante` y `sonidos`.
 2. Voz, una de dos:
-   - Automática con acento andaluz: `python voz.py ep02_loquesea voz.wav`. Cada frase puede llevar `voz="..."`, lo mismo que `t` pero escrito como suena ("asúcar", "cortao", "pa").
+   - Automática y natural: `python voz.py ep02_loquesea voz.wav`. Tarda 5-10 min. Siempre es la misma voz, la de `piezas/voz_podarin.wav`, inventada y con licencia para uso comercial (Qwen3-TTS, Apache 2.0). Para repetir solo alguna frase: `--solo 3,7`.
+     El acento va en `voz="..."`: comerse la "s" final y usar "cuñao", "cortao", "pa". Sin pasarse, que si no, no se entiende.
    - Grabada: leer las frases en orden. Vale un audio del móvil o el vídeo exportado de CapCut.
 3. Revisar: `python motor.py ep02_loquesea voz.wav hoja.png`
 4. Exportar: `python motor.py ep02_loquesea voz.wav "Tema - Podarin.mp4"`
 
 Los cortes de cada frase, la boca, los gestos y los subtítulos salen solos del audio. Si algún corte falla: `--cortes "0,2.1,5.4,...,fin"`. Volumen de la música: `--musica 0.11` (0 la quita).
 
-Necesita: Python con `numpy`, `opencv-python-headless` y `pillow`, además de `ffmpeg`. Para la voz automática, `edge-tts`.
+Necesita: Python con `numpy`, `opencv-python-headless` y `pillow`, además de `ffmpeg`. Para la voz, `qwen-tts` y `faster-whisper` (unos 5 GB de modelos y 12 GB de memoria).
 
 ## Archivos
 
@@ -25,7 +26,8 @@ Necesita: Python con `numpy`, `opencv-python-headless` y `pillow`, además de `f
 |---|---|
 | `podarin.py` | La marioneta: `podarin(img, postura, pelo, mano_i, mano_d)` |
 | `motor.py` | Voz, labios, gestos, cámara, subtítulos, sonidos y exportación |
-| `voz.py` | Voz automática andaluza, con el tiempo exacto de cada palabra |
+| `voz.py` | Voz natural de Podarín: graba, comprueba que se entiende y repite lo que salga mal |
+| `voz_basica.py` | Voz de reserva: rápida, pero suena robótica |
 | `ep01_el_jefe.py` | Episodio 1, sirve de plantilla |
 | `piezas/` | Piezas 3D ya renderizadas y decorados (`fondo_dia`, `fondo_tarde`) |
 | `taller/` | Modelo 3D en Blender (`pip install bpy`). Solo para cambiar el diseño o crear objetos |
