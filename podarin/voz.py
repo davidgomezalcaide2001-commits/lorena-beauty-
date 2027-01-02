@@ -9,7 +9,7 @@ import sys, os, gc, json, time, argparse, importlib, difflib, subprocess, unicod
 import numpy as np
 A = argparse.ArgumentParser(); A.add_argument("ep"); A.add_argument("sal"); A.add_argument("--tomas", type=int, default=4); A.add_argument("--minimo", type=int, default=2); A.add_argument("--dibujo", type=float, default=1.07); A.add_argument("--ritmo", type=float, default=1.0); A.add_argument("--solo"); A = A.parse_args()
 BUENA = .84; HERE = os.path.dirname(os.path.abspath(__file__)); MD = os.environ.get("PODARIN_MODELOS", ""); SR = 44100
-GUION = importlib.import_module(A.ep).GUION; TMP = A.sal + "_tomas"; os.makedirs(TMP, exist_ok=True)
+EP = importlib.import_module(A.ep); GUION = EP.GUION; TMP = A.sal + "_tomas"; os.makedirs(TMP, exist_ok=True)
 def norm(t): t = unicodedata.normalize("NFD", t.lower()); return re.sub(r"[^a-z0-9 ]", "", "".join(c for c in t if unicodedata.category(c) != "Mn")).strip()
 def laxo(w):
     """iguala lo escrito y lo dicho en andaluz: er/el, asúca/azúcar, tó/todo, cuñao/cuñado, do/dos"""
@@ -20,7 +20,7 @@ def recorta(x, sr):
     v = np.convolve(np.abs(x), np.ones(sr // 100) / (sr // 100), "same") > .012 * max(.2, np.abs(x).max()); a = max(0, int(np.argmax(v)) - int(.03 * sr)); b = min(len(x), len(x) - int(np.argmax(v[::-1])) + int(.10 * sr)); return x[a:b]
 def nota(p, g):
     """parecido entre lo que se oye y el guion (0..1) y tiempos de palabra"""
-    L_ = laxo if "voz" in g else normal; x = leer(p, 16000); s, _ = W.transcribe(x, language="es", word_timestamps=True, beam_size=5, initial_prompt="Hola, soy Podarín. Finiquito, albahaca, brotes, cuñado."); w = [(L_(q.word), q.start, q.end) for k in s for q in k.words]
+    L_ = laxo if "voz" in g else normal; x = leer(p, 16000); s, _ = W.transcribe(x, language="es", word_timestamps=True, beam_size=5, initial_prompt="Hola, soy Podarín. " + getattr(EP, "PISTA", "")); w = [(L_(q.word), q.start, q.end) for k in s for q in k.words]
     ps = [L_(q) for q in g["t"].split()]; r = difflib.SequenceMatcher(None, " ".join(ps), " ".join(q[0] for q in w)).ratio(); d = len(x) / 16000; pal = [None] * len(ps)
     for a, b, n in difflib.SequenceMatcher(None, ps, [q[0] for q in w], autojunk=False).get_matching_blocks():
         for k in range(n): pal[a + k] = [w[b + k][1], w[b + k][2]]

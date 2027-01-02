@@ -4,7 +4,7 @@ import math, random
 import numpy as np, cv2
 import podarin as Q, motor as M
 from podarin import suave, sale, rebote, mezcla, T, E, G, P
-CUENTA = "@saviasecreta"; FONDO = "dia"
+CUENTA = "@saviasecreta"; FONDO = "dia"; PISTA = "Finiquito, albahaca, brotes, cuñado."
 PX, PY, PK = 285., 1440., 150.       # planta: centro, nivel de tierra y escala
 CORTE = 3.72                          # altura del corte
 IZQ = dict(x=752., y=1640., k=136.)   # Podarín cuando comparte plano con la planta
@@ -65,7 +65,7 @@ GUION = [
 
 # ------------------------------------------------------------------ la planta
 NOD = [(z * Q.COS) for z in (.75, 1.45, 2.15, 2.85, 3.5)]; VERDE = (1.35, 1.85, .74)
-def ojitos(dst, L, sep, r, parp, risa, mx, my):
+def ojitos(dst, L, sep, r, parp, risa, mx, my, pieza="parpado", tinte=VERDE, raya=(28, 84, 40)):
     for s in (-1, 1):
         O = L @ T(sep * s, 0) @ E(r); Q.pega(dst, "ojo", O)
         I = O @ T(mx * .17, my * .17) @ E(1.15)
@@ -74,8 +74,8 @@ def ojitos(dst, L, sep, r, parp, risa, mx, my):
             if c <= .02: continue
             lim = mezcla(.58, -.5, c) if up else mezcla(-.58, .15, c)
             def mk(x0, y0, x1, y1): m = np.zeros((y1 - y0, x1 - x0), np.uint8); xs = np.linspace(-.7, .7, 15); q = [P(O, x, lim + (.12 * (1 - (x / .6) ** 2) if not up else -.05 * (1 - (x / .6) ** 2))) for x in xs] + [P(O, .7, .9 if up else -.9), P(O, -.7, .9 if up else -.9)]; Q.poli(m, np.array(q) - [x0, y0], 255); return m
-            Q.pega(dst, "parpado", O, mascara=mk, tinte=VERDE)
-            b = [P(O, x, lim + (.12 * (1 - (x / .6) ** 2) if not up else -.05 * (1 - (x / .6) ** 2))) for x in np.linspace(-.44, .44, 11)]; Q.poli(dst, b, (28, 84, 40), Q.esc(O) * .06, False)
+            Q.pega(dst, pieza, O, mascara=mk, tinte=tinte)
+            b = [P(O, x, lim + (.12 * (1 - (x / .6) ** 2) if not up else -.05 * (1 - (x / .6) ** 2))) for x in np.linspace(-.44, .44, 11)]; Q.poli(dst, b, raya, Q.esc(O) * .06, False)
 def jefe(dst, L, t, humor="chulo", corona=True):
     Q.pega(dst, "punta", L); B = L @ T(0, .52)
     if humor == "chulo": ojitos(dst, B @ T(0, .05), .135, .25, .42, 0, .55 * math.sin(t * 1.4), -.1); bo = (.0, .55, 1.3)
