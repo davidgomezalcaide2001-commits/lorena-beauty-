@@ -2,7 +2,7 @@
 
 Presentador animado de @saviasecreta: una maceta de barro con melena de hojas, bigote de hoja, botas de agua y tijeras rojas. Lleva en la cabeza el brote con la gota dorada del logo.
 
-**Su gracia:** empieza cada vídeo con el pelo sin podar y se lo corta él mismo ("¡chas!") al decir su nombre. Es un jardinero listo, un poco mandón y con guasa andaluza. Mínimo tres chistes por vídeo, siempre pegados a un dato verdadero.
+**Su gracia:** empieza cada vídeo con el pelo sin podar y se lo corta él mismo ("¡chas!") al decir su nombre. Es un jardinero listo, un poco mandón y muy gracioso, con voz de dibujo animado. Mínimo tres chistes por vídeo, siempre pegados a un dato verdadero.
 
 **Gestos con palabra:** en `pose`, el primer valor puede ser una fracción de la frase (0 a 1) o la palabra que dispara el gesto, por ejemplo `("chas", dict(...))`.
 
@@ -12,8 +12,7 @@ Presentador animado de @saviasecreta: una maceta de barro con melena de hojas, b
 2. Voz, una de dos:
    - Automática y natural: `python voz.py ep02_loquesea voz.wav`. Tarda 5-10 min. Siempre es la misma voz, la de `piezas/voz_podarin.wav`, inventada y con licencia para uso comercial (Qwen3-TTS, Apache 2.0). Para repetir solo alguna frase: `--solo 3,7`.
      Graba dos tomas de cada frase y se queda con la más expresiva de las que se entienden.
-     El acento va en `voz="..."`, escrito como suena: "er jefe", "asúca", "arbahaca", "cabesa", "cuñao", "do hora", "má", "pa", "tó". En pantalla se escribe normal (`t="..."`), con las mismas palabras.
-     La gracia: decir la primera parte con sorna y acabar indignado, con una comparación exagerada ("como un galgo a dieta"). No poner "¡!" en todo, que entonces grita plano.
+     Habla en español de España, sin acento regional, como un dibujo animado que explica. La gracia va en el guion: contar el dato en serio y rematar con una comparación tonta ("como un espagueti", "mi cuñado tarda más"). No poner "¡!" en todo, que entonces grita plano.
    - Grabada: leer las frases en orden. Vale un audio del móvil o el vídeo exportado de CapCut.
 3. Revisar: `python motor.py ep02_loquesea voz.wav hoja.png`
 4. Exportar: `python motor.py ep02_loquesea voz.wav "Tema - Podarin.mp4"`

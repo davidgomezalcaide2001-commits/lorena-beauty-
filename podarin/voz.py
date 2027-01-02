@@ -1,9 +1,9 @@
-"""La voz de Podarín: natural, andaluza y siempre la misma (Qwen3-TTS, licencia Apache 2.0).
+"""La voz de Podarín: de dibujo animado, clara y siempre la misma (Qwen3-TTS, licencia Apache 2.0).
 Uso:  python voz.py <episodio> <salida.wav> [--tomas 4] [--minimo 2] [--dibujo 1.14] [--ritmo 1.0] [--solo 3,7]
 Imita piezas/voz_podarin.wav, una voz inventada que no es de nadie. Cada frase se graba, se transcribe para
 comprobar que se entiende y se repite si sale mal. De las tomas buenas se queda con la más expresiva. --dibujo la acelera como una cinta (más aguda y pequeña, sin sonar robótica); 1 la deja natural.
 Guarda <salida.wav>.json con el tiempo de cada palabra.
-Cada frase del guion puede llevar "voz": lo mismo que "t" escrito como suena (mismo número de palabras).
+Si una frase se pronuncia distinto de como se escribe, añadir "voz": lo mismo que "t" escrito como suena (mismo número de palabras).
 Necesita: pip install qwen-tts faster-whisper opencv-python-headless   (unos 5 GB de modelos la primera vez; 5-10 min por vídeo)"""
 import sys, os, gc, json, time, argparse, importlib, difflib, subprocess, unicodedata, re
 import numpy as np
@@ -14,13 +14,14 @@ def norm(t): t = unicodedata.normalize("NFD", t.lower()); return re.sub(r"[^a-z0
 def laxo(w):
     """iguala lo escrito y lo dicho en andaluz: er/el, asúca/azúcar, tó/todo, cuñao/cuñado, do/dos"""
     w = norm(w).replace(" ", ""); w = {"para": "pa", "2": "do", "1": "uno", "todo": "to", "nada": "na", "yo": "illo", "hijo": "illo"}.get(w, w); w = re.sub(r"ad([oa])s?$", r"a\1", w); w = re.sub(r"(?<=[a-z])s$", "", w); w = re.sub(r"c(?=[ei])|z", "s", w).replace("h", ""); w = re.sub(r"[lr](?=[^aeioulr])", "l", w); return re.sub(r"(?<=[aeiou])r$", "", w) if len(w) > 3 else re.sub(r"r$", "l", w)
+def normal(w): w = norm(w).replace(" ", ""); return {"2": "dos", "1": "uno"}.get(w, w)
 def leer(p, sr, ex=()): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", p, *ex, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32).copy()
 def recorta(x, sr):
     v = np.convolve(np.abs(x), np.ones(sr // 100) / (sr // 100), "same") > .012 * max(.2, np.abs(x).max()); a = max(0, int(np.argmax(v)) - int(.03 * sr)); b = min(len(x), len(x) - int(np.argmax(v[::-1])) + int(.10 * sr)); return x[a:b]
 def nota(p, g):
     """parecido entre lo que se oye y el guion (0..1) y tiempos de palabra"""
-    x = leer(p, 16000); s, _ = W.transcribe(x, language="es", word_timestamps=True, beam_size=5, initial_prompt="Ozú, illo, soy Podarín, miarma. Ni mijita, finiquito, ni ná, cuñao."); w = [(laxo(q.word), q.start, q.end) for k in s for q in k.words]
-    ps = [laxo(q) for q in g["t"].split()]; r = difflib.SequenceMatcher(None, " ".join(ps), " ".join(q[0] for q in w)).ratio(); d = len(x) / 16000; pal = [None] * len(ps)
+    L_ = laxo if "voz" in g else normal; x = leer(p, 16000); s, _ = W.transcribe(x, language="es", word_timestamps=True, beam_size=5, initial_prompt="Hola, soy Podarín. Finiquito, albahaca, brotes, cuñado."); w = [(L_(q.word), q.start, q.end) for k in s for q in k.words]
+    ps = [L_(q) for q in g["t"].split()]; r = difflib.SequenceMatcher(None, " ".join(ps), " ".join(q[0] for q in w)).ratio(); d = len(x) / 16000; pal = [None] * len(ps)
     for a, b, n in difflib.SequenceMatcher(None, ps, [q[0] for q in w], autojunk=False).get_matching_blocks():
         for k in range(n): pal[a + k] = [w[b + k][1], w[b + k][2]]
     i = 0                                   # rellena las que no casan, repartiendo el hueco
