@@ -1,0 +1,5 @@
+__pycache__/
+*.wav
+*.wav.json
+videos/*.mp4
+nohup.out
