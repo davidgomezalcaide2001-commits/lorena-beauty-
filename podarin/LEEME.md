@@ -11,7 +11,9 @@ Presentador animado de @saviasecreta: una maceta de barro con melena de hojas, b
 1. Copiar `ep01_el_jefe.py` a `ep02_loquesea.py` y cambiar `GUION` (una frase por escena), `detras`, `delante` y `sonidos`.
 2. Voz, una de dos:
    - Automática y natural: `python voz.py ep02_loquesea voz.wav`. Tarda 5-10 min. Siempre es la misma voz, la de `piezas/voz_podarin.wav`, inventada y con licencia para uso comercial (Qwen3-TTS, Apache 2.0). Para repetir solo alguna frase: `--solo 3,7`.
-     El acento va en `voz="..."`: comerse la "s" final y usar "cuñao", "cortao", "pa". Sin pasarse, que si no, no se entiende.
+     Graba dos tomas de cada frase y se queda con la más expresiva de las que se entienden.
+     El acento va en `voz="..."`, escrito como suena: "er jefe", "asúca", "arbahaca", "cabesa", "cuñao", "do hora", "má", "pa", "tó". En pantalla se escribe normal (`t="..."`), con las mismas palabras.
+     La gracia: decir la primera parte con sorna y acabar indignado, con una comparación exagerada ("como un galgo a dieta"). No poner "¡!" en todo, que entonces grita plano.
    - Grabada: leer las frases en orden. Vale un audio del móvil o el vídeo exportado de CapCut.
 3. Revisar: `python motor.py ep02_loquesea voz.wav hoja.png`
 4. Exportar: `python motor.py ep02_loquesea voz.wav "Tema - Podarin.mp4"`

@@ -1,22 +1,24 @@
 """La voz de Podarín: natural, andaluza y siempre la misma (Qwen3-TTS, licencia Apache 2.0).
-Uso:  python voz.py <episodio> <salida.wav> [--tomas 3] [--ritmo 1.0] [--solo 3,7]
+Uso:  python voz.py <episodio> <salida.wav> [--tomas 4] [--minimo 2] [--ritmo 1.0] [--solo 3,7]
 Imita piezas/voz_podarin.wav, una voz inventada que no es de nadie. Cada frase se graba, se transcribe para
-comprobar que se entiende y se repite si sale mal. Guarda <salida.wav>.json con el tiempo de cada palabra.
+comprobar que se entiende y se repite si sale mal. De las tomas buenas se queda con la más expresiva. Guarda <salida.wav>.json con el tiempo de cada palabra.
 Cada frase del guion puede llevar "voz": lo mismo que "t" escrito como suena (mismo número de palabras).
 Necesita: pip install qwen-tts faster-whisper opencv-python-headless   (unos 5 GB de modelos la primera vez; 5-10 min por vídeo)"""
 import sys, os, gc, json, time, argparse, importlib, difflib, subprocess, unicodedata, re
 import numpy as np
-A = argparse.ArgumentParser(); A.add_argument("ep"); A.add_argument("sal"); A.add_argument("--tomas", type=int, default=3); A.add_argument("--ritmo", type=float, default=1.0); A.add_argument("--solo"); A = A.parse_args()
-HERE = os.path.dirname(os.path.abspath(__file__)); MD = os.environ.get("PODARIN_MODELOS", ""); SR = 44100
+A = argparse.ArgumentParser(); A.add_argument("ep"); A.add_argument("sal"); A.add_argument("--tomas", type=int, default=4); A.add_argument("--minimo", type=int, default=2); A.add_argument("--ritmo", type=float, default=1.0); A.add_argument("--solo"); A = A.parse_args()
+BUENA = .84; HERE = os.path.dirname(os.path.abspath(__file__)); MD = os.environ.get("PODARIN_MODELOS", ""); SR = 44100
 GUION = importlib.import_module(A.ep).GUION; TMP = A.sal + "_tomas"; os.makedirs(TMP, exist_ok=True)
 def norm(t): t = unicodedata.normalize("NFD", t.lower()); return re.sub(r"[^a-z0-9 ]", "", "".join(c for c in t if unicodedata.category(c) != "Mn")).strip()
-def laxo(w): w = re.sub(r"s$", "", norm(w)).replace("z", "s").replace("ado", "ao"); return {"para": "pa", "2": "do", "1": "uno", "yo": "illo"}.get(w, w)
+def laxo(w):
+    """iguala lo escrito y lo dicho en andaluz: er/el, asúca/azúcar, tó/todo, cuñao/cuñado, do/dos"""
+    w = norm(w).replace(" ", ""); w = {"para": "pa", "2": "do", "1": "uno", "todo": "to", "nada": "na", "yo": "illo", "hijo": "illo"}.get(w, w); w = re.sub(r"ad([oa])s?$", r"a\1", w); w = re.sub(r"(?<=[a-z])s$", "", w); w = re.sub(r"c(?=[ei])|z", "s", w).replace("h", ""); w = re.sub(r"[lr](?=[^aeioulr])", "l", w); return re.sub(r"(?<=[aeiou])r$", "", w) if len(w) > 3 else re.sub(r"r$", "l", w)
 def leer(p, sr, ex=()): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", p, *ex, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32).copy()
 def recorta(x, sr):
     v = np.convolve(np.abs(x), np.ones(sr // 100) / (sr // 100), "same") > .012 * max(.2, np.abs(x).max()); a = max(0, int(np.argmax(v)) - int(.03 * sr)); b = min(len(x), len(x) - int(np.argmax(v[::-1])) + int(.10 * sr)); return x[a:b]
 def nota(p, g):
     """parecido entre lo que se oye y el guion (0..1) y tiempos de palabra"""
-    x = leer(p, 16000); s, _ = W.transcribe(x, language="es", word_timestamps=True, beam_size=5, initial_prompt="Illo, soy Podarín, miarma. Periquete, finiquito, cuñao."); w = [(laxo(q.word), q.start, q.end) for k in s for q in k.words]
+    x = leer(p, 16000); s, _ = W.transcribe(x, language="es", word_timestamps=True, beam_size=5, initial_prompt="Ozú, illo, soy Podarín, miarma. Ni mijita, finiquito, ni ná, cuñao."); w = [(laxo(q.word), q.start, q.end) for k in s for q in k.words]
     ps = [laxo(q) for q in g["t"].split()]; r = difflib.SequenceMatcher(None, " ".join(ps), " ".join(q[0] for q in w)).ratio(); d = len(x) / 16000; pal = [None] * len(ps)
     for a, b, n in difflib.SequenceMatcher(None, ps, [q[0] for q in w], autojunk=False).get_matching_blocks():
         for k in range(n): pal[a + k] = [w[b + k][1], w[b + k][2]]
@@ -30,6 +32,16 @@ def nota(p, g):
             i = j
         else: i += 1
     vel = len(norm(g["t"])) / d; return r - (.25 if vel < 8 or vel > 24 else 0), pal, d
+def recorrido(p):
+    """semitonos entre lo más grave y lo más agudo: cuánto actúa la voz"""
+    x = leer(p, 16000); x = x / np.abs(x).max(); o = []
+    for i in range(0, len(x) - 800, 240):
+        s = x[i:i + 800]
+        if np.sqrt((s ** 2).mean()) < .04: continue
+        s = s - s.mean(); c = np.correlate(s, s, "full")[799:]; k = np.argmax(c[27:220]) + 27
+        if c[k] > .5 * c[0]: o.append(12 * np.log2(16000 / k))
+    return float(np.percentile(o, 95) - np.percentile(o, 5)) if len(o) > 8 else 0.
+valor = lambda b: min(b[0], .93) + .012 * min(b[4], 16)
 import torch, soundfile as sf
 from qwen_tts import Qwen3TTSModel
 from faster_whisper import WhisperModel
@@ -38,7 +50,7 @@ W = WhisperModel(os.path.join(MD, "whisper") if MD else "small", device="cpu", c
 M = Qwen3TTSModel.from_pretrained(os.path.join(MD, "base") if MD else "Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
 pr = M.create_voice_clone_prompt(ref_audio=os.path.join(HERE, "piezas", "voz_podarin.wav"), ref_text=open(os.path.join(HERE, "piezas", "voz_podarin.txt")).read().strip())
 E_ = os.path.join(TMP, "elegidas.json"); best = {int(k): v for k, v in json.load(open(E_)).items()} if os.path.exists(E_) else {}
-pend = [int(v) for v in A.solo.split(",")] if A.solo else [i for i in range(len(GUION)) if i not in best or best[i][0] < .86]
+pend = [int(v) for v in A.solo.split(",")] if A.solo else [i for i in range(len(GUION)) if i not in best or best[i][0] < BUENA]
 for i in pend if A.solo else []: best.pop(i, None)
 for n in range(A.tomas):
     if not pend: break
@@ -47,12 +59,12 @@ for n in range(A.tomas):
         lote = pend[z:z + 3]; torch.manual_seed(int(time.time()) % 99991); tx = [GUION[i].get("voz", GUION[i]["t"]) for i in lote]
         with torch.inference_mode(): au, sr = M.generate_voice_clone(text=tx, language=["Spanish"] * len(tx), voice_clone_prompt=pr * len(tx) if isinstance(pr, list) else pr, max_new_tokens=170)
         for i, x in zip(lote, au):
-            p = os.path.join(TMP, f"{i:02d}_{int(time.time())}_{n}.wav"); sf.write(p, recorta(np.asarray(x, np.float32), sr), sr); r, pal, d = nota(p, GUION[i]); print(f"toma {n + 1} frase {i:2d} nota {r:.2f} {d:4.1f} s", flush=True)
-            if i not in best or r > best[i][0]: best[i] = [r, p, pal, d]
+            p = os.path.join(TMP, f"{i:02d}_{int(time.time())}_{n}.wav"); sf.write(p, recorta(np.asarray(x, np.float32), sr), sr); r, pal, d = nota(p, GUION[i]); q = [r, p, pal, d, recorrido(p)]; print(f"toma {n + 1} frase {i:2d} nota {r:.2f} gracia {q[4]:4.1f} {d:4.1f} s", flush=True)
+            if i not in best or valor(q) > valor(best[i]): best[i] = q
         del au; gc.collect(); json.dump(best, open(E_, "w"))
-    pend = [i for i in pend if best[i][0] < .86]; print(f"-- {time.time() - t:.0f} s, por repetir: {pend}", flush=True)
+    pend = [i for i in pend if best[i][0] < BUENA or n + 1 < A.minimo]; print(f"-- {time.time() - t:.0f} s, por repetir: {pend}", flush=True)
 pista, T, t = [np.zeros(int(SR * .05), np.float32)], [], .05
 for i, g in enumerate(GUION):
-    r, p, pal, d = best[i]; x = leer(p, SR, ("-af", f"rubberband=tempo={A.ritmo}") if A.ritmo != 1 else ()); x = x / (np.sqrt((x[np.abs(x) > .02] ** 2).mean()) + 1e-6) * .13; h = np.zeros(int(SR * g.get("pausa", .14)), np.float32)
+    r, p, pal, d, _ = best[i]; x = leer(p, SR, ("-af", f"rubberband=tempo={A.ritmo}") if A.ritmo != 1 else ()); x = x / (np.sqrt((x[np.abs(x) > .02] ** 2).mean()) + 1e-6) * .13; h = np.zeros(int(SR * g.get("pausa", .14)), np.float32)
     f = int(.012 * SR); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f); T.append(dict(ini=t, fin=t + len(x) / SR, palabras=[[t + a / A.ritmo, t + b / A.ritmo] for a, b in pal])); pista += [x, h]; t += (len(x) + len(h)) / SR
 y = np.concatenate(pista); y = np.tanh(y / np.abs(y).max() * 1.1) * .9; sf.write(A.sal, y, SR); json.dump(T, open(A.sal + ".json", "w")); print("voz lista:", round(t, 1), "s · nota mínima", round(min(b[0] for b in best.values()), 2))

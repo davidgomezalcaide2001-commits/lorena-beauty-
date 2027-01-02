@@ -12,52 +12,52 @@ def tij(dx=0, dy=0, a=62):            # mano izquierda con las cuchillas justo e
     b = math.radians(a); k = IZQ["k"]; return dict(mi_x=(PX + 1.42 * k * math.sin(b) + dx - IZQ["x"]) / k, mi_y=(IZQ["y"] - (PY - CORTE * PK * Q.COS + 1.42 * k * math.cos(b) + dy)) / k - 1.12, mi_a=a)
 
 GUION = [
- dict(t="Illo, tu planta tiene un jefe.", voz="¡Illo!, tu planta tiene un jefe.", hi=["jefe"], sub=dict(y=372, tam=124), pose=[
+ dict(t="¡Ozú, illo! ¡Tu planta tiene un jefe!", voz="¡Ozú, illo! ¡Tu planta tiene un jefe!", hi=["jefe"], sub=dict(y=372, tam=124), pose=[
    (0, dict(corte=True, x=540, y=1640, k=170, cx=540, cy=1190, zoom=1.42, mi_x=-1.75, mi_y=2.1, mi_a=8, mano_i="senala", mano_d="tij_c", ceja_i=.9, ceja_d=-.2, ang_d=-14, cara=.12, giro=-5, parp=.12, sonrisa=.3)),
    (.55, dict(cx=540, cy=1170, zoom=1.55, mi_x=-1.6, mi_y=2.4, mi_a=4, ceja_i=1, ceja_d=1, cara=-.05, giro=3, sonrisa=.6))]),
- dict(t="Y como no le cortes la cabeza, ramas… las justas.", voz="Y como no le cortes la cabeza, ramas... las justa.", hi=["cortes", "cabeza", "justas"], sub=dict(y=372, tam=112), pose=[
+ dict(t="Y como no le cortes la cabeza, ramas… ¡ni mijita!", voz="Y como no le corte la cabesa, rama... ¡ni mijita!", hi=["cortes", "cabeza", "mijita"], sub=dict(y=372, tam=112), pose=[
    (0, dict(corte=True, cx=540, cy=1110, zoom=1.12, md_x=2.0, md_y=2.2, md_a=-18, mano_i="abierta", ang_i=-20, ang_d=-20, ceja_i=-.5, ceja_d=-.5, parp=.28, cara=.14, giro=4, mira_x=.5, mira_y=.4)),
    (.42, dict(md_x=1.75, md_y=2.5, md_a=4, mano_d="tij_a", ang_i=-22, ang_d=-22, ceja_i=-.6, ceja_d=-.6, parp=.3, giro=-3, cara=-.05)),
    (.50, dict(limpia=False, mano_d="tij_c")),
    ("ramas", dict(mi_x=-2.0, mi_y=1.5, mi_a=55, md_x=2.0, md_y=1.5, md_a=-50, ceja_i=.8, ceja_d=.8, cara=0, sonrisa=.2, giro=2))]),
- dict(t="Soy Podarín, y te lo explico en un periquete.", voz="Soy Podarín, y te lo explico en un periquete.", hi=["podarín", "periquete"], sub=dict(y=345, tam=112), pose=[
+ dict(t="Soy Podarín, y me pelo yo solo, ¡que el barbero está carísimo!", voz="Soy Podarín, y me pelo yo solo, ¡que er barbero está carísimo!", hi=["podarín", "pelo", "carísimo"], sub=dict(y=345, tam=112), pose=[
    (0, dict(corte=True, x=540, y=1490, k=143, cx=540, cy=960, zoom=1., md_x=1.35, md_y=3.5, md_a=35, mano_d="tij_a", ceja_i=.8, ceja_d=.8, mira_x=.5, mira_y=.9, giro=-3, sonrisa=.9)),
    (.14, dict(limpia=False, mano_d="tij_c", pelo="redondo", giro=3)),
    (.36, dict(md_x=2.0, md_y=.6, md_a=-140, mi_x=-2.0, mi_y=2.2, mi_a=22, mano_i="abierta", salta=True, risa=.55, ceja_i=1, ceja_d=1, sonrisa=1)),
    (.62, dict(mi_x=-1.9, mi_y=2.3, mi_a=-8, risa=0, ceja_i=.5, ceja_d=.5, sonrisa=1, cara=.05))]),
- dict(t="El jefe es la punta: ahí arriba, sin dar un palo al agua.", voz="El jefe es la punta: ahí arriba, sin dar un palo al agua.", hi=["jefe", "punta", "palo", "agua"], sub=dict(y=372, tam=104), pose=[
+ dict(t="El jefe es la punta: ¡ahí arriba, con más cara que espalda!", voz="Er jefe e la punta: ¡ahí arriba, con má cara que esparda!", hi=["jefe", "punta", "cara", "espalda"], sub=dict(y=372, tam=104), pose=[
    (0, dict(corte=True, **IZQ, cx=540, cy=960, zoom=1., mi_x=-2.0, mi_y=3.3, mi_a=40, mano_i="senala", cara=-.32, mira_x=-.9, mira_y=.8, ceja_i=.6, ceja_d=.6, giro=3)),
    (.45, dict(cx=500, cy=930, zoom=1.14, mi_x=-2.15, mi_y=3.5, mi_a=48, cara=-.1, ceja_i=-.2, ceja_d=.9, ang_i=-10, parp=.2, giro=-2, sonrisa=.3))]),
- dict(t="Se zampa el azúcar, y a los brotes de abajo los tiene fritos.", voz="Se zampa el azúcar, y a los brotes de abajo los tiene frito.", hi=["zampa", "azúcar", "fritos"], sub=dict(y=372, tam=104), pose=[
+ dict(t="Se pone hasta arriba de azúcar, y los brotes de abajo… ¡a dos velas!", voz="Se pone hasta arriba de asúca, y lo brote de abajo... ¡a do vela!", hi=["arriba", "azúcar", "velas"], sub=dict(y=372, tam=104), pose=[
    (0, dict(corte=True, cx=520, cy=975, zoom=1.04, mi_x=-2.0, mi_y=1.7, mi_a=40, mano_i="abierta", cara=-.28, mira_x=-.8, mira_y=.7, ang_i=-14, ang_d=-14, ceja_i=-.2, ceja_d=-.2)),
    (.52, dict(cx=450, cy=1040, zoom=1.24, mi_x=-2.0, mi_y=1.0, mi_a=80, cara=-.25, mira_x=-.9, mira_y=-.2, ang_i=16, ang_d=16, ceja_i=.5, ceja_d=.5, sonrisa=.05, giro=4))]),
- dict(t="Pero cortas la punta… ¡chas! Y a la calle.", voz="Pero cortas la punta... ¡chas! Y a la calle.", hi=["cortas", "chas", "calle"], sub=dict(y=372, tam=118), pose=[
+ dict(t="Pero cortas la punta… ¡chas! ¡A la calle, sinvergüenza!", voz="Pero corta la punta... ¡chas! ¡A la calle, sinvergüensa!", hi=["cortas", "chas", "calle"], sub=dict(y=372, tam=118), pose=[
    (0, dict(corte=True, cx=520, cy=960, zoom=1.03, **tij(60, 30), mano_i="tij_a", cara=-.25, mira_x=-.8, mira_y=.9, ang_i=-20, ang_d=-20, ceja_i=-.4, ceja_d=-.4, parp=.3, sonrisa=.9)),
    (.50, dict(cx=470, cy=900, zoom=1.18, **tij(), mano_i="tij_a", cara=-.25, mira_x=-.8, mira_y=.9, ang_i=-22, ang_d=-22, ceja_i=-.5, ceja_d=-.5, parp=.32, sonrisa=1)),
    ("chas", dict(limpia=False, mano_i="tij_c", parp=0, ceja_i=1, ceja_d=1, ang_i=0, ang_d=0)),
    ("calle", dict(mi_x=-2.1, mi_y=2.6, mi_a=75, mano_i="senala", cara=-.3, mira_x=-.9, mira_y=.5, ang_i=-16, ang_d=-16, sonrisa=.9, giro=5))]),
- dict(t="El azúcar se reparte, y los de abajo se despiertan como si hubiera barra libre.", voz="El azúcar se reparte, y los de abajo se despiertan como si hubiera barra libre.", hi=["reparte", "despiertan", "barra", "libre"], sub=dict(y=372, tam=104), pose=[
+ dict(t="El azúcar se reparte, ¡y los de abajo se despiertan como si empezara la Feria!", voz="El asúca se reparte, ¡y lo de abajo se despiertan como si empesara la Feria!", hi=["reparte", "despiertan", "feria"], sub=dict(y=372, tam=104), pose=[
    (0, dict(corte=True, cx=450, cy=1060, zoom=1.22, mi_x=-2.0, mi_y=1.8, mi_a=50, mano_i="abierta", cara=-.28, mira_x=-.9, mira_y=.3, ceja_i=.6, ceja_d=.6, sonrisa=.7)),
    ("despiertan", dict(mi_x=-1.9, mi_y=2.6, mi_a=15, md_x=1.9, md_y=2.6, md_a=-15, mano_d="abierta", salta=True, cara=-.2, mira_x=-.7, ceja_i=1, ceja_d=1, sonrisa=1, cx=510, cy=1000, zoom=1.08))]),
- dict(t="En guisantes se ha visto en dos horas y media. ¡Mi cuñado tarda más!", voz="En guisantes se ha visto en dos hora y media. ¡Mi cuñao tarda má!", pausa=.55, hi=["dos", "horas", "media", "cuñado"], sub=dict(y=372, tam=104), pose=[
+ dict(t="En guisantes se vio en dos horas y media. ¡Mi cuñado tarda más en levantarse!", voz="En guisante se vio en do hora y media. ¡Mi cuñao tarda má en levantarse!", pausa=.55, hi=["dos", "horas", "media", "cuñado"], sub=dict(y=372, tam=104), pose=[
    (0, dict(corte=True, cx=540, cy=960, zoom=1., mi_x=-1.9, mi_y=2.3, mi_a=30, mano_i="senala", mano_d="tij_c", cara=-.15, mira_x=-.6, mira_y=.9, ceja_i=.4, ceja_d=.4)),
    ("dos", dict(mi_x=-1.75, mi_y=1.55, mi_a=-12, md_x=1.8, md_y=1.5, md_a=14, mano_i="abierta", mano_d="abierta", ceja_i=1.1, ceja_d=1.1, mira_y=.2, cara=.05, sonrisa=.1)),
    ("mi", dict(corte=True, cx=752, cy=1200, zoom=1.72, mi_x=-1.5, mi_y=1.5, mi_a=-18, mano_i="abierta", parp=.45, ceja_i=-.3, ceja_d=1, ang_d=-10, mira_x=.75, cara=.18, sonrisa=-.2, giro=-5)),
-   ("más", dict(limpia=False, mira_x=0, cara=0, parp=.5, ceja_i=-.2, ceja_d=-.2, ang_d=0))]),
- dict(t="Por eso tu albahaca está larga y flaca, como un espárrago: ¡nunca le has cortado la punta!", voz="Por eso tu albahaca está larga y flaca, como un espárrago: ¡nunca le has cortao la punta!", hi=["larga", "flaca", "espárrago", "nunca"], sub=dict(y=372, tam=104), pose=[
+   ("levantarse", dict(limpia=False, mira_x=0, cara=0, parp=.5, ceja_i=-.2, ceja_d=-.2, ang_d=0))]),
+ dict(t="Por eso tu albahaca está larga y flaca, como un galgo a dieta: ¡nunca le has cortado la punta!", voz="Por eso tu arbahaca está larga y flaca, como un gargo a dieta: ¡nunca le has cortao la punta!", hi=["larga", "flaca", "galgo", "nunca"], sub=dict(y=372, tam=104), pose=[
    (0, dict(corte=True, cx=540, cy=960, zoom=1., mi_x=-2.0, mi_y=1.6, mi_a=45, mano_i="abierta", mano_d="tij_c", cara=-.3, mira_x=-.8, mira_y=.9, ang_i=14, ang_d=14, ceja_i=.5, ceja_d=.5, sonrisa=.0, giro=3)),
    ("nunca", dict(corte=True, cx=752, cy=1180, zoom=1.62, mi_x=-1.55, mi_y=1.75, mi_a=-6, mano_i="senala", cara=0, ang_i=-18, ang_d=10, ceja_i=-.4, ceja_d=.9, parp=.15, sonrisa=.2, giro=-5))]),
- dict(t="Corta justo encima de un par de hojas, y salen dos ramas. ¡Dos por uno, como en el súper!", voz="Corta justo encima de un par de hoja, y salen dos rama. ¡Dos por uno, como en el súper!", hi=["encima", "hojas", "dos", "uno"], sub=dict(y=372, tam=104), pose=[
+ dict(t="Corta justo encima de un par de hojas, y salen dos ramas. ¡Dos por uno, como en el súper!", voz="Corta justo ensima de un par de hoja, y salen do rama. ¡Do por uno, como en er súper!", hi=["encima", "hojas", "dos", "uno"], sub=dict(y=372, tam=104), pose=[
    (0, dict(corte=True, cx=420, cy=900, zoom=1.32, **tij(80, 40), mano_i="tij_a", cara=-.3, mira_x=-.9, mira_y=.8, ceja_i=.3, ceja_d=.3)),
    (.22, dict(cx=400, cy=890, zoom=1.42, **tij(), mano_i="tij_a", cara=-.3, mira_x=-.9, mira_y=.8)),
    ("y", dict(limpia=False, mano_i="tij_c")),
    ("salen", dict(cx=480, cy=930, zoom=1.15, mi_x=-1.9, mi_y=2.0, mi_a=30, mano_i="abierta", cara=-.25, mira_x=-.8, mira_y=.8, ceja_i=1, ceja_d=1, sonrisa=1)),
    ("por", dict(mi_x=-1.9, mi_y=2.0, mi_a=8, mano_i="pulgar", risa=.5, cara=0, ceja_i=.9, ceja_d=.9, sonrisa=1, salta=True, giro=-4))]),
- dict(t="Así que no la maltratas: estás despidiendo al jefe. ¡Y sin finiquito!", voz="Así que no la maltratas: estás despidiendo al jefe. ¡Y sin finiquito!", pausa=.6, hi=["despidiendo", "jefe", "finiquito"], sub=dict(y=372, tam=108), pose=[
+ dict(t="Así que no la maltratas: estás despidiendo al jefe. ¡Y sin finiquito ni ná!", voz="Así que no la martrata: está despidiendo al jefe. ¡Y sin finiquito ni ná!", pausa=.6, hi=["despidiendo", "jefe", "finiquito"], sub=dict(y=372, tam=108), pose=[
    (0, dict(corte=True, cx=540, cy=960, zoom=1., mi_x=-2.0, mi_y=1.4, mi_a=50, md_x=2.0, md_y=1.4, md_a=-50, mano_i="abierta", mano_d="abierta", ang_i=12, ang_d=12, ceja_i=.6, ceja_d=.6, cara=.02)),
    ("estás", dict(mi_x=-2.0, mi_y=2.2, mi_a=70, mano_i="senala", cara=-.25, mira_x=-.8, mira_y=-.3, ang_i=-14, ang_d=-14, ceja_i=.1, ceja_d=.7, risa=.25, sonrisa=1, giro=3)),
    ("sin", dict(mi_x=-1.6, mi_y=1.7, mi_a=-10, md_x=1.6, md_y=1.7, md_a=10, mano_i="abierta", mano_d="abierta", risa=.7, sonrisa=1, ceja_i=1, ceja_d=1, salta=True, giro=-3))]),
- dict(t="Guarda este vídeo y sígueme para más cosas que no sabías, miarma.", voz="Guarda este vídeo y sígueme pa más cosa que no sabía, miarma.", hi=["guarda", "sígueme"], sub=dict(y=345, tam=108), pose=[
+ dict(t="Guarda este vídeo y sígueme para más cosas que no sabías, ¡miarma!", voz="Guarda este vídeo y sígueme pa má cosa que no sabía, ¡miarma!", hi=["guarda", "sígueme"], sub=dict(y=345, tam=108), pose=[
    (0, dict(corte=True, x=540, y=1480, k=143, cx=540, cy=960, zoom=1., mi_x=-1.9, mi_y=2.2, mi_a=12, mano_i="pulgar", mano_d="tij_c", md_x=1.9, md_y=1.2, md_a=-35, salta=True, ceja_i=.9, ceja_d=.9, sonrisa=1, risa=.3)),
    (.42, dict(mi_x=-1.75, mi_y=1.7, mi_a=-10, mano_i="senala", cara=0, ceja_i=.9, ceja_d=.3, sonrisa=1)),
    (.97, dict(mi_x=-1.9, mi_y=2.2, mi_a=12, mano_i="pulgar", risa=.8, sonrisa=1, ceja_i=.8, ceja_d=.8, salta=True))]),
@@ -205,7 +205,7 @@ def delante(dst, u):
 def sonidos(R):
     a = [x[0] for x in R.ti]; d = [x[1] - x[0] for x in R.ti]; q = [(x - .22, "viento", .5) for x in a[1:]]
     q += [(a[0], "golpe", .8), (a[1] + .50 * d[1] - .2, "chas", .9), (a[2] + .14 * d[2] - .22, "chas", 1.), (a[2] + .36 * d[2] - .1, "boing", .5), (R.sub_t(2, "podarín") - .05, "pop", .9), (R.sub_t(3, "punta"), "brillo", .5),
-          (t_chas(R) - .10, "chas", 1.3), (t_chas(R) + .75, "golpe", .6), (R.sub_t(6, "despiertan"), "brillo", .8), (R.sub_t(7, "dos"), "pop", .9), (R.sub_t(7, "más") + .28, "redoble", .9), (R.sub_t(9, "dos", 1), "pop", .9), (R.sub_t(10, "finiquito") + .5, "redoble", .9), (R.sub_t(6, "despiertan"), "boing", .5), (R.sub_t(8, "larga"), "boing", .5), (t_corte9(R) - .1, "chas", 1.2),
+          (t_chas(R) - .10, "chas", 1.3), (t_chas(R) + .75, "golpe", .6), (R.sub_t(6, "despiertan"), "brillo", .8), (R.sub_t(7, "dos"), "pop", .9), (R.sub_t(7, "levantarse") + .55, "redoble", .9), (R.sub_t(9, "dos", 1), "pop", .9), (R.sub_t(10, "finiquito") + .5, "redoble", .9), (R.sub_t(6, "despiertan"), "boing", .5), (R.sub_t(8, "larga"), "boing", .5), (t_corte9(R) - .1, "chas", 1.2),
           (R.sub_t(9, "salen"), "brillo", .8), (a[10], "brillo", .6), (R.sub_t(10, "despidiendo"), "boing", .5), (R.sub_t(11, "guarda"), "pop", .9), (R.sub_t(11, "sígueme"), "pop", .9)]
     q += [(a[7] + .5 + k * .18, "tic", .35) for k in range(int((R.sub_t(7, "media") - a[7]) / .2))]; return q
 R = None
