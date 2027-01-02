@@ -248,6 +248,8 @@ def tanda(mod, voz, cortes, a, b, sal):
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "fast", "-crf", "18", "-threads", "1", "-pix_fmt", "yuv420p", sal], stdin=subprocess.PIPE)
     for n in range(a, b): p.stdin.write(cuadro(R, n).tobytes())
     p.stdin.close(); assert p.wait() == 0
+# el limitador trabaja a 4x para que no se cuelen picos entre muestras
+FILTRO = "loudnorm=I=-14.5:TP=-2,lowpass=f=13500,aresample=176400,alimiter=limit=0.72:attack=2:release=60:level=false,aresample=44100"
 def main():
     A = argparse.ArgumentParser(); A.add_argument("ep"); A.add_argument("voz"); A.add_argument("sal"); A.add_argument("--cortes"); A.add_argument("--musica", type=float, default=.11); A.add_argument("--en"); A = A.parse_args()
     co = [float(v) for v in A.cortes.split(",")] if A.cortes else None; R = preparar(A.ep, A.voz, co)
@@ -259,5 +261,5 @@ def main():
     [p.start() for p in ps]; import wave
     au = mezcla_audio(R, A.musica); wv = A.sal + ".wav"; w = wave.open(wv, "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((au * 32767).astype(np.int16).tobytes()); w.close(); [p.join() for p in ps]; assert all(p.exitcode == 0 for p in ps)
     ls = A.sal + ".txt"; open(ls, "w").write("".join(f"file '{os.path.abspath(f)}'\n" for f in tm))
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", ls, "-i", wv, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-15:TP=-2,alimiter=limit=0.79:level=false", "-ar", "44100", "-shortest", "-movflags", "+faststart", A.sal], check=True); [os.remove(f) for f in tm + [wv, ls]]; print("hecho:", A.sal)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", ls, "-i", wv, "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-af", FILTRO, "-ar", "44100", "-shortest", "-movflags", "+faststart", A.sal], check=True); [os.remove(f) for f in tm + [wv, ls]]; print("hecho:", A.sal)
 if __name__ == "__main__": main()
