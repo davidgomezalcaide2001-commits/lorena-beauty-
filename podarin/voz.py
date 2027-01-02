@@ -1,5 +1,5 @@
 """La voz de Podarín: de dibujo animado, clara y siempre la misma (Qwen3-TTS, licencia Apache 2.0).
-Uso:  python voz.py <episodio> <salida.wav> [--tomas 4] [--minimo 2] [--dibujo 1.14] [--ritmo 1.0] [--solo 3,7]
+Uso:  python voz.py <episodio> <salida.wav> [--tomas 4] [--minimo 2] [--dibujo 1.07] [--ritmo 1.0] [--solo 3,7]
 Imita piezas/voz_podarin.wav, una voz inventada que no es de nadie. Cada frase se graba, se transcribe para
 comprobar que se entiende y se repite si sale mal. De las tomas buenas se queda con la más expresiva. --dibujo la acelera como una cinta (más aguda y pequeña, sin sonar robótica); 1 la deja natural.
 Guarda <salida.wav>.json con el tiempo de cada palabra.
@@ -7,7 +7,7 @@ Si una frase se pronuncia distinto de como se escribe, añadir "voz": lo mismo q
 Necesita: pip install qwen-tts faster-whisper opencv-python-headless   (unos 5 GB de modelos la primera vez; 5-10 min por vídeo)"""
 import sys, os, gc, json, time, argparse, importlib, difflib, subprocess, unicodedata, re
 import numpy as np
-A = argparse.ArgumentParser(); A.add_argument("ep"); A.add_argument("sal"); A.add_argument("--tomas", type=int, default=4); A.add_argument("--minimo", type=int, default=2); A.add_argument("--dibujo", type=float, default=1.14); A.add_argument("--ritmo", type=float, default=1.0); A.add_argument("--solo"); A = A.parse_args()
+A = argparse.ArgumentParser(); A.add_argument("ep"); A.add_argument("sal"); A.add_argument("--tomas", type=int, default=4); A.add_argument("--minimo", type=int, default=2); A.add_argument("--dibujo", type=float, default=1.07); A.add_argument("--ritmo", type=float, default=1.0); A.add_argument("--solo"); A = A.parse_args()
 BUENA = .84; HERE = os.path.dirname(os.path.abspath(__file__)); MD = os.environ.get("PODARIN_MODELOS", ""); SR = 44100
 GUION = importlib.import_module(A.ep).GUION; TMP = A.sal + "_tomas"; os.makedirs(TMP, exist_ok=True)
 def norm(t): t = unicodedata.normalize("NFD", t.lower()); return re.sub(r"[^a-z0-9 ]", "", "".join(c for c in t if unicodedata.category(c) != "Mn")).strip()
